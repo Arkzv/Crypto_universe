@@ -74,6 +74,16 @@ a listing or a known USDT volume on that exchange show **—** and sort last in
 either direction; known zero volume remains **0**. The selection works with all
 existing filters and is preserved by **Reset exchange filters**.
 
+Hover or keyboard-focus an exchange name in **Volume Distribution** to see
+the base asset’s transfer networks on that exchange. Each row shows deposit
+and withdrawal status at the displayed UTC snapshot time. ✓ means enabled,
+✕ means disabled, and ? means unreported. The daily collector stores these
+records once per exchange and base in `spot_universe_combined.json`.
+Coinbase reports overall network status. CoinW reports coin-wide transfer
+flags, so only a coin-wide suspension confirms a direction is closed on every
+network. [Coinbase currencies](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/currencies/get-all-known-currencies)
+and [CoinW transfer flags](https://www.coinw.com/api-doc/en/spot-trading/market/get-coin-deposits-withdrawal-limits).
+
 Run `python -m crypto_universe` to refresh spot data, futures inventories, and
 withdrawal fees. The collector saves `output/fut_universe_<exchange>.json` for
 each requested exchange and includes those files in its automatic output commit

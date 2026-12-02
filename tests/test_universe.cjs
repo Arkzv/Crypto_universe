@@ -50,12 +50,12 @@ async function page(data,responses={}){
   const document={
     getElementById(id){if(!nodes.has(id))nodes.set(id,element());return nodes.get(id);},
     querySelectorAll(selector){
-      if(selector==='th')return [...headers.values()];
+      if(selector==='th[data-col]')return [...headers.values()];
       return [];
     },addEventListener(){},createElement:element,
   };
   const context=vm.createContext({document,URL,AbortController,setTimeout,clearTimeout,
-    window:{location:{href:'https://example.test/Crypto_universe/universe.html'}},
+    window:{addEventListener(){},location:{href:'https://example.test/Crypto_universe/universe.html'}},
     requestAnimationFrame(callback){callback();},
     async fetch(url){
       const file=new URL(url).pathname.split('/').pop();
@@ -602,4 +602,20 @@ test('positive unpriced turnover appears in quote units and the summary identifi
   assert.match(rows,/2 pools · 24h volume ≈ 100.00 USDT \+ 1 unpriced/);
   assert.match(rows,/1 pool · 24h USDT volume unavailable/);
   assert.match(openPoolList(result,'Y'),/24h 0.000039[45] Y/);
+});
+
+test('exchange tooltip uses the base and venue, keeps trade links, and distinguishes unknown from disabled',async()=>{
+  const data={pairs:[spot('A','USD',[venue('bybit'),venue('mexc')]),spot('A','USDT',[venue('bybit')])],
+    transfer_networks:{bybit:{as_of:spotDate,assets:{A:{
+      '<Net>':{deposit:true,withdraw:false},Side:{deposit:null,withdraw:true},
+    },USD:{WrongChain:{deposit:true,withdraw:true}}}}}};
+  const result=await page(data);
+  const html=result.evaluate("networkTipHTML('bybit','A')");
+  assert.match(html,/&lt;Net&gt;.*aria-label="Enabled">✓.*aria-label="Disabled">✕/);
+  assert.match(html,/Side.*aria-label="Unreported">\?.*aria-label="Enabled">✓/);
+  assert.doesNotMatch(html,/<Net>|WrongChain/);
+  assert.match(result.evaluate("networkTipHTML('mexc','A')"),/Network data unavailable/);
+  for(const index of [0,1]){
+    assert.match(result.evaluate('allRows['+index+']._distHTML'),/<a[^>]+data-exchange="bybit" data-base="A"[^>]+href=/);
+  }
 });

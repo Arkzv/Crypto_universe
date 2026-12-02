@@ -17,10 +17,10 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 
 from .common import fetch_json, fetch_json_sync, generated_at_utc, today_output_dir
+from .spot_universe_bitget import COINS_URL as BITGET_URL
 
 EVM_URL = "https://explorer.pancakeswap.com/api/cached/pools/list"
 SOL_URL = "https://sol-explorer.pancakeswap.com/api/cached/v1/pools/info/list"
-BITGET_URL = "https://api.bitget.com/api/v3/market/coins"
 FEE_EXCHANGES = ("bybit", "kucoin", "mexc")
 PROTOCOLS = {
     "v2": "V2", "v3": "V3", "stable": "StableSwap", "infinityCl": "Infinity CL",
@@ -342,7 +342,8 @@ async def collect_pools(spot, fee_payloads, timeout_seconds=20, requests_per_min
             errors.append(f"{exchange} currency metadata: {exc}")
     if "bitget" in exchanges:
         try:
-            result = await fetch_json(BITGET_URL, timeout_seconds)
+            result = (fee_payloads["bitget"] if "bitget" in fee_payloads
+                      else await fetch_json(BITGET_URL, timeout_seconds))
             if result.get("code") != "00000":
                 raise ValueError("invalid Bitget coins response")
             sources["bitget"] = currency_rows(result.get("data"))

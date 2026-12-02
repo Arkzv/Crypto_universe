@@ -118,6 +118,11 @@ def int_or_none(value: Any) -> int | None:
         return None
 
 
+def transfer_enabled(value: Any) -> bool | None:
+    """Parse explicit wallet flags, preserving unreported or unfamiliar values."""
+    return {"TRUE": True, "FALSE": False, "1": True, "0": False}.get(normalize_text(value))
+
+
 def coerce_bool(value: Any, default: bool) -> bool:
     if value is None:
         return default

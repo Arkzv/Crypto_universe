@@ -14,6 +14,7 @@ from .common import (
     fetch_json_sync,
     generated_at_utc,
     string_or_none,
+    transfer_enabled,
 )
 
 EXCHANGE = "mexc"
@@ -162,8 +163,8 @@ def normalize_coin(row: dict[str, Any]) -> dict[str, Any] | None:
             "withdrawal_min_fee": string_or_none(net.get("withdrawFee")),
             "withdraw_fee_rate": None,
             "withdrawal_min_size": string_or_none(net.get("withdrawMin")),
-            "is_withdraw_enabled": bool(net.get("withdrawEnable", False)),
-            "is_deposit_enabled": bool(net.get("depositEnable", False)),
+            "is_withdraw_enabled": transfer_enabled(net.get("withdrawEnable")),
+            "is_deposit_enabled": transfer_enabled(net.get("depositEnable")),
             "contract_address": string_or_none(net.get("contract")),
         })
 

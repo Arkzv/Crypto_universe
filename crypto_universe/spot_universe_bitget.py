@@ -19,6 +19,7 @@ from .common import (
 
 EXCHANGE = "bitget"
 SYMBOLS_URL = "https://api.bitget.com/api/v3/market/instruments?category=SPOT"
+COINS_URL = "https://api.bitget.com/api/v3/market/coins"
 TICKERS_URL = "https://api.bitget.com/api/v3/market/tickers?category=SPOT"
 
 

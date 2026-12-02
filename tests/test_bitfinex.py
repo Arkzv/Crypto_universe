@@ -197,6 +197,7 @@ class BitfinexCollectionTests(unittest.IsolatedAsyncioTestCase):
                     patch.object(spot_universe, "parse_args", return_value=args),
                     patch.object(spot_universe, "clean_output_dir"),
                     patch.object(spot_universe, "today_output_dir", return_value=out),
+                    patch.object(spot_universe, "collect_transfer_networks", AsyncMock(return_value={})),
                     patch.object(spot_universe, "collect_pools", AsyncMock(return_value={
                         "pools": {}, "errors": [], "collection_status": "ok",
                     })) as pool_fetch,

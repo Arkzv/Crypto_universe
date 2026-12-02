@@ -6,6 +6,7 @@ from .common import (
     fetch_json,
     generated_at_utc,
     string_or_none,
+    transfer_enabled,
 )
 
 EXCHANGE = "kucoin"
@@ -73,12 +74,13 @@ def normalize_currency(row: dict[str, Any]) -> dict[str, Any] | None:
         if not isinstance(chain, dict):
             continue
         chains.append({
+            "chain_id": string_or_none(chain.get("chainId")),
             "chain_name": str(chain.get("chainName", "")).strip(),
             "withdrawal_min_fee": string_or_none(chain.get("withdrawalMinFee")),
             "withdraw_fee_rate": string_or_none(chain.get("withdrawFeeRate")),
             "withdrawal_min_size": string_or_none(chain.get("withdrawalMinSize")),
-            "is_withdraw_enabled": bool(chain.get("isWithdrawEnabled", False)),
-            "is_deposit_enabled": bool(chain.get("isDepositEnabled", False)),
+            "is_withdraw_enabled": transfer_enabled(chain.get("isWithdrawEnabled")),
+            "is_deposit_enabled": transfer_enabled(chain.get("isDepositEnabled")),
             "contract_address": string_or_none(chain.get("contractAddress")),
         })
 

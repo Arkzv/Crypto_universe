@@ -260,6 +260,7 @@ class FuturesCollectionTests(unittest.IsolatedAsyncioTestCase):
                     patch.object(spot_universe, "today_output_dir", return_value=out),
                     patch.object(spot_universe, "fetch_requested_exchanges", AsyncMock(return_value=[spot])),
                     patch.object(spot_universe, "fetch_futures_universes", AsyncMock(return_value=[future])) as fetch,
+                    patch.object(spot_universe, "collect_transfer_networks", AsyncMock(return_value={})),
                     patch.object(spot_universe, "collect_pools", AsyncMock(return_value={
                         "pools": {}, "errors": [], "collection_status": "ok",
                     })) as pool_fetch,

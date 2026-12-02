@@ -71,7 +71,19 @@ td:nth-child(6){text-align:right}
 td.empty-state{text-align:center;color:#aaa;padding:24px;white-space:normal}
 .venue{display:inline-block;margin:0 2px}
 .venue .nm{color:#5b9cf5;text-decoration:none}
-.venue .nm:hover{text-decoration:underline}
+.venue .nm:hover,.venue .nm:focus-visible{text-decoration:underline}
+.network-tip{position:fixed;z-index:10;width:max-content;max-width:min(23rem,calc(100vw - 16px));max-height:min(20rem,48vh);overflow:auto;overscroll-behavior:contain;padding:8px 10px;background:#23262f;border:1px solid #495163;border-radius:6px;box-shadow:0 4px 14px #0006;font-size:12px;line-height:1.4}
+.network-tip strong{display:block;color:#e3e9f4}
+.network-tip small{color:#aab3c3;font-size:10px}
+.network-tip table{margin-top:5px;width:100%}
+.network-tip :is(th,td){position:static;width:auto;padding:2px 6px;border:0;text-align:center;white-space:nowrap;cursor:default}
+.network-tip th{position:sticky;top:-8px;background:#23262f;color:#b9c3d4;font-size:11px}
+.network-tip :is(th,td):first-child{text-align:left;padding-left:0;width:auto;color:inherit;white-space:normal;overflow-wrap:anywhere}
+.network-tip td:last-child{white-space:nowrap}
+.network-tip .yes{color:#8bd5a6}
+.network-tip .no{color:#ff979d}
+.network-tip .unreported,.network-tip p{color:#acb3c1}
+.network-tip p{margin:4px 0 0}
 .transfer-badge{display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;margin-left:4px;border-radius:999px;border:1px solid transparent;font-size:10px;font-weight:700;line-height:1;vertical-align:middle}
 .transfer-badge.deposit{background:#48351b;color:#ffd37a;border-color:#7c5b28}
 .transfer-badge.withdraw{background:#4a2228;color:#ffb0b6;border-color:#80363f}
@@ -122,7 +134,7 @@ td.empty-state{text-align:center;color:#aaa;padding:24px;white-space:normal}
 </section>
 <div class="stats" id="stats"></div>
 <div class="legend">Choose a USDT volume exchange to display and sort its volume, highest first. Click the column header to reverse the order. Missing volumes show &mdash; and sort last.</div>
-<div class="legend"><span class="transfer-badge deposit">D</span> deposit restricted <span class="transfer-badge withdraw">W</span> withdrawal restricted for the pair's base asset</div>
+<div class="legend">Hover or focus an exchange name for the base asset’s transfer networks. ✓ enabled · ✕ disabled · ? unreported. <span class="transfer-badge deposit">D</span> deposit restricted <span class="transfer-badge withdraw">W</span> withdrawal restricted</div>
 <div class="legend">Exchange filters and availability use active markets at the snapshot time, including zero-volume pairs. Futures include perpetual and dated contracts for the same base/quote pair.</div>
 <div class="coverage" id="futuresCoverage" role="status">Loading futures availability&hellip;</div>
 <div class="coverage" id="poolCoverage" role="status">Loading PancakeSwap pools&hellip;</div>
@@ -143,6 +155,7 @@ td.empty-state{text-align:center;color:#aaa;padding:24px;white-space:normal}
 <tbody id="tbody"></tbody>
 </table>
 </div>
+<div id="networkTip" class="network-tip" role="tooltip" hidden></div>
 <script>
 const BATCH=500;
 let allRows=[];
@@ -158,6 +171,7 @@ let exchangeMatchMode='any';
 let futuresIncomplete=false;
 let poolAssets=new Map();
 let poolSnapshotIssue;
+let transferNetworks={};
 const HTML_ESCAPES={'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'};
 const EXCHANGE_LABELS={
   binance:'Binance',
@@ -298,14 +312,89 @@ function buildDistHTML(row){
     const label=exchangeLabel(v.exchange);
     const href=tradeUrl(v.exchange,row.base_asset,row.quote_asset,v.symbol);
     const restrictionHTML=buildRestrictionBadges(v,row.base_asset);
+    const attrs=' class="nm" data-exchange="'+escapeHtml(v.exchange)+'" data-base="'+escapeHtml(row.base_asset)+'"';
     const nameHTML=href
-      ? '<a class="nm" href="'+href+'" target="_blank" rel="noopener noreferrer">'+label+'</a>'
-      : '<span class="nm">'+label+'</span>';
+      ? '<a'+attrs+' href="'+escapeHtml(href)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(label)+'</a>'
+      : '<span'+attrs+' tabindex="0">'+escapeHtml(label)+'</span>';
     if(i>0)h+='<span class="sep">&middot;</span>';
-    h+='<span class="venue">'+nameHTML+restrictionHTML+' <span class="vol">'+fmtVol(v.quote_volume)+' '+v.quote_currency+'</span> <span class="pct">'+Math.round(v.volume_pct)+'%</span></span>';
+    h+='<span class="venue">'+nameHTML+restrictionHTML+' <span class="vol">'+fmtVol(v.quote_volume)+' '+escapeHtml(v.quote_currency)+'</span> <span class="pct">'+Math.round(v.volume_pct)+'%</span></span>';
   }
   return h;
 }
+
+const networkTip=document.getElementById('networkTip');
+let networkAnchor=null;
+let tipCloseTimer;
+
+function networkStatusIcon(value){
+  if(value===true)return '<span class="yes" role="img" aria-label="Enabled">✓</span>';
+  if(value===false)return '<span class="no" role="img" aria-label="Disabled">✕</span>';
+  return '<span class="unreported" role="img" aria-label="Unreported">?</span>';
+}
+
+function networkTipHTML(exchange,base){
+  const source=transferNetworks[exchange];
+  const routes=Object.entries(source?.assets?.[base]||{}).sort(([a],[b])=>a.localeCompare(b));
+  const heading='<strong>'+escapeHtml(base)+' · '+escapeHtml(exchangeLabel(exchange))+'</strong>';
+  if(!routes.length)return heading+'<p>Network data unavailable</p>';
+  const date=new Date(source.as_of);
+  const stamp=Number.isFinite(date.getTime())?'<small>'+date.toISOString().slice(0,16).replace('T',' ')+' UTC</small>':'';
+  return heading+stamp+'<table><thead><tr><th scope="col">Network</th><th scope="col">Deposit</th>'
+    +'<th scope="col">Withdraw</th></tr></thead><tbody>'
+    +routes.map(([name,flags])=>'<tr><td>'+escapeHtml(name)+'</td><td>'+networkStatusIcon(flags?.deposit)
+      +'</td><td>'+networkStatusIcon(flags?.withdraw)+'</td></tr>').join('')+'</tbody></table>';
+}
+
+function closeNetworkTip(){
+  clearTimeout(tipCloseTimer);
+  networkAnchor?.removeAttribute('aria-describedby');
+  networkAnchor=null;
+  networkTip.hidden=true;
+}
+
+function showNetworkTip(event){
+  const anchor=event.target.closest('.venue .nm');
+  if(!anchor||event.pointerType==='touch')return;
+  clearTimeout(tipCloseTimer);
+  if(anchor===networkAnchor)return;
+  closeNetworkTip();
+  networkAnchor=anchor;
+  networkTip.innerHTML=networkTipHTML(anchor.dataset.exchange,anchor.dataset.base);
+  networkTip.hidden=false;
+  networkTip.scrollTop=0;
+  anchor.setAttribute('aria-describedby',networkTip.id);
+  const rect=anchor.getBoundingClientRect();
+  const width=document.documentElement.clientWidth;
+  const height=document.documentElement.clientHeight;
+  const below=rect.bottom+3;
+  const top=below+networkTip.offsetHeight<=height-4?below:rect.top-networkTip.offsetHeight-3;
+  networkTip.style.left=Math.max(4,Math.min(rect.left,width-networkTip.offsetWidth-4))+'px';
+  networkTip.style.top=Math.max(4,top)+'px';
+}
+
+const venueTable=document.getElementById('tbody');
+venueTable.addEventListener('pointerover',showNetworkTip);
+venueTable.addEventListener('focusin',showNetworkTip);
+venueTable.addEventListener('pointerout',event=>{
+  if(event.target===networkAnchor)tipCloseTimer=setTimeout(closeNetworkTip,100);
+});
+venueTable.addEventListener('focusout',event=>{
+  if(event.target===networkAnchor)closeNetworkTip();
+});
+networkTip.addEventListener('pointerenter',()=>clearTimeout(tipCloseTimer));
+networkTip.addEventListener('pointerleave',closeNetworkTip);
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape')closeNetworkTip();
+  if(event.target===networkAnchor&&networkTip.scrollHeight>networkTip.clientHeight
+      &&(event.key==='ArrowDown'||event.key==='ArrowUp')){
+    event.preventDefault();
+    networkTip.scrollBy(0,event.key==='ArrowDown'?36:-36);
+  }
+});
+document.addEventListener('scroll',event=>{
+  if(networkAnchor&&!networkTip.contains(event.target))closeNetworkTip();
+},true);
+window.addEventListener('resize',closeNetworkTip);
 
 function pairKey(base,quote){
   return String(base||'').trim().toUpperCase()+'/'+String(quote||'').trim().toUpperCase();
@@ -448,6 +537,7 @@ function renderBatch(){
 }
 
 function renderTable(){
+  closeNetworkTip();
   const tbody=document.getElementById('tbody');
   tbody.innerHTML='';
   rendered=0;
@@ -502,7 +592,7 @@ function doSort(){
     if(typeof va==='string')return va<vb?-asc:va>vb?asc:0;
     return (va-vb)*asc;
   });
-  document.querySelectorAll('th').forEach(th=>{
+  document.querySelectorAll('th[data-col]').forEach(th=>{
     const active=th.dataset.col===sortCol;
     th.querySelector('.arrow').textContent=active?(sortAsc?' \u25b2':' \u25bc'):'';
     th.setAttribute('aria-sort',active?(sortAsc?'ascending':'descending'):'none');
@@ -510,7 +600,7 @@ function doSort(){
   renderTable();
 }
 
-document.querySelectorAll('th').forEach(th=>{
+document.querySelectorAll('th[data-col]').forEach(th=>{
   th.addEventListener('click',()=>{
     const col=th.dataset.col;
     if(col==='idx'||col==='dist')return;
@@ -693,6 +783,7 @@ async function loadUniverse(){
   const response=await fetch(outputJsonUrl('spot_universe_combined.json'),{cache:'no-store'});
   if(!response.ok)throw new Error('HTTP '+response.status);
   const data=await response.json();
+  transferNetworks=data.transfer_networks||{};
   const exchanges=new Set(data.exchanges||data.pairs.flatMap(r=>r.venues.map(v=>v.exchange)));
   const sortedExchanges=sortedExchangeIds(exchanges);
   const futuresRequest=Promise.all(sortedExchanges.map(loadFuturesPayload));

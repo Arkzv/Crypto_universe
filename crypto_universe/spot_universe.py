@@ -11,6 +11,7 @@ import json
 
 from .common import (
     clean_output_dir,
+    fetch_json,
     generated_at_utc,
     normalize_text,
     today_output_dir,
@@ -19,7 +20,8 @@ from .common import (
 )
 from .spot_universe_binance import fetch_exchange_universe as fetch_binance_universe
 from .spot_universe_bitfinex import fetch_exchange_universe as fetch_bitfinex_universe
-from .spot_universe_bitget import fetch_exchange_universe as fetch_bitget_universe
+from .spot_universe_bitget import COINS_URL as BITGET_COINS_URL, fetch_exchange_universe as fetch_bitget_universe
+from .transfer_networks import collect_transfer_networks
 from .spot_universe_bybit import fetch_exchange_universe as fetch_bybit_universe
 from .withdrawal_fee_bybit import fetch_withdrawal_fees as fetch_bybit_withdrawal_fees
 from .withdrawal_fee_bybit import print_summary as print_bybit_fee_summary
@@ -507,26 +509,28 @@ async def async_main() -> int:
     validate_common_args(args)
     clean_output_dir()
     requested = [e.strip().lower() for e in args.exchanges]
-    fee_tasks: dict[str, Any] = {}
+    currency_tasks: dict[str, Any] = {}
+    if "bitget" in requested:
+        currency_tasks["bitget"] = fetch_json(BITGET_COINS_URL, args.timeout_seconds)
     if "kucoin" in requested:
-        fee_tasks["kucoin"] = fetch_kucoin_withdrawal_fees(args.timeout_seconds)
+        currency_tasks["kucoin"] = fetch_kucoin_withdrawal_fees(args.timeout_seconds)
     if "bybit" in requested:
-        fee_tasks["bybit"] = fetch_bybit_withdrawal_fees(args.timeout_seconds)
+        currency_tasks["bybit"] = fetch_bybit_withdrawal_fees(args.timeout_seconds)
     if "mexc" in requested:
-        fee_tasks["mexc"] = fetch_mexc_withdrawal_fees(args.timeout_seconds)
+        currency_tasks["mexc"] = fetch_mexc_withdrawal_fees(args.timeout_seconds)
 
     all_tasks: list[Any] = [
         fetch_requested_exchanges(args.exchanges, args.timeout_seconds),
         fetch_futures_universes(args.exchanges, args.timeout_seconds),
     ]
-    fee_keys = list(fee_tasks.keys())
-    all_tasks.extend(fee_tasks.values())
+    currency_keys = list(currency_tasks.keys())
+    all_tasks.extend(currency_tasks.values())
     results = await asyncio.gather(*all_tasks, return_exceptions=True)
     exchange_payloads = results[0]
     futures_payloads = results[1]
     if isinstance(futures_payloads, BaseException):
         raise futures_payloads
-    fee_payloads = dict(zip(fee_keys, results[2:]))
+    currency_payloads = dict(zip(currency_keys, results[2:]))
 
     fee_writers = {
         "kucoin": print_kucoin_fee_summary,
@@ -535,16 +539,15 @@ async def async_main() -> int:
     }
     out_dir = today_output_dir()
     write_futures_universes(futures_payloads, out_dir, args.indent)
-    for exchange, summary_fn in fee_writers.items():
-        fee_data = fee_payloads.get(exchange)
+    for exchange, fee_data in currency_payloads.items():
         if isinstance(fee_data, BaseException):
-            print(f"{exchange} withdrawal fee collection failed: {fee_data}")
-            fee_payloads[exchange] = None
+            print(f"{exchange} currency metadata collection failed: {fee_data}")
+            currency_payloads[exchange] = None
             continue
-        if fee_data is not None:
+        if exchange in fee_writers and fee_data is not None:
             fee_path = str(out_dir / f"crypto_withdrawal_fee_{exchange}.json")
             fee_output = write_json(fee_data, fee_path, args.indent)
-            summary_fn(fee_data, fee_output)
+            fee_writers[exchange](fee_data, fee_output)
 
     if isinstance(exchange_payloads, BaseException):
         print(f"Spot collection failed; existing spot snapshots retained: {exchange_payloads}")
@@ -559,14 +562,17 @@ async def async_main() -> int:
     combined = build_combined_payload(exchange_payloads)
     usdt_rates = build_usdt_rates(combined)
     enrich_with_usdt_volume(combined, usdt_rates)
-    transfer_status_index = build_transfer_status_index(fee_payloads)
+    transfer_status_index = build_transfer_status_index({ex: currency_payloads.get(ex) for ex in fee_writers})
     combined_output_payload = build_combined_json_payload(combined, transfer_status_index)
+    combined_output_payload["transfer_networks"] = await collect_transfer_networks(
+        combined_output_payload, currency_payloads, args.timeout_seconds,
+    )
     print(f"USDT rates derived for {len(usdt_rates)} quote currencies")
     output_target = write_json(combined_output_payload, args.output, args.indent)
     report_path = write_volume_report(combined, out_dir)
     print_summary(combined, output_target)
     print(f"Volume report: {report_path}")
-    pools = await collect_pools(combined_output_payload, fee_payloads, args.timeout_seconds,
+    pools = await collect_pools(combined_output_payload, currency_payloads, args.timeout_seconds,
                                 args.pancakeswap_requests_per_minute)
     save_pools(pools, out_dir, args.indent)
     if not args.no_push:

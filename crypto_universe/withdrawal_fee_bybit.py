@@ -12,6 +12,7 @@ from .common import (
     fetch_json_sync,
     generated_at_utc,
     string_or_none,
+    transfer_enabled,
 )
 
 EXCHANGE = "bybit"
@@ -148,8 +149,8 @@ def normalize_coin(row: dict[str, Any]) -> dict[str, Any] | None:
             "withdrawal_min_fee": string_or_none(chain.get("withdrawFee")),
             "withdraw_fee_rate": string_or_none(chain.get("withdrawPercentageFee")),
             "withdrawal_min_size": string_or_none(chain.get("withdrawMin")),
-            "is_withdraw_enabled": str(chain.get("chainWithdraw")) == "1",
-            "is_deposit_enabled": str(chain.get("chainDeposit")) == "1",
+            "is_withdraw_enabled": transfer_enabled(chain.get("chainWithdraw")),
+            "is_deposit_enabled": transfer_enabled(chain.get("chainDeposit")),
             "contract_address": string_or_none(chain.get("contractAddress")),
         })
 
