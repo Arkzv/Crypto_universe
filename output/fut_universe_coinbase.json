@@ -2,7 +2,7 @@
   "schema_version": 1,
   "universe_type": "futures",
   "exchange": "coinbase",
-  "generated_at": "2026-11-20T12:30:11+00:00",
+  "generated_at": "2026-12-02T10:43:44+00:00",
   "collection_status": "ok",
   "source": {
     "instrument_urls": [
@@ -11,9 +11,9 @@
   },
   "errors": [],
   "summary": {
-    "futures_pair_count": 226,
-    "active_futures_pair_count": 225,
-    "tradable_futures_pair_count": 225,
+    "futures_pair_count": 219,
+    "active_futures_pair_count": 219,
+    "tradable_futures_pair_count": 219,
     "skipped_instrument_rows": 0,
     "duplicate_symbol_rows": 0
   },
@@ -230,21 +230,6 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "ANTH_USDC-PERPETUAL",
-      "pair": "ANTH/USDC",
-      "base_asset": "ANTH",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
-      "contract_type": "PERPETUAL",
-      "market": "global",
-      "flags": {
-        "status": "INACTIVE",
-        "is_active": false,
-        "is_tradable": false
-      }
-    },
-    {
-      "exchange": "coinbase",
       "symbol": "APE_USDC-PERPETUAL",
       "pair": "APE/USDC",
       "base_asset": "APE",
@@ -335,22 +320,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "AVAX_USDC-21NOV26",
-      "pair": "AVAX/USDC",
-      "base_asset": "AVAX",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "AVAX_USDC-22NOV26",
+      "symbol": "AVAX_USDC-11DEC26",
       "pair": "AVAX/USDC",
       "base_asset": "AVAX",
       "quote_asset": "USDC",
@@ -395,7 +365,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "AVAX_USDC-27NOV26",
+      "symbol": "AVAX_USDC-3DEC26",
       "pair": "AVAX/USDC",
       "base_asset": "AVAX",
       "quote_asset": "USDC",
@@ -620,52 +590,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "BTC-21NOV26",
-      "pair": "BTC/USD",
-      "base_asset": "BTC",
-      "quote_asset": "USD",
-      "settle_asset": "BTC",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "BTC-22NOV26",
-      "pair": "BTC/USD",
-      "base_asset": "BTC",
-      "quote_asset": "USD",
-      "settle_asset": "BTC",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "BTC-23NOV26",
-      "pair": "BTC/USD",
-      "base_asset": "BTC",
-      "quote_asset": "USD",
-      "settle_asset": "BTC",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "BTC-24NOV26",
+      "symbol": "BTC-18DEC26",
       "pair": "BTC/USD",
       "base_asset": "BTC",
       "quote_asset": "USD",
@@ -725,7 +650,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "BTC-26MAR27",
+      "symbol": "BTC-26FEB27",
       "pair": "BTC/USD",
       "base_asset": "BTC",
       "quote_asset": "USD",
@@ -740,7 +665,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "BTC-27NOV26",
+      "symbol": "BTC-26MAR27",
       "pair": "BTC/USD",
       "base_asset": "BTC",
       "quote_asset": "USD",
@@ -770,7 +695,52 @@
     },
     {
       "exchange": "coinbase",
+      "symbol": "BTC-3DEC26",
+      "pair": "BTC/USD",
+      "base_asset": "BTC",
+      "quote_asset": "USD",
+      "settle_asset": "BTC",
+      "contract_type": "FUTURES",
+      "market": "global",
+      "flags": {
+        "status": "OPEN",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "coinbase",
       "symbol": "BTC-4DEC26",
+      "pair": "BTC/USD",
+      "base_asset": "BTC",
+      "quote_asset": "USD",
+      "settle_asset": "BTC",
+      "contract_type": "FUTURES",
+      "market": "global",
+      "flags": {
+        "status": "OPEN",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "coinbase",
+      "symbol": "BTC-5DEC26",
+      "pair": "BTC/USD",
+      "base_asset": "BTC",
+      "quote_asset": "USD",
+      "settle_asset": "BTC",
+      "contract_type": "FUTURES",
+      "market": "global",
+      "flags": {
+        "status": "OPEN",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "coinbase",
+      "symbol": "BTC-6DEC26",
       "pair": "BTC/USD",
       "base_asset": "BTC",
       "quote_asset": "USD",
@@ -800,52 +770,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "BTC_USDC-21NOV26",
-      "pair": "BTC/USDC",
-      "base_asset": "BTC",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "BTC_USDC-22NOV26",
-      "pair": "BTC/USDC",
-      "base_asset": "BTC",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "BTC_USDC-23NOV26",
-      "pair": "BTC/USDC",
-      "base_asset": "BTC",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "BTC_USDC-24NOV26",
+      "symbol": "BTC_USDC-11DEC26",
       "pair": "BTC/USDC",
       "base_asset": "BTC",
       "quote_asset": "USDC",
@@ -890,7 +815,22 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "BTC_USDC-27NOV26",
+      "symbol": "BTC_USDC-29JAN27",
+      "pair": "BTC/USDC",
+      "base_asset": "BTC",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "contract_type": "FUTURES",
+      "market": "global",
+      "flags": {
+        "status": "OPEN",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "coinbase",
+      "symbol": "BTC_USDC-3DEC26",
       "pair": "BTC/USDC",
       "base_asset": "BTC",
       "quote_asset": "USDC",
@@ -920,12 +860,12 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "BTC_USDC-PERPETUAL",
+      "symbol": "BTC_USDC-5DEC26",
       "pair": "BTC/USDC",
       "base_asset": "BTC",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "contract_type": "PERPETUAL",
+      "contract_type": "FUTURES",
       "market": "global",
       "flags": {
         "status": "OPEN",
@@ -935,12 +875,27 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "BTCDVOL_USDC-25NOV26",
-      "pair": "BTCDVOL/USDC",
-      "base_asset": "BTCDVOL",
+      "symbol": "BTC_USDC-6DEC26",
+      "pair": "BTC/USDC",
+      "base_asset": "BTC",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
       "contract_type": "FUTURES",
+      "market": "global",
+      "flags": {
+        "status": "OPEN",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "coinbase",
+      "symbol": "BTC_USDC-PERPETUAL",
+      "pair": "BTC/USDC",
+      "base_asset": "BTC",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "contract_type": "PERPETUAL",
       "market": "global",
       "flags": {
         "status": "OPEN",
@@ -1265,52 +1220,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "ETH-21NOV26",
-      "pair": "ETH/USD",
-      "base_asset": "ETH",
-      "quote_asset": "USD",
-      "settle_asset": "ETH",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "ETH-22NOV26",
-      "pair": "ETH/USD",
-      "base_asset": "ETH",
-      "quote_asset": "USD",
-      "settle_asset": "ETH",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "ETH-23NOV26",
-      "pair": "ETH/USD",
-      "base_asset": "ETH",
-      "quote_asset": "USD",
-      "settle_asset": "ETH",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "ETH-24NOV26",
+      "symbol": "ETH-18DEC26",
       "pair": "ETH/USD",
       "base_asset": "ETH",
       "quote_asset": "USD",
@@ -1370,7 +1280,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "ETH-26MAR27",
+      "symbol": "ETH-26FEB27",
       "pair": "ETH/USD",
       "base_asset": "ETH",
       "quote_asset": "USD",
@@ -1385,7 +1295,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "ETH-27NOV26",
+      "symbol": "ETH-26MAR27",
       "pair": "ETH/USD",
       "base_asset": "ETH",
       "quote_asset": "USD",
@@ -1415,7 +1325,52 @@
     },
     {
       "exchange": "coinbase",
+      "symbol": "ETH-3DEC26",
+      "pair": "ETH/USD",
+      "base_asset": "ETH",
+      "quote_asset": "USD",
+      "settle_asset": "ETH",
+      "contract_type": "FUTURES",
+      "market": "global",
+      "flags": {
+        "status": "OPEN",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "coinbase",
       "symbol": "ETH-4DEC26",
+      "pair": "ETH/USD",
+      "base_asset": "ETH",
+      "quote_asset": "USD",
+      "settle_asset": "ETH",
+      "contract_type": "FUTURES",
+      "market": "global",
+      "flags": {
+        "status": "OPEN",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "coinbase",
+      "symbol": "ETH-5DEC26",
+      "pair": "ETH/USD",
+      "base_asset": "ETH",
+      "quote_asset": "USD",
+      "settle_asset": "ETH",
+      "contract_type": "FUTURES",
+      "market": "global",
+      "flags": {
+        "status": "OPEN",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "coinbase",
+      "symbol": "ETH-6DEC26",
       "pair": "ETH/USD",
       "base_asset": "ETH",
       "quote_asset": "USD",
@@ -1445,52 +1400,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "ETH_USDC-21NOV26",
-      "pair": "ETH/USDC",
-      "base_asset": "ETH",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "ETH_USDC-22NOV26",
-      "pair": "ETH/USDC",
-      "base_asset": "ETH",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "ETH_USDC-23NOV26",
-      "pair": "ETH/USDC",
-      "base_asset": "ETH",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "ETH_USDC-24NOV26",
+      "symbol": "ETH_USDC-11DEC26",
       "pair": "ETH/USDC",
       "base_asset": "ETH",
       "quote_asset": "USDC",
@@ -1535,7 +1445,22 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "ETH_USDC-27NOV26",
+      "symbol": "ETH_USDC-29JAN27",
+      "pair": "ETH/USDC",
+      "base_asset": "ETH",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "contract_type": "FUTURES",
+      "market": "global",
+      "flags": {
+        "status": "OPEN",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "coinbase",
+      "symbol": "ETH_USDC-3DEC26",
       "pair": "ETH/USDC",
       "base_asset": "ETH",
       "quote_asset": "USDC",
@@ -1551,6 +1476,36 @@
     {
       "exchange": "coinbase",
       "symbol": "ETH_USDC-4DEC26",
+      "pair": "ETH/USDC",
+      "base_asset": "ETH",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "contract_type": "FUTURES",
+      "market": "global",
+      "flags": {
+        "status": "OPEN",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "coinbase",
+      "symbol": "ETH_USDC-5DEC26",
+      "pair": "ETH/USDC",
+      "base_asset": "ETH",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "contract_type": "FUTURES",
+      "market": "global",
+      "flags": {
+        "status": "OPEN",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "coinbase",
+      "symbol": "ETH_USDC-6DEC26",
       "pair": "ETH/USDC",
       "base_asset": "ETH",
       "quote_asset": "USDC",
@@ -1760,22 +1715,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "HYPE_USDC-21NOV26",
-      "pair": "HYPE/USDC",
-      "base_asset": "HYPE",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "HYPE_USDC-22NOV26",
+      "symbol": "HYPE_USDC-11DEC26",
       "pair": "HYPE/USDC",
       "base_asset": "HYPE",
       "quote_asset": "USDC",
@@ -1820,7 +1760,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "HYPE_USDC-27NOV26",
+      "symbol": "HYPE_USDC-3DEC26",
       "pair": "HYPE/USDC",
       "base_asset": "HYPE",
       "quote_asset": "USDC",
@@ -2720,22 +2660,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "SOL_USDC-21NOV26",
-      "pair": "SOL/USDC",
-      "base_asset": "SOL",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "SOL_USDC-22NOV26",
+      "symbol": "SOL_USDC-11DEC26",
       "pair": "SOL/USDC",
       "base_asset": "SOL",
       "quote_asset": "USDC",
@@ -2780,7 +2705,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "SOL_USDC-27NOV26",
+      "symbol": "SOL_USDC-3DEC26",
       "pair": "SOL/USDC",
       "base_asset": "SOL",
       "quote_asset": "USDC",
@@ -2975,22 +2900,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "TRX_USDC-21NOV26",
-      "pair": "TRX/USDC",
-      "base_asset": "TRX",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "TRX_USDC-22NOV26",
+      "symbol": "TRX_USDC-11DEC26",
       "pair": "TRX/USDC",
       "base_asset": "TRX",
       "quote_asset": "USDC",
@@ -3035,7 +2945,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "TRX_USDC-27NOV26",
+      "symbol": "TRX_USDC-3DEC26",
       "pair": "TRX/USDC",
       "base_asset": "TRX",
       "quote_asset": "USDC",
@@ -3275,22 +3185,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "XRP_USDC-21NOV26",
-      "pair": "XRP/USDC",
-      "base_asset": "XRP",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
-      "contract_type": "FUTURES",
-      "market": "global",
-      "flags": {
-        "status": "OPEN",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "symbol": "XRP_USDC-22NOV26",
+      "symbol": "XRP_USDC-11DEC26",
       "pair": "XRP/USDC",
       "base_asset": "XRP",
       "quote_asset": "USDC",
@@ -3335,7 +3230,7 @@
     },
     {
       "exchange": "coinbase",
-      "symbol": "XRP_USDC-27NOV26",
+      "symbol": "XRP_USDC-3DEC26",
       "pair": "XRP/USDC",
       "base_asset": "XRP",
       "quote_asset": "USDC",

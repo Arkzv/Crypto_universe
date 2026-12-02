@@ -2,7 +2,7 @@
   "schema_version": 1,
   "universe_type": "futures",
   "exchange": "htx",
-  "generated_at": "2026-11-20T12:30:14+00:00",
+  "generated_at": "2026-12-02T10:43:46+00:00",
   "collection_status": "ok",
   "source": {
     "instrument_urls": [
@@ -13,9 +13,9 @@
   },
   "errors": [],
   "summary": {
-    "futures_pair_count": 443,
-    "active_futures_pair_count": 439,
-    "tradable_futures_pair_count": 439,
+    "futures_pair_count": 454,
+    "active_futures_pair_count": 445,
+    "tradable_futures_pair_count": 445,
     "skipped_instrument_rows": 0,
     "duplicate_symbol_rows": 0
   },
@@ -105,9 +105,9 @@
       "contract_type": "SWAP",
       "market": "linear",
       "flags": {
-        "status": "1",
-        "is_active": true,
-        "is_tradable": true
+        "status": "3",
+        "is_active": false,
+        "is_tradable": false
       }
     },
     {
@@ -295,6 +295,21 @@
       "symbol": "AMD-USDT",
       "pair": "AMD/USDT",
       "base_asset": "AMD",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "SWAP",
+      "market": "linear",
+      "flags": {
+        "status": "1",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "htx",
+      "symbol": "AMDL-USDT",
+      "pair": "AMDL/USDT",
+      "base_asset": "AMDL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "SWAP",
@@ -645,9 +660,9 @@
       "contract_type": "SWAP",
       "market": "linear",
       "flags": {
-        "status": "1",
-        "is_active": true,
-        "is_tradable": true
+        "status": "3",
+        "is_active": false,
+        "is_tradable": false
       }
     },
     {
@@ -790,6 +805,21 @@
       "symbol": "BEAT-USDT",
       "pair": "BEAT/USDT",
       "base_asset": "BEAT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "SWAP",
+      "market": "linear",
+      "flags": {
+        "status": "1",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "htx",
+      "symbol": "BIDU-USDT",
+      "pair": "BIDU/USDT",
+      "base_asset": "BIDU",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "SWAP",
@@ -997,7 +1027,7 @@
     },
     {
       "exchange": "htx",
-      "symbol": "BTC261127",
+      "symbol": "BTC261204",
       "pair": "BTC/USD",
       "base_asset": "BTC",
       "quote_asset": "USD",
@@ -1012,7 +1042,7 @@
     },
     {
       "exchange": "htx",
-      "symbol": "BTC261204",
+      "symbol": "BTC261211",
       "pair": "BTC/USD",
       "base_asset": "BTC",
       "quote_asset": "USD",
@@ -1215,9 +1245,9 @@
       "contract_type": "SWAP",
       "market": "linear",
       "flags": {
-        "status": "1",
-        "is_active": true,
-        "is_tradable": true
+        "status": "3",
+        "is_active": false,
+        "is_tradable": false
       }
     },
     {
@@ -1480,6 +1510,21 @@
       "symbol": "CSOPSKHYNIX2L-USDT",
       "pair": "CSOPSKHYNIX2L/USDT",
       "base_asset": "CSOPSKHYNIX2L",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "SWAP",
+      "market": "linear",
+      "flags": {
+        "status": "1",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "htx",
+      "symbol": "CSX-USDT",
+      "pair": "CSX/USDT",
+      "base_asset": "CSX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "SWAP",
@@ -1852,7 +1897,7 @@
     },
     {
       "exchange": "htx",
-      "symbol": "ETH261127",
+      "symbol": "ETH261204",
       "pair": "ETH/USD",
       "base_asset": "ETH",
       "quote_asset": "USD",
@@ -1867,7 +1912,7 @@
     },
     {
       "exchange": "htx",
-      "symbol": "ETH261204",
+      "symbol": "ETH261211",
       "pair": "ETH/USD",
       "base_asset": "ETH",
       "quote_asset": "USD",
@@ -1950,9 +1995,9 @@
       "contract_type": "SWAP",
       "market": "linear",
       "flags": {
-        "status": "1",
-        "is_active": true,
-        "is_tradable": true
+        "status": "3",
+        "is_active": false,
+        "is_tradable": false
       }
     },
     {
@@ -1960,6 +2005,21 @@
       "symbol": "EURUSD-USDT",
       "pair": "EURUSD/USDT",
       "base_asset": "EURUSD",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "SWAP",
+      "market": "linear",
+      "flags": {
+        "status": "1",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "htx",
+      "symbol": "EVAA-USDT",
+      "pair": "EVAA/USDT",
+      "base_asset": "EVAA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "SWAP",
@@ -2902,6 +2962,21 @@
     },
     {
       "exchange": "htx",
+      "symbol": "JEPQ-USDT",
+      "pair": "JEPQ/USDT",
+      "base_asset": "JEPQ",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "SWAP",
+      "market": "linear",
+      "flags": {
+        "status": "1",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "htx",
       "symbol": "JIO-USDT",
       "pair": "JIO/USDT",
       "base_asset": "JIO",
@@ -3115,6 +3190,21 @@
       "symbol": "KUAISHOU-USDT",
       "pair": "KUAISHOU/USDT",
       "base_asset": "KUAISHOU",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "SWAP",
+      "market": "linear",
+      "flags": {
+        "status": "1",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "htx",
+      "symbol": "KWEB-USDT",
+      "pair": "KWEB/USDT",
+      "base_asset": "KWEB",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "SWAP",
@@ -3900,6 +3990,21 @@
       "contract_type": "SWAP",
       "market": "linear",
       "flags": {
+        "status": "3",
+        "is_active": false,
+        "is_tradable": false
+      }
+    },
+    {
+      "exchange": "htx",
+      "symbol": "NIO-USDT",
+      "pair": "NIO/USDT",
+      "base_asset": "NIO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "SWAP",
+      "market": "linear",
+      "flags": {
         "status": "1",
         "is_active": true,
         "is_tradable": true
@@ -4015,6 +4120,21 @@
       "symbol": "NVO-USDT",
       "pair": "NVO/USDT",
       "base_asset": "NVO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "SWAP",
+      "market": "linear",
+      "flags": {
+        "status": "1",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "htx",
+      "symbol": "NXPI-USDT",
+      "pair": "NXPI/USDT",
+      "base_asset": "NXPI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "SWAP",
@@ -4390,6 +4510,21 @@
       "symbol": "PG-USDT",
       "pair": "PG/USDT",
       "base_asset": "PG",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "SWAP",
+      "market": "linear",
+      "flags": {
+        "status": "1",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "htx",
+      "symbol": "PIEVERSE-USDT",
+      "pair": "PIEVERSE/USDT",
+      "base_asset": "PIEVERSE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "SWAP",
@@ -5017,6 +5152,21 @@
     },
     {
       "exchange": "htx",
+      "symbol": "SMTC-USDT",
+      "pair": "SMTC/USDT",
+      "base_asset": "SMTC",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "SWAP",
+      "market": "linear",
+      "flags": {
+        "status": "1",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "htx",
       "symbol": "SNDK-USDT",
       "pair": "SNDK/USDT",
       "base_asset": "SNDK",
@@ -5602,7 +5752,7 @@
     },
     {
       "exchange": "htx",
-      "symbol": "TRX261127",
+      "symbol": "TRX261204",
       "pair": "TRX/USD",
       "base_asset": "TRX",
       "quote_asset": "USD",
@@ -5617,7 +5767,7 @@
     },
     {
       "exchange": "htx",
-      "symbol": "TRX261204",
+      "symbol": "TRX261211",
       "pair": "TRX/USD",
       "base_asset": "TRX",
       "quote_asset": "USD",
@@ -6295,6 +6445,21 @@
       "symbol": "XBI-USDT",
       "pair": "XBI/USDT",
       "base_asset": "XBI",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "SWAP",
+      "market": "linear",
+      "flags": {
+        "status": "1",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "htx",
+      "symbol": "XIAOMI-USDT",
+      "pair": "XIAOMI/USDT",
+      "base_asset": "XIAOMI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "SWAP",

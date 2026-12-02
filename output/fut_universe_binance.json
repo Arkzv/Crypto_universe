@@ -2,7 +2,7 @@
   "schema_version": 1,
   "universe_type": "futures",
   "exchange": "binance",
-  "generated_at": "2026-11-20T12:30:13+00:00",
+  "generated_at": "2026-12-02T10:43:45+00:00",
   "collection_status": "ok",
   "source": {
     "instrument_urls": [
@@ -12,9 +12,9 @@
   },
   "errors": [],
   "summary": {
-    "futures_pair_count": 986,
-    "active_futures_pair_count": 847,
-    "tradable_futures_pair_count": 847,
+    "futures_pair_count": 991,
+    "active_futures_pair_count": 849,
+    "tradable_futures_pair_count": 849,
     "skipped_instrument_rows": 0,
     "duplicate_symbol_rows": 0
   },
@@ -1472,6 +1472,21 @@
         "status": "TRADING",
         "is_active": true,
         "is_tradable": true
+      }
+    },
+    {
+      "exchange": "binance",
+      "symbol": "ASEUSDT",
+      "pair": "ASE/USDT",
+      "base_asset": "ASE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "TRADIFI_PERPETUAL",
+      "market": "linear",
+      "flags": {
+        "status": "PENDING_TRADING",
+        "is_active": false,
+        "is_tradable": false
       }
     },
     {
@@ -5511,6 +5526,21 @@
     },
     {
       "exchange": "binance",
+      "symbol": "FOXCONNUSDT",
+      "pair": "FOXCONN/USDT",
+      "base_asset": "FOXCONN",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "TRADIFI_PERPETUAL",
+      "market": "linear",
+      "flags": {
+        "status": "PENDING_TRADING",
+        "is_active": false,
+        "is_tradable": false
+      }
+    },
+    {
+      "exchange": "binance",
       "symbol": "FRAXUSDT",
       "pair": "FRAX/USDT",
       "base_asset": "FRAX",
@@ -6354,6 +6384,21 @@
       "symbol": "HK1810USDT",
       "pair": "HK1810/USDT",
       "base_asset": "HK1810",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "TRADIFI_PERPETUAL",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "binance",
+      "symbol": "HK1888USDT",
+      "pair": "HK1888/USDT",
+      "base_asset": "HK1888",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "TRADIFI_PERPETUAL",
@@ -8147,6 +8192,21 @@
         "status": "TRADING",
         "is_active": true,
         "is_tradable": true
+      }
+    },
+    {
+      "exchange": "binance",
+      "symbol": "MEDIATEKUSDT",
+      "pair": "MEDIATEK/USDT",
+      "base_asset": "MEDIATEK",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "TRADIFI_PERPETUAL",
+      "market": "linear",
+      "flags": {
+        "status": "PENDING_TRADING",
+        "is_active": false,
+        "is_tradable": false
       }
     },
     {
@@ -14072,6 +14132,21 @@
         "status": "SETTLING",
         "is_active": false,
         "is_tradable": false
+      }
+    },
+    {
+      "exchange": "binance",
+      "symbol": "XIAOMIUSDT",
+      "pair": "XIAOMI/USDT",
+      "base_asset": "XIAOMI",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "TRADIFI_PERPETUAL",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
       }
     },
     {

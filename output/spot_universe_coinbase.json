@@ -2,17 +2,17 @@
   "schema_version": 1,
   "universe_type": "spot",
   "exchange": "coinbase",
-  "generated_at": "2026-11-20T12:30:29+00:00",
+  "generated_at": "2026-12-02T10:44:02+00:00",
   "source": {
     "exchange_info_url": "https://api.exchange.coinbase.com/products",
     "ticker_24hr_url": "https://api.exchange.coinbase.com/products/{product_id}/stats"
   },
   "summary": {
     "exchange_info_symbol_rows": 847,
-    "ticker_24hr_rows": 282,
-    "tradable_spot_pair_count": 514,
-    "pairs_with_24h_volume_count": 282,
-    "skipped_symbol_rows": 333,
+    "ticker_24hr_rows": 319,
+    "tradable_spot_pair_count": 499,
+    "pairs_with_24h_volume_count": 319,
+    "skipped_symbol_rows": 348,
     "duplicate_pair_rows": 0
   },
   "pairs": [
@@ -30,9 +30,9 @@
       },
       "volume_24h": {
         "symbol": "00-USD",
-        "last_price": "0.00562672",
-        "base_volume": "1252702.75",
-        "quote_volume": "7048.60761748",
+        "last_price": "0.00357917",
+        "base_volume": "2597789.07",
+        "quote_volume": "9297.928705671899",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -50,25 +50,11 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
-    },
-    {
-      "exchange": "coinbase",
-      "pair": "1INCH/GBP",
-      "base_asset": "1INCH",
-      "quote_asset": "GBP",
-      "symbol": "1INCH-GBP",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
       "volume_24h": {
-        "symbol": "1INCH-GBP",
-        "last_price": "0.04835",
-        "base_volume": "59811.5",
-        "quote_volume": "2891.886025",
+        "symbol": "1INCH-EUR",
+        "last_price": "0.05082",
+        "base_volume": "775026.46",
+        "quote_volume": "39386.844697199995",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -86,7 +72,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "1INCH-USD",
+        "last_price": "0.05485",
+        "base_volume": "1858315.77",
+        "quote_volume": "101928.61998450001",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -102,9 +96,9 @@
       },
       "volume_24h": {
         "symbol": "2Z-USD",
-        "last_price": "0.01611",
-        "base_volume": "1454554.39",
-        "quote_volume": "23432.871222899998",
+        "last_price": "0.01648",
+        "base_volume": "2476925.01",
+        "quote_volume": "40819.7241648",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -136,7 +130,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "AAVE-BTC",
+        "last_price": "0.0016191",
+        "base_volume": "21.058",
+        "quote_volume": "0.0340950078",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -152,9 +154,9 @@
       },
       "volume_24h": {
         "symbol": "AAVE-EUR",
-        "last_price": "92.9",
-        "base_volume": "567.454",
-        "quote_volume": "52716.4766",
+        "last_price": "88.83",
+        "base_volume": "393.996",
+        "quote_volume": "34998.664679999994",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -172,7 +174,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "AAVE-GBP",
+        "last_price": "73.79",
+        "base_volume": "37.409",
+        "quote_volume": "2760.4101100000003",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -188,9 +198,9 @@
       },
       "volume_24h": {
         "symbol": "AAVE-USD",
-        "last_price": "101.98",
-        "base_volume": "30371.202",
-        "quote_volume": "3097255.1799600003",
+        "last_price": "96.28",
+        "base_volume": "19739.315",
+        "quote_volume": "1900501.2481999998",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -208,7 +218,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ABT-USD",
+        "last_price": "0.2048",
+        "base_volume": "42128.2",
+        "quote_volume": "8627.85536",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -222,7 +240,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ACH-USD",
+        "last_price": "0.003559",
+        "base_volume": "11418256.4",
+        "quote_volume": "40637.5745276",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -238,9 +264,9 @@
       },
       "volume_24h": {
         "symbol": "ACS-USD",
-        "last_price": "0.0001247",
-        "base_volume": "139434681",
-        "quote_volume": "17387.5047207",
+        "last_price": "0.0001257",
+        "base_volume": "179532765",
+        "quote_volume": "22567.268560499997",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -260,31 +286,9 @@
       },
       "volume_24h": {
         "symbol": "ADA-BTC",
-        "last_price": "0.00000238",
-        "base_volume": "81178.8",
-        "quote_volume": "0.193205544",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "pair": "ADA/ETH",
-      "base_asset": "ADA",
-      "quote_asset": "ETH",
-      "symbol": "ADA-ETH",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
-      "volume_24h": {
-        "symbol": "ADA-ETH",
-        "last_price": "0.000085",
-        "base_volume": "9372.61",
-        "quote_volume": "0.7966718500000001",
+        "last_price": "0.00000249",
+        "base_volume": "23926.25",
+        "quote_volume": "0.0595763625",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -304,9 +308,9 @@
       },
       "volume_24h": {
         "symbol": "ADA-EUR",
-        "last_price": "0.13396",
-        "base_volume": "1987581.03",
-        "quote_volume": "266256.3547788",
+        "last_price": "0.13609",
+        "base_volume": "2510325.55",
+        "quote_volume": "341630.20409949997",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -340,9 +344,9 @@
       },
       "volume_24h": {
         "symbol": "ADA-USD",
-        "last_price": "0.14694",
-        "base_volume": "61073997.0158573",
-        "quote_volume": "8974213.121510072",
+        "last_price": "0.1477",
+        "base_volume": "34237688.86967776",
+        "quote_volume": "5056906.646051405",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -388,7 +392,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "AERO-USD",
+        "last_price": "0.39325",
+        "base_volume": "6384165.2",
+        "quote_volume": "2510572.9649",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -404,9 +416,9 @@
       },
       "volume_24h": {
         "symbol": "AGLD-USD",
-        "last_price": "0.1331",
-        "base_volume": "153502.38",
-        "quote_volume": "20431.166778",
+        "last_price": "0.1318",
+        "base_volume": "92832.33",
+        "quote_volume": "12235.301094",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -424,7 +436,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "AI-USD",
+        "last_price": "0.01476",
+        "base_volume": "1531131",
+        "quote_volume": "22599.493560000003",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -440,9 +460,9 @@
       },
       "volume_24h": {
         "symbol": "AIOZ-USD",
-        "last_price": "0.07334",
-        "base_volume": "1645559.1",
-        "quote_volume": "120685.304394",
+        "last_price": "0.06909",
+        "base_volume": "1647272.8",
+        "quote_volume": "113810.077752",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -460,7 +480,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "AKT-USD",
+        "last_price": "0.4727",
+        "base_volume": "463798.24",
+        "quote_volume": "219237.428048",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -476,9 +504,9 @@
       },
       "volume_24h": {
         "symbol": "ALCX-USD",
-        "last_price": "1.8",
-        "base_volume": "14624.2316",
-        "quote_volume": "26323.616879999998",
+        "last_price": "1.78",
+        "base_volume": "24421.9096",
+        "quote_volume": "43470.999088",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -498,9 +526,9 @@
       },
       "volume_24h": {
         "symbol": "ALEO-USD",
-        "last_price": "0.028484",
-        "base_volume": "48544089.93",
-        "quote_volume": "1382729.8575661199",
+        "last_price": "0.025728",
+        "base_volume": "3861028.76",
+        "quote_volume": "99336.54793728",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -518,21 +546,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
-    },
-    {
-      "exchange": "coinbase",
-      "pair": "ALGO/BTC",
-      "base_asset": "ALGO",
-      "quote_asset": "BTC",
-      "symbol": "ALGO-BTC",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ALEPH-USD",
+        "last_price": "0.01106",
+        "base_volume": "1413615.4",
+        "quote_volume": "15634.586324",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -548,9 +570,9 @@
       },
       "volume_24h": {
         "symbol": "ALGO-EUR",
-        "last_price": "0.06894",
-        "base_volume": "6782960",
-        "quote_volume": "467617.2624",
+        "last_price": "0.07391",
+        "base_volume": "4130300",
+        "quote_volume": "305270.473",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -568,7 +590,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ALGO-GBP",
+        "last_price": "0.06165",
+        "base_volume": "130885",
+        "quote_volume": "8069.06025",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -582,7 +612,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ALGO-USD",
+        "last_price": "0.08015",
+        "base_volume": "6414301.6",
+        "quote_volume": "514106.27323999995",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -598,9 +636,9 @@
       },
       "volume_24h": {
         "symbol": "ALICE-USD",
-        "last_price": "0.10146",
-        "base_volume": "39882.069",
-        "quote_volume": "4046.43472074",
+        "last_price": "0.10114",
+        "base_volume": "74709.538",
+        "quote_volume": "7556.122673319999",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -618,7 +656,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ALIGN-USD",
+        "last_price": "0.00278",
+        "base_volume": "154977691",
+        "quote_volume": "430837.98098",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -632,7 +678,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ALLO-USD",
+        "last_price": "0.1128",
+        "base_volume": "511889.02",
+        "quote_volume": "57741.081456",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -648,9 +702,9 @@
       },
       "volume_24h": {
         "symbol": "ALT-USD",
-        "last_price": "0.00441",
-        "base_volume": "1846887",
-        "quote_volume": "8144.77167",
+        "last_price": "0.00434",
+        "base_volume": "1400521",
+        "quote_volume": "6078.2611400000005",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -668,7 +722,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "AMP-USD",
+        "last_price": "0.0004551",
+        "base_volume": "377714188",
+        "quote_volume": "171897.7269588",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -682,25 +744,11 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
-    },
-    {
-      "exchange": "coinbase",
-      "pair": "APE/EUR",
-      "base_asset": "APE",
-      "quote_asset": "EUR",
-      "symbol": "APE-EUR",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
       "volume_24h": {
-        "symbol": "APE-EUR",
-        "last_price": "0.07105",
-        "base_volume": "33139.82",
-        "quote_volume": "2354.584211",
+        "symbol": "ANKR-USD",
+        "last_price": "0.0031121",
+        "base_volume": "5730458",
+        "quote_volume": "17833.7583418",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -720,27 +768,13 @@
       },
       "volume_24h": {
         "symbol": "APE-USD",
-        "last_price": "0.07665",
-        "base_volume": "2629793.11",
-        "quote_volume": "201573.6418815",
+        "last_price": "0.0706",
+        "base_volume": "1182726.75",
+        "quote_volume": "83500.50855",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
       }
-    },
-    {
-      "exchange": "coinbase",
-      "pair": "APE/USDT",
-      "base_asset": "APE",
-      "quote_asset": "USDT",
-      "symbol": "APE-USDT",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
-      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -754,15 +788,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "API3-USD",
-        "last_price": "0.16284",
-        "base_volume": "583023.66",
-        "quote_volume": "94939.57279440001",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -778,9 +804,9 @@
       },
       "volume_24h": {
         "symbol": "APR-USD",
-        "last_price": "0.0285",
-        "base_volume": "4087635.3",
-        "quote_volume": "116497.60605",
+        "last_price": "0.0304",
+        "base_volume": "3015397.7",
+        "quote_volume": "91668.09008000001",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -800,9 +826,9 @@
       },
       "volume_24h": {
         "symbol": "APT-USD",
-        "last_price": "0.4035",
-        "base_volume": "2043879.982",
-        "quote_volume": "824705.5727370001",
+        "last_price": "0.3786",
+        "base_volume": "1980658.952",
+        "quote_volume": "749877.4792272",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -820,15 +846,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "ARB-USD",
-        "last_price": "0.11775",
-        "base_volume": "6702115.25",
-        "quote_volume": "789174.0706875",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -844,9 +862,9 @@
       },
       "volume_24h": {
         "symbol": "ARKM-USD",
-        "last_price": "0.08092",
-        "base_volume": "253855.85",
-        "quote_volume": "20542.015382",
+        "last_price": "0.07019",
+        "base_volume": "80656.48",
+        "quote_volume": "5661.2783312",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -864,7 +882,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ARPA-USD",
+        "last_price": "0.007595",
+        "base_volume": "1810161.3",
+        "quote_volume": "13748.1750735",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -892,15 +918,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "ASM-USD",
-        "last_price": "0.00465",
-        "base_volume": "38407975",
-        "quote_volume": "178597.08375",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -914,7 +932,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "AST-USD",
+        "last_price": "0.003364",
+        "base_volume": "2710451.6",
+        "quote_volume": "9117.9591824",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -928,15 +954,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "ASTER-USD",
-        "last_price": "0.505",
-        "base_volume": "1578602.19",
-        "quote_volume": "797194.10595",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -952,9 +970,9 @@
       },
       "volume_24h": {
         "symbol": "ATH-USD",
-        "last_price": "0.003817",
-        "base_volume": "18578824",
-        "quote_volume": "70915.371208",
+        "last_price": "0.003571",
+        "base_volume": "17009103",
+        "quote_volume": "60739.506813",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -986,15 +1004,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "ATOM-EUR",
-        "last_price": "1.1432",
-        "base_volume": "36456.43",
-        "quote_volume": "41676.990776",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -1008,7 +1018,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ATOM-GBP",
+        "last_price": "0.9099",
+        "base_volume": "15428.661",
+        "quote_volume": "14038.538643900001",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -1024,31 +1042,9 @@
       },
       "volume_24h": {
         "symbol": "ATOM-USD",
-        "last_price": "1.2576",
-        "base_volume": "618697.41",
-        "quote_volume": "778073.8628160001",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "pair": "ATOM/USDT",
-      "base_asset": "ATOM",
-      "quote_asset": "USDT",
-      "symbol": "ATOM-USDT",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
-      "volume_24h": {
-        "symbol": "ATOM-USDT",
-        "last_price": "1.2643",
-        "base_volume": "1179.505",
-        "quote_volume": "1491.2481715000001",
+        "last_price": "1.1831",
+        "base_volume": "405544.07",
+        "quote_volume": "479799.18921700004",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1068,9 +1064,9 @@
       },
       "volume_24h": {
         "symbol": "AUCTION-USD",
-        "last_price": "2.5329",
-        "base_volume": "2471.376",
-        "quote_volume": "6259.748270400001",
+        "last_price": "2.525",
+        "base_volume": "666.74",
+        "quote_volume": "1683.5185",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1104,9 +1100,9 @@
       },
       "volume_24h": {
         "symbol": "AUDIO-USD",
-        "last_price": "0.010765",
-        "base_volume": "2265066.5",
-        "quote_volume": "24383.4408725",
+        "last_price": "0.010188",
+        "base_volume": "242322.5",
+        "quote_volume": "2468.78163",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1124,7 +1120,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "AURORA-USD",
+        "last_price": "0.030298",
+        "base_volume": "1016623.21",
+        "quote_volume": "30801.65001658",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -1152,7 +1156,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "AVAX-EUR",
+        "last_price": "5.96",
+        "base_volume": "6414.311",
+        "quote_volume": "38229.29356",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -1168,9 +1180,9 @@
       },
       "volume_24h": {
         "symbol": "AVAX-USD",
-        "last_price": "6.825",
-        "base_volume": "620802.59723472",
-        "quote_volume": "4236977.726126964",
+        "last_price": "6.468",
+        "base_volume": "314264.02543128",
+        "quote_volume": "2032659.7164895192",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1202,15 +1214,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "AVNT-USD",
-        "last_price": "0.06583",
-        "base_volume": "5520809.9",
-        "quote_volume": "363434.915717",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -1226,9 +1230,9 @@
       },
       "volume_24h": {
         "symbol": "AVT-USD",
-        "last_price": "0.23712",
-        "base_volume": "138477.47",
-        "quote_volume": "32835.7776864",
+        "last_price": "0.19865",
+        "base_volume": "17246.87",
+        "quote_volume": "3426.0907254999997",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1248,9 +1252,9 @@
       },
       "volume_24h": {
         "symbol": "AWE-USD",
-        "last_price": "0.05575",
-        "base_volume": "357896.5",
-        "quote_volume": "19952.729875",
+        "last_price": "0.04963",
+        "base_volume": "150893.1",
+        "quote_volume": "7488.824553",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1284,9 +1288,9 @@
       },
       "volume_24h": {
         "symbol": "AXL-USD",
-        "last_price": "0.0313",
-        "base_volume": "2032550.1",
-        "quote_volume": "63618.81813000001",
+        "last_price": "0.0318",
+        "base_volume": "885080.5",
+        "quote_volume": "28145.5599",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1318,15 +1322,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "AZTEC-USD",
-        "last_price": "0.00964",
-        "base_volume": "5098056",
-        "quote_volume": "49145.25984",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -1354,15 +1350,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "BAND-USD",
-        "last_price": "0.14004",
-        "base_volume": "194683.59",
-        "quote_volume": "27263.489943599998",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -1390,7 +1378,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "BASECAT-USD",
+        "last_price": "0.00435",
+        "base_volume": "21489462",
+        "quote_volume": "93479.15969999999",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -1404,7 +1400,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "BASED1-USD",
+        "last_price": "0.0429",
+        "base_volume": "1214151.2",
+        "quote_volume": "52087.08648",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -1418,7 +1422,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "BAT-EUR",
+        "last_price": "0.06655",
+        "base_volume": "2238782.83",
+        "quote_volume": "148990.9973365",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -1432,15 +1444,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "BAT-USD",
-        "last_price": "0.08601",
-        "base_volume": "1907503.97",
-        "quote_volume": "164064.4164597",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -1454,7 +1458,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "BCH-BTC",
+        "last_price": "0.003557",
+        "base_volume": "44.79308371",
+        "quote_volume": "0.15932899875647",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -1468,7 +1480,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "BCH-EUR",
+        "last_price": "195.22",
+        "base_volume": "432.37492486",
+        "quote_volume": "84408.23283116921",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -1496,15 +1516,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "BCH-USD",
-        "last_price": "197.48",
-        "base_volume": "9310.46949881",
-        "quote_volume": "1838631.5166249988",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -1520,9 +1532,9 @@
       },
       "volume_24h": {
         "symbol": "BEAM-USD",
-        "last_price": "0.003443",
-        "base_volume": "13963856",
-        "quote_volume": "48077.556208",
+        "last_price": "0.003427",
+        "base_volume": "9793861",
+        "quote_volume": "33563.561647",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1554,7 +1566,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "BICO-USD",
+        "last_price": "0.01066",
+        "base_volume": "2506010.43",
+        "quote_volume": "26714.0711838",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -1570,9 +1590,9 @@
       },
       "volume_24h": {
         "symbol": "BIGTIME-USD",
-        "last_price": "0.004386",
-        "base_volume": "3162054",
-        "quote_volume": "13868.768844",
+        "last_price": "0.004124",
+        "base_volume": "19478350",
+        "quote_volume": "80328.7154",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1592,9 +1612,9 @@
       },
       "volume_24h": {
         "symbol": "BILL-USD",
-        "last_price": "0.00413",
-        "base_volume": "122062364",
-        "quote_volume": "504117.56332",
+        "last_price": "0.00447",
+        "base_volume": "162523359",
+        "quote_volume": "726479.41473",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1614,9 +1634,9 @@
       },
       "volume_24h": {
         "symbol": "BIO-USD",
-        "last_price": "0.01528",
-        "base_volume": "4449247.5",
-        "quote_volume": "67984.5018",
+        "last_price": "0.01479",
+        "base_volume": "1889357.8",
+        "quote_volume": "27943.601862",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1634,15 +1654,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "BIRB-USD",
-        "last_price": "0.06467",
-        "base_volume": "3017295.5",
-        "quote_volume": "195128.499985",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -1658,9 +1670,9 @@
       },
       "volume_24h": {
         "symbol": "BLEND-USD",
-        "last_price": "0.0484",
-        "base_volume": "1317474.1",
-        "quote_volume": "63765.74644",
+        "last_price": "0.046",
+        "base_volume": "6761405.2",
+        "quote_volume": "311024.6392",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1678,7 +1690,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "BLUECHIP-USD",
+        "last_price": "0.00172",
+        "base_volume": "28620711",
+        "quote_volume": "49227.62292",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -1692,15 +1712,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "BLUR-USD",
-        "last_price": "0.006972",
-        "base_volume": "11727839.5",
-        "quote_volume": "81766.496994",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -1716,9 +1728,9 @@
       },
       "volume_24h": {
         "symbol": "BLZ-USD",
-        "last_price": "0.00667",
-        "base_volume": "1994873.1",
-        "quote_volume": "13305.803577",
+        "last_price": "0.00645",
+        "base_volume": "3049625.7",
+        "quote_volume": "19670.085765",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1738,9 +1750,9 @@
       },
       "volume_24h": {
         "symbol": "BNB-USD",
-        "last_price": "568.93",
-        "base_volume": "2474.43857",
-        "quote_volume": "1407782.3356300998",
+        "last_price": "563.32",
+        "base_volume": "2373.62719",
+        "quote_volume": "1337111.6686708003",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1758,7 +1770,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "BNKR-USD",
+        "last_price": "0.0002154",
+        "base_volume": "604300253",
+        "quote_volume": "130166.2744962",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -1774,9 +1794,9 @@
       },
       "volume_24h": {
         "symbol": "BNT-USD",
-        "last_price": "0.2174",
-        "base_volume": "60652.474689",
-        "quote_volume": "13185.8479973886",
+        "last_price": "0.2149",
+        "base_volume": "23402.029915",
+        "quote_volume": "5029.0962287335",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1796,9 +1816,9 @@
       },
       "volume_24h": {
         "symbol": "BOBA-USD",
-        "last_price": "0.014",
-        "base_volume": "692020.345446",
-        "quote_volume": "9688.284836244",
+        "last_price": "0.0128",
+        "base_volume": "1028268.090537",
+        "quote_volume": "13161.8315588736",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1816,15 +1836,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "BOBBOB-USD",
-        "last_price": "0.00283",
-        "base_volume": "81592473",
-        "quote_volume": "230906.69859",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -1840,9 +1852,9 @@
       },
       "volume_24h": {
         "symbol": "BONK-USD",
-        "last_price": "0.00000217",
-        "base_volume": "363465378220",
-        "quote_volume": "788719.8707374",
+        "last_price": "0.00000215",
+        "base_volume": "188704985514",
+        "quote_volume": "405715.71885510004",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1876,9 +1888,9 @@
       },
       "volume_24h": {
         "symbol": "BTC-EUR",
-        "last_price": "56180.44",
-        "base_volume": "551.77219761",
-        "quote_volume": "30998804.84149675",
+        "last_price": "54856.55",
+        "base_volume": "241.27648322",
+        "quote_volume": "13235595.465582091",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1898,9 +1910,9 @@
       },
       "volume_24h": {
         "symbol": "BTC-GBP",
-        "last_price": "47051.28",
-        "base_volume": "82.59396454",
-        "quote_volume": "3886151.751881611",
+        "last_price": "45755.45",
+        "base_volume": "58.4673263",
+        "quote_volume": "2675198.825153335",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1918,7 +1930,15 @@
         "limit_only": true,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "BTC-INR",
+        "last_price": "6095745",
+        "base_volume": "0.10559482",
+        "quote_volume": "643679.0960409",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -1934,9 +1954,9 @@
       },
       "volume_24h": {
         "symbol": "BTC-USD",
-        "last_price": "61594.79",
-        "base_volume": "13606.00425061",
-        "quote_volume": "838058974.5554303",
+        "last_price": "59578.96",
+        "base_volume": "10123.64590749",
+        "quote_volume": "603156294.5765103",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1956,9 +1976,9 @@
       },
       "volume_24h": {
         "symbol": "BTC-USDT",
-        "last_price": "61720.45",
-        "base_volume": "42.04499758",
-        "quote_volume": "2595036.170886511",
+        "last_price": "59651.13",
+        "base_volume": "29.70988721",
+        "quote_volume": "1772228.3442490473",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -1976,15 +1996,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "BTRST-USD",
-        "last_price": "0.058",
-        "base_volume": "142380.61",
-        "quote_volume": "8258.07538",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -2042,9 +2054,9 @@
       },
       "volume_24h": {
         "symbol": "CARD-USD",
-        "last_price": "0.15602",
-        "base_volume": "271840.2",
-        "quote_volume": "42412.508004",
+        "last_price": "0.16638",
+        "base_volume": "323933.5",
+        "quote_volume": "53896.05573",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2064,9 +2076,9 @@
       },
       "volume_24h": {
         "symbol": "CBETH-ETH",
-        "last_price": "1.14428",
-        "base_volume": "71.92628",
-        "quote_volume": "82.3038036784",
+        "last_price": "1.14476",
+        "base_volume": "20.35502",
+        "quote_volume": "23.3016126952",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2086,9 +2098,9 @@
       },
       "volume_24h": {
         "symbol": "CBETH-USD",
-        "last_price": "1999.71",
-        "base_volume": "97.47606",
-        "quote_volume": "194923.8519426",
+        "last_price": "1905.56",
+        "base_volume": "55.02245",
+        "quote_volume": "104848.579822",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2106,7 +2118,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "CELR-USD",
+        "last_price": "0.001864",
+        "base_volume": "4833575",
+        "quote_volume": "9009.7838",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2122,9 +2142,9 @@
       },
       "volume_24h": {
         "symbol": "CFG-USD",
-        "last_price": "0.058",
-        "base_volume": "8373207.9",
-        "quote_volume": "485646.0582",
+        "last_price": "0.0508",
+        "base_volume": "2642794",
+        "quote_volume": "134253.9352",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2158,9 +2178,9 @@
       },
       "volume_24h": {
         "symbol": "CHECK-USD",
-        "last_price": "0.00715",
-        "base_volume": "646248",
-        "quote_volume": "4620.6732",
+        "last_price": "0.00612",
+        "base_volume": "1751686",
+        "quote_volume": "10720.318319999998",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2178,7 +2198,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "CHIP-USD",
+        "last_price": "0.02948",
+        "base_volume": "15495381",
+        "quote_volume": "456803.83188",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2196,28 +2224,6 @@
     },
     {
       "exchange": "coinbase",
-      "pair": "CHZ/GBP",
-      "base_asset": "CHZ",
-      "quote_asset": "GBP",
-      "symbol": "CHZ-GBP",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
-      "volume_24h": {
-        "symbol": "CHZ-GBP",
-        "last_price": "0.007285",
-        "base_volume": "229835.1",
-        "quote_volume": "1674.3487035",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
-    },
-    {
-      "exchange": "coinbase",
       "pair": "CHZ/USD",
       "base_asset": "CHZ",
       "quote_asset": "USD",
@@ -2228,7 +2234,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "CHZ-USD",
+        "last_price": "0.008716",
+        "base_volume": "1000534",
+        "quote_volume": "8720.654344",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2242,7 +2256,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "CLANKER-USD",
+        "last_price": "10.32",
+        "base_volume": "5384.9539",
+        "quote_volume": "55572.724248000006",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2256,7 +2278,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "COMP-USD",
+        "last_price": "18",
+        "base_volume": "3503.956",
+        "quote_volume": "63071.208",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2270,15 +2300,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "COOKIE-USD",
-        "last_price": "0.00782",
-        "base_volume": "5317957.1",
-        "quote_volume": "41586.424522",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -2292,15 +2314,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "CORECHAIN-USD",
-        "last_price": "0.009831",
-        "base_volume": "16205218.69",
-        "quote_volume": "159313.50494138998",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -2314,7 +2328,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "COSMOSDYDX-USD",
+        "last_price": "0.0713",
+        "base_volume": "114984.43",
+        "quote_volume": "8198.389858999999",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2330,9 +2352,9 @@
       },
       "volume_24h": {
         "symbol": "COTI-USD",
-        "last_price": "0.008223",
-        "base_volume": "7072029.2",
-        "quote_volume": "58153.2961116",
+        "last_price": "0.007683",
+        "base_volume": "10427524.6",
+        "quote_volume": "80114.6715018",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2352,9 +2374,9 @@
       },
       "volume_24h": {
         "symbol": "COW-USD",
-        "last_price": "0.0913",
-        "base_volume": "371003.5",
-        "quote_volume": "33872.61955",
+        "last_price": "0.0993",
+        "base_volume": "665178.3",
+        "quote_volume": "66052.20519000001",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2374,9 +2396,9 @@
       },
       "volume_24h": {
         "symbol": "CP-USD",
-        "last_price": "0.00621",
-        "base_volume": "23988836",
-        "quote_volume": "148970.67156000002",
+        "last_price": "0.00564",
+        "base_volume": "8952086",
+        "quote_volume": "50489.76504",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2408,37 +2430,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "CRO-USD",
-        "last_price": "0.0408",
-        "base_volume": "9847956.2",
-        "quote_volume": "401796.61296",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "pair": "CRV/BTC",
-      "base_asset": "CRV",
-      "quote_asset": "BTC",
-      "symbol": "CRV-BTC",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
-      "volume_24h": {
-        "symbol": "CRV-BTC",
-        "last_price": "0.0000031",
-        "base_volume": "26008.46",
-        "quote_volume": "0.080626226",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -2454,9 +2446,9 @@
       },
       "volume_24h": {
         "symbol": "CRV-EUR",
-        "last_price": "0.1721",
-        "base_volume": "183676.01",
-        "quote_volume": "31610.641321000003",
+        "last_price": "0.158",
+        "base_volume": "73391.62",
+        "quote_volume": "11595.87596",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2474,7 +2466,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "CRV-GBP",
+        "last_price": "0.1324",
+        "base_volume": "4516.52",
+        "quote_volume": "597.987248",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2490,9 +2490,9 @@
       },
       "volume_24h": {
         "symbol": "CRV-USD",
-        "last_price": "0.1885",
-        "base_volume": "7007682.97",
-        "quote_volume": "1320948.239845",
+        "last_price": "0.1716",
+        "base_volume": "2416828.54",
+        "quote_volume": "414727.777464",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2510,7 +2510,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "CT-USD",
+        "last_price": "0.13941",
+        "base_volume": "5416531.5",
+        "quote_volume": "755118.656415",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2538,15 +2546,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "CTSI-USD",
-        "last_price": "0.020776",
-        "base_volume": "756958.6",
-        "quote_volume": "15726.5718736",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -2562,9 +2562,9 @@
       },
       "volume_24h": {
         "symbol": "CTX-USD",
-        "last_price": "0.3558",
-        "base_volume": "104795.862",
-        "quote_volume": "37286.3676996",
+        "last_price": "0.4178",
+        "base_volume": "162070.095",
+        "quote_volume": "67712.885691",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2596,15 +2596,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "CVX-USD",
-        "last_price": "1.237",
-        "base_volume": "515692.155",
-        "quote_volume": "637911.1957350001",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -2618,15 +2610,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "DASH-BTC",
-        "last_price": "0.000568",
-        "base_volume": "18.44854277",
-        "quote_volume": "0.01047877229336",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -2640,7 +2624,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "DASH-USD",
+        "last_price": "35.66",
+        "base_volume": "13210.33736119",
+        "quote_volume": "471080.63030003535",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2656,9 +2648,9 @@
       },
       "volume_24h": {
         "symbol": "DATA-USD",
-        "last_price": "0.0879",
-        "base_volume": "2867228.5",
-        "quote_volume": "252029.38515000002",
+        "last_price": "0.0749",
+        "base_volume": "4998007.4",
+        "quote_volume": "374350.75426",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2676,7 +2668,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "DBR-USD",
+        "last_price": "0.01366",
+        "base_volume": "5014611",
+        "quote_volume": "68499.58626",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2690,7 +2690,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "DEEP-USD",
+        "last_price": "0.01183",
+        "base_volume": "4998685",
+        "quote_volume": "59134.44355",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2706,9 +2714,9 @@
       },
       "volume_24h": {
         "symbol": "DEGEN-USD",
-        "last_price": "0.000678",
-        "base_volume": "864741448",
-        "quote_volume": "586294.701744",
+        "last_price": "0.000638",
+        "base_volume": "115884130",
+        "quote_volume": "73934.07494",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2729,8 +2737,8 @@
       "volume_24h": {
         "symbol": "DEXT-USD",
         "last_price": "0.04004",
-        "base_volume": "327319.9",
-        "quote_volume": "13105.888796000001",
+        "base_volume": "5830709",
+        "quote_volume": "233461.58836",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2750,9 +2758,9 @@
       },
       "volume_24h": {
         "symbol": "DIA-USD",
-        "last_price": "0.11428",
-        "base_volume": "140416.12",
-        "quote_volume": "16046.7541936",
+        "last_price": "0.11815",
+        "base_volume": "70409.23",
+        "quote_volume": "8318.8505245",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2772,9 +2780,9 @@
       },
       "volume_24h": {
         "symbol": "DIEM-USD",
-        "last_price": "1644.62",
-        "base_volume": "15.0444",
-        "quote_volume": "24742.321127999996",
+        "last_price": "1899.66",
+        "base_volume": "13.08533",
+        "quote_volume": "24857.6779878",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2792,7 +2800,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "DIMO-USD",
+        "last_price": "0.01098",
+        "base_volume": "8684500.6",
+        "quote_volume": "95355.816588",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2820,7 +2836,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "DOGE-BTC",
+        "last_price": "0.00000099",
+        "base_volume": "74560.2",
+        "quote_volume": "0.073814598",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2834,7 +2858,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "DOGE-EUR",
+        "last_price": "0.05428",
+        "base_volume": "1000798",
+        "quote_volume": "54323.31544",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2848,7 +2880,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "DOGE-GBP",
+        "last_price": "0.04523",
+        "base_volume": "527433.2",
+        "quote_volume": "23855.803635999997",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2864,9 +2904,9 @@
       },
       "volume_24h": {
         "symbol": "DOGE-USD",
-        "last_price": "0.05664",
-        "base_volume": "151299206.9",
-        "quote_volume": "8569587.078816",
+        "last_price": "0.05885",
+        "base_volume": "100008619",
+        "quote_volume": "5885507.22815",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2886,9 +2926,9 @@
       },
       "volume_24h": {
         "symbol": "DOGE-USDT",
-        "last_price": "0.05759",
-        "base_volume": "2080423.5",
-        "quote_volume": "119811.589365",
+        "last_price": "0.05897",
+        "base_volume": "944036.5",
+        "quote_volume": "55669.832405",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2908,9 +2948,9 @@
       },
       "volume_24h": {
         "symbol": "DOGINME-USD",
-        "last_price": "0.00005519",
-        "base_volume": "3886794119",
-        "quote_volume": "214512.16742761",
+        "last_price": "0.00005162",
+        "base_volume": "297324087",
+        "quote_volume": "15347.86937094",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -2928,7 +2968,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "DOLO-USD",
+        "last_price": "0.01826",
+        "base_volume": "614733.3",
+        "quote_volume": "11225.030058",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2942,7 +2990,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "DOOD-USD",
+        "last_price": "0.001359",
+        "base_volume": "7806340",
+        "quote_volume": "10608.81606",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2956,7 +3012,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "DOT-BTC",
+        "last_price": "0.00001114",
+        "base_volume": "6843.867",
+        "quote_volume": "0.07624067838",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -2970,15 +3034,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "DOT-EUR",
-        "last_price": "0.6307",
-        "base_volume": "460745.593",
-        "quote_volume": "290592.2455051",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -2992,7 +3048,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "DOT-GBP",
+        "last_price": "0.508",
+        "base_volume": "86281.025",
+        "quote_volume": "43830.7607",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -3006,7 +3070,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "DOT-USD",
+        "last_price": "0.6613",
+        "base_volume": "1355541.37708159",
+        "quote_volume": "896419.5126640555",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -3020,7 +3092,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "DOT-USDT",
+        "last_price": "0.6638",
+        "base_volume": "14432.345",
+        "quote_volume": "9580.190610999998",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -3034,7 +3114,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "DRB-USD",
+        "last_price": "0.0000848",
+        "base_volume": "263625877",
+        "quote_volume": "22355.4743696",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -3050,9 +3138,9 @@
       },
       "volume_24h": {
         "symbol": "DRIFT-USD",
-        "last_price": "0.00912",
-        "base_volume": "8515515.37",
-        "quote_volume": "77661.50017439999",
+        "last_price": "0.0102",
+        "base_volume": "9852781.06",
+        "quote_volume": "100498.36681200001",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3070,15 +3158,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "DRV-USD",
-        "last_price": "0.2454",
-        "base_volume": "3059191.3",
-        "quote_volume": "750725.54502",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -3094,9 +3174,9 @@
       },
       "volume_24h": {
         "symbol": "EDGE-USD",
-        "last_price": "0.07242",
-        "base_volume": "1410649.8",
-        "quote_volume": "102159.258516",
+        "last_price": "0.07207",
+        "base_volume": "1649985.5",
+        "quote_volume": "118914.45498499999",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3114,15 +3194,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "EDGEX-USD",
-        "last_price": "0.2517",
-        "base_volume": "75280.65",
-        "quote_volume": "18948.139604999997",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -3138,9 +3210,9 @@
       },
       "volume_24h": {
         "symbol": "EGLD-USD",
-        "last_price": "2.3483",
-        "base_volume": "34940.997",
-        "quote_volume": "82051.9432551",
+        "last_price": "2.2239",
+        "base_volume": "10984.181",
+        "quote_volume": "24427.7201259",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3158,7 +3230,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "EIGEN-USD",
+        "last_price": "0.10483",
+        "base_volume": "759654.8",
+        "quote_volume": "79634.612684",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -3188,9 +3268,9 @@
       },
       "volume_24h": {
         "symbol": "ELSA-USD",
-        "last_price": "0.06041",
-        "base_volume": "1280943.2",
-        "quote_volume": "77381.778712",
+        "last_price": "0.106",
+        "base_volume": "3048974.8",
+        "quote_volume": "323191.32879999996",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3210,9 +3290,9 @@
       },
       "volume_24h": {
         "symbol": "ENA-USD",
-        "last_price": "0.10329",
-        "base_volume": "40572452.9",
-        "quote_volume": "4190728.660041",
+        "last_price": "0.10512",
+        "base_volume": "24310863.1",
+        "quote_volume": "2555557.929072",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3230,7 +3310,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ENS-EUR",
+        "last_price": "3.115",
+        "base_volume": "862",
+        "quote_volume": "2685.13",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -3246,9 +3334,9 @@
       },
       "volume_24h": {
         "symbol": "ENS-USD",
-        "last_price": "3.743",
-        "base_volume": "26821.314",
-        "quote_volume": "100392.17830199999",
+        "last_price": "3.381",
+        "base_volume": "11774.388",
+        "quote_volume": "39809.205828",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3268,9 +3356,9 @@
       },
       "volume_24h": {
         "symbol": "ERA-USD",
-        "last_price": "0.0771",
-        "base_volume": "2093506.27",
-        "quote_volume": "161409.33341700002",
+        "last_price": "0.0594",
+        "base_volume": "360906.41",
+        "quote_volume": "21437.840754",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3288,25 +3376,11 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
-    },
-    {
-      "exchange": "coinbase",
-      "pair": "ETC/BTC",
-      "base_asset": "ETC",
-      "quote_asset": "BTC",
-      "symbol": "ETC-BTC",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
       "volume_24h": {
-        "symbol": "ETC-BTC",
-        "last_price": "0.000093",
-        "base_volume": "714.6522853",
-        "quote_volume": "0.0664626625329",
+        "symbol": "ESP-USD",
+        "last_price": "0.08262",
+        "base_volume": "219030.6",
+        "quote_volume": "18096.308172",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3324,7 +3398,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ETC-EUR",
+        "last_price": "5.157",
+        "base_volume": "1230.31790201",
+        "quote_volume": "6344.749420665569",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -3352,15 +3434,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "ETC-USD",
-        "last_price": "5.652",
-        "base_volume": "51444.94908436",
-        "quote_volume": "290766.8522248027",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -3376,9 +3450,9 @@
       },
       "volume_24h": {
         "symbol": "ETH-BTC",
-        "last_price": "0.028274",
-        "base_volume": "1075.67013015",
-        "quote_volume": "30.4134972598611",
+        "last_price": "0.027924",
+        "base_volume": "568.82656873",
+        "quote_volume": "15.88391310521652",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3398,9 +3472,9 @@
       },
       "volume_24h": {
         "symbol": "ETH-EUR",
-        "last_price": "1587.97",
-        "base_volume": "4160.14414039",
-        "quote_volume": "6606184.090615109",
+        "last_price": "1532.46",
+        "base_volume": "2722.77205463",
+        "quote_volume": "4172539.26283829",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3420,9 +3494,9 @@
       },
       "volume_24h": {
         "symbol": "ETH-GBP",
-        "last_price": "1330.28",
-        "base_volume": "981.29181149",
-        "quote_volume": "1305392.870988917",
+        "last_price": "1277.96",
+        "base_volume": "726.09639976",
+        "quote_volume": "927922.1550372897",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3440,7 +3514,15 @@
         "limit_only": true,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ETH-INR",
+        "last_price": "171362",
+        "base_volume": "1.33661432",
+        "quote_volume": "229044.90310384",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -3456,9 +3538,9 @@
       },
       "volume_24h": {
         "symbol": "ETH-USD",
-        "last_price": "1741.58",
-        "base_volume": "189358.47879708",
-        "quote_volume": "329782939.50341856",
+        "last_price": "1663.53",
+        "base_volume": "102875.98198245",
+        "quote_volume": "171137282.30726504",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3478,9 +3560,9 @@
       },
       "volume_24h": {
         "symbol": "ETH-USDT",
-        "last_price": "1739.28",
-        "base_volume": "1221.84874754",
-        "quote_volume": "2125137.089621371",
+        "last_price": "1666.69",
+        "base_volume": "1014.92948624",
+        "quote_volume": "1691572.8254213457",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3514,9 +3596,9 @@
       },
       "volume_24h": {
         "symbol": "EUL-USD",
-        "last_price": "0.817",
-        "base_volume": "79574.023",
-        "quote_volume": "65011.976790999994",
+        "last_price": "1.083",
+        "base_volume": "1559395.281",
+        "quote_volume": "1688825.0893229998",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3562,15 +3644,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "FARM-USD",
-        "last_price": "4.889",
-        "base_volume": "2031.229",
-        "quote_volume": "9930.678581",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -3586,9 +3660,9 @@
       },
       "volume_24h": {
         "symbol": "FARTCOIN-USD",
-        "last_price": "0.08119",
-        "base_volume": "16716738.81",
-        "quote_volume": "1357232.0239839",
+        "last_price": "0.0837",
+        "base_volume": "10588052.75",
+        "quote_volume": "886220.015175",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3606,7 +3680,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "FET-USD",
+        "last_price": "0.12057",
+        "base_volume": "7019674.5",
+        "quote_volume": "846362.154465",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -3634,15 +3716,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "FIDA-USD",
-        "last_price": "0.012912",
-        "base_volume": "790628.41",
-        "quote_volume": "10208.594029920001",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -3656,7 +3730,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "FIGHT-USD",
+        "last_price": "0.0279",
+        "base_volume": "438424023",
+        "quote_volume": "12232030.241700001",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -3670,15 +3752,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "FIL-EUR",
-        "last_price": "0.5072",
-        "base_volume": "57037.385",
-        "quote_volume": "28929.361672",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -3694,9 +3768,9 @@
       },
       "volume_24h": {
         "symbol": "FIL-GBP",
-        "last_price": "0.4239",
-        "base_volume": "21313.858",
-        "quote_volume": "9034.9444062",
+        "last_price": "0.3992",
+        "base_volume": "30496.56",
+        "quote_volume": "12174.226752",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3716,9 +3790,9 @@
       },
       "volume_24h": {
         "symbol": "FIL-USD",
-        "last_price": "0.5576",
-        "base_volume": "1839759.941",
-        "quote_volume": "1025850.1431016",
+        "last_price": "0.5191",
+        "base_volume": "738363.562",
+        "quote_volume": "383284.52503420005",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3736,15 +3810,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "FLOCK-USD",
-        "last_price": "0.031125",
-        "base_volume": "1842036.9",
-        "quote_volume": "57333.398512499996",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -3760,9 +3826,9 @@
       },
       "volume_24h": {
         "symbol": "FLOKI-USD",
-        "last_price": "0.00001686",
-        "base_volume": "4102465545",
-        "quote_volume": "69167.56908870001",
+        "last_price": "0.00001638",
+        "base_volume": "3066409145",
+        "quote_volume": "50227.781795099996",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3782,9 +3848,9 @@
       },
       "volume_24h": {
         "symbol": "FLOW-USD",
-        "last_price": "0.01477",
-        "base_volume": "1029929.774",
-        "quote_volume": "15212.06276198",
+        "last_price": "0.01402",
+        "base_volume": "2170861.191",
+        "quote_volume": "30435.47389782",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3802,7 +3868,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "FLR-USD",
+        "last_price": "0.004857",
+        "base_volume": "50008734",
+        "quote_volume": "242892.421038",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -3816,7 +3890,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "FLUID-USD",
+        "last_price": "1.507",
+        "base_volume": "25532.16",
+        "quote_volume": "38476.96511999999",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -3830,37 +3912,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "FORT-USD",
-        "last_price": "0.018707",
-        "base_volume": "2776061.78",
-        "quote_volume": "51931.78771846",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "pair": "FORTH/USD",
-      "base_asset": "FORTH",
-      "quote_asset": "USD",
-      "symbol": "FORTH-USD",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
-      "volume_24h": {
-        "symbol": "FORTH-USD",
-        "last_price": "0.15312",
-        "base_volume": "114942.615",
-        "quote_volume": "17600.013208800003",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -3876,9 +3928,9 @@
       },
       "volume_24h": {
         "symbol": "FOX-USD",
-        "last_price": "0.00334",
-        "base_volume": "3345111.1",
-        "quote_volume": "11172.671074",
+        "last_price": "0.00323",
+        "base_volume": "3791269.5",
+        "quote_volume": "12245.800485",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3896,7 +3948,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "FUN1-USD",
+        "last_price": "0.01183",
+        "base_volume": "4835351.6",
+        "quote_volume": "57202.209427999995",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -3910,15 +3970,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "G-USD",
-        "last_price": "0.00261",
-        "base_volume": "14866364",
-        "quote_volume": "38801.21004",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -3962,9 +4014,9 @@
       },
       "volume_24h": {
         "symbol": "GHST-USD",
-        "last_price": "0.0457",
-        "base_volume": "110988.68",
-        "quote_volume": "5072.182675999999",
+        "last_price": "0.0471",
+        "base_volume": "1542506.02",
+        "quote_volume": "72652.033542",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -3982,15 +4034,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "GIGA-USD",
-        "last_price": "0.001499",
-        "base_volume": "50964306.3",
-        "quote_volume": "76395.49514369998",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4006,9 +4050,9 @@
       },
       "volume_24h": {
         "symbol": "GLM-USD",
-        "last_price": "0.0891",
-        "base_volume": "235788.8",
-        "quote_volume": "21008.782079999997",
+        "last_price": "0.0917",
+        "base_volume": "127589.1",
+        "quote_volume": "11699.920470000001",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -4026,7 +4070,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "GMT-USD",
+        "last_price": "0.005302",
+        "base_volume": "1671868.04",
+        "quote_volume": "8864.244348080001",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4040,7 +4092,15 @@
         "limit_only": true,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "GNO-USD",
+        "last_price": "86.04",
+        "base_volume": "174.3802",
+        "quote_volume": "15003.672408000002",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4056,9 +4116,9 @@
       },
       "volume_24h": {
         "symbol": "GODS-USD",
-        "last_price": "0.01938",
-        "base_volume": "747822.72",
-        "quote_volume": "14492.8043136",
+        "last_price": "0.01683",
+        "base_volume": "466089.25",
+        "quote_volume": "7844.282077500001",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -4076,15 +4136,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "GRASS-USD",
-        "last_price": "0.3938",
-        "base_volume": "1707856.6",
-        "quote_volume": "672553.92908",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4100,9 +4152,9 @@
       },
       "volume_24h": {
         "symbol": "GROVE-USD",
-        "last_price": "0.00566",
-        "base_volume": "5422925",
-        "quote_volume": "30693.7555",
+        "last_price": "0.00494",
+        "base_volume": "20781992",
+        "quote_volume": "102663.04048",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -4134,15 +4186,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "GRT-USD",
-        "last_price": "0.016374",
-        "base_volume": "14181654.08",
-        "quote_volume": "232210.40390592",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4156,7 +4200,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "GRVT-USD",
+        "last_price": "0.1108",
+        "base_volume": "782875.4",
+        "quote_volume": "86742.59432",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4170,15 +4222,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "GST-USD",
-        "last_price": "0.000396",
-        "base_volume": "42074707.41",
-        "quote_volume": "16661.584134359997",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4192,15 +4236,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "GTC-USD",
-        "last_price": "0.1427",
-        "base_volume": "1266826.7",
-        "quote_volume": "180776.17009",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4214,15 +4250,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "GWEI-USD",
-        "last_price": "0.012957",
-        "base_volume": "6414704",
-        "quote_volume": "83115.319728",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4236,7 +4264,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "HBAR-USD",
+        "last_price": "0.05073",
+        "base_volume": "79505875",
+        "quote_volume": "4033333.03875",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4252,9 +4288,9 @@
       },
       "volume_24h": {
         "symbol": "HBAR-USDT",
-        "last_price": "0.05345",
-        "base_volume": "3204992.3",
-        "quote_volume": "171306.83843499998",
+        "last_price": "0.05084",
+        "base_volume": "1182509.7",
+        "quote_volume": "60118.793148000004",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -4272,7 +4308,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "HFT-USD",
+        "last_price": "0.0033",
+        "base_volume": "3673847.04",
+        "quote_volume": "12123.695232",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4286,15 +4330,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "HIGH-USD",
-        "last_price": "0.01967",
-        "base_volume": "1238322.78",
-        "quote_volume": "24357.8090826",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4308,7 +4344,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "HNT-USD",
+        "last_price": "0.2053",
+        "base_volume": "828266.07",
+        "quote_volume": "170043.024171",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4322,7 +4366,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "HOME-USD",
+        "last_price": "0.00437",
+        "base_volume": "5664038",
+        "quote_volume": "24751.84606",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4333,14 +4385,14 @@
       "flags": {
         "status": "ONLINE",
         "post_only": false,
-        "limit_only": false,
+        "limit_only": true,
         "auction_mode": false
       },
       "volume_24h": {
         "symbol": "HONEY-USD",
-        "last_price": "0.001254",
-        "base_volume": "15112465.8",
-        "quote_volume": "18951.0321132",
+        "last_price": "0.0001427",
+        "base_volume": "5246525695.6",
+        "quote_volume": "748679.21676212",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -4374,9 +4426,9 @@
       },
       "volume_24h": {
         "symbol": "HYPE-USD",
-        "last_price": "63.56",
-        "base_volume": "555147.343",
-        "quote_volume": "35285165.12108",
+        "last_price": "66.33",
+        "base_volume": "585347.96",
+        "quote_volume": "38826130.186799996",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -4410,27 +4462,13 @@
       },
       "volume_24h": {
         "symbol": "ICNT-USD",
-        "last_price": "0.4461",
-        "base_volume": "3412455.1",
-        "quote_volume": "1522296.22011",
+        "last_price": "0.297",
+        "base_volume": "1646157.5",
+        "quote_volume": "488908.77749999997",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
       }
-    },
-    {
-      "exchange": "coinbase",
-      "pair": "ICP/BTC",
-      "base_asset": "ICP",
-      "quote_asset": "BTC",
-      "symbol": "ICP-BTC",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
-      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4446,9 +4484,9 @@
       },
       "volume_24h": {
         "symbol": "ICP-EUR",
-        "last_price": "1.897",
-        "base_volume": "15558.9584",
-        "quote_volume": "29515.3440848",
+        "last_price": "1.794",
+        "base_volume": "13543.4073",
+        "quote_volume": "24296.872696200004",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -4468,9 +4506,9 @@
       },
       "volume_24h": {
         "symbol": "ICP-USD",
-        "last_price": "2.0978",
-        "base_volume": "1001849.8241",
-        "quote_volume": "2101680.56099698",
+        "last_price": "1.9481",
+        "base_volume": "716085.642",
+        "quote_volume": "1395006.4391802",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -4502,7 +4540,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "IMU-USD",
+        "last_price": "0.001237",
+        "base_volume": "9077793",
+        "quote_volume": "11229.229941",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4516,15 +4562,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "IMX-USD",
-        "last_price": "0.09327",
-        "base_volume": "1572132.98",
-        "quote_volume": "146632.8430446",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4580,15 +4618,7 @@
         "limit_only": true,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "INV-USD",
-        "last_price": "8.01",
-        "base_volume": "2182.4419",
-        "quote_volume": "17481.359619",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4602,7 +4632,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "INX-USD",
+        "last_price": "0.00487",
+        "base_volume": "7432108",
+        "quote_volume": "36194.36596",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4616,15 +4654,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "IO-USD",
-        "last_price": "0.10001",
-        "base_volume": "1451675.83",
-        "quote_volume": "145182.0997583",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4638,15 +4668,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "IRYS-USD",
-        "last_price": "0.02166",
-        "base_volume": "115286618",
-        "quote_volume": "2497108.1458799997",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4660,7 +4682,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "JASMY-USD",
+        "last_price": "0.00303",
+        "base_volume": "72689876",
+        "quote_volume": "220250.32428",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4676,9 +4706,9 @@
       },
       "volume_24h": {
         "symbol": "JITOSOL-USD",
-        "last_price": "93.27",
-        "base_volume": "299.4722",
-        "quote_volume": "27931.772093999996",
+        "last_price": "94.97",
+        "base_volume": "192.4158",
+        "quote_volume": "18273.728526",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -4696,7 +4726,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "JTO-USD",
+        "last_price": "0.2295",
+        "base_volume": "1134563.8",
+        "quote_volume": "260382.39210000003",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4710,15 +4748,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "JUPITER-USD",
-        "last_price": "0.2308",
-        "base_volume": "3581788.2",
-        "quote_volume": "826676.7165600001",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4732,15 +4762,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "KAIO-USD",
-        "last_price": "0.021551",
-        "base_volume": "1454159",
-        "quote_volume": "31338.580609",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4782,15 +4804,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "KAT-USD",
-        "last_price": "0.003026",
-        "base_volume": "101381914",
-        "quote_volume": "306781.671764",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -4804,7 +4818,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "KAVA-USD",
+        "last_price": "0.0271",
+        "base_volume": "1257519.21",
+        "quote_volume": "34078.770591",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4818,7 +4840,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "KERNEL-USD",
+        "last_price": "0.041666",
+        "base_volume": "5430125.31",
+        "quote_volume": "226251.60116646",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4860,7 +4890,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "KMNO-USD",
+        "last_price": "0.02302",
+        "base_volume": "910562.1",
+        "quote_volume": "20961.139541999997",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4874,7 +4912,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "KNC-USD",
+        "last_price": "0.0924",
+        "base_volume": "328662.6",
+        "quote_volume": "30368.424239999997",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4890,9 +4936,9 @@
       },
       "volume_24h": {
         "symbol": "KRL-USD",
-        "last_price": "0.1181",
-        "base_volume": "123309",
-        "quote_volume": "14562.7929",
+        "last_price": "0.1119",
+        "base_volume": "149311.2",
+        "quote_volume": "16707.923280000003",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -4926,9 +4972,9 @@
       },
       "volume_24h": {
         "symbol": "KTA-USD",
-        "last_price": "0.0441",
-        "base_volume": "344341.2",
-        "quote_volume": "15185.44692",
+        "last_price": "0.0357",
+        "base_volume": "4020544.8",
+        "quote_volume": "143533.44936",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -4946,7 +4992,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "L3-USD",
+        "last_price": "0.00129",
+        "base_volume": "42113921.4",
+        "quote_volume": "54326.95860599999",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4962,9 +5016,9 @@
       },
       "volume_24h": {
         "symbol": "LA-USD",
-        "last_price": "0.04273",
-        "base_volume": "1484242",
-        "quote_volume": "63421.660659999994",
+        "last_price": "0.03899",
+        "base_volume": "1497702.3",
+        "quote_volume": "58395.412677",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -4982,7 +5036,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "LAYER-USD",
+        "last_price": "0.04115",
+        "base_volume": "210348.35",
+        "quote_volume": "8655.8346025",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -4998,9 +5060,9 @@
       },
       "volume_24h": {
         "symbol": "LCX-USD",
-        "last_price": "0.0291",
-        "base_volume": "5613701.3",
-        "quote_volume": "163358.70783",
+        "last_price": "0.029",
+        "base_volume": "1864288.8",
+        "quote_volume": "54064.3752",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5018,15 +5080,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "LDO-USD",
-        "last_price": "0.2529",
-        "base_volume": "355364.65",
-        "quote_volume": "89871.71998500002",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -5040,7 +5094,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "LIGHTER-USD",
+        "last_price": "2.848",
+        "base_volume": "374479.55",
+        "quote_volume": "1066517.7584",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -5054,7 +5116,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "LINEA-USD",
+        "last_price": "0.0017664",
+        "base_volume": "11642659",
+        "quote_volume": "20565.5928576",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -5082,7 +5152,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "LINK-ETH",
+        "last_price": "0.00532649",
+        "base_volume": "564.84",
+        "quote_volume": "3.0086146116",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -5096,15 +5174,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "LINK-EUR",
-        "last_price": "7.99722",
-        "base_volume": "21240.13",
-        "quote_volume": "169861.99243860002",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -5120,9 +5190,9 @@
       },
       "volume_24h": {
         "symbol": "LINK-GBP",
-        "last_price": "6.6951",
-        "base_volume": "8208.02",
-        "quote_volume": "54953.514702",
+        "last_price": "6.87971",
+        "base_volume": "4651.96",
+        "quote_volume": "32004.135731600003",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5142,9 +5212,9 @@
       },
       "volume_24h": {
         "symbol": "LINK-USD",
-        "last_price": "8.764",
-        "base_volume": "885821.29",
-        "quote_volume": "7763337.78556",
+        "last_price": "8.892",
+        "base_volume": "805105.98",
+        "quote_volume": "7159002.374159999",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5178,9 +5248,9 @@
       },
       "volume_24h": {
         "symbol": "LMTS-USD",
-        "last_price": "0.01749",
-        "base_volume": "10595013",
-        "quote_volume": "185306.77737",
+        "last_price": "0.01848",
+        "base_volume": "33808417.4",
+        "quote_volume": "624779.553552",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5198,7 +5268,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "LPT-USD",
+        "last_price": "1.05",
+        "base_volume": "12533.096",
+        "quote_volume": "13159.7508",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -5212,7 +5290,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "LQTY-USD",
+        "last_price": "0.1419",
+        "base_volume": "105996.35",
+        "quote_volume": "15040.882065",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -5226,15 +5312,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "LRDS-USD",
-        "last_price": "0.00686",
-        "base_volume": "3125995.89",
-        "quote_volume": "21444.3318054",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -5250,9 +5328,9 @@
       },
       "volume_24h": {
         "symbol": "LSETH-USD",
-        "last_price": "1977.17",
-        "base_volume": "5.48459",
-        "quote_volume": "10843.9668103",
+        "last_price": "1861.84",
+        "base_volume": "2.30038",
+        "quote_volume": "4282.9394992",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5272,9 +5350,9 @@
       },
       "volume_24h": {
         "symbol": "LTC-BTC",
-        "last_price": "0.000673",
-        "base_volume": "567.7753886",
-        "quote_volume": "0.38211283652780004",
+        "last_price": "0.000709",
+        "base_volume": "471.299708",
+        "quote_volume": "0.33415149297200003",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5294,9 +5372,9 @@
       },
       "volume_24h": {
         "symbol": "LTC-EUR",
-        "last_price": "37.74",
-        "base_volume": "4821.3642698",
-        "quote_volume": "181958.28754225202",
+        "last_price": "38.971",
+        "base_volume": "4787.05942359",
+        "quote_volume": "186556.49279672586",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5316,9 +5394,9 @@
       },
       "volume_24h": {
         "symbol": "LTC-GBP",
-        "last_price": "31.673",
-        "base_volume": "2986.03689971",
-        "quote_volume": "94576.74672451483",
+        "last_price": "32.549",
+        "base_volume": "3290.05140778",
+        "quote_volume": "107087.88327183122",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5338,9 +5416,9 @@
       },
       "volume_24h": {
         "symbol": "LTC-USD",
-        "last_price": "41.45",
-        "base_volume": "194054.52377407",
-        "quote_volume": "8043560.010435202",
+        "last_price": "42.332",
+        "base_volume": "171261.26255573",
+        "quote_volume": "7249831.766509162",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5358,7 +5436,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "MAGIC-USD",
+        "last_price": "0.06844",
+        "base_volume": "915277.94",
+        "quote_volume": "62641.6222136",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -5388,9 +5474,9 @@
       },
       "volume_24h": {
         "symbol": "MANA-EUR",
-        "last_price": "0.05333",
-        "base_volume": "128760.54",
-        "quote_volume": "6866.7995982",
+        "last_price": "0.0511",
+        "base_volume": "97416.78",
+        "quote_volume": "4977.997458",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5410,9 +5496,9 @@
       },
       "volume_24h": {
         "symbol": "MANA-USD",
-        "last_price": "0.0586",
-        "base_volume": "389429.62",
-        "quote_volume": "22820.575732",
+        "last_price": "0.0554",
+        "base_volume": "311677.25",
+        "quote_volume": "17266.91965",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5446,9 +5532,9 @@
       },
       "volume_24h": {
         "symbol": "MASK-USD",
-        "last_price": "0.27995",
-        "base_volume": "100556.16",
-        "quote_volume": "28150.696991999997",
+        "last_price": "0.26494",
+        "base_volume": "36044.61",
+        "quote_volume": "9549.6589734",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5482,9 +5568,9 @@
       },
       "volume_24h": {
         "symbol": "MDT-USD",
-        "last_price": "0.00388",
-        "base_volume": "22575646",
-        "quote_volume": "87593.50648000001",
+        "last_price": "0.00252",
+        "base_volume": "33848079",
+        "quote_volume": "85297.15908",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5504,9 +5590,9 @@
       },
       "volume_24h": {
         "symbol": "ME-USD",
-        "last_price": "0.03697",
-        "base_volume": "2209935.87",
-        "quote_volume": "81701.3291139",
+        "last_price": "0.03325",
+        "base_volume": "1649492.25",
+        "quote_volume": "54845.617312500006",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5524,7 +5610,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "MEGA-USD",
+        "last_price": "0.03887",
+        "base_volume": "3246475",
+        "quote_volume": "126190.48325",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -5538,15 +5632,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "MET-USD",
-        "last_price": "0.2525",
-        "base_volume": "413810.59",
-        "quote_volume": "104487.17397500001",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -5574,7 +5660,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "METIS-USD",
+        "last_price": "2.088",
+        "base_volume": "4905.994",
+        "quote_volume": "10243.715472",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -5588,7 +5682,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "MEZO-USD",
+        "last_price": "0.00232",
+        "base_volume": "61648022.8",
+        "quote_volume": "143023.412896",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -5602,7 +5704,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "MINA-USD",
+        "last_price": "0.0409",
+        "base_volume": "492162.397",
+        "quote_volume": "20129.4420373",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -5616,15 +5726,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "MLN-USD",
-        "last_price": "1.0619",
-        "base_volume": "14271.218",
-        "quote_volume": "15154.606394200002",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -5640,9 +5742,9 @@
       },
       "volume_24h": {
         "symbol": "MNDE-USD",
-        "last_price": "0.01904",
-        "base_volume": "1484827.2",
-        "quote_volume": "28271.109888000003",
+        "last_price": "0.01922",
+        "base_volume": "838566.7",
+        "quote_volume": "16117.251974",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5690,9 +5792,9 @@
       },
       "volume_24h": {
         "symbol": "MOODENG-USD",
-        "last_price": "0.02624",
-        "base_volume": "3395247.96",
-        "quote_volume": "89091.3064704",
+        "last_price": "0.029531",
+        "base_volume": "1512731.11",
+        "quote_volume": "44672.46240941001",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5712,9 +5814,9 @@
       },
       "volume_24h": {
         "symbol": "MORPHO-USD",
-        "last_price": "1.5845",
-        "base_volume": "269751.34",
-        "quote_volume": "427420.99823",
+        "last_price": "1.5603",
+        "base_volume": "201746.42",
+        "quote_volume": "314784.93912600004",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5732,7 +5834,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "MPLX-USD",
+        "last_price": "0.05136",
+        "base_volume": "2234223.5",
+        "quote_volume": "114749.71896000001",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -5748,9 +5858,9 @@
       },
       "volume_24h": {
         "symbol": "MSOL-USD",
-        "last_price": "100.47",
-        "base_volume": "36.738",
-        "quote_volume": "3691.06686",
+        "last_price": "102.53",
+        "base_volume": "77.951",
+        "quote_volume": "7992.316029999999",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5770,9 +5880,9 @@
       },
       "volume_24h": {
         "symbol": "NCT-USD",
-        "last_price": "0.0078",
-        "base_volume": "19911678",
-        "quote_volume": "155311.08839999998",
+        "last_price": "0.00693",
+        "base_volume": "11658760",
+        "quote_volume": "80795.2068",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5792,9 +5902,9 @@
       },
       "volume_24h": {
         "symbol": "NEAR-USD",
-        "last_price": "2.957",
-        "base_volume": "7742166.008",
-        "quote_volume": "22893584.885656",
+        "last_price": "3.0645",
+        "base_volume": "7666024.536",
+        "quote_volume": "23492532.190572",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5812,15 +5922,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "NEAR-USDT",
-        "last_price": "2.961",
-        "base_volume": "29852.781",
-        "quote_volume": "88394.08454099999",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -5834,7 +5936,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "NEWT-USD",
+        "last_price": "0.0347",
+        "base_volume": "339934.04",
+        "quote_volume": "11795.711188",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -5848,7 +5958,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "NEX-USD",
+        "last_price": "0.00000054",
+        "base_volume": "11307166264",
+        "quote_volume": "6105.86978256",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -5876,15 +5994,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "NMR-USD",
-        "last_price": "7.8",
-        "base_volume": "51444.09",
-        "quote_volume": "401263.90199999994",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -5900,9 +6010,9 @@
       },
       "volume_24h": {
         "symbol": "NOICE-USD",
-        "last_price": "0.0000073",
-        "base_volume": "600241460",
-        "quote_volume": "4381.762658000001",
+        "last_price": "0.00000636",
+        "base_volume": "856854989",
+        "quote_volume": "5449.59773004",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5922,9 +6032,9 @@
       },
       "volume_24h": {
         "symbol": "NOM-USD",
-        "last_price": "0.0012532",
-        "base_volume": "11952406",
-        "quote_volume": "14978.7551992",
+        "last_price": "0.0011416",
+        "base_volume": "4919569",
+        "quote_volume": "5616.1799704",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5944,9 +6054,9 @@
       },
       "volume_24h": {
         "symbol": "O-USD",
-        "last_price": "0.54934",
-        "base_volume": "255444.6",
-        "quote_volume": "140325.936564",
+        "last_price": "0.55552",
+        "base_volume": "159872.9",
+        "quote_volume": "88812.593408",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -5967,8 +6077,8 @@
       "volume_24h": {
         "symbol": "OCEAN-USD",
         "last_price": "0.0972",
-        "base_volume": "71878.9",
-        "quote_volume": "6986.629079999999",
+        "base_volume": "58502.4",
+        "quote_volume": "5686.43328",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6002,9 +6112,9 @@
       },
       "volume_24h": {
         "symbol": "ONDO-USD",
-        "last_price": "0.2923",
-        "base_volume": "10010541.98",
-        "quote_volume": "2926081.420754",
+        "last_price": "0.27944",
+        "base_volume": "7459674.58",
+        "quote_volume": "2084531.4646352",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6024,9 +6134,9 @@
       },
       "volume_24h": {
         "symbol": "OP-USD",
-        "last_price": "0.07321",
-        "base_volume": "4768976",
-        "quote_volume": "349136.73296",
+        "last_price": "0.07267",
+        "base_volume": "6730071.73",
+        "quote_volume": "489074.31261910003",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6060,9 +6170,9 @@
       },
       "volume_24h": {
         "symbol": "OPG-USD",
-        "last_price": "0.13194",
-        "base_volume": "668461.5",
-        "quote_volume": "88196.81031",
+        "last_price": "0.15555",
+        "base_volume": "1240936.7",
+        "quote_volume": "193027.703685",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6094,15 +6204,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "ORCA-USD",
-        "last_price": "1.0996",
-        "base_volume": "93719.36",
-        "quote_volume": "103053.80825599999",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -6118,9 +6220,9 @@
       },
       "volume_24h": {
         "symbol": "OSMO-USD",
-        "last_price": "0.029725",
-        "base_volume": "2418629.4",
-        "quote_volume": "71893.758915",
+        "last_price": "0.027459",
+        "base_volume": "958524.51",
+        "quote_volume": "26320.12452009",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6138,7 +6240,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "OXT-USD",
+        "last_price": "0.00611",
+        "base_volume": "7991089",
+        "quote_volume": "48825.55379",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6154,9 +6264,9 @@
       },
       "volume_24h": {
         "symbol": "PAX-USD",
-        "last_price": "0.9874",
-        "base_volume": "554.29",
-        "quote_volume": "547.305946",
+        "last_price": "0.9902",
+        "base_volume": "734.94",
+        "quote_volume": "727.7375880000001",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6174,15 +6284,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "PAXG-USD",
-        "last_price": "3571.57",
-        "base_volume": "749.14338",
-        "quote_volume": "2675618.0217066",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -6196,7 +6298,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "PEARL-USD",
+        "last_price": "1.6694",
+        "base_volume": "652982.1",
+        "quote_volume": "1090088.3177399999",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6212,9 +6322,9 @@
       },
       "volume_24h": {
         "symbol": "PENDLE-USD",
-        "last_price": "1.3331",
-        "base_volume": "194619.26",
-        "quote_volume": "259446.935506",
+        "last_price": "1.1818",
+        "base_volume": "115523.49",
+        "quote_volume": "136525.660482",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6232,7 +6342,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "PENGU-USD",
+        "last_price": "0.004408",
+        "base_volume": "68028747",
+        "quote_volume": "299870.716776",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6246,7 +6364,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "PEPE-USD",
+        "last_price": "0.00000343",
+        "base_volume": "887433783382",
+        "quote_volume": "3043897.87700026",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6262,9 +6388,9 @@
       },
       "volume_24h": {
         "symbol": "PERP-USD",
-        "last_price": "0.014",
-        "base_volume": "9443644.797",
-        "quote_volume": "132211.027158",
+        "last_price": "0.0127",
+        "base_volume": "2311551.824",
+        "quote_volume": "29356.7081648",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6282,15 +6408,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "PLU-USD",
-        "last_price": "0.11317",
-        "base_volume": "125118.81",
-        "quote_volume": "14159.6957277",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -6306,9 +6424,9 @@
       },
       "volume_24h": {
         "symbol": "PLUME-USD",
-        "last_price": "0.01092",
-        "base_volume": "17973654",
-        "quote_volume": "196272.30167999998",
+        "last_price": "0.01044",
+        "base_volume": "21663298",
+        "quote_volume": "226164.83112",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6326,7 +6444,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "PNG-USD",
+        "last_price": "0.01953",
+        "base_volume": "1018673",
+        "quote_volume": "19894.683689999998",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6354,7 +6480,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "POL-USD",
+        "last_price": "0.0745",
+        "base_volume": "4192917.24",
+        "quote_volume": "312372.33438",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6368,7 +6502,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "POLS-USD",
+        "last_price": "0.0428",
+        "base_volume": "167758.48",
+        "quote_volume": "7180.062944",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6382,7 +6524,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "POND-USD",
+        "last_price": "0.0008358",
+        "base_volume": "56393560",
+        "quote_volume": "47133.737448",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6398,9 +6548,9 @@
       },
       "volume_24h": {
         "symbol": "PONS-USD",
-        "last_price": "0.1016",
-        "base_volume": "4510662.5",
-        "quote_volume": "458283.31",
+        "last_price": "0.1184",
+        "base_volume": "6564973.5",
+        "quote_volume": "777292.8624",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6418,7 +6568,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "POPCAT-USD",
+        "last_price": "0.02802",
+        "base_volume": "4613303.54",
+        "quote_volume": "129264.7651908",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6446,7 +6604,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "PRCL-USD",
+        "last_price": "0.004505",
+        "base_volume": "2160064.9",
+        "quote_volume": "9731.0923745",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6460,7 +6626,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "PRIME-USD",
+        "last_price": "0.10335",
+        "base_volume": "493676.07",
+        "quote_volume": "51021.4218345",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6476,9 +6650,9 @@
       },
       "volume_24h": {
         "symbol": "PRL-USD",
-        "last_price": "0.07365",
-        "base_volume": "2342181.4",
-        "quote_volume": "172501.66010999997",
+        "last_price": "0.06767",
+        "base_volume": "791238.8",
+        "quote_volume": "53543.129596",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6498,9 +6672,9 @@
       },
       "volume_24h": {
         "symbol": "PRO-USD",
-        "last_price": "0.2527",
-        "base_volume": "514830.95",
-        "quote_volume": "130097.78106499999",
+        "last_price": "0.2138",
+        "base_volume": "688468.45",
+        "quote_volume": "147194.55461",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6518,7 +6692,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "PROMPT-USD",
+        "last_price": "0.00877",
+        "base_volume": "6298274.2",
+        "quote_volume": "55235.864734",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6532,15 +6714,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "PROS-USD",
-        "last_price": "0.5796",
-        "base_volume": "1327345.45",
-        "quote_volume": "769329.42282",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -6554,7 +6728,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "PROVE-USD",
+        "last_price": "0.1324",
+        "base_volume": "374209.01",
+        "quote_volume": "49545.272924",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6568,7 +6750,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "PUMP-USD",
+        "last_price": "0.002903",
+        "base_volume": "588308632",
+        "quote_volume": "1707859.958696",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6584,27 +6774,13 @@
       },
       "volume_24h": {
         "symbol": "PUNDIX-USD",
-        "last_price": "0.0735",
-        "base_volume": "194885.56",
-        "quote_volume": "14324.08866",
+        "last_price": "0.0757",
+        "base_volume": "238224.42",
+        "quote_volume": "18033.588594",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
       }
-    },
-    {
-      "exchange": "coinbase",
-      "pair": "PYR/USD",
-      "base_asset": "PYR",
-      "quote_asset": "USD",
-      "symbol": "PYR-USD",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
-      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -6618,7 +6794,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "PYTH-USD",
+        "last_price": "0.04936",
+        "base_volume": "8550375.4",
+        "quote_volume": "422046.529744",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6634,9 +6818,9 @@
       },
       "volume_24h": {
         "symbol": "QI-USD",
-        "last_price": "0.001587",
-        "base_volume": "18289543",
-        "quote_volume": "29025.504741",
+        "last_price": "0.001499",
+        "base_volume": "107578663",
+        "quote_volume": "161260.41583699998",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6656,9 +6840,9 @@
       },
       "volume_24h": {
         "symbol": "QNT-USD",
-        "last_price": "141.88",
-        "base_volume": "29528.4",
-        "quote_volume": "4189489.392",
+        "last_price": "148.6",
+        "base_volume": "21604.502",
+        "quote_volume": "3210428.9972",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6678,9 +6862,9 @@
       },
       "volume_24h": {
         "symbol": "QNT-USDT",
-        "last_price": "144.3",
-        "base_volume": "83.0585",
-        "quote_volume": "11985.341550000001",
+        "last_price": "149.99",
+        "base_volume": "21.7158",
+        "quote_volume": "3257.1528420000004",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6698,7 +6882,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "RAD-USD",
+        "last_price": "0.189",
+        "base_volume": "876532.66",
+        "quote_volume": "165664.67274",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6712,15 +6904,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "RARE-USD",
-        "last_price": "0.012154",
-        "base_volume": "91934420.7",
-        "quote_volume": "1117370.9491878",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -6734,7 +6918,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "RARI-USD",
+        "last_price": "0.0901",
+        "base_volume": "168126.228",
+        "quote_volume": "15148.1731428",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6750,9 +6942,9 @@
       },
       "volume_24h": {
         "symbol": "RAVE-USD",
-        "last_price": "0.1139",
-        "base_volume": "16184482.7",
-        "quote_volume": "1843412.57953",
+        "last_price": "0.1199",
+        "base_volume": "1321806.4",
+        "quote_volume": "158484.58736",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6784,15 +6976,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "RE-USD",
-        "last_price": "0.2216",
-        "base_volume": "333128.75",
-        "quote_volume": "73821.33099999999",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -6806,7 +6990,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "RECALL-USD",
+        "last_price": "0.021618",
+        "base_volume": "1704781.47",
+        "quote_volume": "36853.96581846",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6834,7 +7026,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "RENDER-USD",
+        "last_price": "1.2763",
+        "base_volume": "397712.36",
+        "quote_volume": "507600.28506799997",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6850,9 +7050,9 @@
       },
       "volume_24h": {
         "symbol": "REQ-USD",
-        "last_price": "0.0438",
-        "base_volume": "2205410",
-        "quote_volume": "96596.958",
+        "last_price": "0.0412",
+        "base_volume": "40768",
+        "quote_volume": "1679.6416",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6870,15 +7070,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "REZ-USD",
-        "last_price": "0.0025911",
-        "base_volume": "42627569",
-        "quote_volume": "110452.29403589999",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -6908,9 +7100,9 @@
       },
       "volume_24h": {
         "symbol": "RLC-USD",
-        "last_price": "0.3225",
-        "base_volume": "258249.05",
-        "quote_volume": "83285.318625",
+        "last_price": "0.3034",
+        "base_volume": "328957.15",
+        "quote_volume": "99805.59931",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6928,7 +7120,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "RLS-USD",
+        "last_price": "0.0010415",
+        "base_volume": "50003969",
+        "quote_volume": "52079.13371350001",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -6958,9 +7158,9 @@
       },
       "volume_24h": {
         "symbol": "ROBO-USD",
-        "last_price": "0.00351",
-        "base_volume": "7748760",
-        "quote_volume": "27198.1476",
+        "last_price": "0.00298",
+        "base_volume": "58142627",
+        "quote_volume": "173265.02846",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -6980,9 +7180,9 @@
       },
       "volume_24h": {
         "symbol": "ROSE-USD",
-        "last_price": "0.004601",
-        "base_volume": "13393267.3",
-        "quote_volume": "61622.422847300004",
+        "last_price": "0.004311",
+        "base_volume": "4749310.4",
+        "quote_volume": "20474.2771344",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -7002,9 +7202,9 @@
       },
       "volume_24h": {
         "symbol": "RPL-USD",
-        "last_price": "1.1472",
-        "base_volume": "20516.575",
-        "quote_volume": "23536.614840000002",
+        "last_price": "1.2709",
+        "base_volume": "18414.18",
+        "quote_volume": "23402.581361999997",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -7022,7 +7222,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "RSC-USD",
+        "last_price": "0.0409",
+        "base_volume": "163423.1",
+        "quote_volume": "6684.00479",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -7036,15 +7244,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "RSR-USD",
-        "last_price": "0.001244",
-        "base_volume": "29049552",
-        "quote_volume": "36137.642688",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7058,7 +7258,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "S-USD",
+        "last_price": "0.02732",
+        "base_volume": "1317928.3",
+        "quote_volume": "36005.801156",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -7072,15 +7280,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "SAFE-USD",
-        "last_price": "0.07433",
-        "base_volume": "1051804.78",
-        "quote_volume": "78180.6492974",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7094,7 +7294,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "SAND-USD",
+        "last_price": "0.0339",
+        "base_volume": "1034216.8",
+        "quote_volume": "35059.94952",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -7108,15 +7316,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "SAPIEN-USD",
-        "last_price": "0.04023",
-        "base_volume": "10348387.4",
-        "quote_volume": "416315.625102",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7130,15 +7330,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "SD-USD",
-        "last_price": "0.0865",
-        "base_volume": "136179.71",
-        "quote_volume": "11779.544914999999",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7194,7 +7386,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "SHIB-EUR",
+        "last_price": "0.00000333",
+        "base_volume": "4755261873",
+        "quote_volume": "15835.022037089999",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -7222,7 +7422,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "SHIB-USD",
+        "last_price": "0.00000363",
+        "base_volume": "104746724077",
+        "quote_volume": "380230.60839951",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -7264,7 +7472,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "SIGN-USD",
+        "last_price": "0.00901",
+        "base_volume": "29874411",
+        "quote_volume": "269168.44311",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -7280,9 +7496,9 @@
       },
       "volume_24h": {
         "symbol": "SKL-USD",
-        "last_price": "0.002965",
-        "base_volume": "22782138.7",
-        "quote_volume": "67549.0412455",
+        "last_price": "0.002628",
+        "base_volume": "117003306.7",
+        "quote_volume": "307484.6900076",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -7300,15 +7516,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "SKR-USD",
-        "last_price": "0.01002",
-        "base_volume": "26517529",
-        "quote_volume": "265705.64058",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7324,9 +7532,9 @@
       },
       "volume_24h": {
         "symbol": "SKY-USD",
-        "last_price": "0.04319",
-        "base_volume": "62905007.2",
-        "quote_volume": "2716867.260968",
+        "last_price": "0.05039",
+        "base_volume": "13256412.9",
+        "quote_volume": "667990.646031",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -7344,21 +7552,15 @@
         "limit_only": true,
         "auction_mode": false
       },
-      "volume_24h": null
-    },
-    {
-      "exchange": "coinbase",
-      "pair": "SNX/GBP",
-      "base_asset": "SNX",
-      "quote_asset": "GBP",
-      "symbol": "SNX-GBP",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "SNX-EUR",
+        "last_price": "0.13096",
+        "base_volume": "67828.326",
+        "quote_volume": "8882.79757296",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -7372,15 +7574,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "SNX-USD",
-        "last_price": "0.15496",
-        "base_volume": "380410.917",
-        "quote_volume": "58948.47569832",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7394,15 +7588,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "SOL-BTC",
-        "last_price": "0.0011555",
-        "base_volume": "1000.982",
-        "quote_volume": "1.156634701",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7416,15 +7602,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "SOL-ETH",
-        "last_price": "0.0409",
-        "base_volume": "873.1302",
-        "quote_volume": "35.71102518",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7438,15 +7616,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "SOL-EUR",
-        "last_price": "64.91",
-        "base_volume": "41492.591",
-        "quote_volume": "2693284.08181",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7474,15 +7644,7 @@
         "limit_only": true,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "SOL-INR",
-        "last_price": "7492.96",
-        "base_volume": "55.477",
-        "quote_volume": "415686.94191999995",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7498,9 +7660,9 @@
       },
       "volume_24h": {
         "symbol": "SOL-USD",
-        "last_price": "71.17",
-        "base_volume": "1202097.48404825",
-        "quote_volume": "85553277.93971394",
+        "last_price": "72.24",
+        "base_volume": "904524.00023061",
+        "quote_volume": "65342813.776659265",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -7520,9 +7682,9 @@
       },
       "volume_24h": {
         "symbol": "SOL-USDT",
-        "last_price": "71.24",
-        "base_volume": "11317.173",
-        "quote_volume": "806235.40452",
+        "last_price": "72.35",
+        "base_volume": "16458.566",
+        "quote_volume": "1190777.2500999998",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -7540,15 +7702,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "SPA-USD",
-        "last_price": "0.001978",
-        "base_volume": "7835804",
-        "quote_volume": "15499.220312000001",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7564,9 +7718,9 @@
       },
       "volume_24h": {
         "symbol": "SPELL-USD",
-        "last_price": "0.0000618",
-        "base_volume": "178174861",
-        "quote_volume": "11011.2064098",
+        "last_price": "0.0000585",
+        "base_volume": "87523168",
+        "quote_volume": "5120.105328",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -7584,7 +7738,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "SPK-USD",
+        "last_price": "0.013",
+        "base_volume": "34181506.7",
+        "quote_volume": "444359.5871",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -7598,7 +7760,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "SPX-USD",
+        "last_price": "0.2769",
+        "base_volume": "1414873.75",
+        "quote_volume": "391778.541375",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -7612,7 +7782,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "SQD-USD",
+        "last_price": "0.013066",
+        "base_volume": "11491607.9",
+        "quote_volume": "150149.3488214",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -7628,31 +7806,9 @@
       },
       "volume_24h": {
         "symbol": "STABLE-USD",
-        "last_price": "0.02337",
-        "base_volume": "3431798",
-        "quote_volume": "80201.11925999999",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
-    },
-    {
-      "exchange": "coinbase",
-      "pair": "STG/USD",
-      "base_asset": "STG",
-      "quote_asset": "USD",
-      "symbol": "STG-USD",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
-      "volume_24h": {
-        "symbol": "STG-USD",
-        "last_price": "0.1079",
-        "base_volume": "333900.4",
-        "quote_volume": "36027.85316",
+        "last_price": "0.02371",
+        "base_volume": "1151324",
+        "quote_volume": "27297.89204",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -7670,15 +7826,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "STRK-USD",
-        "last_price": "0.03133",
-        "base_volume": "29407986.99",
-        "quote_volume": "921352.2323966998",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7694,9 +7842,9 @@
       },
       "volume_24h": {
         "symbol": "STX-USD",
-        "last_price": "0.2519",
-        "base_volume": "1801031.59",
-        "quote_volume": "453679.857521",
+        "last_price": "0.2634",
+        "base_volume": "954790.17",
+        "quote_volume": "251491.73077800003",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -7716,9 +7864,9 @@
       },
       "volume_24h": {
         "symbol": "STX-USDT",
-        "last_price": "0.2503",
-        "base_volume": "29459.05",
-        "quote_volume": "7373.600215",
+        "last_price": "0.2645",
+        "base_volume": "65791.93",
+        "quote_volume": "17401.965485",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -7738,9 +7886,9 @@
       },
       "volume_24h": {
         "symbol": "SUI-USD",
-        "last_price": "0.6848",
-        "base_volume": "17518499.8",
-        "quote_volume": "11996668.66304",
+        "last_price": "0.667",
+        "base_volume": "9166963",
+        "quote_volume": "6114364.321",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -7760,9 +7908,9 @@
       },
       "volume_24h": {
         "symbol": "SUKU-USD",
-        "last_price": "0.004268",
-        "base_volume": "2664719.8",
-        "quote_volume": "11373.0241064",
+        "last_price": "0.003572",
+        "base_volume": "904758",
+        "quote_volume": "3231.795576",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -7796,9 +7944,9 @@
       },
       "volume_24h": {
         "symbol": "SUPER-USD",
-        "last_price": "0.11962",
-        "base_volume": "2164409.01",
-        "quote_volume": "258906.60577619998",
+        "last_price": "0.11385",
+        "base_volume": "1622419.84",
+        "quote_volume": "184712.49878400002",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -7818,9 +7966,9 @@
       },
       "volume_24h": {
         "symbol": "SUSHI-USD",
-        "last_price": "0.1488",
-        "base_volume": "237007.46",
-        "quote_volume": "35266.71004799999",
+        "last_price": "0.1506",
+        "base_volume": "733395.02",
+        "quote_volume": "110449.29001200001",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -7852,15 +8000,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "SWFTC-USD",
-        "last_price": "0.002241",
-        "base_volume": "14250369",
-        "quote_volume": "31935.076929",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7874,7 +8014,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "SXT-USD",
+        "last_price": "0.009126",
+        "base_volume": "25052817.3",
+        "quote_volume": "228632.0106798",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -7888,15 +8036,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "SYRUP-USD",
-        "last_price": "0.0958",
-        "base_volume": "10607683.1",
-        "quote_volume": "1016216.0409799999",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7910,15 +8050,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "T-USD",
-        "last_price": "0.0037036",
-        "base_volume": "7004212",
-        "quote_volume": "25940.799563200002",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7932,7 +8064,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "TAO-USD",
+        "last_price": "180.77",
+        "base_volume": "17809.4262",
+        "quote_volume": "3219409.9741740003",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -7946,15 +8086,7 @@
         "limit_only": true,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "TGBP-USDC",
-        "last_price": "1.3098",
-        "base_volume": "24410",
-        "quote_volume": "31972.218",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -7968,15 +8100,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "THQ-USD",
-        "last_price": "0.0079",
-        "base_volume": "7112830.4",
-        "quote_volume": "56191.36016000001",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -8006,9 +8130,9 @@
       },
       "volume_24h": {
         "symbol": "TON-USD",
-        "last_price": "1.0172",
-        "base_volume": "606843.35",
-        "quote_volume": "617281.05562",
+        "last_price": "0.9759",
+        "base_volume": "400999.97",
+        "quote_volume": "391335.87072299997",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8028,9 +8152,9 @@
       },
       "volume_24h": {
         "symbol": "TOSHI-USD",
-        "last_price": "0.00007702",
-        "base_volume": "1817321833",
-        "quote_volume": "139970.12757766",
+        "last_price": "0.00007716",
+        "base_volume": "1701843218",
+        "quote_volume": "131314.22270088",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8048,15 +8172,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "TOWNS-USD",
-        "last_price": "0.0009668",
-        "base_volume": "16836608.4",
-        "quote_volume": "16277.633001119999",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -8070,15 +8186,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "TRAC-USD",
-        "last_price": "0.2832",
-        "base_volume": "532288.8",
-        "quote_volume": "150744.18816000002",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -8092,7 +8200,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "TRB-USD",
+        "last_price": "13.35",
+        "base_volume": "11743.788",
+        "quote_volume": "156779.5698",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -8108,9 +8224,9 @@
       },
       "volume_24h": {
         "symbol": "TREE-USD",
-        "last_price": "0.03012",
-        "base_volume": "2441800.67",
-        "quote_volume": "73547.0361804",
+        "last_price": "0.02564",
+        "base_volume": "33405775.01",
+        "quote_volume": "856524.0712564001",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8130,9 +8246,9 @@
       },
       "volume_24h": {
         "symbol": "TRIA-USD",
-        "last_price": "0.002261",
-        "base_volume": "32541496",
-        "quote_volume": "73576.322456",
+        "last_price": "0.002191",
+        "base_volume": "11225787",
+        "quote_volume": "24595.699317",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8150,7 +8266,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "TROLL-USD",
+        "last_price": "0.02278",
+        "base_volume": "7870484.9",
+        "quote_volume": "179289.64602200003",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -8166,9 +8290,9 @@
       },
       "volume_24h": {
         "symbol": "TRUMP-USD",
-        "last_price": "0.897",
-        "base_volume": "1314371.554",
-        "quote_volume": "1178991.283938",
+        "last_price": "0.7865",
+        "base_volume": "15112065.411",
+        "quote_volume": "11885639.4457515",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8186,15 +8310,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "TRUST-USD",
-        "last_price": "0.05213",
-        "base_volume": "12100989.4",
-        "quote_volume": "630824.577422",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -8222,15 +8338,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "UMA-USD",
-        "last_price": "0.24719",
-        "base_volume": "95505.956",
-        "quote_volume": "23608.11726364",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -8244,15 +8352,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "UNI-BTC",
-        "last_price": "0.00007868",
-        "base_volume": "1271.361177",
-        "quote_volume": "0.10003069740636",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -8268,9 +8368,9 @@
       },
       "volume_24h": {
         "symbol": "UNI-EUR",
-        "last_price": "4.3314",
-        "base_volume": "15026.796",
-        "quote_volume": "65087.06419440001",
+        "last_price": "4.4526",
+        "base_volume": "3393.036",
+        "quote_volume": "15107.832093600002",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8288,15 +8388,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "UNI-GBP",
-        "last_price": "3.6567",
-        "base_volume": "3464.738",
-        "quote_volume": "12669.507444599998",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -8310,7 +8402,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "UNI-USD",
+        "last_price": "4.809",
+        "base_volume": "736944.533991",
+        "quote_volume": "3543966.263962719",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -8326,9 +8426,9 @@
       },
       "volume_24h": {
         "symbol": "UP-USD",
-        "last_price": "0.046",
-        "base_volume": "1009143.9",
-        "quote_volume": "46420.6194",
+        "last_price": "0.03834",
+        "base_volume": "2549720.6",
+        "quote_volume": "97756.287804",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8360,15 +8460,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "USDC-AUD",
-        "last_price": "1.5008",
-        "base_volume": "680239.38",
-        "quote_volume": "1020903.2615039999",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -8382,15 +8474,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "USDC-BRL",
-        "last_price": "5.9999",
-        "base_volume": "3644531.31",
-        "quote_volume": "21866823.406869",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -8406,9 +8490,9 @@
       },
       "volume_24h": {
         "symbol": "USDC-CAD",
-        "last_price": "1.4318",
-        "base_volume": "111234.13",
-        "quote_volume": "159265.027334",
+        "last_price": "1.4258",
+        "base_volume": "139575.35",
+        "quote_volume": "199006.53403",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8426,15 +8510,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "USDC-EUR",
-        "last_price": "0.9118",
-        "base_volume": "63278383.57",
-        "quote_volume": "57697230.139126",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -8450,9 +8526,9 @@
       },
       "volume_24h": {
         "symbol": "USDC-GBP",
-        "last_price": "0.7634",
-        "base_volume": "4822874.57",
-        "quote_volume": "3681782.446738",
+        "last_price": "0.7682",
+        "base_volume": "3199748.06",
+        "quote_volume": "2458046.459692",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8486,9 +8562,9 @@
       },
       "volume_24h": {
         "symbol": "USDC-SGD",
-        "last_price": "1.2896",
-        "base_volume": "799142.44",
-        "quote_volume": "1030574.090624",
+        "last_price": "1.2941",
+        "base_volume": "868153.54",
+        "quote_volume": "1123477.496114",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8506,7 +8582,15 @@
         "limit_only": true,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "USDS-USD",
+        "last_price": "0.9996",
+        "base_volume": "18118.73",
+        "quote_volume": "18111.482508",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -8520,15 +8604,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "USDT-EUR",
-        "last_price": "0.911",
-        "base_volume": "21729347.75",
-        "quote_volume": "19795435.80025",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -8544,9 +8620,9 @@
       },
       "volume_24h": {
         "symbol": "USDT-GBP",
-        "last_price": "0.7627",
-        "base_volume": "2647049.82",
-        "quote_volume": "2018904.897714",
+        "last_price": "0.7673",
+        "base_volume": "3307979.16",
+        "quote_volume": "2538212.409468",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8564,15 +8640,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "USDT-USD",
-        "last_price": "0.9989",
-        "base_volume": "58103506.39",
-        "quote_volume": "58039592.532971",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -8602,9 +8670,9 @@
       },
       "volume_24h": {
         "symbol": "USELESS-USD",
-        "last_price": "0.08917",
-        "base_volume": "32910232.4",
-        "quote_volume": "2934605.423108",
+        "last_price": "0.09138",
+        "base_volume": "41238371.3",
+        "quote_volume": "3768362.3693939997",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8624,9 +8692,9 @@
       },
       "volume_24h": {
         "symbol": "VARA-USD",
-        "last_price": "0.0004081",
-        "base_volume": "517116226",
-        "quote_volume": "211035.1318306",
+        "last_price": "0.0003723",
+        "base_volume": "87010835",
+        "quote_volume": "32394.133870499998",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8646,9 +8714,9 @@
       },
       "volume_24h": {
         "symbol": "VET-USD",
-        "last_price": "0.004643",
-        "base_volume": "43121994",
-        "quote_volume": "200215.418142",
+        "last_price": "0.00463",
+        "base_volume": "25014234",
+        "quote_volume": "115815.90341999999",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8666,7 +8734,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "VIRTUAL-USD",
+        "last_price": "0.3538",
+        "base_volume": "284524.49",
+        "quote_volume": "100664.764562",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -8680,7 +8756,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "VOXEL-USD",
+        "last_price": "0.001834",
+        "base_volume": "5674683.38",
+        "quote_volume": "10407.369318919998",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -8710,9 +8794,9 @@
       },
       "volume_24h": {
         "symbol": "VVV-USD",
-        "last_price": "20.3761",
-        "base_volume": "510260.988",
-        "quote_volume": "10397128.917586802",
+        "last_price": "24.9367",
+        "base_volume": "158839.78",
+        "quote_volume": "3960939.9419259997",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8732,9 +8816,9 @@
       },
       "volume_24h": {
         "symbol": "W-USD",
-        "last_price": "0.008524",
-        "base_volume": "17398785.68",
-        "quote_volume": "148307.24913632",
+        "last_price": "0.008919",
+        "base_volume": "14760906.9",
+        "quote_volume": "131652.5286411",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8752,15 +8836,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "WAL-USD",
-        "last_price": "0.02294",
-        "base_volume": "558463.4",
-        "quote_volume": "12811.150396",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -8776,9 +8852,9 @@
       },
       "volume_24h": {
         "symbol": "WAXL-USD",
-        "last_price": "0.0311",
-        "base_volume": "115838.36",
-        "quote_volume": "3602.572996",
+        "last_price": "0.0316",
+        "base_volume": "14801.16",
+        "quote_volume": "467.71665600000006",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8796,15 +8872,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "WCT-USD",
-        "last_price": "0.0304",
-        "base_volume": "1484086.2",
-        "quote_volume": "45116.220479999996",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -8818,7 +8886,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "WELL-USD",
+        "last_price": "0.001188",
+        "base_volume": "32144369",
+        "quote_volume": "38187.510372000004",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -8832,7 +8908,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "WET-USD",
+        "last_price": "0.0363",
+        "base_volume": "1628419.3",
+        "quote_volume": "59111.62059",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -8848,9 +8932,9 @@
       },
       "volume_24h": {
         "symbol": "WHUF-USD",
-        "last_price": "1.472",
-        "base_volume": "115633.865",
-        "quote_volume": "170213.04928",
+        "last_price": "1.272",
+        "base_volume": "728615.778",
+        "quote_volume": "926799.2696160001",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8870,9 +8954,9 @@
       },
       "volume_24h": {
         "symbol": "WIF-USD",
-        "last_price": "0.12685",
-        "base_volume": "4050247.48",
-        "quote_volume": "513773.89283799997",
+        "last_price": "0.136",
+        "base_volume": "3215228.56",
+        "quote_volume": "437271.08416",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8892,9 +8976,9 @@
       },
       "volume_24h": {
         "symbol": "WLD-USD",
-        "last_price": "0.2444",
-        "base_volume": "4556087.44",
-        "quote_volume": "1113507.770336",
+        "last_price": "0.2397",
+        "base_volume": "2612183.97",
+        "quote_volume": "626140.4976090001",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8914,9 +8998,9 @@
       },
       "volume_24h": {
         "symbol": "WLFI-USD",
-        "last_price": "0.04498",
-        "base_volume": "5717920.3",
-        "quote_volume": "257192.05509399998",
+        "last_price": "0.01365",
+        "base_volume": "379097168.8",
+        "quote_volume": "5174676.35412",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8936,9 +9020,9 @@
       },
       "volume_24h": {
         "symbol": "WMTX-USD",
-        "last_price": "0.015625",
-        "base_volume": "649705.4",
-        "quote_volume": "10151.646875",
+        "last_price": "0.015417",
+        "base_volume": "539171.3",
+        "quote_volume": "8312.4039321",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -8970,7 +9054,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "XAN-USD",
+        "last_price": "0.00859",
+        "base_volume": "34003850.5",
+        "quote_volume": "292093.075795",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -8984,25 +9076,11 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
-    },
-    {
-      "exchange": "coinbase",
-      "pair": "XLM/BTC",
-      "base_asset": "XLM",
-      "quote_asset": "BTC",
-      "symbol": "XLM-BTC",
-      "flags": {
-        "status": "ONLINE",
-        "post_only": false,
-        "limit_only": true,
-        "auction_mode": false
-      },
       "volume_24h": {
-        "symbol": "XLM-BTC",
-        "last_price": "0.00000216",
-        "base_volume": "22783",
-        "quote_volume": "0.04921128",
+        "symbol": "XCN-USD",
+        "last_price": "0.002933",
+        "base_volume": "180674113.9",
+        "quote_volume": "529917.1760687",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -9020,7 +9098,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "XLM-EUR",
+        "last_price": "0.113255",
+        "base_volume": "223456",
+        "quote_volume": "25307.50928",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -9034,15 +9120,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "XLM-USD",
-        "last_price": "0.131752",
-        "base_volume": "40058583.56841721",
-        "quote_volume": "5277798.502306104",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -9070,15 +9148,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "XPL-USD",
-        "last_price": "0.04483",
-        "base_volume": "18965237.7",
-        "quote_volume": "850211.606091",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -9094,9 +9164,9 @@
       },
       "volume_24h": {
         "symbol": "XRP-EUR",
-        "last_price": "0.8637",
-        "base_volume": "2863344.099239",
-        "quote_volume": "2473070.2985127247",
+        "last_price": "0.8629",
+        "base_volume": "1956712.216963",
+        "quote_volume": "1688446.9720173727",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -9116,9 +9186,9 @@
       },
       "volume_24h": {
         "symbol": "XRP-USD",
-        "last_price": "0.9475",
-        "base_volume": "91036502.66844",
-        "quote_volume": "86257086.2783469",
+        "last_price": "0.9367",
+        "base_volume": "47824112.187646",
+        "quote_volume": "44796845.88616801",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -9136,7 +9206,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "XRP-USDT",
+        "last_price": "0.94",
+        "base_volume": "145603.473975",
+        "quote_volume": "136867.2655365",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -9150,15 +9228,7 @@
         "limit_only": true,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "XSGD-USDC",
-        "last_price": "0.7747",
-        "base_volume": "65510",
-        "quote_volume": "50750.597",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -9244,9 +9314,9 @@
       },
       "volume_24h": {
         "symbol": "YB-USD",
-        "last_price": "0.0502",
-        "base_volume": "13224147.28",
-        "quote_volume": "663852.193456",
+        "last_price": "0.0667",
+        "base_volume": "1289785.9",
+        "quote_volume": "86028.71952999999",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -9264,7 +9334,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "YFI-USD",
+        "last_price": "1567.38",
+        "base_volume": "28.693379",
+        "quote_volume": "44973.428377020005",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -9278,15 +9356,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "ZAMA-USD",
-        "last_price": "0.05865",
-        "base_volume": "4857966",
-        "quote_volume": "284919.7059",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -9300,15 +9370,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "ZEC-USD",
-        "last_price": "816.22",
-        "base_volume": "111166.0596307",
-        "quote_volume": "90735961.19176996",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -9322,7 +9384,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ZEN-USD",
+        "last_price": "3.793",
+        "base_volume": "5349.512",
+        "quote_volume": "20290.699016",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -9338,9 +9408,9 @@
       },
       "volume_24h": {
         "symbol": "ZETA-USD",
-        "last_price": "0.028051",
-        "base_volume": "348996.1",
-        "quote_volume": "9789.689601099999",
+        "last_price": "0.027796",
+        "base_volume": "1148438.6",
+        "quote_volume": "31921.999325600005",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -9358,7 +9428,15 @@
         "limit_only": true,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ZETACHAIN-USD",
+        "last_price": "0.0277",
+        "base_volume": "58474.47",
+        "quote_volume": "1619.742819",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -9372,15 +9450,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "ZK-USD",
-        "last_price": "0.007255",
-        "base_volume": "17636414.7",
-        "quote_volume": "127952.1886485",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -9394,15 +9464,7 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": {
-        "symbol": "ZKC-USD",
-        "last_price": "0.0246",
-        "base_volume": "12071980.5",
-        "quote_volume": "296970.7203",
-        "open_time_ms": null,
-        "close_time_ms": null,
-        "trade_count": null
-      }
+      "volume_24h": null
     },
     {
       "exchange": "coinbase",
@@ -9416,7 +9478,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ZKP-USD",
+        "last_price": "0.02698",
+        "base_volume": "1135903.2",
+        "quote_volume": "30646.668336",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -9432,9 +9502,9 @@
       },
       "volume_24h": {
         "symbol": "ZORA-USD",
-        "last_price": "0.004755",
-        "base_volume": "65734350",
-        "quote_volume": "312566.83424999996",
+        "last_price": "0.004196",
+        "base_volume": "32928657",
+        "quote_volume": "138168.644772",
         "open_time_ms": null,
         "close_time_ms": null,
         "trade_count": null
@@ -9452,7 +9522,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ZRO-USD",
+        "last_price": "1.0645",
+        "base_volume": "819952.63",
+        "quote_volume": "872839.574635",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     },
     {
       "exchange": "coinbase",
@@ -9466,7 +9544,15 @@
         "limit_only": false,
         "auction_mode": false
       },
-      "volume_24h": null
+      "volume_24h": {
+        "symbol": "ZRX-USD",
+        "last_price": "0.077437",
+        "base_volume": "825809.10441",
+        "quote_volume": "63948.17961819718",
+        "open_time_ms": null,
+        "close_time_ms": null,
+        "trade_count": null
+      }
     }
   ]
 }
