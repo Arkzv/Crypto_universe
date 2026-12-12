@@ -21,7 +21,7 @@ function futures(exchange,pairs,collection_status='ok'){
   return {exchange,pairs,collection_status,universe_type:'futures',generated_at:'2026-09-25T12:00:00Z'};
 }
 
-async function page(data,responses={}){
+async function page(data,responses={},frames=null){
   const nodes=new Map();
   const requests=[];
   function element(){
@@ -38,6 +38,7 @@ async function page(data,responses={}){
       dispatchEvent(event){
         for(const callback of listeners.get(event.type)||[])callback({...event,target:event.target||this});
       },
+      replaceChildren(){this.innerHTML='';},
       appendChild(child){this.children.push(child);},insertAdjacentHTML(where,text){this.innerHTML+=text;}};
   }
   const headers=new Map([...html.matchAll(/<th data-col="([^"]+)">/g)].map(([,col])=>{
@@ -56,7 +57,12 @@ async function page(data,responses={}){
   };
   const context=vm.createContext({document,URL,AbortController,setTimeout,clearTimeout,
     window:{addEventListener(){},location:{href:'https://example.test/Crypto_universe/universe.html'}},
-    requestAnimationFrame(callback){callback();},
+    requestAnimationFrame(callback){
+      if(!frames)return callback();
+      frames.add(callback);
+      return callback;
+    },
+    cancelAnimationFrame(callback){frames.delete(callback);},
     async fetch(url){
       const file=new URL(url).pathname.split('/').pop();
       requests.push(file);
@@ -92,8 +98,8 @@ test('shows active venues even at zero volume; exact quotes and multipliers stay
   assert.equal(result.evaluate('allRows[0]._futuresExchanges.join(",")'),'mexc');
   assert.equal(result.evaluate('allRows[1]._futuresExchanges.join(",")'),'okx');
   assert.equal(result.evaluate('allRows[2]._futuresExchanges.length'),0);
-  assert.match(result.nodes.get('tbody').innerHTML,/class="exchange-list"><span class="future-venue" [^>]+>MEXC <span class="vol">—<\/span>/);
-  assert.match(result.nodes.get('tbody').innerHTML,/mexc.com\/exchange\/BTC_USDT/);
+  assert.match(result.nodes.get('pairTable').innerHTML,/class="exchange-list"><span class="future-venue" [^>]+>MEXC <span class="vol">—<\/span>/);
+  assert.match(result.nodes.get('pairTable').innerHTML,/mexc.com\/exchange\/BTC_USDT/);
   assert.equal(result.nodes.get('tableWrap').style.display,'block');
 });
 
@@ -152,7 +158,7 @@ test('futures header sorts by unrounded USDT totals, keeping missing values last
   result.nodes.get('search').value='ETH';
   result.evaluate('applyFilters()');
   assert.deepEqual(shownPairs(result),['ETH/USDT']);
-  assert.match(result.nodes.get('tbody').innerHTML,/Total .*1.0K USDT.*OKX .*600.00 USDT.*MEXC .*400.00 USDT/);
+  assert.match(result.nodes.get('pairTable').innerHTML,/Total .*1.0K USDT.*OKX .*600.00 USDT.*MEXC .*400.00 USDT/);
 });
 
 test('malformed futures contracts cannot break the spot table',async()=>{
@@ -254,7 +260,7 @@ test('Bitget inclusion and Binance exclusion combine in either inclusion mode',a
   assert.deepEqual(shownPairs(result),['ETH/USDT','SOL/USDT','BTC/USD']);
   assert.match(result.nodes.get('exchangeFilterSummary').textContent,/Not listed on: Binance/);
   // SOL stays despite its Binance futures listing.
-  assert.match(result.nodes.get('tbody').innerHTML,/class="exchange-list"><span class="future-venue" [^>]+>Binance <span class="vol">—<\/span>/);
+  assert.match(result.nodes.get('pairTable').innerHTML,/class="exchange-list"><span class="future-venue" [^>]+>Binance <span class="vol">—<\/span>/);
   selectExchange(result,'include','bybit');
   matchMode(result,'all');
   assert.deepEqual(shownPairs(result),['ETH/USDT']);
@@ -271,7 +277,7 @@ test('empty inclusion is unrestricted in both modes and multiple exclusions reje
   assert.deepEqual(shownPairs(result),['SOL/USDT','BTC/USD']);
   selectExchange(result,'exclude','bitget');
   assert.deepEqual(shownPairs(result),[]);
-  assert.match(result.nodes.get('tbody').innerHTML,/colspan="9".*No pairs match these filters/);
+  assert.match(result.nodes.get('pairTable').innerHTML,/colspan="9".*No pairs match these filters/);
   result.nodes.get('resetExchangeFilters').dispatchEvent({type:'click'});
   assert.equal(shownPairs(result).length,7);
   assert.equal(result.nodes.get('exchangeFilterSummary').textContent,'All spot pairs · No exclusions');
@@ -359,7 +365,7 @@ test('futures exclusion uses known partial listings and keeps unknown availabili
   assert.deepEqual(shownPairs(result),['BTC/USDT','ETH/USDT']);
   selectExchange(result,'excludeFutures','binance');
   assert.deepEqual(shownPairs(result),['ETH/USDT']);
-  assert.match(result.nodes.get('tbody').innerHTML,/Unknown/);
+  assert.match(result.nodes.get('pairTable').innerHTML,/Unknown/);
   assert.match(result.nodes.get('futuresCoverage').textContent,/Incomplete: Binance, Bybit, KuCoin/);
   assert.match(result.nodes.get('futuresCoverage').textContent,/Futures unavailable: Upbit/);
 });
@@ -393,9 +399,35 @@ test('exchange filters compose with search, quote, primary exchange, and sorting
 
 function pairRows(result){
   // Only count cells of the main table, excluding each nested venue table.
-  const outer=result.nodes.get('tbody').innerHTML.replace(/<table\b.*?<\/table>/g,'');
+  const outer=result.nodes.get('pairTable').innerHTML.replace(/<table\b.*?<\/table>/g,'');
   return [...outer.matchAll(/<tr>(.*?)<\/tr>/g)].map(([,row])=>row);
 }
+
+test('all row groups render continuously and a new filter cancels pending batches',async()=>{
+  const frames=new Set();
+  const pairs=Array.from({length:601},(_,i)=>spot('A'+i,'USDT',[venue('bybit',i)]));
+  const result=await page({pairs},{},frames);
+  const table=result.nodes.get('pairTable');
+  const search=result.nodes.get('search');
+  assert.ok(pairRows(result).length<pairs.length);
+  assert.equal(frames.size,1);
+  search.value='A600/';
+  search.dispatchEvent({type:'input'});
+  assert.equal(frames.size,0);
+  assert.equal(pairRows(result).length,1);
+  assert.match(table.innerHTML,/<td>1<\/td><td>A600\/USDT<\/td>/);
+  search.value='';
+  search.dispatchEvent({type:'input'});
+  while(frames.size){
+    const [frame]=frames;
+    frames.delete(frame);
+    frame();
+  }
+  assert.ok((table.innerHTML.match(/<tbody style=/g)||[]).length>1);
+  const rows=pairRows(result);
+  assert.equal(rows.length,pairs.length);
+  rows.forEach((row,i)=>assert.ok(row.startsWith('<td>'+(i+1)+'</td><td>A'+i+'/USDT</td>')));
+});
 
 test('table omits the spot exchanges column while retaining futures and spot trading links',async()=>{
   const result=await exchangeFilterPage();
@@ -404,7 +436,7 @@ test('table omits the spot exchanges column while retaining futures and spot tra
   const firstRow=pairRows(result)[0];
   assert.equal((firstRow.match(/<td[ >]/g)||[]).length,9);
   assert.match(html,/<th data-col="futures">Futures exchanges<\/th>/);
-  assert.match(result.nodes.get('tbody').innerHTML,/www.bitget.com\/spot\/BTCUSDT/);
+  assert.match(result.nodes.get('pairTable').innerHTML,/www.bitget.com\/spot\/BTCUSDT/);
 });
 
 test('spot distribution keeps the venue, restrictions, volume, share and snapshot BOS together',async()=>{
@@ -417,7 +449,7 @@ test('spot distribution keeps the venue, restrictions, volume, share and snapsho
     venue('mexc'),
   ])]});
   const dist=result.evaluate('allRows[0]._distHTML');
-  assert.ok(result.nodes.get('tbody').innerHTML.includes(dist));
+  assert.ok(result.nodes.get('pairTable').innerHTML.includes(dist));
   assert.match(dist,/<table class="spot-dist" aria-label="BTC\/USDT spot volume distribution">/);
   assert.deepEqual([...dist.matchAll(/<th scope="col"[^>]*>(.*?)<\/th>/g)].map(m=>m[1]),
     ['Exchange','24h volume','Share','BOS (bps)']);
@@ -562,7 +594,7 @@ function poolsPage(bases,pancake,uniswap,aero){
 function openPoolList(result,base){
   const list={childElementCount:0};
   const details={dataset:{base},open:true,matches:()=>true,querySelector:()=>list};
-  result.nodes.get('tbody').dispatchEvent({type:'toggle',target:details});
+  result.nodes.get('pairTable').dispatchEvent({type:'toggle',target:details});
   return list.innerHTML;
 }
 
@@ -575,7 +607,7 @@ test('base pools share volume across quotes, skip zero, deduplicate pool IDs and
   const result=await poolsPage([['0G','TRY'],['0G','USDT'],['XYZ','ETH']],poolSnapshot({
     '0G':{status:'ok',pool_ids:['a','a','b','c']},XYZ:{status:'ok',pool_ids:[]},
   },{a:fixed,b:dynamic,c:{...fixed,volume_24h_usdt:0}}),outside,outside);
-  const rows=result.nodes.get('tbody').innerHTML;
+  const rows=result.nodes.get('pairTable').innerHTML;
   assert.equal((rows.match(/2 pools · 24h volume ≈ 1.5K USDT/g)||[]).length,2);
   assert.match(rows,/No active pools on checked networks/);
   assert.doesNotMatch(rows,/Infinity CL/);
@@ -607,7 +639,7 @@ test('DEX pools combine volume and sort across providers while keeping same-ID p
   },{'1:abc':{...fixed,volume_24h_usdt:240,pool_type:'Slipstream CL100',fee_percent:0.03,tvl_usd:1200,tvl_estimated:true,
     url:'https://app.aero.xyz/pools/1-0xabc'}}),dex:'Aero'};
   const result=await poolsPage([['CAKE','USD'],['UNI','USD'],['POL','USD']],pancake,uniswap,aero);
-  const rows=result.nodes.get('tbody').innerHTML;
+  const rows=result.nodes.get('pairTable').innerHTML;
   assert.match(rows,/3 pools · 24h volume ≈ 540.00 USDT/);
   assert.match(rows,/PancakeSwap 1 · Uniswap 1 · Aero 1/);
   assert.doesNotMatch(rows,/Incomplete lookup/);
@@ -634,7 +666,7 @@ test('missing or stale DEX data preserves confirmed pools and marks incomplete l
     [undefined,outside,active,'Aero','Snapshot unavailable'],
   ]){
     const result=await poolsPage([['A','USD'],['B','USD']],pancake,uniswap,aero);
-    const rows=result.nodes.get('tbody').innerHTML;
+    const rows=result.nodes.get('pairTable').innerHTML;
     assert.match(rows,/1 pool · 24h volume ≈ 700.00 USDT/);
     assert.ok(rows.includes(working+' 1'));
     assert.equal((rows.match(/Incomplete lookup/g)||[]).length,2);
@@ -649,7 +681,7 @@ test('unknown and partial pool coverage stay distinct from a successful empty lo
     A:{status:'ok',pool_ids:[]},B:{status:'error',pool_ids:[]},C:{status:'unresolved',pool_ids:[]},
     D:{status:'partial',pool_ids:['active','broken']},E:{status:'ambiguous',pool_ids:[]},
   },{active:{volume_24h_usdt:12}},'partial'),outside,outside);
-  const content=result.nodes.get('tbody').innerHTML;
+  const content=result.nodes.get('pairTable').innerHTML;
   for(const label of ['Lookup failed','Address unresolved','Conflicting addresses','Base outside snapshot',
     'No active pools on checked networks','1 pool · 24h volume ≈ 12.00 USDT','Incomplete lookup']){
     assert.ok(content.includes(label),label);
@@ -669,8 +701,8 @@ test('missing, mismatched and malformed pool files leave the spot table usable',
   ]){
     const result=await poolsPage([['ETH','USD']],snapshot);
     assert.equal(result.nodes.get('tableWrap').style.display,'block');
-    assert.ok(result.nodes.get('tbody').innerHTML.includes(message));
-    assert.doesNotMatch(result.nodes.get('tbody').innerHTML,/No active pools/);
+    assert.ok(result.nodes.get('pairTable').innerHTML.includes(message));
+    assert.doesNotMatch(result.nodes.get('pairTable').innerHTML,/No active pools/);
   }
 });
 
@@ -679,13 +711,13 @@ test('spot search remains usable while the pool snapshot loads',async()=>{
   const pending=new Promise(resolve=>{finish=resolve;});
   const result=await poolsPage([['A','USD'],['B','USD']],pending);
   assert.equal(result.nodes.get('tableWrap').style.display,'block');
-  assert.match(result.nodes.get('tbody').innerHTML,/Loading pools/);
+  assert.match(result.nodes.get('pairTable').innerHTML,/Loading pools/);
   result.nodes.get('search').value='A/USD';
   result.nodes.get('search').dispatchEvent({type:'input'});
   finish(poolSnapshot({A:{status:'ok',pool_ids:['p']}},{p:{volume_24h_usdt:200}}));
   await new Promise(resolve=>setImmediate(resolve));
   assert.deepEqual(shownPairs(result),['A/USD']);
-  assert.match(result.nodes.get('tbody').innerHTML,/1 pool · 24h volume ≈ 200.00 USDT/);
+  assert.match(result.nodes.get('pairTable').innerHTML,/1 pool · 24h volume ≈ 200.00 USDT/);
 });
 
 test('positive unpriced turnover appears in quote units and the summary identifies incomplete USDT totals',async()=>{
@@ -694,7 +726,7 @@ test('positive unpriced turnover appears in quote units and the summary identifi
   const result=await poolsPage([['X','USD'],['Y','USD']],poolSnapshot({
     X:{status:'ok',pool_ids:['p','priced']},Y:{status:'ok',pool_ids:['p']},
   },{p:pool,priced:{...pool,volume_24h_usdt:100}}));
-  const rows=result.nodes.get('tbody').innerHTML;
+  const rows=result.nodes.get('pairTable').innerHTML;
   assert.match(rows,/2 pools · 24h volume ≈ 100.00 USDT \+ 1 unpriced/);
   assert.match(rows,/1 pool · 24h USDT volume unavailable/);
   assert.match(openPoolList(result,'Y'),/24h 0.000039[45] Y/);

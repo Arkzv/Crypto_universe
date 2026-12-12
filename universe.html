@@ -53,28 +53,43 @@ a{color:#5b9cf5}
 table{border-collapse:collapse;width:100%}
 th,td{text-align:left;padding:5px 10px;border-bottom:1px solid #23262f;white-space:nowrap}
 td:last-child{white-space:normal}
-td.exchange-list{white-space:normal;min-width:190px;max-width:260px;line-height:1.4;font-size:13px}
+td.exchange-list{white-space:normal;line-height:1.4;font-size:13px}
 .future-venue{display:flex;align-items:baseline;justify-content:space-between;gap:8px;white-space:nowrap}
 .future-venue .vol{color:#b4b9c6;font-variant-numeric:tabular-nums}
 .future-total{font-weight:600;border-bottom:1px solid #333;margin-bottom:3px;padding-bottom:3px}
 .future-total .vol{color:#e8e8e8}
-.pool-cell{font-variant-numeric:tabular-nums;font-size:13px;white-space:normal;min-width:170px;width:20%}
+.pool-cell{font-variant-numeric:tabular-nums;font-size:13px;white-space:normal}
 .pool-details summary{cursor:pointer}
 .pool-details summary:hover,.pool-details summary:focus-visible{color:#a9caff}
 .pool-list{max-height:16rem;max-width:27rem;overflow:auto;white-space:normal;overflow-wrap:anywhere;list-style:none;margin:6px 0;padding:0}
 .pool-list li{padding:5px 4px;border-top:1px solid #333}
 .pool-details small{display:block;color:#b4b9c6}
 .unknown{color:#ffd37a}
-th{position:sticky;top:0;background:#1e2028;cursor:pointer;user-select:none;color:#aaa;font-weight:600;font-size:13px}
+th{background:#1e2028;cursor:pointer;user-select:none;color:#aaa;font-weight:600;font-size:13px}
 th:hover{color:#e8e8e8}
 th .arrow{font-size:10px;margin-left:3px}
-#tbody>tr:hover>td:not(.empty-state){background:#222934}
-#tbody>tr>td:first-child:not(.empty-state){color:#888;text-align:right;width:50px}
-#tbody>tr>td:is(:nth-child(2),:nth-child(3)){white-space:normal;overflow-wrap:anywhere;min-width:80px}
-#tbody>tr>td:nth-child(2){min-width:122px}
-#tbody>tr>td:is(:nth-child(4),:nth-child(5),:nth-child(6)){text-align:right}
-#tbody>tr>td.empty-state{text-align:center;color:#aaa;padding:24px;white-space:normal}
-th[data-col="dist"]{width:30%;cursor:default}
+/* Block row groups let the browser skip offscreen tables. Shared tracks keep columns aligned. */
+#pairTable{display:block;min-width:1260px}
+#pairTable>thead{display:block;position:sticky;top:0;z-index:1}
+#pairTable>tbody{
+  display:block;
+  content-visibility:auto;
+  contain-intrinsic-block-size:auto calc(var(--list-height) + var(--pairs) * var(--caption-height,0px));
+}
+#pairTable>thead>tr,#pairTable>tbody>tr{
+  display:grid;
+  grid-template-columns:48px minmax(122px,1fr) minmax(80px,.7fr) 68px minmax(110px,.9fr)
+    minmax(120px,1fr) minmax(190px,1.4fr) minmax(170px,2fr) minmax(352px,3fr);
+}
+#pairTable>thead th{white-space:normal;align-content:center;padding:5px}
+#pairTable>tbody>tr{align-items:center;border-bottom:1px solid #23262f}
+#pairTable>tbody>tr:hover{background:#222934}
+#pairTable>tbody>tr>td{min-width:0;border-bottom:0;padding:5px}
+#pairTable>tbody>tr>td:first-child:not(.empty-state){color:#888;text-align:right}
+#pairTable>tbody>tr>td:is(:nth-child(2),:nth-child(3)){white-space:normal;overflow-wrap:anywhere}
+#pairTable>tbody>tr>td:is(:nth-child(4),:nth-child(5),:nth-child(6)){text-align:right}
+#pairTable>tbody>tr>td.empty-state{grid-column:1/-1;text-align:center;color:#aaa;padding:24px;background:#181a20}
+th[data-col="dist"]{cursor:default}
 .spot-dist{min-width:340px;table-layout:fixed;font-size:13px;font-variant-numeric:tabular-nums}
 .spot-dist caption{display:none}
 .spot-dist :is(th,td){padding:2px 5px;text-align:right;border:0;white-space:nowrap}
@@ -105,14 +120,11 @@ th[data-col="dist"]{width:30%;cursor:default}
 .venue .vol{color:#b4b9c6}
 .venue .pct{color:#e8c84a;font-weight:600}
 .venue .bos{color:#c9dfff}
-@media(max-width:1500px){
-  #tableWrap>table>thead th,#tbody>tr>td{padding:5px}
-  #tableWrap th[data-col="usdt"]{white-space:normal;min-width:120px}
-}
 @media(max-width:1300px){
   body{padding:8px}
 }
 @media(max-width:1279px){
+  #pairTable{--caption-height:15px}
   .spot-dist caption{display:table-caption;text-align:left;font-weight:600}
 }
 #loading{text-align:center;padding:60px;color:#888;font-size:16px}
@@ -166,7 +178,7 @@ th[data-col="dist"]{width:30%;cursor:default}
 <div class="coverage" id="poolCoverage" role="status">Loading DEX pools&hellip;</div>
 <div id="loading">Loading data&hellip;</div>
 <div class="wrap" id="tableWrap" style="display:none">
-<table>
+<table id="pairTable">
 <thead><tr>
   <th data-col="idx">#</th>
   <th data-col="pair">Pair</th>
@@ -178,12 +190,13 @@ th[data-col="dist"]{width:30%;cursor:default}
   <th data-col="pools">DEX pools</th>
   <th data-col="dist">Volume Distribution</th>
 </tr></thead>
-<tbody id="tbody"></tbody>
 </table>
 </div>
 <div id="networkTip" class="network-tip" role="tooltip" hidden></div>
 <script>
-const BATCH=500;
+const GROUP_SIZE=32;
+const BATCH=8*GROUP_SIZE;
+let renderFrame;
 let allRows=[];
 let filtered=[];
 let sortCol='usdt';
@@ -408,13 +421,13 @@ function showNetworkTip(event){
   networkTip.style.top=Math.max(4,top)+'px';
 }
 
-const venueTable=document.getElementById('tbody');
-venueTable.addEventListener('pointerover',showNetworkTip);
-venueTable.addEventListener('focusin',showNetworkTip);
-venueTable.addEventListener('pointerout',event=>{
+const pairTable=document.getElementById('pairTable');
+pairTable.addEventListener('pointerover',showNetworkTip);
+pairTable.addEventListener('focusin',showNetworkTip);
+pairTable.addEventListener('pointerout',event=>{
   if(event.target===networkAnchor)tipCloseTimer=setTimeout(closeNetworkTip,100);
 });
-venueTable.addEventListener('focusout',event=>{
+pairTable.addEventListener('focusout',event=>{
   if(event.target===networkAnchor)closeNetworkTip();
 });
 networkTip.addEventListener('pointerenter',()=>clearTimeout(tipCloseTimer));
@@ -592,39 +605,54 @@ function poolDetailsHTML(pools){
 
 // A widely traded base can have thousands of pools and appear under several quotes.
 // Populate only the disclosure the reader opens.
-document.getElementById('tbody').addEventListener('toggle',event=>{
+pairTable.addEventListener('toggle',event=>{
   const details=event.target;
   if(!details.open||!details.matches('details.pool-details'))return;
   const list=details.querySelector('ul');
   if(!list.childElementCount)list.innerHTML=poolDetailsHTML(poolAssets.get(details.dataset.base).pools);
 },true);
 
-function renderBatch(){
-  const tbody=document.getElementById('tbody');
-  const end=Math.min(rendered+BATCH,filtered.length);
-  let html='';
-  for(let i=rendered;i<end;i++){
+function rowGroupHTML(start,end){
+  let rows='',height=0;
+  for(let i=start;i<end;i++){
     const r=filtered[i];
     const usdt=usdtVolumeValue(r);
     const uv=usdt!=null?fmtVol(usdt):'—';
     const tv=r.display_total_volume!=null?r.display_total_volume:r.total_quote_volume;
     const tc=r.display_currency||r.quote_asset;
-    html+='<tr><td>'+r._idx+'</td><td>'+escapeHtml(r.pair)+'</td><td>'+escapeHtml(r.base_asset)+'</td><td>'+r.venue_count+'</td><td>'+fmtVol(tv)+' '+escapeHtml(tc)+'</td><td>'+uv+'</td><td class="exchange-list">'+r._futuresHTML+'</td><td class="pool-cell">'+poolCellHTML(r.base_asset)+'</td><td>'+r._distHTML+'</td></tr>';
+    // Reserve room for the taller exchange list until the browser measures this group.
+    height+=Math.max(29+19*r.venues.length,18+18*(r._futuresExchanges.length+1));
+    rows+='<tr><td>'+(i+1)+'</td><td>'+escapeHtml(r.pair)+'</td><td>'+escapeHtml(r.base_asset)+'</td>'
+      +'<td>'+r.venue_count+'</td><td>'+fmtVol(tv)+' '+escapeHtml(tc)+'</td><td>'+uv+'</td>'
+      +'<td class="exchange-list">'+r._futuresHTML+'</td><td class="pool-cell">'+poolCellHTML(r.base_asset)
+      +'</td><td>'+r._distHTML+'</td></tr>';
   }
-  tbody.insertAdjacentHTML('beforeend',html);
-  rendered=end;
-  if(rendered<filtered.length)requestAnimationFrame(renderBatch);
+  return '<tbody style="--list-height:'+height+'px;--pairs:'+(end-start)+'">'+rows+'</tbody>';
+}
+
+function renderBatch(){
+  const end=Math.min(rendered+BATCH,filtered.length);
+  let html='';
+  while(rendered<end){
+    const next=Math.min(rendered+GROUP_SIZE,end);
+    html+=rowGroupHTML(rendered,next);
+    rendered=next;
+  }
+  pairTable.insertAdjacentHTML('beforeend',html);
+  renderFrame=rendered<filtered.length?requestAnimationFrame(renderBatch):null;
 }
 
 function renderTable(){
   closeNetworkTip();
-  const tbody=document.getElementById('tbody');
-  tbody.innerHTML='';
+  if(renderFrame!=null){
+    cancelAnimationFrame(renderFrame);
+    renderFrame=null;
+  }
+  pairTable.replaceChildren(pairTable.tHead);
   rendered=0;
-  filtered.forEach((r,i)=>r._idx=i+1);
   document.getElementById('stats').innerHTML='Showing <b>'+filtered.length+'</b> of <b>'+allRows.length+'</b> pairs';
   if(!filtered.length){
-    tbody.innerHTML='<tr><td colspan="9" class="empty-state">No pairs match these filters.</td></tr>';
+    pairTable.insertAdjacentHTML('beforeend','<tbody><tr><td colspan="9" class="empty-state">No pairs match these filters.</td></tr></tbody>');
     return;
   }
   renderBatch();
