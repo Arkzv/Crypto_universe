@@ -45,6 +45,7 @@ CHAINS = {
     43114: ("avalanche", "Avalanche", ("AVAX_CCHAIN", "AVAXC-CHAIN", "AVAX C-CHAIN", "CAVAX")),
     57073: ("ink", "Ink", ("INK",)),
     7777777: ("zora", "Zora", ("ZORA",)),
+    99901: ("elysium", "Elysium", ("ELYSIUM",)),
     8000001001: ("sol", "Solana", ("SOL", "SOLANA")),
 }
 SOL = 8000001001
@@ -61,6 +62,7 @@ WRAPPED_NATIVE = {
     4663: ("ETH", "0x0bd7d308f8e1639fab988df18a8011f41eacad73"),
     143: ("MON", "0x3bd359c1119da7da1d913d1c4d2b7c461115433a"),
     5042: ("USDC", "0x3600000000000000000000000000000000000000"),
+    99901: ("HYPE", "0xba876237b0f021a6c6d852d6c26e107997cc5e81"),
     137: ("POL", "0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270"),
     196: ("OKB", "0xe538905cf8410324e03a5a23c1c177a474d59b2b"),
     42220: ("CELO", "0x471ece3750da237f93b8e339c536989b8978a438"),
@@ -235,6 +237,20 @@ def match_tokens(chain, tokens, key, by_address):
         raise ValueError("invalid pool token address")
     bases = by_address.get((chain, addresses[0]), set()) | by_address.get((chain, addresses[1]), set())
     return addresses, bases
+
+
+def token_rate(chain, address, by_address, usdt_rates):
+    """Price only a verified contract, never a pool's self-reported ticker."""
+    native = WRAPPED_NATIVE.get(chain)
+    if native and address == native[1]:
+        symbol = native[0]
+    else:
+        symbols = by_address.get((chain, address), set())
+        if len(symbols) != 1:
+            return None
+        symbol, = symbols
+    rate = number(1 if symbol == "USDT" else usdt_rates.get(symbol))
+    return rate or None
 
 
 @dataclass(frozen=True)

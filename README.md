@@ -115,7 +115,7 @@ exit status; the explorer marks the affected coverage as incomplete.
 
 ### DEX pools
 
-The **DEX pools** column combines active PancakeSwap and Uniswap pools for the
+The **DEX pools** column combines active PancakeSwap, Uniswap, and Aero pools for the
 spot row's base asset across all counter-assets. Click the header to sort by
 combined 24-hour USDT volume. Each cell shows the pool count per DEX. Expand
 it for each pool's exchange, chain, token pair, pool type, swap fee, liquidity,
@@ -129,23 +129,26 @@ SOL. With no suitable rate, the pool keeps its quote-token volume and the
 USDT total covers only priced pools. PancakeSwap Infinity and Uniswap V4 pools
 can charge dynamic fees. A missing fee is shown as unknown.
 
-The daily refresh collects [PancakeSwap](output/pancakeswap_pools.json) and
-[Uniswap](output/uniswap_pools.json) in parallel. The browser loads each
+The daily refresh collects [PancakeSwap](output/pancakeswap_pools.json),
+[Uniswap](output/uniswap_pools.json), and [Aero](output/aero_pools.json)
+in parallel. The browser loads each
 snapshot once and checks its spot timestamp. If one is missing or stale, the
-other's confirmed pools remain visible with an incomplete coverage warning.
+other confirmed pools remain visible with an incomplete coverage warning.
 
-Run `python -m crypto_universe.pancakeswap_pools` or
-`python -m crypto_universe.uniswap_pools` for a standalone local refresh
+Run `python -m crypto_universe.pancakeswap_pools`,
+`python -m crypto_universe.uniswap_pools`, or
+`python -m crypto_universe.aero_pools` for a standalone local refresh
 using the saved spot universe and withdrawal metadata. `--output-dir` selects
 the directory for inputs and the snapshot. The daily command accepts
-`--pancakeswap-requests-per-minute` and `--uniswap-requests-per-minute`
+`--pancakeswap-requests-per-minute`, `--uniswap-requests-per-minute`, and
+`--aero-requests-per-minute`
 (each 1–50, default 50). Each standalone command accepts its own rate option.
 The collector sends requests serially per DEX, including retries, and respects
 server cooldowns from `Retry-After` and rate-limit reset headers. It stops after
 repeated throttling or a requested wait over two minutes. Incomplete collections
 retain confirmed pools, record the errors, and return a nonzero exit status.
 
-On EVM networks both collectors follow descending-volume pages until zero
+On EVM networks PancakeSwap and Uniswap follow descending-volume pages until zero
 turnover or the end of the listing. PancakeSwap covers BNB Chain, Ethereum,
 Base, Arbitrum One, ZKsync Era, opBNB, Linea, Monad, Robinhood, and Arc.
 It also reads the Solana Explorer's numbered
@@ -160,6 +163,29 @@ The scan excludes flagged spam and includes small pools below Explore's default
 discovery thresholds. It covers Ethereum, BNB Chain, Base, Arbitrum One,
 ZKsync Era, Linea, Monad, Robinhood, Arc, Optimism, Unichain, Polygon, X Layer,
 World Chain, Soneium, MegaETH, Celo, Avalanche, Ink, and Zora.
+
+[Aero](https://app.aero.xyz/liquidity/pools) covers Basic Stable, Basic Volatile,
+and Slipstream concentrated liquidity pools on Base, Ethereum, Arbitrum One,
+Optimism, Robinhood, Arc, Ink, and Elysium. The scanner reads the current Aero
+`LpSugar` contracts through public RPC endpoints, using one block per network.
+It requests a 24-hour window even though the Aero app displays 48 hours.
+Each fee is the rate reported at that block and may change.
+
+The scanner values each side of an Aero swap using the saved spot USDT rates
+for verified token addresses. It averages the two values to count each swap
+once, or uses the single priced side. With neither side priced, the report
+shows token volume and excludes the pool from the USDT total. **TVL ≈**
+estimates both reserves using spot rates and, if one is missing, the pool's
+current exchange rate. The scanner uses the
+[Slipstream price](https://github.com/dromos-labs/metadex-slipstream-public/blob/main/contracts/core/interfaces/pool/ICLPoolState.sol)
+or the [stable](https://github.com/dromos-labs/metadex-public/blob/main/V3/src/pools/StablePool.sol)
+or [volatile](https://github.com/dromos-labs/metadex-public/blob/main/V3/src/pools/VolatilePool.sol)
+pool's reserve formula.
+
+By default, Aero links select the exact chain and pool address on the liquidity
+page. Installing the optional `aero` extra with `python -m pip install '.[aero]'`
+adds PyCryptodome for [checksummed addresses](https://eips.ethereum.org/EIPS/eip-55)
+so newly generated links open the pool detail page directly.
 
 Asset matching uses chain and contract address. Bybit, KuCoin, and MEXC supply
 addresses in their withdrawal snapshots, and Bitget supplies them through its

@@ -10,6 +10,9 @@ readme = "README.md"
 requires-python = ">=3.11,<3.12"
 dependencies = []
 
+[project.optional-dependencies]
+aero = ["pycryptodome>=3.20"]
+
 [project.scripts]
 crypto-universe = "crypto_universe.spot_universe:main"
 crypto-universe-futures = "crypto_universe.fut_universe:main"

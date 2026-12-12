@@ -464,7 +464,7 @@ function compactVolume(volume){
 }
 
 function combinedPoolStatus(statuses){
-  // A network outside one DEX's scope does not invalidate the other's lookup.
+  // Networks outside one DEX's scope do not invalidate other lookups.
   const checked=statuses.includes('ok');
   const issues=statuses.filter(s=>s!=='ok'&&s!=='unsupported');
   if(!issues.length)return checked?'ok':'unsupported';
@@ -551,7 +551,7 @@ function poolDetailsHTML(pools){
     let fee='Fee unknown';
     if(pool.dynamic_fee)fee='Dynamic fee';
     else if(Number.isFinite(pool.fee_percent))fee=Number(pool.fee_percent.toPrecision(8))+'% fee';
-    const tvl=Number.isFinite(pool.tvl_usd)?' · TVL $'+compactVolume(pool.tvl_usd):'';
+    const tvl=Number.isFinite(pool.tvl_usd)?' · TVL '+(pool.tvl_estimated?'≈ ':'')+'$'+compactVolume(pool.tvl_usd):'';
     const volume=pool.volume_24h_usdt>0?'≈ '+compactVolume(pool.volume_24h_usdt)+' USDT'
       :compactVolume(pool.volume_24h_quote)+' '+escapeHtml(pool.volume_quote_symbol);
     return '<li>'+escapeHtml(pool.dex)+' · '+name+' · '+escapeHtml(pool.chain)+'<small>'+escapeHtml(pool.pool_type)+' · '+fee
@@ -781,7 +781,7 @@ async function loadPoolSource(dex,spotDate){
 
 async function loadPoolAssets(spotDate){
   const coverage=document.getElementById('poolCoverage');
-  const sources=await Promise.all(['PancakeSwap','Uniswap'].map(dex=>loadPoolSource(dex,spotDate)));
+  const sources=await Promise.all(['PancakeSwap','Uniswap','Aero'].map(dex=>loadPoolSource(dex,spotDate)));
   poolAssets=indexPoolAssets(sources);
   poolSnapshotIssue=sources.some(s=>s.snapshot)?'':sources[0].issue;
   const labels=[],notes=[];
@@ -793,7 +793,7 @@ async function loadPoolAssets(spotDate){
     if(Array.isArray(snapshot?.networks))notes.push(dex+' · '+snapshot.networks.join(', '));
     if(Array.isArray(snapshot?.errors))notes.push(...snapshot.errors.map(error=>dex+' · '+error));
   }
-  coverage.textContent=labels.join('  |  ')+'  |  Only pools with positive 24h volume · USD ≈ USDT';
+  coverage.textContent=labels.join('  |  ')+'  |  Only pools with positive 24h volume · USD ≈ USDT · Aero volume uses spot prices';
   coverage.classList.toggle('incomplete',sources.some(s=>s.snapshot?.collection_status!=='ok'));
   coverage.title=notes.join('\n');
 }

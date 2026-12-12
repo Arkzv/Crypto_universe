@@ -130,7 +130,8 @@ test('mismatched payloads are rejected and only in-scope files are requested',as
   const result=await page(data,{'fut_universe_bybit.json':futures('mexc',[contract('BTC','USDT')])});
   assert.equal(result.evaluate('allRows[0]._futuresExchanges.length'),0);
   assert.match(result.evaluate('allRows[0]._futuresHTML'),/Unknown/);
-  assert.deepEqual(result.requests,['spot_universe_combined.json','fut_universe_bybit.json','pancakeswap_pools.json','uniswap_pools.json']);
+  assert.deepEqual(result.requests,['spot_universe_combined.json','fut_universe_bybit.json',
+    'pancakeswap_pools.json','uniswap_pools.json','aero_pools.json']);
 });
 
 test('futures header sorts by unrounded USDT totals, keeping missing values last and venue ranking fixed',async()=>{
@@ -175,7 +176,8 @@ test('Bitfinex is listed at zero volume and links use native asset codes',async(
     ]),
     'fut_universe_bybit.json':futures('bybit',[]),
   });
-  assert.deepEqual(result.requests,['spot_universe_combined.json','fut_universe_bitfinex.json','fut_universe_bybit.json','pancakeswap_pools.json','uniswap_pools.json']);
+  assert.deepEqual(result.requests,['spot_universe_combined.json','fut_universe_bitfinex.json','fut_universe_bybit.json',
+    'pancakeswap_pools.json','uniswap_pools.json','aero_pools.json']);
   assert.match(result.evaluate('allRows[0]._distHTML'),/>Bitfinex<\/a>/);
   assert.match(result.evaluate('allRows[0]._futuresHTML'),/Bitfinex <span class="vol">—/);
   assert.equal(result.evaluate('allRows[3]._futuresHTML'),'—');
@@ -522,9 +524,9 @@ function poolSnapshot(assets,pools={},collection_status='ok'){
     collection_status,assets,pools};
 }
 const outsideDex={status:'unsupported',pool_ids:[]};
-function poolsPage(bases,pancake,uniswap){
+function poolsPage(bases,pancake,uniswap,aero){
   return page({generated_at:spotDate,exchanges:[],pairs:bases.map(([base,quote])=>spot(base,quote,[]))},
-    {'pancakeswap_pools.json':pancake,'uniswap_pools.json':uniswap});
+    {'pancakeswap_pools.json':pancake,'uniswap_pools.json':uniswap,'aero_pools.json':aero});
 }
 function openPoolList(result,base){
   const list={childElementCount:0};
@@ -538,9 +540,10 @@ test('base pools share volume across quotes, skip zero, deduplicate pool IDs and
     volume_24h_usdt:1000,tvl_usd:3200,url:'https://pancakeswap.finance/info/v3/pairs/0xabc'};
   const dynamic={...fixed,token1:'<WBNB>',pool_type:'Infinity CL',fee_percent:0,dynamic_fee:true,
     volume_24h_usdt:500,url:'javascript:alert(1)'};
+  const outside=poolSnapshot({'0G':outsideDex,XYZ:outsideDex});
   const result=await poolsPage([['0G','TRY'],['0G','USDT'],['XYZ','ETH']],poolSnapshot({
     '0G':{status:'ok',pool_ids:['a','a','b','c']},XYZ:{status:'ok',pool_ids:[]},
-  },{a:fixed,b:dynamic,c:{...fixed,volume_24h_usdt:0}}),poolSnapshot({'0G':outsideDex,XYZ:outsideDex}));
+  },{a:fixed,b:dynamic,c:{...fixed,volume_24h_usdt:0}}),outside,outside);
   const rows=result.nodes.get('tbody').innerHTML;
   assert.equal((rows.match(/2 pools · 24h volume ≈ 1.5K USDT/g)||[]).length,2);
   assert.match(rows,/No active pools on checked networks/);
@@ -562,20 +565,27 @@ test('DEX pools combine volume and sort across providers while keeping same-ID p
   const pancake=poolSnapshot({
     UNI:{status:'ok',pool_ids:['1:abc'],checked_networks:['Ethereum']},
     CAKE:{status:'ok',pool_ids:['1:def']},POL:outsideDex,
-  },{'1:abc':fixed,'1:def':{...fixed,volume_24h_usdt:250}});
+  },{'1:abc':fixed,'1:def':{...fixed,volume_24h_usdt:400}});
   const uniswap=poolSnapshot({
     UNI:{status:'ok',pool_ids:['1:abc','1:abc'],checked_networks:['Ethereum']},
     CAKE:{status:'ok',pool_ids:[]},POL:{status:'ok',pool_ids:['137:abc']},
   },{'1:abc':dynamic,'137:abc':{...fixed,chain:'Polygon',volume_24h_usdt:100}});
-  const result=await poolsPage([['CAKE','USD'],['UNI','USD'],['POL','USD']],pancake,uniswap);
+  const aero={...poolSnapshot({
+    UNI:{status:'ok',pool_ids:['1:abc','1:abc'],checked_networks:['Ethereum']},
+    CAKE:outsideDex,POL:outsideDex,
+  },{'1:abc':{...fixed,volume_24h_usdt:240,pool_type:'Slipstream CL100',fee_percent:0.03,tvl_usd:1200,tvl_estimated:true,
+    url:'https://app.aero.xyz/pools/1-0xabc'}}),dex:'Aero'};
+  const result=await poolsPage([['CAKE','USD'],['UNI','USD'],['POL','USD']],pancake,uniswap,aero);
   const rows=result.nodes.get('tbody').innerHTML;
-  assert.match(rows,/2 pools · 24h volume ≈ 300.00 USDT/);
-  assert.match(rows,/PancakeSwap 1 · Uniswap 1/);
+  assert.match(rows,/3 pools · 24h volume ≈ 540.00 USDT/);
+  assert.match(rows,/PancakeSwap 1 · Uniswap 1 · Aero 1/);
   assert.doesNotMatch(rows,/Incomplete lookup/);
-  assert.match(result.nodes.get('poolCoverage').textContent,/PancakeSwap.*Uniswap/);
+  assert.match(result.nodes.get('poolCoverage').textContent,/PancakeSwap.*Uniswap.*Aero/);
   const details=openPoolList(result,'UNI');
   assert.match(details,/Uniswap · <a href="https:\/\/app.uniswap.org\/explore\/pools.*V4 · Dynamic fee.*PancakeSwap · <a.*V3/);
-  assert.equal((details.match(/<li>/g)||[]).length,2);
+  assert.match(details,/Aero · <a href="https:\/\/app\.aero\.xyz\/pools\/1-0xabc".*Slipstream CL100 · 0.03% fee.*Uniswap/);
+  assert.match(details,/TVL ≈ \$1\.2K/);
+  assert.equal((details.match(/<li>/g)||[]).length,3);
   assert.match(openPoolList(result,'POL'),/Uniswap/);
   result.headers.get('pools').dispatchEvent({type:'click'});
   assert.deepEqual(shownPairs(result),['UNI/USD','CAKE/USD','POL/USD']);
@@ -583,12 +593,16 @@ test('DEX pools combine volume and sort across providers while keeping same-ID p
 
 test('missing or stale DEX data preserves confirmed pools and marks incomplete lookups',async()=>{
   const active=poolSnapshot({A:{status:'ok',pool_ids:['x']},B:{status:'ok',pool_ids:[]}},{x:{volume_24h_usdt:700}});
-  for(const [pancake,uniswap,working,issue] of [
-    [undefined,active,'Uniswap','Snapshot unavailable'],
-    [active,{...active,spot_generated_at:'yesterday'},'PancakeSwap','snapshots differ'],
-    [active,{...active,dex:'PancakeSwap'},'PancakeSwap','Invalid pool snapshot'],
+  const outside=poolSnapshot({A:outsideDex,B:outsideDex});
+  for(const [pancake,uniswap,aero,working,issue] of [
+    [undefined,active,outside,'Uniswap','Snapshot unavailable'],
+    [active,{...active,spot_generated_at:'yesterday'},outside,'PancakeSwap','snapshots differ'],
+    [active,{...active,dex:'PancakeSwap'},outside,'PancakeSwap','Invalid pool snapshot'],
+    [outside,active,undefined,'Uniswap','Aero · Snapshot unavailable'],
+    [active,outside,{...active,spot_generated_at:'yesterday'},'PancakeSwap','Aero · Pool and spot snapshots differ'],
+    [undefined,outside,active,'Aero','Snapshot unavailable'],
   ]){
-    const result=await poolsPage([['A','USD'],['B','USD']],pancake,uniswap);
+    const result=await poolsPage([['A','USD'],['B','USD']],pancake,uniswap,aero);
     const rows=result.nodes.get('tbody').innerHTML;
     assert.match(rows,/1 pool · 24h volume ≈ 700.00 USDT/);
     assert.ok(rows.includes(working+' 1'));
@@ -599,10 +613,11 @@ test('missing or stale DEX data preserves confirmed pools and marks incomplete l
 });
 
 test('unknown and partial pool coverage stay distinct from a successful empty lookup',async()=>{
+  const outside=poolSnapshot({A:outsideDex,B:outsideDex,C:outsideDex,D:outsideDex,E:outsideDex});
   const result=await poolsPage([['A','USD'],['B','USD'],['C','USD'],['D','USD'],['E','USD'],['F','USD']],poolSnapshot({
     A:{status:'ok',pool_ids:[]},B:{status:'error',pool_ids:[]},C:{status:'unresolved',pool_ids:[]},
     D:{status:'partial',pool_ids:['active','broken']},E:{status:'ambiguous',pool_ids:[]},
-  },{active:{volume_24h_usdt:12}},'partial'),poolSnapshot({A:outsideDex,B:outsideDex,C:outsideDex,D:outsideDex,E:outsideDex}));
+  },{active:{volume_24h_usdt:12}},'partial'),outside,outside);
   const content=result.nodes.get('tbody').innerHTML;
   for(const label of ['Lookup failed','Address unresolved','Conflicting addresses','Base outside snapshot',
     'No active pools on checked networks','1 pool · 24h volume ≈ 12.00 USDT','Incomplete lookup']){

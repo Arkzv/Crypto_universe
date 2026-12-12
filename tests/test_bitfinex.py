@@ -184,10 +184,12 @@ class BitfinexCollectionTests(unittest.IsolatedAsyncioTestCase):
                 out = Path(temp)
                 args = argparse.Namespace(exchanges=[" Bitfinex ", "bitfinex"], timeout_seconds=1, indent=2,
                                           output=str(out / "spot_universe_combined.json"), no_push=no_push,
-                                          pancakeswap_requests_per_minute=10, uniswap_requests_per_minute=15)
+                                          pancakeswap_requests_per_minute=10, uniswap_requests_per_minute=15,
+                                          aero_requests_per_minute=20)
                 def publish(_generated_at):
                     self.assertTrue((out / "pancakeswap_pools.json").is_file())
                     self.assertTrue((out / "uniswap_pools.json").is_file())
+                    self.assertTrue((out / "aero_pools.json").is_file())
                     self.assertTrue((out / "spot_universe_bitfinex.json").is_file())
                     future = json.loads((out / "fut_universe_bitfinex.json").read_text())
                     self.assertEqual(future["collection_status"], "ok")
@@ -201,6 +203,9 @@ class BitfinexCollectionTests(unittest.IsolatedAsyncioTestCase):
                     patch.object(spot_universe, "clean_output_dir"),
                     patch.object(spot_universe, "today_output_dir", return_value=out),
                     patch.object(spot_universe, "collect_transfer_networks", AsyncMock(return_value={})),
+                    patch.object(spot_universe.aero_pools, "collect_pools", AsyncMock(return_value={
+                        "pools": {}, "errors": [], "collection_status": "ok",
+                    })) as aero_fetch,
                     patch.object(spot_universe.uniswap_pools, "collect_pools", AsyncMock(return_value={
                         "pools": {}, "errors": [], "collection_status": "ok",
                     })) as uni_fetch,
@@ -213,6 +218,7 @@ class BitfinexCollectionTests(unittest.IsolatedAsyncioTestCase):
                 self.assertEqual(commit.call_count, int(not no_push))
                 pool_fetch.assert_awaited_once()
                 uni_fetch.assert_awaited_once_with(*pool_fetch.await_args.args[:3], 15)
+                aero_fetch.assert_awaited_once_with(*pool_fetch.await_args.args[:3], 20)
                 self.assertTrue((out / "pancakeswap_pools.json").is_file())
                 publish(None)
                 self.assertTrue((out / "README.md").is_file())

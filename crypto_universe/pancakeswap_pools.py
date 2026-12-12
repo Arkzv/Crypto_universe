@@ -8,7 +8,7 @@ from urllib.parse import urlencode
 
 from .dex_pools import (
     CHAINS, EVM_POOL_ID, MAX_PAGES, MAX_RPM, SOL, SOL_ADDRESS, WRAPPED_NATIVE,
-    Explorer, PoolFeed, collect_snapshot, match_tokens, number, run_cli, save_snapshot,
+    Explorer, PoolFeed, collect_snapshot, match_tokens, number, run_cli, save_snapshot, token_rate,
 )
 
 DEX = "PancakeSwap"
@@ -61,18 +61,6 @@ async def pool_pages(explorer, chains, *, solana):
     raise ValueError("PancakeSwap pagination limit reached")
 
 
-def solana_quote_rate(mint, by_address, usdt_rates):
-    if mint == WRAPPED_NATIVE[SOL][1]:
-        symbol = "SOL"
-    else:
-        symbols = by_address.get((SOL, mint), set())
-        if len(symbols) != 1:
-            return None
-        symbol, = symbols
-    rate = number(1 if symbol == "USDT" else usdt_rates.get(symbol))
-    return rate if rate else None
-
-
 def read_pool(row, by_address, usdt_rates, *, solana):
     """Return the chain, matched bases and one pool, or raise if we can't classify a row."""
     chain = SOL if solana else row["chainId"]
@@ -110,7 +98,7 @@ def read_pool(row, by_address, usdt_rates, *, solana):
         fee_percent = None if dynamic or fee is None else fee / 10_000
     native_turnover = {}
     if not volume and quote_volume:
-        rate = solana_quote_rate(addresses[1], by_address, usdt_rates)
+        rate = token_rate(chain, addresses[1], by_address, usdt_rates)
         volume = (number(quote_volume * rate) or None) if rate else None
         native_turnover = {"volume_24h_quote": quote_volume,
                            "volume_quote_symbol": second.get("symbol") or addresses[1]}
