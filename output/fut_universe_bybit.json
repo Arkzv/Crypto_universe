@@ -2,7 +2,7 @@
   "schema_version": 1,
   "universe_type": "futures",
   "exchange": "bybit",
-  "generated_at": "2026-12-02T13:43:24+00:00",
+  "generated_at": "2026-12-12T09:14:11+00:00",
   "collection_status": "ok",
   "source": {
     "instrument_urls": [
@@ -12,9 +12,9 @@
   },
   "errors": [],
   "summary": {
-    "futures_pair_count": 973,
-    "active_futures_pair_count": 973,
-    "tradable_futures_pair_count": 973,
+    "futures_pair_count": 970,
+    "active_futures_pair_count": 970,
+    "tradable_futures_pair_count": 970,
     "skipped_instrument_rows": 0,
     "duplicate_symbol_rows": 0
   },
@@ -176,21 +176,6 @@
       "base_asset": "1000LUNC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "contract_type": "LINEARPERPETUAL",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
-      "symbol": "1000NEIROCTOPERP",
-      "pair": "1000NEIROCTO/USDC",
-      "base_asset": "1000NEIROCTO",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
       "contract_type": "LINEARPERPETUAL",
       "market": "linear",
       "flags": {
@@ -666,21 +651,6 @@
     },
     {
       "exchange": "bybit",
-      "symbol": "AEVOPERP",
-      "pair": "AEVO/USDC",
-      "base_asset": "AEVO",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
-      "contract_type": "LINEARPERPETUAL",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
       "symbol": "AEVOUSDT",
       "pair": "AEVO/USDT",
       "base_asset": "AEVO",
@@ -1119,6 +1089,21 @@
       "symbol": "ANTAUSDT",
       "pair": "ANTA/USDT",
       "base_asset": "ANTA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARPERPETUAL",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ANUUUSDT",
+      "pair": "ANUU/USDT",
+      "base_asset": "ANUU",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "LINEARPERPETUAL",
@@ -2646,6 +2631,21 @@
     },
     {
       "exchange": "bybit",
+      "symbol": "BTCUSDM27",
+      "pair": "BTC/USD",
+      "base_asset": "BTC",
+      "quote_asset": "USD",
+      "settle_asset": "BTC",
+      "contract_type": "INVERSEFUTURES",
+      "market": "inverse",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
       "symbol": "BTCUSDZ26",
       "pair": "BTC/USD",
       "base_asset": "BTC",
@@ -2691,22 +2691,7 @@
     },
     {
       "exchange": "bybit",
-      "symbol": "BTCUSDT-04DEC26",
-      "pair": "BTC/USDT",
-      "base_asset": "BTC",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARFUTURES",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
-      "symbol": "BTCUSDT-11DEC26",
+      "symbol": "BTCUSDT-01JAN27",
       "pair": "BTC/USDT",
       "base_asset": "BTC",
       "quote_asset": "USDT",
@@ -2767,6 +2752,21 @@
     {
       "exchange": "bybit",
       "symbol": "BTCUSDT-25JUN27",
+      "pair": "BTC/USDT",
+      "base_asset": "BTC",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARFUTURES",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "BTCUSDT-26FEB27",
       "pair": "BTC/USDT",
       "base_asset": "BTC",
       "quote_asset": "USDT",
@@ -3741,21 +3741,6 @@
     },
     {
       "exchange": "bybit",
-      "symbol": "CTCUSDT",
-      "pair": "CTC/USDT",
-      "base_asset": "CTC",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARPERPETUAL",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
       "symbol": "CTRUSDT",
       "pair": "CTR/USDT",
       "base_asset": "CTR",
@@ -3879,6 +3864,21 @@
       "symbol": "CYSUSDT",
       "pair": "CYS/USDT",
       "base_asset": "CYS",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARPERPETUAL",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "DAMDUSDT",
+      "pair": "DAMD/USDT",
+      "base_asset": "DAMD",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "LINEARPERPETUAL",
@@ -4131,22 +4131,7 @@
     },
     {
       "exchange": "bybit",
-      "symbol": "DOGEUSDT-04DEC26",
-      "pair": "DOGE/USDT",
-      "base_asset": "DOGE",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARFUTURES",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
-      "symbol": "DOGEUSDT-11DEC26",
+      "symbol": "DOGEUSDT-01JAN27",
       "pair": "DOGE/USDT",
       "base_asset": "DOGE",
       "quote_asset": "USDT",
@@ -4177,6 +4162,21 @@
     {
       "exchange": "bybit",
       "symbol": "DOGEUSDT-25DEC26",
+      "pair": "DOGE/USDT",
+      "base_asset": "DOGE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARFUTURES",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "DOGEUSDT-29JAN27",
       "pair": "DOGE/USDT",
       "base_asset": "DOGE",
       "quote_asset": "USDT",
@@ -4284,21 +4284,6 @@
       "symbol": "DRAMUSDT",
       "pair": "DRAM/USDT",
       "base_asset": "DRAM",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARPERPETUAL",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
-      "symbol": "DRIFTUSDT",
-      "pair": "DRIFT/USDT",
-      "base_asset": "DRIFT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "LINEARPERPETUAL",
@@ -4716,6 +4701,21 @@
     },
     {
       "exchange": "bybit",
+      "symbol": "ETHUSDM27",
+      "pair": "ETH/USD",
+      "base_asset": "ETH",
+      "quote_asset": "USD",
+      "settle_asset": "ETH",
+      "contract_type": "INVERSEFUTURES",
+      "market": "inverse",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
       "symbol": "ETHUSDZ26",
       "pair": "ETH/USD",
       "base_asset": "ETH",
@@ -4761,22 +4761,7 @@
     },
     {
       "exchange": "bybit",
-      "symbol": "ETHUSDT-04DEC26",
-      "pair": "ETH/USDT",
-      "base_asset": "ETH",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARFUTURES",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
-      "symbol": "ETHUSDT-11DEC26",
+      "symbol": "ETHUSDT-01JAN27",
       "pair": "ETH/USDT",
       "base_asset": "ETH",
       "quote_asset": "USDT",
@@ -4837,6 +4822,21 @@
     {
       "exchange": "bybit",
       "symbol": "ETHUSDT-25JUN27",
+      "pair": "ETH/USDT",
+      "base_asset": "ETH",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARFUTURES",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "ETHUSDT-26FEB27",
       "pair": "ETH/USDT",
       "base_asset": "ETH",
       "quote_asset": "USDT",
@@ -5106,6 +5106,21 @@
     },
     {
       "exchange": "bybit",
+      "symbol": "FETUSDT",
+      "pair": "FET/USDT",
+      "base_asset": "FET",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARPERPETUAL",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
       "symbol": "FFUSDT",
       "pair": "FF/USDT",
       "base_asset": "FF",
@@ -5158,21 +5173,6 @@
       "settle_asset": "USDT",
       "contract_type": "LINEARPERPETUAL",
       "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
-      "symbol": "FILUSD",
-      "pair": "FIL/USD",
-      "base_asset": "FIL",
-      "quote_asset": "USD",
-      "settle_asset": "FIL",
-      "contract_type": "INVERSEPERPETUAL",
-      "market": "inverse",
       "flags": {
         "status": "TRADING",
         "is_active": true,
@@ -5871,21 +5871,6 @@
     },
     {
       "exchange": "bybit",
-      "symbol": "GUNUSDT",
-      "pair": "GUN/USDT",
-      "base_asset": "GUN",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARPERPETUAL",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
       "symbol": "GWEIUSDT",
       "pair": "GWEI/USDT",
       "base_asset": "GWEI",
@@ -6276,22 +6261,7 @@
     },
     {
       "exchange": "bybit",
-      "symbol": "HYPEUSDT-04DEC26",
-      "pair": "HYPE/USDT",
-      "base_asset": "HYPE",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARFUTURES",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
-      "symbol": "HYPEUSDT-11DEC26",
+      "symbol": "HYPEUSDT-01JAN27",
       "pair": "HYPE/USDT",
       "base_asset": "HYPE",
       "quote_asset": "USDT",
@@ -6322,6 +6292,21 @@
     {
       "exchange": "bybit",
       "symbol": "HYPEUSDT-25DEC26",
+      "pair": "HYPE/USDT",
+      "base_asset": "HYPE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARFUTURES",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "HYPEUSDT-29JAN27",
       "pair": "HYPE/USDT",
       "base_asset": "HYPE",
       "quote_asset": "USDT",
@@ -7881,21 +7866,6 @@
     },
     {
       "exchange": "bybit",
-      "symbol": "MAVIAUSDT",
-      "pair": "MAVIA/USDT",
-      "base_asset": "MAVIA",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARPERPETUAL",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
       "symbol": "MCDUSDT",
       "pair": "MCD/USDT",
       "base_asset": "MCD",
@@ -8256,22 +8226,7 @@
     },
     {
       "exchange": "bybit",
-      "symbol": "MNTUSDT-04DEC26",
-      "pair": "MNT/USDT",
-      "base_asset": "MNT",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARFUTURES",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
-      "symbol": "MNTUSDT-11DEC26",
+      "symbol": "MNTUSDT-01JAN27",
       "pair": "MNT/USDT",
       "base_asset": "MNT",
       "quote_asset": "USDT",
@@ -8302,6 +8257,21 @@
     {
       "exchange": "bybit",
       "symbol": "MNTUSDT-25DEC26",
+      "pair": "MNT/USDT",
+      "base_asset": "MNT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARFUTURES",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "MNTUSDT-29JAN27",
       "pair": "MNT/USDT",
       "base_asset": "MNT",
       "quote_asset": "USDT",
@@ -10071,6 +10041,21 @@
     },
     {
       "exchange": "bybit",
+      "symbol": "PREDICTUSDT",
+      "pair": "PREDICT/USDT",
+      "base_asset": "PREDICT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARPERPETUAL",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
       "symbol": "PRLUSDT",
       "pair": "PRL/USDT",
       "base_asset": "PRL",
@@ -10089,21 +10074,6 @@
       "symbol": "PROVEUSDT",
       "pair": "PROVE/USDT",
       "base_asset": "PROVE",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARPERPETUAL",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
-      "symbol": "PUFFERUSDT",
-      "pair": "PUFFER/USDT",
-      "base_asset": "PUFFER",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "LINEARPERPETUAL",
@@ -10209,6 +10179,21 @@
       "symbol": "QUSDT",
       "pair": "Q/USDT",
       "base_asset": "Q",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARPERPETUAL",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "QBTSUSDT",
+      "pair": "QBTS/USDT",
+      "base_asset": "QBTS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "LINEARPERPETUAL",
@@ -10344,6 +10329,21 @@
       "symbol": "RAYDIUMUSDT",
       "pair": "RAYDIUM/USDT",
       "base_asset": "RAYDIUM",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARPERPETUAL",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "RBLXUSDT",
+      "pair": "RBLX/USDT",
+      "base_asset": "RBLX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "LINEARPERPETUAL",
@@ -10581,21 +10581,6 @@
     },
     {
       "exchange": "bybit",
-      "symbol": "RLUSDUSDT",
-      "pair": "RLUSD/USDT",
-      "base_asset": "RLUSD",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARPERPETUAL",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
       "symbol": "ROBOUSDT",
       "pair": "ROBO/USDT",
       "base_asset": "ROBO",
@@ -10751,21 +10736,6 @@
       "base_asset": "SAGA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "contract_type": "LINEARPERPETUAL",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
-      "symbol": "SAHARAPERP",
-      "pair": "SAHARA/USDC",
-      "base_asset": "SAHARA",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
       "contract_type": "LINEARPERPETUAL",
       "market": "linear",
       "flags": {
@@ -11346,21 +11316,6 @@
     },
     {
       "exchange": "bybit",
-      "symbol": "SNTUSDT",
-      "pair": "SNT/USDT",
-      "base_asset": "SNT",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARPERPETUAL",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
       "symbol": "SNXUSDT",
       "pair": "SNX/USDT",
       "base_asset": "SNX",
@@ -11451,22 +11406,7 @@
     },
     {
       "exchange": "bybit",
-      "symbol": "SOLUSDT-04DEC26",
-      "pair": "SOL/USDT",
-      "base_asset": "SOL",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARFUTURES",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
-      "symbol": "SOLUSDT-11DEC26",
+      "symbol": "SOLUSDT-01JAN27",
       "pair": "SOL/USDT",
       "base_asset": "SOL",
       "quote_asset": "USDT",
@@ -11497,6 +11437,21 @@
     {
       "exchange": "bybit",
       "symbol": "SOLUSDT-25DEC26",
+      "pair": "SOL/USDT",
+      "base_asset": "SOL",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARFUTURES",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "SOLUSDT-29JAN27",
       "pair": "SOL/USDT",
       "base_asset": "SOL",
       "quote_asset": "USDT",
@@ -11964,6 +11919,21 @@
       "symbol": "STRKUSDT",
       "pair": "STRK/USDT",
       "base_asset": "STRK",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARPERPETUAL",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "STRNUSDT",
+      "pair": "STRN/USDT",
+      "base_asset": "STRN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "contract_type": "LINEARPERPETUAL",
@@ -12731,21 +12701,6 @@
       "base_asset": "TWST",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "contract_type": "LINEARPERPETUAL",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
-      "symbol": "TWTPERP",
-      "pair": "TWT/USDC",
-      "base_asset": "TWT",
-      "quote_asset": "USDC",
-      "settle_asset": "USDC",
       "contract_type": "LINEARPERPETUAL",
       "market": "linear",
       "flags": {
@@ -13671,22 +13626,7 @@
     },
     {
       "exchange": "bybit",
-      "symbol": "XAUTUSDT-04DEC26",
-      "pair": "XAUT/USDT",
-      "base_asset": "XAUT",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARFUTURES",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
-      "symbol": "XAUTUSDT-11DEC26",
+      "symbol": "XAUTUSDT-01JAN27",
       "pair": "XAUT/USDT",
       "base_asset": "XAUT",
       "quote_asset": "USDT",
@@ -13717,6 +13657,21 @@
     {
       "exchange": "bybit",
       "symbol": "XAUTUSDT-25DEC26",
+      "pair": "XAUT/USDT",
+      "base_asset": "XAUT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARFUTURES",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "XAUTUSDT-29JAN27",
       "pair": "XAUT/USDT",
       "base_asset": "XAUT",
       "quote_asset": "USDT",
@@ -14121,22 +14076,7 @@
     },
     {
       "exchange": "bybit",
-      "symbol": "XRPUSDT-04DEC26",
-      "pair": "XRP/USDT",
-      "base_asset": "XRP",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "contract_type": "LINEARFUTURES",
-      "market": "linear",
-      "flags": {
-        "status": "TRADING",
-        "is_active": true,
-        "is_tradable": true
-      }
-    },
-    {
-      "exchange": "bybit",
-      "symbol": "XRPUSDT-11DEC26",
+      "symbol": "XRPUSDT-01JAN27",
       "pair": "XRP/USDT",
       "base_asset": "XRP",
       "quote_asset": "USDT",
@@ -14167,6 +14107,21 @@
     {
       "exchange": "bybit",
       "symbol": "XRPUSDT-25DEC26",
+      "pair": "XRP/USDT",
+      "base_asset": "XRP",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "contract_type": "LINEARFUTURES",
+      "market": "linear",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      }
+    },
+    {
+      "exchange": "bybit",
+      "symbol": "XRPUSDT-29JAN27",
       "pair": "XRP/USDT",
       "base_asset": "XRP",
       "quote_asset": "USDT",

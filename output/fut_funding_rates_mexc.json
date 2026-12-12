@@ -2,7 +2,7 @@
   "schema_version": 1,
   "data_type": "futures_funding_rates",
   "exchange": "mexc",
-  "generated_at": "2026-12-02T13:43:26+00:00",
+  "generated_at": "2026-12-12T09:14:13+00:00",
   "source": {
     "contract_detail_url": "https://api.mexc.com/api/v1/contract/detail",
     "ticker_url": "https://api.mexc.com/api/v1/contract/ticker",
@@ -10,15 +10,15 @@
     "tradable_filter": "state == 0 and apiAllowed == true and type == 1"
   },
   "summary": {
-    "contract_detail_rows": 1186,
-    "ticker_rows": 1195,
-    "futures_pair_count": 1186,
-    "tradable_futures_pair_count": 624,
-    "pairs_with_funding_rate_count": 624,
+    "contract_detail_rows": 1177,
+    "ticker_rows": 1186,
+    "futures_pair_count": 1177,
+    "tradable_futures_pair_count": 613,
+    "pairs_with_funding_rate_count": 613,
     "pairs_missing_funding_rate_count": 0,
-    "positive_funding_rate_count": 511,
-    "negative_funding_rate_count": 102,
-    "zero_funding_rate_count": 11
+    "positive_funding_rate_count": 418,
+    "negative_funding_rate_count": 180,
+    "zero_funding_rate_count": 15
   },
   "pairs": [
     {
@@ -28,7 +28,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002624
+      "funding_timestamp_ms": 1797066850647
     },
     {
       "symbol": "1000000BABYDOGE_USDT",
@@ -36,8 +36,8 @@
       "base_asset": "1000000BABYDOGE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002451
+      "funding_rate": "-0.000199",
+      "funding_timestamp_ms": 1797066850650
     },
     {
       "symbol": "1000000MOG_USDT",
@@ -46,7 +46,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003088
+      "funding_timestamp_ms": 1797066850066
     },
     {
       "symbol": "1000BONK_USDT",
@@ -54,8 +54,8 @@
       "base_asset": "1000BONK",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "2e-06",
-      "funding_timestamp_ms": 1796219002096
+      "funding_rate": "-0.000366",
+      "funding_timestamp_ms": 1797066850272
     },
     {
       "symbol": "1000RATS_USDT",
@@ -63,8 +63,8 @@
       "base_asset": "1000RATS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000287",
-      "funding_timestamp_ms": 1796219002307
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850348
     },
     {
       "symbol": "1INCH_USDT",
@@ -72,8 +72,8 @@
       "base_asset": "1INCH",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002500
+      "funding_rate": "-5e-05",
+      "funding_timestamp_ms": 1797066850893
     },
     {
       "symbol": "2Z_USDT",
@@ -81,8 +81,8 @@
       "base_asset": "2Z",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002510
+      "funding_rate": "-6.6e-05",
+      "funding_timestamp_ms": 1797066850935
     },
     {
       "symbol": "4_USDT",
@@ -90,8 +90,8 @@
       "base_asset": "4",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000505",
-      "funding_timestamp_ms": 1796219002390
+      "funding_rate": "0.000305",
+      "funding_timestamp_ms": 1797066850544
     },
     {
       "symbol": "AAVE_USDC",
@@ -99,8 +99,8 @@
       "base_asset": "AAVE",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219003099
+      "funding_rate": "-0.000106",
+      "funding_timestamp_ms": 1797066848817
     },
     {
       "symbol": "AAVE_USDT",
@@ -108,8 +108,8 @@
       "base_asset": "AAVE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "2.1e-05",
-      "funding_timestamp_ms": 1796219001942
+      "funding_rate": "-0.000218",
+      "funding_timestamp_ms": 1797066850044
     },
     {
       "symbol": "ACE_USDT",
@@ -117,8 +117,8 @@
       "base_asset": "ACE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.001134",
-      "funding_timestamp_ms": 1796219001970
+      "funding_rate": "-4e-05",
+      "funding_timestamp_ms": 1797066850366
     },
     {
       "symbol": "ACH_USDT",
@@ -126,8 +126,8 @@
       "base_asset": "ACH",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002707
+      "funding_rate": "4.5e-05",
+      "funding_timestamp_ms": 1797066850870
     },
     {
       "symbol": "ACT_USDT",
@@ -135,8 +135,8 @@
       "base_asset": "ACT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000169",
-      "funding_timestamp_ms": 1796219002116
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850292
     },
     {
       "symbol": "ACU_USDT",
@@ -145,7 +145,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002443
+      "funding_timestamp_ms": 1797066850777
     },
     {
       "symbol": "ADA_USD",
@@ -153,8 +153,8 @@
       "base_asset": "ADA",
       "quote_asset": "USD",
       "settle_asset": "ADA",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002480
+      "funding_rate": "9.4e-05",
+      "funding_timestamp_ms": 1797066850677
     },
     {
       "symbol": "ADA_USDC",
@@ -162,8 +162,8 @@
       "base_asset": "ADA",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002799
+      "funding_rate": "2.4e-05",
+      "funding_timestamp_ms": 1797066850882
     },
     {
       "symbol": "ADA_USDT",
@@ -171,8 +171,8 @@
       "base_asset": "ADA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5.9e-05",
-      "funding_timestamp_ms": 1796219001931
+      "funding_rate": "-8.2e-05",
+      "funding_timestamp_ms": 1797066850033
     },
     {
       "symbol": "AEON1_USDT",
@@ -181,7 +181,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002422
+      "funding_timestamp_ms": 1797066850571
     },
     {
       "symbol": "AERO_USDT",
@@ -189,8 +189,8 @@
       "base_asset": "AERO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4.9e-05",
-      "funding_timestamp_ms": 1796219002136
+      "funding_rate": "2.8e-05",
+      "funding_timestamp_ms": 1797066850120
     },
     {
       "symbol": "AEVO_USDT",
@@ -199,7 +199,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002573
+      "funding_timestamp_ms": 1797066850417
     },
     {
       "symbol": "AGLD_USDT",
@@ -208,7 +208,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002778
+      "funding_timestamp_ms": 1797066850780
     },
     {
       "symbol": "AGT_USDT",
@@ -216,8 +216,8 @@
       "base_asset": "AGT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000282",
-      "funding_timestamp_ms": 1796219001911
+      "funding_rate": "0.000215",
+      "funding_timestamp_ms": 1797066850040
     },
     {
       "symbol": "AIA_USDT",
@@ -225,8 +225,8 @@
       "base_asset": "AIA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000643",
-      "funding_timestamp_ms": 1796219002209
+      "funding_rate": "0.000592",
+      "funding_timestamp_ms": 1797066850491
     },
     {
       "symbol": "AIGENSYN_USDT",
@@ -234,8 +234,8 @@
       "base_asset": "AIGENSYN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002403
+      "funding_rate": "2.6e-05",
+      "funding_timestamp_ms": 1797066850752
     },
     {
       "symbol": "AIN_USDT",
@@ -243,8 +243,8 @@
       "base_asset": "AIN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002178
+      "funding_rate": "0.000153",
+      "funding_timestamp_ms": 1797066850394
     },
     {
       "symbol": "AIOT_USDT",
@@ -252,8 +252,8 @@
       "base_asset": "AIOT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000568",
-      "funding_timestamp_ms": 1796219002086
+      "funding_rate": "0.000297",
+      "funding_timestamp_ms": 1797066850567
     },
     {
       "symbol": "AIO_USDT",
@@ -261,8 +261,8 @@
       "base_asset": "AIO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000271",
-      "funding_timestamp_ms": 1796219002437
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850646
     },
     {
       "symbol": "AIXBT_USDT",
@@ -270,8 +270,8 @@
       "base_asset": "AIXBT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002557
+      "funding_rate": "5e-06",
+      "funding_timestamp_ms": 1797066851025
     },
     {
       "symbol": "AKE_USDT",
@@ -280,7 +280,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001920
+      "funding_timestamp_ms": 1797066850014
     },
     {
       "symbol": "AKT_USDT",
@@ -289,7 +289,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002407
+      "funding_timestamp_ms": 1797066850595
     },
     {
       "symbol": "ALCH_USDT",
@@ -298,7 +298,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002440
+      "funding_timestamp_ms": 1797066851419
     },
     {
       "symbol": "ALGO_USDT",
@@ -306,8 +306,8 @@
       "base_asset": "ALGO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "3e-05",
-      "funding_timestamp_ms": 1796219002087
+      "funding_rate": "-0.000108",
+      "funding_timestamp_ms": 1797066850034
     },
     {
       "symbol": "ALICE_USDT",
@@ -315,8 +315,8 @@
       "base_asset": "ALICE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002393
+      "funding_rate": "2e-06",
+      "funding_timestamp_ms": 1797066851050
     },
     {
       "symbol": "ALLO_USDT",
@@ -324,8 +324,8 @@
       "base_asset": "ALLO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002521
+      "funding_rate": "-7e-06",
+      "funding_timestamp_ms": 1797066850052
     },
     {
       "symbol": "ALL_USDT",
@@ -333,8 +333,8 @@
       "base_asset": "ALL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000476",
-      "funding_timestamp_ms": 1796219003575
+      "funding_rate": "-0.000835",
+      "funding_timestamp_ms": 1797066848648
     },
     {
       "symbol": "ALPINE_USDT",
@@ -342,8 +342,8 @@
       "base_asset": "ALPINE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000143",
-      "funding_timestamp_ms": 1796219002596
+      "funding_rate": "0.000288",
+      "funding_timestamp_ms": 1797066850757
     },
     {
       "symbol": "ALT_USDT",
@@ -351,8 +351,8 @@
       "base_asset": "ALT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002760
+      "funding_rate": "-6.5e-05",
+      "funding_timestamp_ms": 1797066850687
     },
     {
       "symbol": "ANIME_USDT",
@@ -360,8 +360,8 @@
       "base_asset": "ANIME",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.015007",
-      "funding_timestamp_ms": 1796219002073
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066851420
     },
     {
       "symbol": "ANKR_USDT",
@@ -369,8 +369,8 @@
       "base_asset": "ANKR",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002687
+      "funding_rate": "-0.000125",
+      "funding_timestamp_ms": 1797066850865
     },
     {
       "symbol": "ANSEM_USDT",
@@ -378,8 +378,8 @@
       "base_asset": "ANSEM",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000117",
-      "funding_timestamp_ms": 1796219001964
+      "funding_rate": "0.00014",
+      "funding_timestamp_ms": 1797066850095
     },
     {
       "symbol": "APE_USDT",
@@ -387,8 +387,8 @@
       "base_asset": "APE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "7.8e-05",
-      "funding_timestamp_ms": 1796219002325
+      "funding_rate": "-0.001309",
+      "funding_timestamp_ms": 1797066850100
     },
     {
       "symbol": "API3_USDT",
@@ -396,8 +396,8 @@
       "base_asset": "API3",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002814
+      "funding_rate": "3.5e-05",
+      "funding_timestamp_ms": 1797066850487
     },
     {
       "symbol": "APR_USDT",
@@ -406,7 +406,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002236
+      "funding_timestamp_ms": 1797066850408
     },
     {
       "symbol": "APT_USDT",
@@ -414,8 +414,8 @@
       "base_asset": "APT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "2.9e-05",
-      "funding_timestamp_ms": 1796219001972
+      "funding_rate": "-0.000118",
+      "funding_timestamp_ms": 1797066850070
     },
     {
       "symbol": "ARB_USDC",
@@ -423,8 +423,8 @@
       "base_asset": "ARB",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "8.2e-05",
-      "funding_timestamp_ms": 1796219003020
+      "funding_rate": "-8.3e-05",
+      "funding_timestamp_ms": 1797066851429
     },
     {
       "symbol": "ARB_USDT",
@@ -432,8 +432,8 @@
       "base_asset": "ARB",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219001926
+      "funding_rate": "2.2e-05",
+      "funding_timestamp_ms": 1797066850056
     },
     {
       "symbol": "ARCSOL_USDT",
@@ -442,7 +442,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002602
+      "funding_timestamp_ms": 1797066850581
     },
     {
       "symbol": "ARIA_USDT",
@@ -451,7 +451,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001916
+      "funding_timestamp_ms": 1797066850224
     },
     {
       "symbol": "ARKM_USDT",
@@ -459,8 +459,8 @@
       "base_asset": "ARKM",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002439
+      "funding_rate": "4.6e-05",
+      "funding_timestamp_ms": 1797066850410
     },
     {
       "symbol": "ARK_USDT",
@@ -468,8 +468,8 @@
       "base_asset": "ARK",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002668
+      "funding_rate": "4.7e-05",
+      "funding_timestamp_ms": 1797066850176
     },
     {
       "symbol": "ARPA_USDT",
@@ -478,7 +478,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219003365
+      "funding_timestamp_ms": 1797066851347
     },
     {
       "symbol": "ARX_USDT",
@@ -487,7 +487,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002474
+      "funding_timestamp_ms": 1797066850631
     },
     {
       "symbol": "AR_USDT",
@@ -495,8 +495,8 @@
       "base_asset": "AR",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002349
+      "funding_rate": "-4.1e-05",
+      "funding_timestamp_ms": 1797066850373
     },
     {
       "symbol": "ASR_USDT",
@@ -505,16 +505,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002826
-    },
-    {
-      "symbol": "ASTER_USD1",
-      "pair": "ASTER/USD1",
-      "base_asset": "ASTER",
-      "quote_asset": "USD1",
-      "settle_asset": "USD1",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003700
+      "funding_timestamp_ms": 1797066851187
     },
     {
       "symbol": "ASTER_USDT",
@@ -522,8 +513,8 @@
       "base_asset": "ASTER",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001994
+      "funding_rate": "8e-06",
+      "funding_timestamp_ms": 1797066850123
     },
     {
       "symbol": "ASTR_USDT",
@@ -532,7 +523,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002755
+      "funding_timestamp_ms": 1797066851145
     },
     {
       "symbol": "ATH_USDT",
@@ -541,7 +532,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002544
+      "funding_timestamp_ms": 1797066850804
     },
     {
       "symbol": "ATOM_USDT",
@@ -549,8 +540,8 @@
       "base_asset": "ATOM",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002037
+      "funding_rate": "-0.000101",
+      "funding_timestamp_ms": 1797066850151
     },
     {
       "symbol": "AT_USDT",
@@ -559,7 +550,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002003
+      "funding_timestamp_ms": 1797066849985
     },
     {
       "symbol": "AUCTION_USDT",
@@ -568,7 +559,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002873
+      "funding_timestamp_ms": 1797066850803
     },
     {
       "symbol": "AUD_USDT",
@@ -576,8 +567,8 @@
       "base_asset": "AUD",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000118",
-      "funding_timestamp_ms": 1796219002886
+      "funding_rate": "-0.000122",
+      "funding_timestamp_ms": 1797066851296
     },
     {
       "symbol": "AVAAI_USDT",
@@ -586,7 +577,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002241
+      "funding_timestamp_ms": 1797066850174
     },
     {
       "symbol": "AVAX_USD",
@@ -594,8 +585,8 @@
       "base_asset": "AVAX",
       "quote_asset": "USD",
       "settle_asset": "AVAX",
-      "funding_rate": "-8.2e-05",
-      "funding_timestamp_ms": 1796219002581
+      "funding_rate": "5.6e-05",
+      "funding_timestamp_ms": 1797066850639
     },
     {
       "symbol": "AVAX_USDC",
@@ -603,8 +594,8 @@
       "base_asset": "AVAX",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "-1.2e-05",
-      "funding_timestamp_ms": 1796219002830
+      "funding_rate": "1.1e-05",
+      "funding_timestamp_ms": 1797066851087
     },
     {
       "symbol": "AVAX_USDT",
@@ -612,8 +603,8 @@
       "base_asset": "AVAX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000121",
-      "funding_timestamp_ms": 1796219001935
+      "funding_rate": "-1e-05",
+      "funding_timestamp_ms": 1797066850027
     },
     {
       "symbol": "AVA_USDT",
@@ -622,7 +613,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002400
+      "funding_timestamp_ms": 1797066850663
     },
     {
       "symbol": "AVNT_USDT",
@@ -631,7 +622,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002441
+      "funding_timestamp_ms": 1797066850719
     },
     {
       "symbol": "AWE_USDT",
@@ -640,7 +631,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003430
+      "funding_timestamp_ms": 1797066851032
     },
     {
       "symbol": "AXIS_USDT",
@@ -648,8 +639,8 @@
       "base_asset": "AXIS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-6.5e-05",
-      "funding_timestamp_ms": 1796219002360
+      "funding_rate": "-0.000841",
+      "funding_timestamp_ms": 1797066850236
     },
     {
       "symbol": "AXL_USDT",
@@ -658,7 +649,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002670
+      "funding_timestamp_ms": 1797066850692
     },
     {
       "symbol": "AXS_USDT",
@@ -666,8 +657,8 @@
       "base_asset": "AXS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002324
+      "funding_rate": "-4e-06",
+      "funding_timestamp_ms": 1797066850592
     },
     {
       "symbol": "AZTEC_USDT",
@@ -675,8 +666,8 @@
       "base_asset": "AZTEC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002459
+      "funding_rate": "-0.000133",
+      "funding_timestamp_ms": 1797066850556
     },
     {
       "symbol": "A_USDT",
@@ -685,7 +676,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002322
+      "funding_timestamp_ms": 1797066850987
     },
     {
       "symbol": "B2_USDT",
@@ -693,8 +684,8 @@
       "base_asset": "B2",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002371
+      "funding_rate": "0.000249",
+      "funding_timestamp_ms": 1797066850626
     },
     {
       "symbol": "BABY_USDT",
@@ -702,8 +693,8 @@
       "base_asset": "BABY",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002640
+      "funding_rate": "-0.011339",
+      "funding_timestamp_ms": 1797066850058
     },
     {
       "symbol": "BANANAS31_USDT",
@@ -712,7 +703,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002492
+      "funding_timestamp_ms": 1797066850624
     },
     {
       "symbol": "BANANA_USDT",
@@ -721,7 +712,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002353
+      "funding_timestamp_ms": 1797066850708
     },
     {
       "symbol": "BAND_USDT",
@@ -729,8 +720,8 @@
       "base_asset": "BAND",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002741
+      "funding_rate": "-2.9e-05",
+      "funding_timestamp_ms": 1797066850945
     },
     {
       "symbol": "BANK_USDT",
@@ -739,7 +730,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002125
+      "funding_timestamp_ms": 1797066850455
     },
     {
       "symbol": "BAN_USDT",
@@ -747,8 +738,8 @@
       "base_asset": "BAN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000241",
-      "funding_timestamp_ms": 1796219002292
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850232
     },
     {
       "symbol": "BARD_USDT",
@@ -756,8 +747,8 @@
       "base_asset": "BARD",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.004475",
-      "funding_timestamp_ms": 1796219001956
+      "funding_rate": "-0.006955",
+      "funding_timestamp_ms": 1797066849990
     },
     {
       "symbol": "BASED_USDT",
@@ -765,8 +756,8 @@
       "base_asset": "BASED",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002135
+      "funding_rate": "0.0005",
+      "funding_timestamp_ms": 1797066850612
     },
     {
       "symbol": "BAS_USDT",
@@ -774,8 +765,8 @@
       "base_asset": "BAS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.00028",
-      "funding_timestamp_ms": 1796219002531
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850666
     },
     {
       "symbol": "BAT_USDT",
@@ -783,8 +774,8 @@
       "base_asset": "BAT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4.3e-05",
-      "funding_timestamp_ms": 1796219002251
+      "funding_rate": "-0.000259",
+      "funding_timestamp_ms": 1797066850420
     },
     {
       "symbol": "BB_USDT",
@@ -793,7 +784,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002429
+      "funding_timestamp_ms": 1797066850311
     },
     {
       "symbol": "BCH_USDT",
@@ -801,8 +792,8 @@
       "base_asset": "BCH",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4.1e-05",
-      "funding_timestamp_ms": 1796219002023
+      "funding_rate": "-6.6e-05",
+      "funding_timestamp_ms": 1797066850094
     },
     {
       "symbol": "BEAMX_USDT",
@@ -811,7 +802,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002304
+      "funding_timestamp_ms": 1797066850529
     },
     {
       "symbol": "BEAT_USDT",
@@ -819,8 +810,8 @@
       "base_asset": "BEAT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000372",
-      "funding_timestamp_ms": 1796219002051
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850114
     },
     {
       "symbol": "BEL_USDT",
@@ -828,8 +819,8 @@
       "base_asset": "BEL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002755
+      "funding_rate": "-0.00032",
+      "funding_timestamp_ms": 1797066850500
     },
     {
       "symbol": "BERA_USDT",
@@ -837,8 +828,8 @@
       "base_asset": "BERA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.001182",
-      "funding_timestamp_ms": 1796219001984
+      "funding_rate": "-0.000972",
+      "funding_timestamp_ms": 1797066850165
     },
     {
       "symbol": "BIANRENSHENG_USDT",
@@ -847,7 +838,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002960
+      "funding_timestamp_ms": 1797066850814
     },
     {
       "symbol": "BICO_USDT",
@@ -856,7 +847,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002642
+      "funding_timestamp_ms": 1797066850702
     },
     {
       "symbol": "BIGTIME_USDT",
@@ -864,8 +855,8 @@
       "base_asset": "BIGTIME",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000381",
-      "funding_timestamp_ms": 1796219002099
+      "funding_rate": "-0.000273",
+      "funding_timestamp_ms": 1797066850453
     },
     {
       "symbol": "BILL_USDT",
@@ -873,8 +864,8 @@
       "base_asset": "BILL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002048
+      "funding_rate": "7.7e-05",
+      "funding_timestamp_ms": 1797066850475
     },
     {
       "symbol": "BIO_USDT",
@@ -883,7 +874,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002468
+      "funding_timestamp_ms": 1797066850165
     },
     {
       "symbol": "BIRB_USDT",
@@ -892,7 +883,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002628
+      "funding_timestamp_ms": 1797066850814
     },
     {
       "symbol": "BLEND_USDT",
@@ -900,8 +891,8 @@
       "base_asset": "BLEND",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000351",
-      "funding_timestamp_ms": 1796219002070
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066851040
     },
     {
       "symbol": "BLESS_USDT",
@@ -909,8 +900,8 @@
       "base_asset": "BLESS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001898
+      "funding_rate": "6e-06",
+      "funding_timestamp_ms": 1797066850003
     },
     {
       "symbol": "BLUAI_USDT",
@@ -918,8 +909,8 @@
       "base_asset": "BLUAI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000209",
-      "funding_timestamp_ms": 1796219002025
+      "funding_rate": "0.000258",
+      "funding_timestamp_ms": 1797066850134
     },
     {
       "symbol": "BLUR_USDT",
@@ -927,8 +918,8 @@
       "base_asset": "BLUR",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000576",
-      "funding_timestamp_ms": 1796219001996
+      "funding_rate": "4.6e-05",
+      "funding_timestamp_ms": 1797066850151
     },
     {
       "symbol": "BMT_USDT",
@@ -936,17 +927,8 @@
       "base_asset": "BMT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002346
-    },
-    {
-      "symbol": "BNB_USD1",
-      "pair": "BNB/USD1",
-      "base_asset": "BNB",
-      "quote_asset": "USD1",
-      "settle_asset": "USD1",
-      "funding_rate": "-0.00014",
-      "funding_timestamp_ms": 1796219003702
+      "funding_rate": "-3.6e-05",
+      "funding_timestamp_ms": 1797066850596
     },
     {
       "symbol": "BNB_USDC",
@@ -955,7 +937,7 @@
       "quote_asset": "USDC",
       "settle_asset": "USDC",
       "funding_rate": "0",
-      "funding_timestamp_ms": 1796219002798
+      "funding_timestamp_ms": 1797066850881
     },
     {
       "symbol": "BNB_USDT",
@@ -964,7 +946,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0",
-      "funding_timestamp_ms": 1796219001934
+      "funding_timestamp_ms": 1797066850036
     },
     {
       "symbol": "BNT_USDT",
@@ -972,8 +954,8 @@
       "base_asset": "BNT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5.4e-05",
-      "funding_timestamp_ms": 1796219002717
+      "funding_rate": "-4e-06",
+      "funding_timestamp_ms": 1797066851065
     },
     {
       "symbol": "BOME_USDT",
@@ -981,8 +963,8 @@
       "base_asset": "BOME",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002121
+      "funding_rate": "3.2e-05",
+      "funding_timestamp_ms": 1797066850353
     },
     {
       "symbol": "BRETT_USDT",
@@ -990,8 +972,8 @@
       "base_asset": "BRETT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000117",
-      "funding_timestamp_ms": 1796219002318
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850662
     },
     {
       "symbol": "BREV_USDT",
@@ -999,8 +981,8 @@
       "base_asset": "BREV",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-6.4e-05",
-      "funding_timestamp_ms": 1796219002454
+      "funding_rate": "-0.000535",
+      "funding_timestamp_ms": 1797066850313
     },
     {
       "symbol": "BRL_USDT",
@@ -1008,8 +990,8 @@
       "base_asset": "BRL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.0002",
-      "funding_timestamp_ms": 1796219002603
+      "funding_rate": "0.0002",
+      "funding_timestamp_ms": 1797066850711
     },
     {
       "symbol": "BROCCOLIF3B_USDT",
@@ -1017,8 +999,8 @@
       "base_asset": "BROCCOLIF3B",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000609",
-      "funding_timestamp_ms": 1796219002886
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850879
     },
     {
       "symbol": "BROCCOLI_USDT",
@@ -1027,7 +1009,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002885
+      "funding_timestamp_ms": 1797066850663
     },
     {
       "symbol": "BR_USDT",
@@ -1036,7 +1018,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002225
+      "funding_timestamp_ms": 1797066850287
     },
     {
       "symbol": "BSB_USDT",
@@ -1044,8 +1026,8 @@
       "base_asset": "BSB",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002498
+      "funding_rate": "-7e-06",
+      "funding_timestamp_ms": 1797066850252
     },
     {
       "symbol": "BSV_USDT",
@@ -1054,7 +1036,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002594
+      "funding_timestamp_ms": 1797066850504
     },
     {
       "symbol": "BTC_USD",
@@ -1062,8 +1044,8 @@
       "base_asset": "BTC",
       "quote_asset": "USD",
       "settle_asset": "BTC",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002051
+      "funding_rate": "-4e-06",
+      "funding_timestamp_ms": 1797066850112
     },
     {
       "symbol": "BTC_USD1",
@@ -1071,8 +1053,8 @@
       "base_asset": "BTC",
       "quote_asset": "USD1",
       "settle_asset": "USD1",
-      "funding_rate": "-8.1e-05",
-      "funding_timestamp_ms": 1796219002591
+      "funding_rate": "-3.5e-05",
+      "funding_timestamp_ms": 1797066850777
     },
     {
       "symbol": "BTC_USDC",
@@ -1080,8 +1062,8 @@
       "base_asset": "BTC",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "9.4e-05",
-      "funding_timestamp_ms": 1796219001974
+      "funding_rate": "-1e-05",
+      "funding_timestamp_ms": 1797066850076
     },
     {
       "symbol": "BTC_USDT",
@@ -1089,8 +1071,8 @@
       "base_asset": "BTC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219001875
+      "funding_rate": "1.9e-05",
+      "funding_timestamp_ms": 1797066849964
     },
     {
       "symbol": "BTR_USDT",
@@ -1098,8 +1080,8 @@
       "base_asset": "BTR",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000421",
-      "funding_timestamp_ms": 1796219002124
+      "funding_rate": "0.000141",
+      "funding_timestamp_ms": 1797066850432
     },
     {
       "symbol": "BTW_USDT",
@@ -1107,8 +1089,8 @@
       "base_asset": "BTW",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000247",
-      "funding_timestamp_ms": 1796219001886
+      "funding_rate": "-0.014998",
+      "funding_timestamp_ms": 1797066849976
     },
     {
       "symbol": "BULLA_USDT",
@@ -1116,8 +1098,8 @@
       "base_asset": "BULLA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.001811",
-      "funding_timestamp_ms": 1796219001902
+      "funding_rate": "0.000314",
+      "funding_timestamp_ms": 1797066850130
     },
     {
       "symbol": "B_USDT",
@@ -1126,7 +1108,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002385
+      "funding_timestamp_ms": 1797066850441
     },
     {
       "symbol": "C98_USDT",
@@ -1135,7 +1117,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002658
+      "funding_timestamp_ms": 1797066850951
     },
     {
       "symbol": "CAKE_USDT",
@@ -1143,8 +1125,8 @@
       "base_asset": "CAKE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-1e-05",
-      "funding_timestamp_ms": 1796219002314
+      "funding_rate": "9e-06",
+      "funding_timestamp_ms": 1797066850689
     },
     {
       "symbol": "CAP_USDT",
@@ -1152,8 +1134,8 @@
       "base_asset": "CAP",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000128",
-      "funding_timestamp_ms": 1796219002079
+      "funding_rate": "0.000283",
+      "funding_timestamp_ms": 1797066850014
     },
     {
       "symbol": "CARV_USDT",
@@ -1162,7 +1144,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002878
+      "funding_timestamp_ms": 1797066850786
     },
     {
       "symbol": "CATE_USDT",
@@ -1170,8 +1152,8 @@
       "base_asset": "CATE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000125",
-      "funding_timestamp_ms": 1796219001952
+      "funding_rate": "0.000148",
+      "funding_timestamp_ms": 1797066850595
     },
     {
       "symbol": "CATI_USDT",
@@ -1180,7 +1162,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002647
+      "funding_timestamp_ms": 1797066850479
     },
     {
       "symbol": "CAT_USDT",
@@ -1189,7 +1171,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002381
+      "funding_timestamp_ms": 1797066850922
     },
     {
       "symbol": "CC_USDT",
@@ -1197,8 +1179,8 @@
       "base_asset": "CC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000127",
-      "funding_timestamp_ms": 1796219002110
+      "funding_rate": "-0.00015",
+      "funding_timestamp_ms": 1797066850357
     },
     {
       "symbol": "CELO_USDT",
@@ -1207,7 +1189,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002854
+      "funding_timestamp_ms": 1797066850870
     },
     {
       "symbol": "CELR_USDT",
@@ -1215,8 +1197,8 @@
       "base_asset": "CELR",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-9.7e-05",
-      "funding_timestamp_ms": 1796219002741
+      "funding_rate": "0.0001",
+      "funding_timestamp_ms": 1797066850797
     },
     {
       "symbol": "CETUS_USDT",
@@ -1224,8 +1206,8 @@
       "base_asset": "CETUS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002613
+      "funding_rate": "-0.000202",
+      "funding_timestamp_ms": 1797066850705
     },
     {
       "symbol": "CFG_USDT",
@@ -1233,8 +1215,8 @@
       "base_asset": "CFG",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000182",
-      "funding_timestamp_ms": 1796219002293
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850927
     },
     {
       "symbol": "CFX_USDT",
@@ -1242,8 +1224,8 @@
       "base_asset": "CFX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002281
+      "funding_rate": "6.1e-05",
+      "funding_timestamp_ms": 1797066850528
     },
     {
       "symbol": "CGPT_USDT",
@@ -1252,7 +1234,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002145
+      "funding_timestamp_ms": 1797066850512
     },
     {
       "symbol": "CHEEMS_USDT",
@@ -1261,7 +1243,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002528
+      "funding_timestamp_ms": 1797066850277
     },
     {
       "symbol": "CHF_USDT",
@@ -1269,8 +1251,8 @@
       "base_asset": "CHF",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000126",
-      "funding_timestamp_ms": 1796219003095
+      "funding_rate": "0.0002",
+      "funding_timestamp_ms": 1797066851435
     },
     {
       "symbol": "CHILLGUY_USDT",
@@ -1279,7 +1261,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002240
+      "funding_timestamp_ms": 1797066850543
     },
     {
       "symbol": "CHIP_USDT",
@@ -1288,7 +1270,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002150
+      "funding_timestamp_ms": 1797066850253
     },
     {
       "symbol": "CHR_USDT",
@@ -1296,8 +1278,8 @@
       "base_asset": "CHR",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002896
+      "funding_rate": "1.9e-05",
+      "funding_timestamp_ms": 1797066850848
     },
     {
       "symbol": "CHZ_USDT",
@@ -1305,8 +1287,8 @@
       "base_asset": "CHZ",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002268
+      "funding_rate": "-0.000421",
+      "funding_timestamp_ms": 1797066850429
     },
     {
       "symbol": "CKB_USDT",
@@ -1314,8 +1296,8 @@
       "base_asset": "CKB",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002523
+      "funding_rate": "-0.001895",
+      "funding_timestamp_ms": 1797066850164
     },
     {
       "symbol": "CLANKER_USDT",
@@ -1323,8 +1305,8 @@
       "base_asset": "CLANKER",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000159",
-      "funding_timestamp_ms": 1796219002415
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850422
     },
     {
       "symbol": "CLAUDIA_USDT",
@@ -1332,8 +1314,8 @@
       "base_asset": "CLAUDIA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.0002",
-      "funding_timestamp_ms": 1796219001888
+      "funding_rate": "0.000146",
+      "funding_timestamp_ms": 1797066850026
     },
     {
       "symbol": "CLO_USDT",
@@ -1341,8 +1323,8 @@
       "base_asset": "CLO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000126",
-      "funding_timestamp_ms": 1796219002128
+      "funding_rate": "0.000114",
+      "funding_timestamp_ms": 1797066850066
     },
     {
       "symbol": "COAI_USDT",
@@ -1351,7 +1333,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001942
+      "funding_timestamp_ms": 1797066850189
     },
     {
       "symbol": "COLLECT_USDT",
@@ -1359,8 +1341,8 @@
       "base_asset": "COLLECT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002453
+      "funding_rate": "0.000344",
+      "funding_timestamp_ms": 1797066850261
     },
     {
       "symbol": "COMP_USDT",
@@ -1368,8 +1350,8 @@
       "base_asset": "COMP",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002226
+      "funding_rate": "-0.000181",
+      "funding_timestamp_ms": 1797066850145
     },
     {
       "symbol": "COOKIE_USDT",
@@ -1378,7 +1360,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002418
+      "funding_timestamp_ms": 1797066851026
     },
     {
       "symbol": "COPPER_USDT",
@@ -1387,7 +1369,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0",
-      "funding_timestamp_ms": 1796219002202
+      "funding_timestamp_ms": 1797066850383
     },
     {
       "symbol": "CORE_USDT",
@@ -1395,8 +1377,8 @@
       "base_asset": "CORE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000151",
-      "funding_timestamp_ms": 1796219002080
+      "funding_rate": "-5.3e-05",
+      "funding_timestamp_ms": 1797066850453
     },
     {
       "symbol": "COTI_USDT",
@@ -1405,7 +1387,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002214
+      "funding_timestamp_ms": 1797066850697
     },
     {
       "symbol": "COW_USDT",
@@ -1413,8 +1395,8 @@
       "base_asset": "COW",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002720
+      "funding_rate": "4.2e-05",
+      "funding_timestamp_ms": 1797066850639
     },
     {
       "symbol": "CP_USDT",
@@ -1422,8 +1404,8 @@
       "base_asset": "CP",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000756",
-      "funding_timestamp_ms": 1796219002574
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850756
     },
     {
       "symbol": "CRO_USDT",
@@ -1432,7 +1414,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002146
+      "funding_timestamp_ms": 1797066850465
     },
     {
       "symbol": "CRV_USDT",
@@ -1441,7 +1423,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002091
+      "funding_timestamp_ms": 1797066850303
     },
     {
       "symbol": "CTR_USDT",
@@ -1450,7 +1432,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002060
+      "funding_timestamp_ms": 1797066850591
     },
     {
       "symbol": "CTSI_USDT",
@@ -1459,7 +1441,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002856
+      "funding_timestamp_ms": 1797066850871
     },
     {
       "symbol": "CT_USDT",
@@ -1468,7 +1450,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002037
+      "funding_timestamp_ms": 1797066850187
     },
     {
       "symbol": "CVC_USDT",
@@ -1476,8 +1458,8 @@
       "base_asset": "CVC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000203",
-      "funding_timestamp_ms": 1796219002462
+      "funding_rate": "-0.000237",
+      "funding_timestamp_ms": 1797066851049
     },
     {
       "symbol": "CVX_USDT",
@@ -1485,8 +1467,8 @@
       "base_asset": "CVX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002396
+      "funding_rate": "-7.2e-05",
+      "funding_timestamp_ms": 1797066850704
     },
     {
       "symbol": "CYBER_USDT",
@@ -1494,8 +1476,8 @@
       "base_asset": "CYBER",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000194",
-      "funding_timestamp_ms": 1796219002269
+      "funding_rate": "-0.000553",
+      "funding_timestamp_ms": 1797066850542
     },
     {
       "symbol": "CYS_USDT",
@@ -1503,8 +1485,8 @@
       "base_asset": "CYS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000142",
-      "funding_timestamp_ms": 1796219002226
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850392
     },
     {
       "symbol": "C_USDT",
@@ -1512,8 +1494,8 @@
       "base_asset": "C",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002564
+      "funding_rate": "2.5e-05",
+      "funding_timestamp_ms": 1797066850933
     },
     {
       "symbol": "DANGOTESTOCK_USDT",
@@ -1521,8 +1503,8 @@
       "base_asset": "DANGOTESTOCK",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000143",
-      "funding_timestamp_ms": 1796219002908
+      "funding_rate": "0.0002",
+      "funding_timestamp_ms": 1797066850829
     },
     {
       "symbol": "DATA_USDT",
@@ -1531,7 +1513,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002523
+      "funding_timestamp_ms": 1797066850384
     },
     {
       "symbol": "DCTY_USDT",
@@ -1539,8 +1521,17 @@
       "base_asset": "DCTY",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
+      "funding_rate": "-0.000126",
+      "funding_timestamp_ms": 1797066850130
+    },
+    {
+      "symbol": "DEEPSEEKSTOCK_USDT",
+      "pair": "DEEPSEEKSTOCK/USDT",
+      "base_asset": "DEEPSEEKSTOCK",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
       "funding_rate": "0.0002",
-      "funding_timestamp_ms": 1796219001932
+      "funding_timestamp_ms": 1797066849963
     },
     {
       "symbol": "DEEP_USDT",
@@ -1549,7 +1540,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002427
+      "funding_timestamp_ms": 1797066850743
     },
     {
       "symbol": "DEXE_USDT",
@@ -1557,8 +1548,8 @@
       "base_asset": "DEXE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002284
+      "funding_rate": "-6e-05",
+      "funding_timestamp_ms": 1797066850737
     },
     {
       "symbol": "DGAI_USDT",
@@ -1567,7 +1558,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002220
+      "funding_timestamp_ms": 1797066850732
     },
     {
       "symbol": "DIA_USDT",
@@ -1576,7 +1567,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002946
+      "funding_timestamp_ms": 1797066850372
     },
     {
       "symbol": "DODO_USDT",
@@ -1584,8 +1575,8 @@
       "base_asset": "DODO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000118",
-      "funding_timestamp_ms": 1796219002344
+      "funding_rate": "0.000356",
+      "funding_timestamp_ms": 1797066850342
     },
     {
       "symbol": "DOGE_USD",
@@ -1593,17 +1584,8 @@
       "base_asset": "DOGE",
       "quote_asset": "USD",
       "settle_asset": "DOGE",
-      "funding_rate": "2.1e-05",
-      "funding_timestamp_ms": 1796219002763
-    },
-    {
-      "symbol": "DOGE_USD1",
-      "pair": "DOGE/USD1",
-      "base_asset": "DOGE",
-      "quote_asset": "USD1",
-      "settle_asset": "USD1",
-      "funding_rate": "0.000133",
-      "funding_timestamp_ms": 1796219003584
+      "funding_rate": "4.4e-05",
+      "funding_timestamp_ms": 1797066850619
     },
     {
       "symbol": "DOGE_USDC",
@@ -1611,8 +1593,8 @@
       "base_asset": "DOGE",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "5.3e-05",
-      "funding_timestamp_ms": 1796219002675
+      "funding_rate": "-2e-06",
+      "funding_timestamp_ms": 1797066851030
     },
     {
       "symbol": "DOGE_USDT",
@@ -1620,8 +1602,8 @@
       "base_asset": "DOGE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "9e-06",
-      "funding_timestamp_ms": 1796219001910
+      "funding_rate": "1.3e-05",
+      "funding_timestamp_ms": 1797066850021
     },
     {
       "symbol": "DOGS_USDT",
@@ -1630,7 +1612,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002384
+      "funding_timestamp_ms": 1797066850809
     },
     {
       "symbol": "DOLO_USDT",
@@ -1639,7 +1621,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003094
+      "funding_timestamp_ms": 1797066850770
     },
     {
       "symbol": "DOOD_USDT",
@@ -1648,7 +1630,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002728
+      "funding_timestamp_ms": 1797066850189
     },
     {
       "symbol": "DOS_USDT",
@@ -1657,16 +1639,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002504
-    },
-    {
-      "symbol": "DOT_USD1",
-      "pair": "DOT/USD1",
-      "base_asset": "DOT",
-      "quote_asset": "USD1",
-      "settle_asset": "USD1",
-      "funding_rate": "9e-06",
-      "funding_timestamp_ms": 1796219003703
+      "funding_timestamp_ms": 1797066850499
     },
     {
       "symbol": "DOT_USDC",
@@ -1674,8 +1647,8 @@
       "base_asset": "DOT",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219003317
+      "funding_rate": "-4.1e-05",
+      "funding_timestamp_ms": 1797066851431
     },
     {
       "symbol": "DOT_USDT",
@@ -1683,8 +1656,8 @@
       "base_asset": "DOT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "9e-06",
-      "funding_timestamp_ms": 1796219001946
+      "funding_rate": "-0.000184",
+      "funding_timestamp_ms": 1797066850062
     },
     {
       "symbol": "DRIFT_USDT",
@@ -1693,7 +1666,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002415
+      "funding_timestamp_ms": 1797066851291
     },
     {
       "symbol": "DUSK_USDT",
@@ -1702,7 +1675,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002512
+      "funding_timestamp_ms": 1797066850601
     },
     {
       "symbol": "DYDX_USDT",
@@ -1710,8 +1683,8 @@
       "base_asset": "DYDX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002228
+      "funding_rate": "-7.7e-05",
+      "funding_timestamp_ms": 1797066850463
     },
     {
       "symbol": "DYM_USDT",
@@ -1720,7 +1693,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002543
+      "funding_timestamp_ms": 1797066850781
     },
     {
       "symbol": "EDEN_USDT",
@@ -1729,7 +1702,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002349
+      "funding_timestamp_ms": 1797066849987
     },
     {
       "symbol": "EDGE_USDT",
@@ -1737,8 +1710,8 @@
       "base_asset": "EDGE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000123",
-      "funding_timestamp_ms": 1796219002441
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850317
     },
     {
       "symbol": "EDU_USDT",
@@ -1746,8 +1719,8 @@
       "base_asset": "EDU",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "1.6e-05",
-      "funding_timestamp_ms": 1796219002257
+      "funding_rate": "0.0001",
+      "funding_timestamp_ms": 1797066850477
     },
     {
       "symbol": "EGLD_USDT",
@@ -1755,8 +1728,8 @@
       "base_asset": "EGLD",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002286
+      "funding_rate": "-4.5e-05",
+      "funding_timestamp_ms": 1797066850347
     },
     {
       "symbol": "EIGEN_USDT",
@@ -1764,8 +1737,8 @@
       "base_asset": "EIGEN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002098
+      "funding_rate": "-0.00013",
+      "funding_timestamp_ms": 1797066850246
     },
     {
       "symbol": "ELSA_USDT",
@@ -1773,17 +1746,8 @@
       "base_asset": "ELSA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "8.9e-05",
-      "funding_timestamp_ms": 1796219002047
-    },
-    {
-      "symbol": "ENA_USD1",
-      "pair": "ENA/USD1",
-      "base_asset": "ENA",
-      "quote_asset": "USD1",
-      "settle_asset": "USD1",
-      "funding_rate": "4.1e-05",
-      "funding_timestamp_ms": 1796219003595
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850196
     },
     {
       "symbol": "ENA_USDC",
@@ -1792,7 +1756,7 @@
       "quote_asset": "USDC",
       "settle_asset": "USDC",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002563
+      "funding_timestamp_ms": 1797066850984
     },
     {
       "symbol": "ENA_USDT",
@@ -1800,8 +1764,8 @@
       "base_asset": "ENA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4.1e-05",
-      "funding_timestamp_ms": 1796219001921
+      "funding_rate": "-6e-06",
+      "funding_timestamp_ms": 1797066850000
     },
     {
       "symbol": "ENJ_USDT",
@@ -1809,8 +1773,8 @@
       "base_asset": "ENJ",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002438
+      "funding_rate": "-6.7e-05",
+      "funding_timestamp_ms": 1797066850700
     },
     {
       "symbol": "ENSO_USDT",
@@ -1818,8 +1782,8 @@
       "base_asset": "ENSO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000109",
-      "funding_timestamp_ms": 1796219002234
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850842
     },
     {
       "symbol": "ENS_USDT",
@@ -1827,8 +1791,8 @@
       "base_asset": "ENS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002485
+      "funding_rate": "-0.000131",
+      "funding_timestamp_ms": 1797066850852
     },
     {
       "symbol": "ERA_USDT",
@@ -1836,8 +1800,8 @@
       "base_asset": "ERA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-2.7e-05",
-      "funding_timestamp_ms": 1796219002250
+      "funding_rate": "-0.000776",
+      "funding_timestamp_ms": 1797066850318
     },
     {
       "symbol": "ESPORTS_USDT",
@@ -1846,7 +1810,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002160
+      "funding_timestamp_ms": 1797066850300
     },
     {
       "symbol": "ESP_USDT",
@@ -1854,8 +1818,8 @@
       "base_asset": "ESP",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000115",
-      "funding_timestamp_ms": 1796219002183
+      "funding_rate": "-1.6e-05",
+      "funding_timestamp_ms": 1797066850503
     },
     {
       "symbol": "ETC_USDT",
@@ -1863,8 +1827,8 @@
       "base_asset": "ETC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "7.3e-05",
-      "funding_timestamp_ms": 1796219002170
+      "funding_rate": "-0.000117",
+      "funding_timestamp_ms": 1797066850241
     },
     {
       "symbol": "ETHFI_USDT",
@@ -1872,8 +1836,8 @@
       "base_asset": "ETHFI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4.3e-05",
-      "funding_timestamp_ms": 1796219002028
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850208
     },
     {
       "symbol": "ETHW_USDT",
@@ -1882,7 +1846,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002759
+      "funding_timestamp_ms": 1797066850509
     },
     {
       "symbol": "ETH_USD",
@@ -1890,8 +1854,8 @@
       "base_asset": "ETH",
       "quote_asset": "USD",
       "settle_asset": "ETH",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002143
+      "funding_rate": "2e-06",
+      "funding_timestamp_ms": 1797066850224
     },
     {
       "symbol": "ETH_USD1",
@@ -1899,8 +1863,8 @@
       "base_asset": "ETH",
       "quote_asset": "USD1",
       "settle_asset": "USD1",
-      "funding_rate": "-0.000128",
-      "funding_timestamp_ms": 1796219003333
+      "funding_rate": "0.0002",
+      "funding_timestamp_ms": 1797066848826
     },
     {
       "symbol": "ETH_USDC",
@@ -1908,8 +1872,8 @@
       "base_asset": "ETH",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "5.2e-05",
-      "funding_timestamp_ms": 1796219002158
+      "funding_rate": "2e-06",
+      "funding_timestamp_ms": 1797066850316
     },
     {
       "symbol": "ETH_USDT",
@@ -1917,8 +1881,8 @@
       "base_asset": "ETH",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "9e-05",
-      "funding_timestamp_ms": 1796219001875
+      "funding_rate": "-3e-06",
+      "funding_timestamp_ms": 1797066849963
     },
     {
       "symbol": "EUL_USDT",
@@ -1926,8 +1890,8 @@
       "base_asset": "EUL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.002033",
-      "funding_timestamp_ms": 1796219001911
+      "funding_rate": "-0.000226",
+      "funding_timestamp_ms": 1797066850261
     },
     {
       "symbol": "EUR_USDT",
@@ -1936,7 +1900,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0",
-      "funding_timestamp_ms": 1796219002316
+      "funding_timestamp_ms": 1797066850501
     },
     {
       "symbol": "EVAA_USDT",
@@ -1944,8 +1908,8 @@
       "base_asset": "EVAA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000551",
-      "funding_timestamp_ms": 1796219001875
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066849964
     },
     {
       "symbol": "FARTCOIN_USDC",
@@ -1953,8 +1917,8 @@
       "base_asset": "FARTCOIN",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003433
+      "funding_rate": "-5.7e-05",
+      "funding_timestamp_ms": 1797066851436
     },
     {
       "symbol": "FARTCOIN_USDT",
@@ -1963,7 +1927,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002007
+      "funding_timestamp_ms": 1797066850104
     },
     {
       "symbol": "FET_USDT",
@@ -1971,8 +1935,8 @@
       "base_asset": "FET",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4e-05",
-      "funding_timestamp_ms": 1796219001985
+      "funding_rate": "9.6e-05",
+      "funding_timestamp_ms": 1797066850089
     },
     {
       "symbol": "FF_USDT",
@@ -1981,7 +1945,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002086
+      "funding_timestamp_ms": 1797066850158
     },
     {
       "symbol": "FHE_USDT",
@@ -1989,8 +1953,8 @@
       "base_asset": "FHE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002356
+      "funding_rate": "8.5e-05",
+      "funding_timestamp_ms": 1797066850113
     },
     {
       "symbol": "FIDA_USDT",
@@ -1999,7 +1963,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002934
+      "funding_timestamp_ms": 1797066851009
     },
     {
       "symbol": "FIGHT_USDT",
@@ -2007,8 +1971,8 @@
       "base_asset": "FIGHT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000537",
-      "funding_timestamp_ms": 1796219001876
+      "funding_rate": "0.000671",
+      "funding_timestamp_ms": 1797066849988
     },
     {
       "symbol": "FILECOIN_USDT",
@@ -2016,8 +1980,8 @@
       "base_asset": "FILECOIN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002071
+      "funding_rate": "-3.3e-05",
+      "funding_timestamp_ms": 1797066850127
     },
     {
       "symbol": "FLOAT_USDT",
@@ -2026,7 +1990,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0002",
-      "funding_timestamp_ms": 1796219001997
+      "funding_timestamp_ms": 1797066850186
     },
     {
       "symbol": "FLOCK_USDT",
@@ -2035,7 +1999,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002296
+      "funding_timestamp_ms": 1797066850982
     },
     {
       "symbol": "FLOKI_USDT",
@@ -2043,8 +2007,8 @@
       "base_asset": "FLOKI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "2.4e-05",
-      "funding_timestamp_ms": 1796219002158
+      "funding_rate": "7.6e-05",
+      "funding_timestamp_ms": 1797066850289
     },
     {
       "symbol": "FLOW_USDT",
@@ -2053,7 +2017,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002325
+      "funding_timestamp_ms": 1797066850755
     },
     {
       "symbol": "FLR_USDT",
@@ -2062,7 +2026,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002665
+      "funding_timestamp_ms": 1797066850528
     },
     {
       "symbol": "FLUID_USDT",
@@ -2071,7 +2035,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002361
+      "funding_timestamp_ms": 1797066850982
     },
     {
       "symbol": "FLUX_USDT",
@@ -2079,8 +2043,8 @@
       "base_asset": "FLUX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002611
+      "funding_rate": "3.5e-05",
+      "funding_timestamp_ms": 1797066850906
     },
     {
       "symbol": "FOGO_USDT",
@@ -2089,7 +2053,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002294
+      "funding_timestamp_ms": 1797066850502
     },
     {
       "symbol": "FOLKS_USDT",
@@ -2098,7 +2062,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002166
+      "funding_timestamp_ms": 1797066850442
     },
     {
       "symbol": "FORM_USDT",
@@ -2107,7 +2071,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002720
+      "funding_timestamp_ms": 1797066850405
     },
     {
       "symbol": "FRAX_USDT",
@@ -2116,7 +2080,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003332
+      "funding_timestamp_ms": 1797066848661
     },
     {
       "symbol": "F_USDT",
@@ -2125,7 +2089,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002921
+      "funding_timestamp_ms": 1797066850708
     },
     {
       "symbol": "GALA_USDT",
@@ -2133,8 +2097,8 @@
       "base_asset": "GALA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "9.3e-05",
-      "funding_timestamp_ms": 1796219002130
+      "funding_rate": "-0.000125",
+      "funding_timestamp_ms": 1797066850283
     },
     {
       "symbol": "GANG_USDT",
@@ -2143,7 +2107,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0002",
-      "funding_timestamp_ms": 1796219002048
+      "funding_timestamp_ms": 1797066850246
     },
     {
       "symbol": "GAS_USDT",
@@ -2151,8 +2115,8 @@
       "base_asset": "GAS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000513",
-      "funding_timestamp_ms": 1796219002302
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066851171
     },
     {
       "symbol": "GBP_USDT",
@@ -2160,8 +2124,8 @@
       "base_asset": "GBP",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.00013",
-      "funding_timestamp_ms": 1796219002606
+      "funding_rate": "-6.7e-05",
+      "funding_timestamp_ms": 1797066850854
     },
     {
       "symbol": "GENIUS_USDT",
@@ -2170,7 +2134,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002845
+      "funding_timestamp_ms": 1797066850843
     },
     {
       "symbol": "GIGGLE_USDT",
@@ -2178,8 +2142,8 @@
       "base_asset": "GIGGLE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000131",
-      "funding_timestamp_ms": 1796219002453
+      "funding_rate": "0.000112",
+      "funding_timestamp_ms": 1797066850052
     },
     {
       "symbol": "GLM_USDT",
@@ -2187,8 +2151,8 @@
       "base_asset": "GLM",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002909
+      "funding_rate": "-0.00016",
+      "funding_timestamp_ms": 1797066850689
     },
     {
       "symbol": "GMT_USDT",
@@ -2196,8 +2160,8 @@
       "base_asset": "GMT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002752
+      "funding_rate": "1.3e-05",
+      "funding_timestamp_ms": 1797066851144
     },
     {
       "symbol": "GMX_USDT",
@@ -2205,8 +2169,8 @@
       "base_asset": "GMX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002380
+      "funding_rate": "7e-06",
+      "funding_timestamp_ms": 1797066850687
     },
     {
       "symbol": "GOAT_USDT",
@@ -2215,7 +2179,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002695
+      "funding_timestamp_ms": 1797066850834
     },
     {
       "symbol": "GPS_USDT",
@@ -2224,7 +2188,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002622
+      "funding_timestamp_ms": 1797066850643
     },
     {
       "symbol": "GRAM_USDT",
@@ -2232,8 +2196,8 @@
       "base_asset": "GRAM",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "2.1e-05",
-      "funding_timestamp_ms": 1796219002041
+      "funding_rate": "-9.1e-05",
+      "funding_timestamp_ms": 1797066850295
     },
     {
       "symbol": "GRASS_USDT",
@@ -2242,7 +2206,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002071
+      "funding_timestamp_ms": 1797066850080
     },
     {
       "symbol": "GRIFFAIN_USDT",
@@ -2250,8 +2214,8 @@
       "base_asset": "GRIFFAIN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000181",
-      "funding_timestamp_ms": 1796219002562
+      "funding_rate": "0.000186",
+      "funding_timestamp_ms": 1797066850766
     },
     {
       "symbol": "GRT_USDT",
@@ -2259,8 +2223,8 @@
       "base_asset": "GRT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "7.8e-05",
-      "funding_timestamp_ms": 1796219002281
+      "funding_rate": "-7.3e-05",
+      "funding_timestamp_ms": 1797066850478
     },
     {
       "symbol": "GRVT_USDT",
@@ -2269,7 +2233,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002196
+      "funding_timestamp_ms": 1797066850539
     },
     {
       "symbol": "GTC_USDT",
@@ -2277,8 +2241,8 @@
       "base_asset": "GTC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.001423",
-      "funding_timestamp_ms": 1796219002523
+      "funding_rate": "-0.000267",
+      "funding_timestamp_ms": 1797066850895
     },
     {
       "symbol": "GUA_USDT",
@@ -2286,8 +2250,8 @@
       "base_asset": "GUA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000298",
-      "funding_timestamp_ms": 1796219002166
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850368
     },
     {
       "symbol": "GUN_USDT",
@@ -2296,7 +2260,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002473
+      "funding_timestamp_ms": 1797066850709
     },
     {
       "symbol": "GWEI_USDT",
@@ -2305,7 +2269,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002732
+      "funding_timestamp_ms": 1797066850314
     },
     {
       "symbol": "G_USDT",
@@ -2314,7 +2278,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002945
+      "funding_timestamp_ms": 1797066850980
     },
     {
       "symbol": "HAEDAL_USDT",
@@ -2323,7 +2287,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002284
+      "funding_timestamp_ms": 1797066850813
     },
     {
       "symbol": "HAJIMI_USDT",
@@ -2331,8 +2295,8 @@
       "base_asset": "HAJIMI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000335",
-      "funding_timestamp_ms": 1796219002371
+      "funding_rate": "0.000132",
+      "funding_timestamp_ms": 1797066850856
     },
     {
       "symbol": "HANA_USDT",
@@ -2340,8 +2304,8 @@
       "base_asset": "HANA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001910
+      "funding_rate": "0.000186",
+      "funding_timestamp_ms": 1797066850518
     },
     {
       "symbol": "HBAR_USDC",
@@ -2349,8 +2313,8 @@
       "base_asset": "HBAR",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002951
+      "funding_rate": "-0.000174",
+      "funding_timestamp_ms": 1797066851421
     },
     {
       "symbol": "HBAR_USDT",
@@ -2358,8 +2322,8 @@
       "base_asset": "HBAR",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-9e-06",
-      "funding_timestamp_ms": 1796219001958
+      "funding_rate": "-0.000127",
+      "funding_timestamp_ms": 1797066850064
     },
     {
       "symbol": "HEI_USDT",
@@ -2367,8 +2331,8 @@
       "base_asset": "HEI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002451
+      "funding_rate": "0.001587",
+      "funding_timestamp_ms": 1797066850065
     },
     {
       "symbol": "HEMI_USDT",
@@ -2377,7 +2341,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002438
+      "funding_timestamp_ms": 1797066850268
     },
     {
       "symbol": "HIVE_USDT",
@@ -2385,8 +2349,8 @@
       "base_asset": "HIVE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002897
+      "funding_rate": "-0.000327",
+      "funding_timestamp_ms": 1797066850637
     },
     {
       "symbol": "HMSTR_USDT",
@@ -2394,8 +2358,8 @@
       "base_asset": "HMSTR",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-2.1e-05",
-      "funding_timestamp_ms": 1796219002319
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850877
     },
     {
       "symbol": "HNT_USDT",
@@ -2404,7 +2368,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002337
+      "funding_timestamp_ms": 1797066850563
     },
     {
       "symbol": "HOLO_USDT",
@@ -2413,7 +2377,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002834
+      "funding_timestamp_ms": 1797066851098
     },
     {
       "symbol": "HOME_USDT",
@@ -2421,8 +2385,8 @@
       "base_asset": "HOME",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000113",
-      "funding_timestamp_ms": 1796219002387
+      "funding_rate": "0.000134",
+      "funding_timestamp_ms": 1797066850545
     },
     {
       "symbol": "HOT_USDT",
@@ -2431,7 +2395,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002501
+      "funding_timestamp_ms": 1797066850846
     },
     {
       "symbol": "HUMA_USDT",
@@ -2439,8 +2403,8 @@
       "base_asset": "HUMA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000183",
-      "funding_timestamp_ms": 1796219002111
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850467
     },
     {
       "symbol": "HYPER_USDT",
@@ -2449,7 +2413,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003023
+      "funding_timestamp_ms": 1797066850987
     },
     {
       "symbol": "HYPE_USD1",
@@ -2458,7 +2422,7 @@
       "quote_asset": "USD1",
       "settle_asset": "USD1",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003587
+      "funding_timestamp_ms": 1797066848937
     },
     {
       "symbol": "HYPE_USDC",
@@ -2467,7 +2431,7 @@
       "quote_asset": "USDC",
       "settle_asset": "USDC",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002474
+      "funding_timestamp_ms": 1797066850789
     },
     {
       "symbol": "HYPE_USDT",
@@ -2476,7 +2440,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001896
+      "funding_timestamp_ms": 1797066849989
     },
     {
       "symbol": "H_USDT",
@@ -2484,8 +2448,8 @@
       "base_asset": "H",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001921
+      "funding_rate": "0.000238",
+      "funding_timestamp_ms": 1797066850139
     },
     {
       "symbol": "ICNT_USDT",
@@ -2494,7 +2458,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001947
+      "funding_timestamp_ms": 1797066850185
     },
     {
       "symbol": "ICP_USDT",
@@ -2502,8 +2466,8 @@
       "base_asset": "ICP",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219001984
+      "funding_rate": "-1.8e-05",
+      "funding_timestamp_ms": 1797066850091
     },
     {
       "symbol": "IDOL_USDT",
@@ -2512,7 +2476,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001960
+      "funding_timestamp_ms": 1797066850151
     },
     {
       "symbol": "ID_USDT",
@@ -2520,8 +2484,8 @@
       "base_asset": "ID",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000269",
-      "funding_timestamp_ms": 1796219002286
+      "funding_rate": "4.7e-05",
+      "funding_timestamp_ms": 1797066851063
     },
     {
       "symbol": "ILV_USDT",
@@ -2529,8 +2493,8 @@
       "base_asset": "ILV",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002748
+      "funding_rate": "-3.7e-05",
+      "funding_timestamp_ms": 1797066850802
     },
     {
       "symbol": "IMX_USDT",
@@ -2539,7 +2503,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002423
+      "funding_timestamp_ms": 1797066850617
     },
     {
       "symbol": "INIT_USDT",
@@ -2548,7 +2512,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002029
+      "funding_timestamp_ms": 1797066850054
     },
     {
       "symbol": "INJ_USDC",
@@ -2556,8 +2520,8 @@
       "base_asset": "INJ",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "-5.5e-05",
-      "funding_timestamp_ms": 1796219002955
+      "funding_rate": "-0.000284",
+      "funding_timestamp_ms": 1797066851300
     },
     {
       "symbol": "INJ_USDT",
@@ -2565,8 +2529,8 @@
       "base_asset": "INJ",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000113",
-      "funding_timestamp_ms": 1796219001932
+      "funding_rate": "-0.000149",
+      "funding_timestamp_ms": 1797066850051
     },
     {
       "symbol": "INX_USDT",
@@ -2574,8 +2538,8 @@
       "base_asset": "INX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002313
+      "funding_rate": "0.000198",
+      "funding_timestamp_ms": 1797066850583
     },
     {
       "symbol": "IN_USDT",
@@ -2583,8 +2547,8 @@
       "base_asset": "IN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000133",
-      "funding_timestamp_ms": 1796219002833
+      "funding_rate": "0.000103",
+      "funding_timestamp_ms": 1797066850490
     },
     {
       "symbol": "IOST_USDT",
@@ -2592,8 +2556,8 @@
       "base_asset": "IOST",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002478
+      "funding_rate": "-6.9e-05",
+      "funding_timestamp_ms": 1797066850754
     },
     {
       "symbol": "IOTA_USDT",
@@ -2601,8 +2565,8 @@
       "base_asset": "IOTA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-1.2e-05",
-      "funding_timestamp_ms": 1796219002499
+      "funding_rate": "-0.000238",
+      "funding_timestamp_ms": 1797066850539
     },
     {
       "symbol": "IOTX_USDT",
@@ -2610,8 +2574,8 @@
       "base_asset": "IOTX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002639
+      "funding_rate": "-0.001752",
+      "funding_timestamp_ms": 1797066850047
     },
     {
       "symbol": "IO_USDT",
@@ -2620,7 +2584,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002351
+      "funding_timestamp_ms": 1797066850637
     },
     {
       "symbol": "IRYS_USDT",
@@ -2629,7 +2593,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002195
+      "funding_timestamp_ms": 1797066850411
     },
     {
       "symbol": "JASMY_USDT",
@@ -2637,8 +2601,8 @@
       "base_asset": "JASMY",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002148
+      "funding_rate": "-9.5e-05",
+      "funding_timestamp_ms": 1797066850279
     },
     {
       "symbol": "JCT_USDT",
@@ -2646,8 +2610,8 @@
       "base_asset": "JCT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.00011",
-      "funding_timestamp_ms": 1796219001920
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850127
     },
     {
       "symbol": "JELLYJELLY_USDT",
@@ -2655,8 +2619,8 @@
       "base_asset": "JELLYJELLY",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "9.2e-05",
-      "funding_timestamp_ms": 1796219002369
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850073
     },
     {
       "symbol": "JOE_USDT",
@@ -2664,8 +2628,8 @@
       "base_asset": "JOE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002933
+      "funding_rate": "-0.00305",
+      "funding_timestamp_ms": 1797066850102
     },
     {
       "symbol": "JPY_USDT",
@@ -2673,8 +2637,8 @@
       "base_asset": "JPY",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000115",
-      "funding_timestamp_ms": 1796219002584
+      "funding_rate": "-0.000134",
+      "funding_timestamp_ms": 1797066851432
     },
     {
       "symbol": "JST_USDT",
@@ -2682,8 +2646,8 @@
       "base_asset": "JST",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002157
+      "funding_rate": "-5e-05",
+      "funding_timestamp_ms": 1797066850467
     },
     {
       "symbol": "JTO_USDT",
@@ -2691,8 +2655,8 @@
       "base_asset": "JTO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4.2e-05",
-      "funding_timestamp_ms": 1796219002144
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850197
     },
     {
       "symbol": "JUP_USDT",
@@ -2700,8 +2664,8 @@
       "base_asset": "JUP",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-3.2e-05",
-      "funding_timestamp_ms": 1796219002040
+      "funding_rate": "1.8e-05",
+      "funding_timestamp_ms": 1797066850138
     },
     {
       "symbol": "KAIA_USDT",
@@ -2709,8 +2673,8 @@
       "base_asset": "KAIA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000133",
-      "funding_timestamp_ms": 1796219002827
+      "funding_rate": "2.5e-05",
+      "funding_timestamp_ms": 1797066851087
     },
     {
       "symbol": "KAITO_USDT",
@@ -2719,7 +2683,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002275
+      "funding_timestamp_ms": 1797066850332
     },
     {
       "symbol": "KAS_USDT",
@@ -2728,7 +2692,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002107
+      "funding_timestamp_ms": 1797066850161
     },
     {
       "symbol": "KAT_USDT",
@@ -2736,8 +2700,8 @@
       "base_asset": "KAT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002591
+      "funding_rate": "-0.000252",
+      "funding_timestamp_ms": 1797066850482
     },
     {
       "symbol": "KAVA_USDT",
@@ -2745,8 +2709,8 @@
       "base_asset": "KAVA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002238
+      "funding_rate": "1.2e-05",
+      "funding_timestamp_ms": 1797066850696
     },
     {
       "symbol": "KERNEL_USDT",
@@ -2755,7 +2719,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002802
+      "funding_timestamp_ms": 1797066850431
     },
     {
       "symbol": "KGEN_USDT",
@@ -2764,7 +2728,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002517
+      "funding_timestamp_ms": 1797066850433
     },
     {
       "symbol": "KIMCHI_USDT",
@@ -2772,8 +2736,8 @@
       "base_asset": "KIMCHI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000128",
-      "funding_timestamp_ms": 1796219002062
+      "funding_rate": "-0.000133",
+      "funding_timestamp_ms": 1797066850248
     },
     {
       "symbol": "KIMISTOCK_USDT",
@@ -2782,7 +2746,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002980
+      "funding_timestamp_ms": 1797066851004
     },
     {
       "symbol": "KITE_USDT",
@@ -2790,8 +2754,8 @@
       "base_asset": "KITE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002203
+      "funding_rate": "-0.000323",
+      "funding_timestamp_ms": 1797066850077
     },
     {
       "symbol": "KMNO_USDT",
@@ -2799,8 +2763,8 @@
       "base_asset": "KMNO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "1.3e-05",
-      "funding_timestamp_ms": 1796219002791
+      "funding_rate": "-0.000193",
+      "funding_timestamp_ms": 1797066850738
     },
     {
       "symbol": "KNC_USDT",
@@ -2808,8 +2772,8 @@
       "base_asset": "KNC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002845
+      "funding_rate": "-0.000399",
+      "funding_timestamp_ms": 1797066850634
     },
     {
       "symbol": "KNTQ_USDT",
@@ -2817,8 +2781,8 @@
       "base_asset": "KNTQ",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000137",
-      "funding_timestamp_ms": 1796219002018
+      "funding_rate": "0.000128",
+      "funding_timestamp_ms": 1797066850421
     },
     {
       "symbol": "KOMA_USDT",
@@ -2826,17 +2790,8 @@
       "base_asset": "KOMA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002792
-    },
-    {
-      "symbol": "KOR_USDT",
-      "pair": "KOR/USDT",
-      "base_asset": "KOR",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "funding_rate": "0.0002",
-      "funding_timestamp_ms": 1796219001955
+      "funding_rate": "0.000822",
+      "funding_timestamp_ms": 1797066850743
     },
     {
       "symbol": "KSM_USDT",
@@ -2844,8 +2799,8 @@
       "base_asset": "KSM",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-1.6e-05",
-      "funding_timestamp_ms": 1796219002550
+      "funding_rate": "-0.000264",
+      "funding_timestamp_ms": 1797066850846
     },
     {
       "symbol": "LAB_USDT",
@@ -2854,7 +2809,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002007
+      "funding_timestamp_ms": 1797066850092
     },
     {
       "symbol": "LAYER_USDT",
@@ -2862,8 +2817,8 @@
       "base_asset": "LAYER",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002674
+      "funding_rate": "-4.3e-05",
+      "funding_timestamp_ms": 1797066850767
     },
     {
       "symbol": "LA_USDT",
@@ -2871,8 +2826,8 @@
       "base_asset": "LA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002676
+      "funding_rate": "-5e-05",
+      "funding_timestamp_ms": 1797066850355
     },
     {
       "symbol": "LDO_USDT",
@@ -2880,8 +2835,8 @@
       "base_asset": "LDO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "6.6e-05",
-      "funding_timestamp_ms": 1796219002095
+      "funding_rate": "-3.2e-05",
+      "funding_timestamp_ms": 1797066850243
     },
     {
       "symbol": "LIGHT_USDT",
@@ -2889,8 +2844,8 @@
       "base_asset": "LIGHT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000112",
-      "funding_timestamp_ms": 1796219001936
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850492
     },
     {
       "symbol": "LINEA_USDT",
@@ -2898,8 +2853,8 @@
       "base_asset": "LINEA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "3.3e-05",
-      "funding_timestamp_ms": 1796219002512
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850717
     },
     {
       "symbol": "LINK_USD",
@@ -2907,17 +2862,8 @@
       "base_asset": "LINK",
       "quote_asset": "USD",
       "settle_asset": "LINK",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002544
-    },
-    {
-      "symbol": "LINK_USD1",
-      "pair": "LINK/USD1",
-      "base_asset": "LINK",
-      "quote_asset": "USD1",
-      "settle_asset": "USD1",
-      "funding_rate": "5.3e-05",
-      "funding_timestamp_ms": 1796219003590
+      "funding_rate": "2.1e-05",
+      "funding_timestamp_ms": 1797066850809
     },
     {
       "symbol": "LINK_USDC",
@@ -2925,8 +2871,8 @@
       "base_asset": "LINK",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "3e-06",
-      "funding_timestamp_ms": 1796219002583
+      "funding_rate": "2.7e-05",
+      "funding_timestamp_ms": 1797066850745
     },
     {
       "symbol": "LINK_USDT",
@@ -2934,8 +2880,8 @@
       "base_asset": "LINK",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5.3e-05",
-      "funding_timestamp_ms": 1796219001904
+      "funding_rate": "5.6e-05",
+      "funding_timestamp_ms": 1797066849999
     },
     {
       "symbol": "LISTA_USDT",
@@ -2943,8 +2889,8 @@
       "base_asset": "LISTA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002012
+      "funding_rate": "-8.3e-05",
+      "funding_timestamp_ms": 1797066850501
     },
     {
       "symbol": "LIT_USDT",
@@ -2953,7 +2899,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001959
+      "funding_timestamp_ms": 1797066850115
     },
     {
       "symbol": "LONGXIA_USDT",
@@ -2961,8 +2907,8 @@
       "base_asset": "LONGXIA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000359",
-      "funding_timestamp_ms": 1796219002607
+      "funding_rate": "0.000149",
+      "funding_timestamp_ms": 1797066850029
     },
     {
       "symbol": "LPT_USDT",
@@ -2971,7 +2917,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002538
+      "funding_timestamp_ms": 1797066850800
     },
     {
       "symbol": "LQTY_USDT",
@@ -2980,7 +2926,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002396
+      "funding_timestamp_ms": 1797066850657
     },
     {
       "symbol": "LSK_USDT",
@@ -2988,8 +2934,8 @@
       "base_asset": "LSK",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-6e-06",
-      "funding_timestamp_ms": 1796219002230
+      "funding_rate": "-0.000201",
+      "funding_timestamp_ms": 1797066850369
     },
     {
       "symbol": "LTC_USD",
@@ -2998,7 +2944,7 @@
       "quote_asset": "USD",
       "settle_asset": "LTC",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002685
+      "funding_timestamp_ms": 1797066850649
     },
     {
       "symbol": "LTC_USDT",
@@ -3006,8 +2952,8 @@
       "base_asset": "LTC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "1.9e-05",
-      "funding_timestamp_ms": 1796219001945
+      "funding_rate": "-1.4e-05",
+      "funding_timestamp_ms": 1797066850012
     },
     {
       "symbol": "LUMIA_USDT",
@@ -3016,7 +2962,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002883
+      "funding_timestamp_ms": 1797066850379
     },
     {
       "symbol": "LUNANEW_USDT",
@@ -3025,7 +2971,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002463
+      "funding_timestamp_ms": 1797066850306
     },
     {
       "symbol": "LUNC_USDT",
@@ -3033,8 +2979,8 @@
       "base_asset": "LUNC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000311",
-      "funding_timestamp_ms": 1796219002111
+      "funding_rate": "9.1e-05",
+      "funding_timestamp_ms": 1797066850228
     },
     {
       "symbol": "LYN_USDT",
@@ -3042,8 +2988,8 @@
       "base_asset": "LYN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "8.9e-05",
-      "funding_timestamp_ms": 1796219001997
+      "funding_rate": "0.000113",
+      "funding_timestamp_ms": 1797066850270
     },
     {
       "symbol": "MAGIC_USDT",
@@ -3052,7 +2998,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002270
+      "funding_timestamp_ms": 1797066850552
     },
     {
       "symbol": "MAGMA_USDT",
@@ -3060,8 +3006,8 @@
       "base_asset": "MAGMA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "8.2e-05",
-      "funding_timestamp_ms": 1796219002262
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850444
     },
     {
       "symbol": "MANA_USDT",
@@ -3069,8 +3015,8 @@
       "base_asset": "MANA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002551
+      "funding_rate": "4.7e-05",
+      "funding_timestamp_ms": 1797066850635
     },
     {
       "symbol": "MANTA_USDT",
@@ -3079,7 +3025,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002412
+      "funding_timestamp_ms": 1797066850650
     },
     {
       "symbol": "MANTRA_USDT",
@@ -3087,8 +3033,8 @@
       "base_asset": "MANTRA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000133",
-      "funding_timestamp_ms": 1796219002095
+      "funding_rate": "-0.000306",
+      "funding_timestamp_ms": 1797066850271
     },
     {
       "symbol": "MARSCOIN_USDT",
@@ -3096,8 +3042,8 @@
       "base_asset": "MARSCOIN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.0002",
-      "funding_timestamp_ms": 1796219002066
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850137
     },
     {
       "symbol": "MASK_USDT",
@@ -3106,7 +3052,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002553
+      "funding_timestamp_ms": 1797066850825
     },
     {
       "symbol": "MAVIA_USDT",
@@ -3114,8 +3060,8 @@
       "base_asset": "MAVIA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000311",
-      "funding_timestamp_ms": 1796219002825
+      "funding_rate": "0.000446",
+      "funding_timestamp_ms": 1797066850543
     },
     {
       "symbol": "MAV_USDT",
@@ -3123,8 +3069,8 @@
       "base_asset": "MAV",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002998
+      "funding_rate": "9.4e-05",
+      "funding_timestamp_ms": 1797066850733
     },
     {
       "symbol": "MEGA_USDT",
@@ -3133,7 +3079,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002285
+      "funding_timestamp_ms": 1797066850776
     },
     {
       "symbol": "MELANIA_USDT",
@@ -3142,7 +3088,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002016
+      "funding_timestamp_ms": 1797066850810
     },
     {
       "symbol": "MEME_USDT",
@@ -3150,8 +3096,8 @@
       "base_asset": "MEME",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.019577",
-      "funding_timestamp_ms": 1796219001888
+      "funding_rate": "-0.000587",
+      "funding_timestamp_ms": 1797066850221
     },
     {
       "symbol": "MERL_USDT",
@@ -3160,7 +3106,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002576
+      "funding_timestamp_ms": 1797066850971
     },
     {
       "symbol": "METIS_USDT",
@@ -3168,8 +3114,8 @@
       "base_asset": "METIS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002617
+      "funding_rate": "-0.000133",
+      "funding_timestamp_ms": 1797066850761
     },
     {
       "symbol": "MET_USDT",
@@ -3178,7 +3124,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002226
+      "funding_timestamp_ms": 1797066850469
     },
     {
       "symbol": "MEW_USDT",
@@ -3187,7 +3133,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002619
+      "funding_timestamp_ms": 1797066850531
     },
     {
       "symbol": "ME_USDT",
@@ -3195,8 +3141,8 @@
       "base_asset": "ME",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-4.6e-05",
-      "funding_timestamp_ms": 1796219002561
+      "funding_rate": "-5.1e-05",
+      "funding_timestamp_ms": 1797066850765
     },
     {
       "symbol": "MINA_USDT",
@@ -3205,7 +3151,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002502
+      "funding_timestamp_ms": 1797066850702
     },
     {
       "symbol": "MIRA_USDT",
@@ -3213,8 +3159,8 @@
       "base_asset": "MIRA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000332",
-      "funding_timestamp_ms": 1796219002588
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850531
     },
     {
       "symbol": "MMT_USDT",
@@ -3222,8 +3168,8 @@
       "base_asset": "MMT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000216",
-      "funding_timestamp_ms": 1796219002031
+      "funding_rate": "-2e-06",
+      "funding_timestamp_ms": 1797066850213
     },
     {
       "symbol": "MNT_USDT",
@@ -3231,8 +3177,8 @@
       "base_asset": "MNT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002156
+      "funding_rate": "-0.000953",
+      "funding_timestamp_ms": 1797066850276
     },
     {
       "symbol": "MOCA_USDT",
@@ -3241,7 +3187,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003428
+      "funding_timestamp_ms": 1797066850972
     },
     {
       "symbol": "MONAD_USDT",
@@ -3249,8 +3195,8 @@
       "base_asset": "MONAD",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000249",
-      "funding_timestamp_ms": 1796219001987
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850257
     },
     {
       "symbol": "MOODENG_USDT",
@@ -3259,7 +3205,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002425
+      "funding_timestamp_ms": 1797066850618
     },
     {
       "symbol": "MORPHO_USDT",
@@ -3268,7 +3214,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002273
+      "funding_timestamp_ms": 1797066850490
     },
     {
       "symbol": "MOVE_USDT",
@@ -3276,8 +3222,8 @@
       "base_asset": "MOVE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-5.4e-05",
-      "funding_timestamp_ms": 1796219002261
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850490
     },
     {
       "symbol": "MOVR_USDT",
@@ -3286,7 +3232,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002239
+      "funding_timestamp_ms": 1797066850138
     },
     {
       "symbol": "MTL_USDT",
@@ -3294,8 +3240,8 @@
       "base_asset": "MTL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002850
+      "funding_rate": "4.5e-05",
+      "funding_timestamp_ms": 1797066851338
     },
     {
       "symbol": "MUBARAK_USDT",
@@ -3304,7 +3250,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002241
+      "funding_timestamp_ms": 1797066850293
     },
     {
       "symbol": "MYX_USDT",
@@ -3313,7 +3259,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001932
+      "funding_timestamp_ms": 1797066850025
     },
     {
       "symbol": "M_USDT",
@@ -3321,8 +3267,8 @@
       "base_asset": "M",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000215",
-      "funding_timestamp_ms": 1796219002427
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850555
     },
     {
       "symbol": "NAORIS_USDT",
@@ -3330,17 +3276,8 @@
       "base_asset": "NAORIS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000152",
-      "funding_timestamp_ms": 1796219002402
-    },
-    {
-      "symbol": "NEAR_USD1",
-      "pair": "NEAR/USD1",
-      "base_asset": "NEAR",
-      "quote_asset": "USD1",
-      "settle_asset": "USD1",
-      "funding_rate": "-0.0002",
-      "funding_timestamp_ms": 1796219003593
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850310
     },
     {
       "symbol": "NEAR_USDC",
@@ -3348,8 +3285,8 @@
       "base_asset": "NEAR",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "-2.8e-05",
-      "funding_timestamp_ms": 1796219002601
+      "funding_rate": "-1.7e-05",
+      "funding_timestamp_ms": 1797066850987
     },
     {
       "symbol": "NEAR_USDT",
@@ -3357,8 +3294,8 @@
       "base_asset": "NEAR",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-9e-06",
-      "funding_timestamp_ms": 1796219001897
+      "funding_rate": "-6e-05",
+      "funding_timestamp_ms": 1797066849995
     },
     {
       "symbol": "NEIROCTO_USDT",
@@ -3367,7 +3304,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002203
+      "funding_timestamp_ms": 1797066850617
     },
     {
       "symbol": "NEO_USDT",
@@ -3376,7 +3313,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002366
+      "funding_timestamp_ms": 1797066850653
     },
     {
       "symbol": "NES_USDT",
@@ -3384,8 +3321,8 @@
       "base_asset": "NES",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000196",
-      "funding_timestamp_ms": 1796219001991
+      "funding_rate": "-0.001785",
+      "funding_timestamp_ms": 1797066850125
     },
     {
       "symbol": "NEWT_USDT",
@@ -3394,7 +3331,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002888
+      "funding_timestamp_ms": 1797066850835
     },
     {
       "symbol": "NIGHT_USDT",
@@ -3402,8 +3339,8 @@
       "base_asset": "NIGHT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "8.4e-05",
-      "funding_timestamp_ms": 1796219002047
+      "funding_rate": "3.6e-05",
+      "funding_timestamp_ms": 1797066850212
     },
     {
       "symbol": "NIL_USDT",
@@ -3411,17 +3348,8 @@
       "base_asset": "NIL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002119
-    },
-    {
-      "symbol": "NIUBI_USDT",
-      "pair": "NIUBI/USDT",
-      "base_asset": "NIUBI",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "funding_rate": "-0.0002",
-      "funding_timestamp_ms": 1796219002257
+      "funding_rate": "-5.8e-05",
+      "funding_timestamp_ms": 1797066850345
     },
     {
       "symbol": "NIULAI_USDT",
@@ -3429,8 +3357,8 @@
       "base_asset": "NIULAI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000293",
-      "funding_timestamp_ms": 1796219002486
+      "funding_rate": "2.4e-05",
+      "funding_timestamp_ms": 1797066850375
     },
     {
       "symbol": "NMR_USDT",
@@ -3438,8 +3366,8 @@
       "base_asset": "NMR",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002449
+      "funding_rate": "-0.000359",
+      "funding_timestamp_ms": 1797066850237
     },
     {
       "symbol": "NOM_USDT",
@@ -3448,7 +3376,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002888
+      "funding_timestamp_ms": 1797066850096
     },
     {
       "symbol": "NOT_USDT",
@@ -3457,7 +3385,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002399
+      "funding_timestamp_ms": 1797066850329
     },
     {
       "symbol": "NXPC_USDT",
@@ -3466,7 +3394,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003027
+      "funding_timestamp_ms": 1797066850834
     },
     {
       "symbol": "OGN_USDT",
@@ -3475,7 +3403,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002635
+      "funding_timestamp_ms": 1797066851051
     },
     {
       "symbol": "OG_USDT",
@@ -3483,8 +3411,8 @@
       "base_asset": "OG",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4.7e-05",
-      "funding_timestamp_ms": 1796219002573
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850565
     },
     {
       "symbol": "OKB_USDT",
@@ -3492,8 +3420,8 @@
       "base_asset": "OKB",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002539
+      "funding_rate": "-0.000245",
+      "funding_timestamp_ms": 1797066850337
     },
     {
       "symbol": "ONDO_USDC",
@@ -3502,7 +3430,7 @@
       "quote_asset": "USDC",
       "settle_asset": "USDC",
       "funding_rate": "7.4e-05",
-      "funding_timestamp_ms": 1796219003200
+      "funding_timestamp_ms": 1797066851295
     },
     {
       "symbol": "ONDO_USDT",
@@ -3510,8 +3438,8 @@
       "base_asset": "ONDO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "9e-06",
-      "funding_timestamp_ms": 1796219001947
+      "funding_rate": "-3.6e-05",
+      "funding_timestamp_ms": 1797066850061
     },
     {
       "symbol": "ONE_USDT",
@@ -3519,8 +3447,8 @@
       "base_asset": "ONE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-9e-05",
-      "funding_timestamp_ms": 1796219002094
+      "funding_rate": "-4.4e-05",
+      "funding_timestamp_ms": 1797066850296
     },
     {
       "symbol": "ONG_USDT",
@@ -3529,7 +3457,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002693
+      "funding_timestamp_ms": 1797066850487
     },
     {
       "symbol": "ONT_USDT",
@@ -3537,8 +3465,8 @@
       "base_asset": "ONT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002358
+      "funding_rate": "1.2e-05",
+      "funding_timestamp_ms": 1797066850631
     },
     {
       "symbol": "ON_USDT",
@@ -3546,8 +3474,8 @@
       "base_asset": "ON",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000102",
-      "funding_timestamp_ms": 1796219002107
+      "funding_rate": "7.8e-05",
+      "funding_timestamp_ms": 1797066850397
     },
     {
       "symbol": "OPENAI_USDT",
@@ -3556,7 +3484,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002306
+      "funding_timestamp_ms": 1797066850265
     },
     {
       "symbol": "OPENLEDGER_USDT",
@@ -3565,7 +3493,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003101
+      "funding_timestamp_ms": 1797066850669
     },
     {
       "symbol": "OPG_USDT",
@@ -3574,7 +3502,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002115
+      "funding_timestamp_ms": 1797066850359
     },
     {
       "symbol": "OPN_USDT",
@@ -3583,7 +3511,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002966
+      "funding_timestamp_ms": 1797066850198
     },
     {
       "symbol": "OP_USDT",
@@ -3591,8 +3519,8 @@
       "base_asset": "OP",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002006
+      "funding_rate": "-0.000186",
+      "funding_timestamp_ms": 1797066850137
     },
     {
       "symbol": "ORCA_USDT",
@@ -3601,7 +3529,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002491
+      "funding_timestamp_ms": 1797066850764
     },
     {
       "symbol": "ORDER_USDT",
@@ -3610,7 +3538,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002672
+      "funding_timestamp_ms": 1797066850926
     },
     {
       "symbol": "ORDI_USDT",
@@ -3619,7 +3547,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002166
+      "funding_timestamp_ms": 1797066850216
     },
     {
       "symbol": "OURASTOCK_USDT",
@@ -3628,7 +3556,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003493
+      "funding_timestamp_ms": 1797066851159
     },
     {
       "symbol": "O_USDT",
@@ -3636,8 +3564,8 @@
       "base_asset": "O",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002063
+      "funding_rate": "0.000139",
+      "funding_timestamp_ms": 1797066850117
     },
     {
       "symbol": "PARTI_USDT",
@@ -3646,7 +3574,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002311
+      "funding_timestamp_ms": 1797066850382
     },
     {
       "symbol": "PAXG_USDC",
@@ -3654,8 +3582,8 @@
       "base_asset": "PAXG",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "1.8e-05",
-      "funding_timestamp_ms": 1796219003580
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066851443
     },
     {
       "symbol": "PAXG_USDT",
@@ -3663,8 +3591,8 @@
       "base_asset": "PAXG",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "1.8e-05",
-      "funding_timestamp_ms": 1796219002131
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850300
     },
     {
       "symbol": "PEAQ_USDT",
@@ -3672,8 +3600,8 @@
       "base_asset": "PEAQ",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-1.7e-05",
-      "funding_timestamp_ms": 1796219002250
+      "funding_rate": "-0.000607",
+      "funding_timestamp_ms": 1797066850249
     },
     {
       "symbol": "PENDLE_USDT",
@@ -3681,8 +3609,8 @@
       "base_asset": "PENDLE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002154
+      "funding_rate": "-4.3e-05",
+      "funding_timestamp_ms": 1797066850236
     },
     {
       "symbol": "PENGU_USDT",
@@ -3690,8 +3618,8 @@
       "base_asset": "PENGU",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4e-05",
-      "funding_timestamp_ms": 1796219002060
+      "funding_rate": "5e-06",
+      "funding_timestamp_ms": 1797066850152
     },
     {
       "symbol": "PEOPLE_USDT",
@@ -3699,17 +3627,8 @@
       "base_asset": "PEOPLE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002449
-    },
-    {
-      "symbol": "PEPE_USD1",
-      "pair": "PEPE/USD1",
-      "base_asset": "PEPE",
-      "quote_asset": "USD1",
-      "settle_asset": "USD1",
-      "funding_rate": "0.0002",
-      "funding_timestamp_ms": 1796219003699
+      "funding_rate": "-5.2e-05",
+      "funding_timestamp_ms": 1797066850540
     },
     {
       "symbol": "PEPE_USDC",
@@ -3717,8 +3636,8 @@
       "base_asset": "PEPE",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "-0.000593",
-      "funding_timestamp_ms": 1796219002920
+      "funding_rate": "-9.8e-05",
+      "funding_timestamp_ms": 1797066850928
     },
     {
       "symbol": "PEPE_USDT",
@@ -3726,8 +3645,8 @@
       "base_asset": "PEPE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000484",
-      "funding_timestamp_ms": 1796219001908
+      "funding_rate": "-2.7e-05",
+      "funding_timestamp_ms": 1797066850000
     },
     {
       "symbol": "PHAROS_USDT",
@@ -3735,8 +3654,8 @@
       "base_asset": "PHAROS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000238",
-      "funding_timestamp_ms": 1796219002512
+      "funding_rate": "0.000321",
+      "funding_timestamp_ms": 1797066850015
     },
     {
       "symbol": "PHA_USDT",
@@ -3745,7 +3664,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002329
+      "funding_timestamp_ms": 1797066850605
     },
     {
       "symbol": "PIEVERSE_USDT",
@@ -3753,8 +3672,8 @@
       "base_asset": "PIEVERSE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001933
+      "funding_rate": "0.000211",
+      "funding_timestamp_ms": 1797066850040
     },
     {
       "symbol": "PIPPIN_USDT",
@@ -3763,7 +3682,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002062
+      "funding_timestamp_ms": 1797066850213
     },
     {
       "symbol": "PIXEL_USDT",
@@ -3772,7 +3691,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002695
+      "funding_timestamp_ms": 1797066851021
     },
     {
       "symbol": "PI_USDT",
@@ -3781,7 +3700,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001992
+      "funding_timestamp_ms": 1797066850057
     },
     {
       "symbol": "PLAY_USDT",
@@ -3789,8 +3708,8 @@
       "base_asset": "PLAY",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000213",
-      "funding_timestamp_ms": 1796219002402
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850190
     },
     {
       "symbol": "PLUME_USDT",
@@ -3799,7 +3718,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002330
+      "funding_timestamp_ms": 1797066850692
     },
     {
       "symbol": "PNUT_USDT",
@@ -3807,8 +3726,8 @@
       "base_asset": "PNUT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000276",
-      "funding_timestamp_ms": 1796219002142
+      "funding_rate": "-1.4e-05",
+      "funding_timestamp_ms": 1797066850489
     },
     {
       "symbol": "POLYMARKETSTOCK_USDT",
@@ -3817,7 +3736,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0",
-      "funding_timestamp_ms": 1796219003643
+      "funding_timestamp_ms": 1797066851246
     },
     {
       "symbol": "POLYX_USDT",
@@ -3825,8 +3744,8 @@
       "base_asset": "POLYX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003078
+      "funding_rate": "-3.3e-05",
+      "funding_timestamp_ms": 1797066851013
     },
     {
       "symbol": "POL_USDT",
@@ -3834,8 +3753,8 @@
       "base_asset": "POL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4.3e-05",
-      "funding_timestamp_ms": 1796219002193
+      "funding_rate": "-8.8e-05",
+      "funding_timestamp_ms": 1797066850291
     },
     {
       "symbol": "PONS_USDT",
@@ -3844,7 +3763,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002053
+      "funding_timestamp_ms": 1797066850041
     },
     {
       "symbol": "POPCAT_USDT",
@@ -3853,7 +3772,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002260
+      "funding_timestamp_ms": 1797066850342
     },
     {
       "symbol": "PORTAL_USDT",
@@ -3862,7 +3781,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001983
+      "funding_timestamp_ms": 1797066850016
     },
     {
       "symbol": "POWER_USDT",
@@ -3870,8 +3789,8 @@
       "base_asset": "POWER",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002145
+      "funding_rate": "0.000432",
+      "funding_timestamp_ms": 1797066849976
     },
     {
       "symbol": "POWR_USDT",
@@ -3880,7 +3799,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003407
+      "funding_timestamp_ms": 1797066850919
     },
     {
       "symbol": "PREDICT_USDT",
@@ -3888,8 +3807,8 @@
       "base_asset": "PREDICT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002718
+      "funding_rate": "5e-06",
+      "funding_timestamp_ms": 1797066849997
     },
     {
       "symbol": "PRL_USDT",
@@ -3898,7 +3817,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002566
+      "funding_timestamp_ms": 1797066850357
     },
     {
       "symbol": "PROM_USDT",
@@ -3907,7 +3826,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002254
+      "funding_timestamp_ms": 1797066850603
     },
     {
       "symbol": "PROVE_USDT",
@@ -3916,7 +3835,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003200
+      "funding_timestamp_ms": 1797066850605
     },
     {
       "symbol": "PUMPFUN_USDC",
@@ -3924,8 +3843,8 @@
       "base_asset": "PUMPFUN",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "7e-06",
-      "funding_timestamp_ms": 1796219003100
+      "funding_rate": "-9e-06",
+      "funding_timestamp_ms": 1797066851442
     },
     {
       "symbol": "PUMPFUN_USDT",
@@ -3933,8 +3852,8 @@
       "base_asset": "PUMPFUN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "7e-06",
-      "funding_timestamp_ms": 1796219001945
+      "funding_rate": "-9e-06",
+      "funding_timestamp_ms": 1797066850103
     },
     {
       "symbol": "PUNDIX_USDT",
@@ -3942,8 +3861,8 @@
       "base_asset": "PUNDIX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4.5e-05",
-      "funding_timestamp_ms": 1796219002993
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066851529
     },
     {
       "symbol": "PYBOBO_USDT",
@@ -3951,8 +3870,8 @@
       "base_asset": "PYBOBO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000129",
-      "funding_timestamp_ms": 1796219001979
+      "funding_rate": "0.000132",
+      "funding_timestamp_ms": 1797066850692
     },
     {
       "symbol": "PYTH_USDT",
@@ -3961,7 +3880,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001970
+      "funding_timestamp_ms": 1797066850239
     },
     {
       "symbol": "QNT_USDT",
@@ -3969,8 +3888,8 @@
       "base_asset": "QNT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219001942
+      "funding_rate": "3e-05",
+      "funding_timestamp_ms": 1797066850079
     },
     {
       "symbol": "QTUM_USDT",
@@ -3978,8 +3897,8 @@
       "base_asset": "QTUM",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.004762",
-      "funding_timestamp_ms": 1796219002016
+      "funding_rate": "0",
+      "funding_timestamp_ms": 1797066850295
     },
     {
       "symbol": "Q_USDT",
@@ -3987,8 +3906,8 @@
       "base_asset": "Q",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000146",
-      "funding_timestamp_ms": 1796219002099
+      "funding_rate": "0.00011",
+      "funding_timestamp_ms": 1797066850269
     },
     {
       "symbol": "RARE_USDT",
@@ -3996,8 +3915,8 @@
       "base_asset": "RARE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.003335",
-      "funding_timestamp_ms": 1796219001923
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850707
     },
     {
       "symbol": "RAVE_USDT",
@@ -4005,8 +3924,8 @@
       "base_asset": "RAVE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000267",
-      "funding_timestamp_ms": 1796219002110
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850212
     },
     {
       "symbol": "RAY_USDT",
@@ -4014,8 +3933,8 @@
       "base_asset": "RAY",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002135
+      "funding_rate": "-0.000381",
+      "funding_timestamp_ms": 1797066850364
     },
     {
       "symbol": "RECALL_USDT",
@@ -4023,8 +3942,8 @@
       "base_asset": "RECALL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.00012",
-      "funding_timestamp_ms": 1796219002960
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850174
     },
     {
       "symbol": "RED_USDT",
@@ -4032,8 +3951,8 @@
       "base_asset": "RED",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000191",
-      "funding_timestamp_ms": 1796219002696
+      "funding_rate": "0.000178",
+      "funding_timestamp_ms": 1797066850881
     },
     {
       "symbol": "RENDER_USDT",
@@ -4041,8 +3960,8 @@
       "base_asset": "RENDER",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-4.7e-05",
-      "funding_timestamp_ms": 1796219002021
+      "funding_rate": "-3.8e-05",
+      "funding_timestamp_ms": 1797066850159
     },
     {
       "symbol": "RESOLV_USDT",
@@ -4051,7 +3970,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001985
+      "funding_timestamp_ms": 1797066850626
     },
     {
       "symbol": "REZ_USDT",
@@ -4059,8 +3978,8 @@
       "base_asset": "REZ",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000285",
-      "funding_timestamp_ms": 1796219002170
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850422
     },
     {
       "symbol": "RE_USDT",
@@ -4068,8 +3987,8 @@
       "base_asset": "RE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000281",
-      "funding_timestamp_ms": 1796219002163
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850780
     },
     {
       "symbol": "RIVER_USDT",
@@ -4077,8 +3996,8 @@
       "base_asset": "RIVER",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001886
+      "funding_rate": "0.000338",
+      "funding_timestamp_ms": 1797066849987
     },
     {
       "symbol": "RLC_USDT",
@@ -4086,8 +4005,8 @@
       "base_asset": "RLC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-2e-06",
-      "funding_timestamp_ms": 1796219002342
+      "funding_rate": "-0.000202",
+      "funding_timestamp_ms": 1797066850307
     },
     {
       "symbol": "ROBO_USDT",
@@ -4096,7 +4015,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002076
+      "funding_timestamp_ms": 1797066850199
     },
     {
       "symbol": "ROSE_USDT",
@@ -4105,7 +4024,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002406
+      "funding_timestamp_ms": 1797066850686
     },
     {
       "symbol": "RPL_USDT",
@@ -4113,8 +4032,8 @@
       "base_asset": "RPL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002819
+      "funding_rate": "-0.000342",
+      "funding_timestamp_ms": 1797066851159
     },
     {
       "symbol": "RSR_USDT",
@@ -4123,7 +4042,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002340
+      "funding_timestamp_ms": 1797066850527
     },
     {
       "symbol": "RUNE_USDT",
@@ -4131,8 +4050,8 @@
       "base_asset": "RUNE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000138",
-      "funding_timestamp_ms": 1796219002106
+      "funding_rate": "-0.000364",
+      "funding_timestamp_ms": 1797066850267
     },
     {
       "symbol": "RVN_USDT",
@@ -4140,8 +4059,8 @@
       "base_asset": "RVN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002506
+      "funding_rate": "-4e-05",
+      "funding_timestamp_ms": 1797066850873
     },
     {
       "symbol": "SAFE_USDT",
@@ -4150,7 +4069,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002201
+      "funding_timestamp_ms": 1797066850394
     },
     {
       "symbol": "SAGA_USDT",
@@ -4159,7 +4078,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002296
+      "funding_timestamp_ms": 1797066850326
     },
     {
       "symbol": "SAHARA_USDT",
@@ -4167,8 +4086,8 @@
       "base_asset": "SAHARA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002440
+      "funding_rate": "-4.2e-05",
+      "funding_timestamp_ms": 1797066850582
     },
     {
       "symbol": "SAND_USDT",
@@ -4176,17 +4095,8 @@
       "base_asset": "SAND",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002190
-    },
-    {
-      "symbol": "SANTOS_USDT",
-      "pair": "SANTOS/USDT",
-      "base_asset": "SANTOS",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
-      "funding_rate": "-3.2e-05",
-      "funding_timestamp_ms": 1796219003144
+      "funding_rate": "-9.3e-05",
+      "funding_timestamp_ms": 1797066850284
     },
     {
       "symbol": "SAPIEN_USDT",
@@ -4194,8 +4104,8 @@
       "base_asset": "SAPIEN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002730
+      "funding_rate": "-0.000137",
+      "funding_timestamp_ms": 1797066850332
     },
     {
       "symbol": "SATS_USDT",
@@ -4204,7 +4114,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002397
+      "funding_timestamp_ms": 1797066850566
     },
     {
       "symbol": "SCR_USDT",
@@ -4213,7 +4123,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002913
+      "funding_timestamp_ms": 1797066850553
     },
     {
       "symbol": "SEI_USDT",
@@ -4221,8 +4131,8 @@
       "base_asset": "SEI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "2.8e-05",
-      "funding_timestamp_ms": 1796219002014
+      "funding_rate": "-0.000302",
+      "funding_timestamp_ms": 1797066850121
     },
     {
       "symbol": "SENT_USDT",
@@ -4230,8 +4140,8 @@
       "base_asset": "SENT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-1e-06",
-      "funding_timestamp_ms": 1796219002178
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850200
     },
     {
       "symbol": "SFP_USDT",
@@ -4240,7 +4150,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002199
+      "funding_timestamp_ms": 1797066850906
     },
     {
       "symbol": "SHELL_USDT",
@@ -4249,7 +4159,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002430
+      "funding_timestamp_ms": 1797066849977
     },
     {
       "symbol": "SHIB_USDT",
@@ -4257,8 +4167,8 @@
       "base_asset": "SHIB",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4.5e-05",
-      "funding_timestamp_ms": 1796219001995
+      "funding_rate": "0.0001",
+      "funding_timestamp_ms": 1797066850117
     },
     {
       "symbol": "SIGN_USDT",
@@ -4267,7 +4177,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002528
+      "funding_timestamp_ms": 1797066850514
     },
     {
       "symbol": "SILVER_USD1",
@@ -4276,7 +4186,7 @@
       "quote_asset": "USD1",
       "settle_asset": "USD1",
       "funding_rate": "0",
-      "funding_timestamp_ms": 1796219003589
+      "funding_timestamp_ms": 1797066851453
     },
     {
       "symbol": "SILVER_USDC",
@@ -4285,7 +4195,7 @@
       "quote_asset": "USDC",
       "settle_asset": "USDC",
       "funding_rate": "0",
-      "funding_timestamp_ms": 1796219002680
+      "funding_timestamp_ms": 1797066850858
     },
     {
       "symbol": "SILVER_USDT",
@@ -4294,7 +4204,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0",
-      "funding_timestamp_ms": 1796219001898
+      "funding_timestamp_ms": 1797066849964
     },
     {
       "symbol": "SIREN_USDT",
@@ -4302,8 +4212,8 @@
       "base_asset": "SIREN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000281",
-      "funding_timestamp_ms": 1796219002085
+      "funding_rate": "0.000604",
+      "funding_timestamp_ms": 1797066850333
     },
     {
       "symbol": "SI_USDT",
@@ -4311,8 +4221,8 @@
       "base_asset": "SI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000119",
-      "funding_timestamp_ms": 1796219001898
+      "funding_rate": "0.000127",
+      "funding_timestamp_ms": 1797066850089
     },
     {
       "symbol": "SKL_USDT",
@@ -4321,7 +4231,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002337
+      "funding_timestamp_ms": 1797066850497
     },
     {
       "symbol": "SKR_USDT",
@@ -4330,7 +4240,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002533
+      "funding_timestamp_ms": 1797066850722
     },
     {
       "symbol": "SKYAI_USDT",
@@ -4339,7 +4249,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002132
+      "funding_timestamp_ms": 1797066849998
     },
     {
       "symbol": "SKY_USDT",
@@ -4347,8 +4257,8 @@
       "base_asset": "SKY",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0",
-      "funding_timestamp_ms": 1796219002099
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850385
     },
     {
       "symbol": "SLP_USDT",
@@ -4356,8 +4266,8 @@
       "base_asset": "SLP",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002636
+      "funding_rate": "4.5e-05",
+      "funding_timestamp_ms": 1797066851052
     },
     {
       "symbol": "SLX_USDT",
@@ -4365,8 +4275,8 @@
       "base_asset": "SLX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4.6e-05",
-      "funding_timestamp_ms": 1796219002422
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850792
     },
     {
       "symbol": "SNX_USDT",
@@ -4375,7 +4285,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002395
+      "funding_timestamp_ms": 1797066850756
     },
     {
       "symbol": "SOLV_USDT",
@@ -4384,7 +4294,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002582
+      "funding_timestamp_ms": 1797066850567
     },
     {
       "symbol": "SOL_USD",
@@ -4392,8 +4302,8 @@
       "base_asset": "SOL",
       "quote_asset": "USD",
       "settle_asset": "SOL",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002181
+      "funding_rate": "7.8e-05",
+      "funding_timestamp_ms": 1797066850235
     },
     {
       "symbol": "SOL_USD1",
@@ -4401,8 +4311,8 @@
       "base_asset": "SOL",
       "quote_asset": "USD1",
       "settle_asset": "USD1",
-      "funding_rate": "-2.1e-05",
-      "funding_timestamp_ms": 1796219003333
+      "funding_rate": "0.00012",
+      "funding_timestamp_ms": 1797066848828
     },
     {
       "symbol": "SOL_USDC",
@@ -4410,8 +4320,8 @@
       "base_asset": "SOL",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "5.9e-05",
-      "funding_timestamp_ms": 1796219002183
+      "funding_rate": "9.4e-05",
+      "funding_timestamp_ms": 1797066850354
     },
     {
       "symbol": "SOL_USDT",
@@ -4419,8 +4329,8 @@
       "base_asset": "SOL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4e-05",
-      "funding_timestamp_ms": 1796219001875
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066849975
     },
     {
       "symbol": "SOMI_USDT",
@@ -4429,7 +4339,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002803
+      "funding_timestamp_ms": 1797066850514
     },
     {
       "symbol": "SONIC_USDT",
@@ -4437,8 +4347,8 @@
       "base_asset": "SONIC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002767
+      "funding_rate": "7.3e-05",
+      "funding_timestamp_ms": 1797066850381
     },
     {
       "symbol": "SOONNETWORK_USDT",
@@ -4447,7 +4357,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002247
+      "funding_timestamp_ms": 1797066850456
     },
     {
       "symbol": "SOPH_USDT",
@@ -4455,8 +4365,8 @@
       "base_asset": "SOPH",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.00036",
-      "funding_timestamp_ms": 1796219002068
+      "funding_rate": "0.000126",
+      "funding_timestamp_ms": 1797066850279
     },
     {
       "symbol": "SPACE_USDT",
@@ -4464,8 +4374,8 @@
       "base_asset": "SPACE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000162",
-      "funding_timestamp_ms": 1796219002009
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850368
     },
     {
       "symbol": "SPELL_USDT",
@@ -4474,7 +4384,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002555
+      "funding_timestamp_ms": 1797066850732
     },
     {
       "symbol": "SPK_USDT",
@@ -4482,8 +4392,8 @@
       "base_asset": "SPK",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002408
+      "funding_rate": "-0.000454",
+      "funding_timestamp_ms": 1797066850282
     },
     {
       "symbol": "SPORTFUN_USDT",
@@ -4491,8 +4401,8 @@
       "base_asset": "SPORTFUN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000642",
-      "funding_timestamp_ms": 1796219003331
+      "funding_rate": "0.000505",
+      "funding_timestamp_ms": 1797066850607
     },
     {
       "symbol": "SPX_USDT",
@@ -4500,8 +4410,8 @@
       "base_asset": "SPX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002194
+      "funding_rate": "-0.000105",
+      "funding_timestamp_ms": 1797066850279
     },
     {
       "symbol": "SQD_USDT",
@@ -4509,8 +4419,8 @@
       "base_asset": "SQD",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000188",
-      "funding_timestamp_ms": 1796219002224
+      "funding_rate": "-3.5e-05",
+      "funding_timestamp_ms": 1797066850041
     },
     {
       "symbol": "SSV_USDT",
@@ -4518,8 +4428,8 @@
       "base_asset": "SSV",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000158",
-      "funding_timestamp_ms": 1796219002154
+      "funding_rate": "0.0001",
+      "funding_timestamp_ms": 1797066850914
     },
     {
       "symbol": "STABLE_USDT",
@@ -4527,8 +4437,8 @@
       "base_asset": "STABLE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002518
+      "funding_rate": "3.3e-05",
+      "funding_timestamp_ms": 1797066850442
     },
     {
       "symbol": "STAR_USDT",
@@ -4536,8 +4446,8 @@
       "base_asset": "STAR",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000344",
-      "funding_timestamp_ms": 1796219002298
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850226
     },
     {
       "symbol": "STBL_USDT",
@@ -4546,7 +4456,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002371
+      "funding_timestamp_ms": 1797066850318
     },
     {
       "symbol": "STEEM_USDT",
@@ -4554,8 +4464,8 @@
       "base_asset": "STEEM",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000273",
-      "funding_timestamp_ms": 1796219003181
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066851075
     },
     {
       "symbol": "STO_USDT",
@@ -4564,7 +4474,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002697
+      "funding_timestamp_ms": 1797066850788
     },
     {
       "symbol": "STRK_USDC",
@@ -4572,8 +4482,8 @@
       "base_asset": "STRK",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "5.8e-05",
-      "funding_timestamp_ms": 1796219002887
+      "funding_rate": "-0.000478",
+      "funding_timestamp_ms": 1797066850717
     },
     {
       "symbol": "STRK_USDT",
@@ -4581,8 +4491,17 @@
       "base_asset": "STRK",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "1.3e-05",
-      "funding_timestamp_ms": 1796219002003
+      "funding_rate": "-0.000436",
+      "funding_timestamp_ms": 1797066850014
+    },
+    {
+      "symbol": "STRN_USDT",
+      "pair": "STRN/USDT",
+      "base_asset": "STRN",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "funding_rate": "-0.004038",
+      "funding_timestamp_ms": 1797066850062
     },
     {
       "symbol": "STX_USDT",
@@ -4590,8 +4509,8 @@
       "base_asset": "STX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-9.6e-05",
-      "funding_timestamp_ms": 1796219002183
+      "funding_rate": "-5.8e-05",
+      "funding_timestamp_ms": 1797066850412
     },
     {
       "symbol": "SUI_USD",
@@ -4599,17 +4518,8 @@
       "base_asset": "SUI",
       "quote_asset": "USD",
       "settle_asset": "SUI",
-      "funding_rate": "9.9e-05",
-      "funding_timestamp_ms": 1796219002673
-    },
-    {
-      "symbol": "SUI_USD1",
-      "pair": "SUI/USD1",
-      "base_asset": "SUI",
-      "quote_asset": "USD1",
-      "settle_asset": "USD1",
-      "funding_rate": "-0.0002",
-      "funding_timestamp_ms": 1796219003686
+      "funding_rate": "-7.9e-05",
+      "funding_timestamp_ms": 1797066850766
     },
     {
       "symbol": "SUI_USDC",
@@ -4617,8 +4527,8 @@
       "base_asset": "SUI",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "2.3e-05",
-      "funding_timestamp_ms": 1796219002583
+      "funding_rate": "-6.1e-05",
+      "funding_timestamp_ms": 1797066850768
     },
     {
       "symbol": "SUI_USDT",
@@ -4626,8 +4536,8 @@
       "base_asset": "SUI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "3.4e-05",
-      "funding_timestamp_ms": 1796219001899
+      "funding_rate": "-0.000124",
+      "funding_timestamp_ms": 1797066849997
     },
     {
       "symbol": "SUN_USDT",
@@ -4635,8 +4545,8 @@
       "base_asset": "SUN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002684
+      "funding_rate": "-9e-05",
+      "funding_timestamp_ms": 1797066851000
     },
     {
       "symbol": "SUPER_USDT",
@@ -4644,8 +4554,8 @@
       "base_asset": "SUPER",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002667
+      "funding_rate": "-3e-05",
+      "funding_timestamp_ms": 1797066850917
     },
     {
       "symbol": "SUSHI_USDT",
@@ -4653,8 +4563,8 @@
       "base_asset": "SUSHI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-2.7e-05",
-      "funding_timestamp_ms": 1796219002205
+      "funding_rate": "-0.000153",
+      "funding_timestamp_ms": 1797066850570
     },
     {
       "symbol": "SWARMS_USDT",
@@ -4662,8 +4572,8 @@
       "base_asset": "SWARMS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002092
+      "funding_rate": "5.2e-05",
+      "funding_timestamp_ms": 1797066850454
     },
     {
       "symbol": "SXT_USDT",
@@ -4671,17 +4581,8 @@
       "base_asset": "SXT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.001412",
-      "funding_timestamp_ms": 1796219002122
-    },
-    {
-      "symbol": "SYN_USDT",
-      "pair": "SYN/USDT",
-      "base_asset": "SYN",
-      "quote_asset": "USDT",
-      "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002487
+      "funding_timestamp_ms": 1797066850713
     },
     {
       "symbol": "SYRUP_USDT",
@@ -4690,7 +4591,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002188
+      "funding_timestamp_ms": 1797066850342
     },
     {
       "symbol": "S_USDT",
@@ -4698,8 +4599,8 @@
       "base_asset": "S",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002171
+      "funding_rate": "-2.8e-05",
+      "funding_timestamp_ms": 1797066850479
     },
     {
       "symbol": "TAC_USDT",
@@ -4707,8 +4608,8 @@
       "base_asset": "TAC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002346
+      "funding_rate": "0.000201",
+      "funding_timestamp_ms": 1797066850841
     },
     {
       "symbol": "TAG_USDT",
@@ -4716,8 +4617,8 @@
       "base_asset": "TAG",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002083
+      "funding_rate": "0.000124",
+      "funding_timestamp_ms": 1797066850125
     },
     {
       "symbol": "TAIKO_USDT",
@@ -4726,7 +4627,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002695
+      "funding_timestamp_ms": 1797066850831
     },
     {
       "symbol": "TAKE_USDT",
@@ -4734,17 +4635,8 @@
       "base_asset": "TAKE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "9.9e-05",
-      "funding_timestamp_ms": 1796219002362
-    },
-    {
-      "symbol": "TAO_USD1",
-      "pair": "TAO/USD1",
-      "base_asset": "TAO",
-      "quote_asset": "USD1",
-      "settle_asset": "USD1",
-      "funding_rate": "5e-06",
-      "funding_timestamp_ms": 1796219003695
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850467
     },
     {
       "symbol": "TAO_USDC",
@@ -4752,8 +4644,8 @@
       "base_asset": "TAO",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "5e-06",
-      "funding_timestamp_ms": 1796219002729
+      "funding_rate": "-7.5e-05",
+      "funding_timestamp_ms": 1797066851094
     },
     {
       "symbol": "TAO_USDT",
@@ -4761,8 +4653,8 @@
       "base_asset": "TAO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-06",
-      "funding_timestamp_ms": 1796219001908
+      "funding_rate": "-7.5e-05",
+      "funding_timestamp_ms": 1797066850009
     },
     {
       "symbol": "TA_USDT",
@@ -4770,8 +4662,8 @@
       "base_asset": "TA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000155",
-      "funding_timestamp_ms": 1796219002346
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850774
     },
     {
       "symbol": "THETA_USDT",
@@ -4779,8 +4671,8 @@
       "base_asset": "THETA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002572
+      "funding_rate": "-6.2e-05",
+      "funding_timestamp_ms": 1797066850476
     },
     {
       "symbol": "THE_USDT",
@@ -4788,8 +4680,8 @@
       "base_asset": "THE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000217",
-      "funding_timestamp_ms": 1796219002107
+      "funding_rate": "0.000161",
+      "funding_timestamp_ms": 1797066850454
     },
     {
       "symbol": "TIA_USDC",
@@ -4797,8 +4689,8 @@
       "base_asset": "TIA",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003199
+      "funding_rate": "1e-06",
+      "funding_timestamp_ms": 1797066848813
     },
     {
       "symbol": "TIA_USDT",
@@ -4806,8 +4698,8 @@
       "base_asset": "TIA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-4.4e-05",
-      "funding_timestamp_ms": 1796219001982
+      "funding_rate": "-1.5e-05",
+      "funding_timestamp_ms": 1797066850096
     },
     {
       "symbol": "TLM_USDT",
@@ -4816,7 +4708,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002706
+      "funding_timestamp_ms": 1797066850797
     },
     {
       "symbol": "TNSR_USDT",
@@ -4825,7 +4717,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002911
+      "funding_timestamp_ms": 1797066850829
     },
     {
       "symbol": "TOSHI_USDT",
@@ -4834,7 +4726,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002576
+      "funding_timestamp_ms": 1797066850764
     },
     {
       "symbol": "TOWNS_USDT",
@@ -4843,7 +4735,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002584
+      "funding_timestamp_ms": 1797066850717
     },
     {
       "symbol": "TRADOOR_USDT",
@@ -4851,8 +4743,8 @@
       "base_asset": "TRADOOR",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002060
+      "funding_rate": "8.1e-05",
+      "funding_timestamp_ms": 1797066850372
     },
     {
       "symbol": "TRB_USDT",
@@ -4860,8 +4752,8 @@
       "base_asset": "TRB",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-1.4e-05",
-      "funding_timestamp_ms": 1796219002073
+      "funding_rate": "3e-05",
+      "funding_timestamp_ms": 1797066850289
     },
     {
       "symbol": "TREE_USDT",
@@ -4870,7 +4762,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002452
+      "funding_timestamp_ms": 1797066850934
     },
     {
       "symbol": "TRIA_USDT",
@@ -4878,8 +4770,8 @@
       "base_asset": "TRIA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000182",
-      "funding_timestamp_ms": 1796219002547
+      "funding_rate": "0.000271",
+      "funding_timestamp_ms": 1797066850284
     },
     {
       "symbol": "TRUMPOFFICIAL_USDT",
@@ -4887,8 +4779,8 @@
       "base_asset": "TRUMPOFFICIAL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000563",
-      "funding_timestamp_ms": 1796219001893
+      "funding_rate": "-6.7e-05",
+      "funding_timestamp_ms": 1797066850185
     },
     {
       "symbol": "TRUMP_USDC",
@@ -4896,8 +4788,8 @@
       "base_asset": "TRUMP",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "-0.000403",
-      "funding_timestamp_ms": 1796219002433
+      "funding_rate": "-0.000114",
+      "funding_timestamp_ms": 1797066848806
     },
     {
       "symbol": "TRUST_USDT",
@@ -4905,8 +4797,8 @@
       "base_asset": "TRUST",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000178",
-      "funding_timestamp_ms": 1796219002510
+      "funding_rate": "0.00032",
+      "funding_timestamp_ms": 1797066850108
     },
     {
       "symbol": "TRUTH_USDT",
@@ -4914,8 +4806,8 @@
       "base_asset": "TRUTH",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000955",
-      "funding_timestamp_ms": 1796219002275
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850087
     },
     {
       "symbol": "TRX_USDT",
@@ -4923,8 +4815,8 @@
       "base_asset": "TRX",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "3.4e-05",
-      "funding_timestamp_ms": 1796219002017
+      "funding_rate": "0.0001",
+      "funding_timestamp_ms": 1797066850171
     },
     {
       "symbol": "TRY_USDT",
@@ -4932,8 +4824,8 @@
       "base_asset": "TRY",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.0002",
-      "funding_timestamp_ms": 1796219002622
+      "funding_rate": "0.000127",
+      "funding_timestamp_ms": 1797066850712
     },
     {
       "symbol": "TST_USDT",
@@ -4942,7 +4834,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002949
+      "funding_timestamp_ms": 1797066850466
     },
     {
       "symbol": "TURBO_USDT",
@@ -4950,8 +4842,8 @@
       "base_asset": "TURBO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "2.3e-05",
-      "funding_timestamp_ms": 1796219002350
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850359
     },
     {
       "symbol": "TURTLE_USDT",
@@ -4959,8 +4851,8 @@
       "base_asset": "TURTLE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000113",
-      "funding_timestamp_ms": 1796219003030
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066851303
     },
     {
       "symbol": "TUT_USDT",
@@ -4969,7 +4861,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002472
+      "funding_timestamp_ms": 1797066850201
     },
     {
       "symbol": "TWT_USDT",
@@ -4978,7 +4870,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002715
+      "funding_timestamp_ms": 1797066850912
     },
     {
       "symbol": "T_USDT",
@@ -4986,8 +4878,8 @@
       "base_asset": "T",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000156",
-      "funding_timestamp_ms": 1796219002899
+      "funding_rate": "-0.000243",
+      "funding_timestamp_ms": 1797066850802
     },
     {
       "symbol": "UAI_USDT",
@@ -4995,8 +4887,8 @@
       "base_asset": "UAI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5.8e-05",
-      "funding_timestamp_ms": 1796219002014
+      "funding_rate": "9.6e-05",
+      "funding_timestamp_ms": 1797066850211
     },
     {
       "symbol": "UB_USDT",
@@ -5004,8 +4896,8 @@
       "base_asset": "UB",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002428
+      "funding_rate": "-0.000257",
+      "funding_timestamp_ms": 1797066850187
     },
     {
       "symbol": "UMA_USDT",
@@ -5013,8 +4905,8 @@
       "base_asset": "UMA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002595
+      "funding_rate": "-0.001066",
+      "funding_timestamp_ms": 1797066850083
     },
     {
       "symbol": "UNI_USDC",
@@ -5022,8 +4914,8 @@
       "base_asset": "UNI",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219003030
+      "funding_rate": "-0.000132",
+      "funding_timestamp_ms": 1797066851300
     },
     {
       "symbol": "UNI_USDT",
@@ -5031,8 +4923,8 @@
       "base_asset": "UNI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "7.3e-05",
-      "funding_timestamp_ms": 1796219001947
+      "funding_rate": "-2.6e-05",
+      "funding_timestamp_ms": 1797066850075
     },
     {
       "symbol": "USDC_USDT",
@@ -5040,8 +4932,8 @@
       "base_asset": "USDC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-3.7e-05",
-      "funding_timestamp_ms": 1796219002381
+      "funding_rate": "8.2e-05",
+      "funding_timestamp_ms": 1797066850541
     },
     {
       "symbol": "USELESS_USDT",
@@ -5050,7 +4942,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001969
+      "funding_timestamp_ms": 1797066850142
     },
     {
       "symbol": "USTC_USDT",
@@ -5059,7 +4951,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002539
+      "funding_timestamp_ms": 1797066850594
     },
     {
       "symbol": "USUAL_USDT",
@@ -5068,7 +4960,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002416
+      "funding_timestamp_ms": 1797066850788
     },
     {
       "symbol": "US_USDT",
@@ -5077,7 +4969,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002335
+      "funding_timestamp_ms": 1797066850201
     },
     {
       "symbol": "VANA_USDT",
@@ -5085,8 +4977,8 @@
       "base_asset": "VANA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.001046",
-      "funding_timestamp_ms": 1796219001922
+      "funding_rate": "-9.6e-05",
+      "funding_timestamp_ms": 1797066850622
     },
     {
       "symbol": "VELVET_USDT",
@@ -5094,8 +4986,17 @@
       "base_asset": "VELVET",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "8.8e-05",
-      "funding_timestamp_ms": 1796219002006
+      "funding_rate": "0.000185",
+      "funding_timestamp_ms": 1797066850226
+    },
+    {
+      "symbol": "VERONA_USDT",
+      "pair": "VERONA/USDT",
+      "base_asset": "VERONA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDT",
+      "funding_rate": "-0.0002",
+      "funding_timestamp_ms": 1797066850209
     },
     {
       "symbol": "VET_USDT",
@@ -5103,8 +5004,8 @@
       "base_asset": "VET",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "9.2e-05",
-      "funding_timestamp_ms": 1796219002192
+      "funding_rate": "-8.7e-05",
+      "funding_timestamp_ms": 1797066850430
     },
     {
       "symbol": "VIRTUAL_USDT",
@@ -5112,8 +5013,8 @@
       "base_asset": "VIRTUAL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002081
+      "funding_rate": "1.7e-05",
+      "funding_timestamp_ms": 1797066850210
     },
     {
       "symbol": "VTHO_USDT",
@@ -5122,7 +5023,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002647
+      "funding_timestamp_ms": 1797066850922
     },
     {
       "symbol": "VVV_USDT",
@@ -5131,7 +5032,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001959
+      "funding_timestamp_ms": 1797066850068
     },
     {
       "symbol": "WAL_USDT",
@@ -5140,7 +5041,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002725
+      "funding_timestamp_ms": 1797066851028
     },
     {
       "symbol": "WAXP_USDT",
@@ -5148,8 +5049,8 @@
       "base_asset": "WAXP",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003059
+      "funding_rate": "-0.000249",
+      "funding_timestamp_ms": 1797066850681
     },
     {
       "symbol": "WCT_USDT",
@@ -5157,8 +5058,8 @@
       "base_asset": "WCT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000164",
-      "funding_timestamp_ms": 1796219002563
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850933
     },
     {
       "symbol": "WET_USDT",
@@ -5167,7 +5068,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002837
+      "funding_timestamp_ms": 1797066850720
     },
     {
       "symbol": "WIF_USDT",
@@ -5175,8 +5076,8 @@
       "base_asset": "WIF",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "2.9e-05",
-      "funding_timestamp_ms": 1796219002087
+      "funding_rate": "-5.8e-05",
+      "funding_timestamp_ms": 1797066850177
     },
     {
       "symbol": "WLD_USDC",
@@ -5184,8 +5085,8 @@
       "base_asset": "WLD",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "-0.00015",
-      "funding_timestamp_ms": 1796219003089
+      "funding_rate": "-0.000185",
+      "funding_timestamp_ms": 1797066851092
     },
     {
       "symbol": "WLD_USDT",
@@ -5193,8 +5094,8 @@
       "base_asset": "WLD",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000334",
-      "funding_timestamp_ms": 1796219001925
+      "funding_rate": "-0.000109",
+      "funding_timestamp_ms": 1797066850048
     },
     {
       "symbol": "WLFI_USD1",
@@ -5202,8 +5103,8 @@
       "base_asset": "WLFI",
       "quote_asset": "USD1",
       "settle_asset": "USD1",
-      "funding_rate": "0.000136",
-      "funding_timestamp_ms": 1796219003453
+      "funding_rate": "-0.000913",
+      "funding_timestamp_ms": 1797066848830
     },
     {
       "symbol": "WLFI_USDC",
@@ -5211,8 +5112,8 @@
       "base_asset": "WLFI",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "-0.000114",
-      "funding_timestamp_ms": 1796219002731
+      "funding_rate": "-0.001029",
+      "funding_timestamp_ms": 1797066851097
     },
     {
       "symbol": "WLFI_USDT",
@@ -5220,8 +5121,8 @@
       "base_asset": "WLFI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.00067",
-      "funding_timestamp_ms": 1796219001897
+      "funding_rate": "-0.000913",
+      "funding_timestamp_ms": 1797066850084
     },
     {
       "symbol": "WOO_USDT",
@@ -5229,8 +5130,8 @@
       "base_asset": "WOO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002752
+      "funding_rate": "-0.0004",
+      "funding_timestamp_ms": 1797066849979
     },
     {
       "symbol": "WOTAMALAILE_USDT",
@@ -5238,8 +5139,8 @@
       "base_asset": "WOTAMALAILE",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002808
+      "funding_rate": "0.000214",
+      "funding_timestamp_ms": 1797066851305
     },
     {
       "symbol": "W_USDT",
@@ -5247,8 +5148,8 @@
       "base_asset": "W",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-3e-06",
-      "funding_timestamp_ms": 1796219002305
+      "funding_rate": "1.6e-05",
+      "funding_timestamp_ms": 1797066850580
     },
     {
       "symbol": "XAI_USDT",
@@ -5257,7 +5158,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002618
+      "funding_timestamp_ms": 1797066850804
     },
     {
       "symbol": "XAN_USDT",
@@ -5266,7 +5167,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002119
+      "funding_timestamp_ms": 1797066850373
     },
     {
       "symbol": "XAUT_USD1",
@@ -5274,8 +5175,8 @@
       "base_asset": "XAUT",
       "quote_asset": "USD1",
       "settle_asset": "USD1",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003451
+      "funding_rate": "2e-06",
+      "funding_timestamp_ms": 1797066848930
     },
     {
       "symbol": "XAUT_USDC",
@@ -5283,8 +5184,8 @@
       "base_asset": "XAUT",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002837
+      "funding_rate": "2e-06",
+      "funding_timestamp_ms": 1797066851303
     },
     {
       "symbol": "XAUT_USDT",
@@ -5292,8 +5193,8 @@
       "base_asset": "XAUT",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219001912
+      "funding_rate": "2e-06",
+      "funding_timestamp_ms": 1797066850027
     },
     {
       "symbol": "XAU_USDC",
@@ -5301,8 +5202,8 @@
       "base_asset": "XAU",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "1e-05",
-      "funding_timestamp_ms": 1796219002411
+      "funding_rate": "0",
+      "funding_timestamp_ms": 1797066850732
     },
     {
       "symbol": "XAU_USDT",
@@ -5310,8 +5211,8 @@
       "base_asset": "XAU",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "1e-05",
-      "funding_timestamp_ms": 1796219001875
+      "funding_rate": "0",
+      "funding_timestamp_ms": 1797066849963
     },
     {
       "symbol": "XDP_USDT",
@@ -5319,8 +5220,8 @@
       "base_asset": "XDP",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002601
+      "funding_rate": "-0.000317",
+      "funding_timestamp_ms": 1797066850237
     },
     {
       "symbol": "XEC_USDT",
@@ -5328,8 +5229,8 @@
       "base_asset": "XEC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002709
+      "funding_rate": "0",
+      "funding_timestamp_ms": 1797066850756
     },
     {
       "symbol": "XLM_USDC",
@@ -5337,8 +5238,8 @@
       "base_asset": "XLM",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "-4e-05",
-      "funding_timestamp_ms": 1796219003574
+      "funding_rate": "-0.000156",
+      "funding_timestamp_ms": 1797066851430
     },
     {
       "symbol": "XLM_USDT",
@@ -5346,8 +5247,8 @@
       "base_asset": "XLM",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.000132",
-      "funding_timestamp_ms": 1796219001969
+      "funding_rate": "-7.1e-05",
+      "funding_timestamp_ms": 1797066850059
     },
     {
       "symbol": "XNY_USDT",
@@ -5355,8 +5256,8 @@
       "base_asset": "XNY",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000255",
-      "funding_timestamp_ms": 1796219002624
+      "funding_rate": "0.000506",
+      "funding_timestamp_ms": 1797066850644
     },
     {
       "symbol": "XPD_USDT",
@@ -5365,7 +5266,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0",
-      "funding_timestamp_ms": 1796219002521
+      "funding_timestamp_ms": 1797066850694
     },
     {
       "symbol": "XPIN_USDT",
@@ -5373,8 +5274,8 @@
       "base_asset": "XPIN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000314",
-      "funding_timestamp_ms": 1796219002215
+      "funding_rate": "5e-05",
+      "funding_timestamp_ms": 1797066850300
     },
     {
       "symbol": "XPL_USDT",
@@ -5382,8 +5283,8 @@
       "base_asset": "XPL",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-06",
-      "funding_timestamp_ms": 1796219002124
+      "funding_rate": "2.9e-05",
+      "funding_timestamp_ms": 1797066850028
     },
     {
       "symbol": "XPT_USDT",
@@ -5392,7 +5293,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0",
-      "funding_timestamp_ms": 1796219002409
+      "funding_timestamp_ms": 1797066850729
     },
     {
       "symbol": "XRP_USD",
@@ -5400,8 +5301,8 @@
       "base_asset": "XRP",
       "quote_asset": "USD",
       "settle_asset": "XRP",
-      "funding_rate": "6.9e-05",
-      "funding_timestamp_ms": 1796219002135
+      "funding_rate": "-5.5e-05",
+      "funding_timestamp_ms": 1797066850235
     },
     {
       "symbol": "XRP_USD1",
@@ -5409,8 +5310,8 @@
       "base_asset": "XRP",
       "quote_asset": "USD1",
       "settle_asset": "USD1",
-      "funding_rate": "-0.000118",
-      "funding_timestamp_ms": 1796219003584
+      "funding_rate": "0.0002",
+      "funding_timestamp_ms": 1797066848929
     },
     {
       "symbol": "XRP_USDC",
@@ -5418,8 +5319,8 @@
       "base_asset": "XRP",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "7e-06",
-      "funding_timestamp_ms": 1796219002246
+      "funding_rate": "6e-05",
+      "funding_timestamp_ms": 1797066850345
     },
     {
       "symbol": "XRP_USDT",
@@ -5427,8 +5328,8 @@
       "base_asset": "XRP",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-2.2e-05",
-      "funding_timestamp_ms": 1796219001890
+      "funding_rate": "3e-06",
+      "funding_timestamp_ms": 1797066849987
     },
     {
       "symbol": "XTZ_USDT",
@@ -5436,8 +5337,8 @@
       "base_asset": "XTZ",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002376
+      "funding_rate": "0",
+      "funding_timestamp_ms": 1797066850675
     },
     {
       "symbol": "XVG_USDT",
@@ -5446,7 +5347,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002763
+      "funding_timestamp_ms": 1797066850553
     },
     {
       "symbol": "XVS_USDT",
@@ -5454,8 +5355,8 @@
       "base_asset": "XVS",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-2.8e-05",
-      "funding_timestamp_ms": 1796219002489
+      "funding_rate": "-0.000286",
+      "funding_timestamp_ms": 1797066850780
     },
     {
       "symbol": "YB_USDT",
@@ -5463,8 +5364,8 @@
       "base_asset": "YB",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "-0.002031",
-      "funding_timestamp_ms": 1796219002171
+      "funding_rate": "-1.6e-05",
+      "funding_timestamp_ms": 1797066850627
     },
     {
       "symbol": "YFI_USDT",
@@ -5472,8 +5373,8 @@
       "base_asset": "YFI",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002571
+      "funding_rate": "-5.7e-05",
+      "funding_timestamp_ms": 1797066850754
     },
     {
       "symbol": "YGG_USDT",
@@ -5481,8 +5382,8 @@
       "base_asset": "YGG",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002486
+      "funding_rate": "1.3e-05",
+      "funding_timestamp_ms": 1797066850953
     },
     {
       "symbol": "YMTCSTOCK_USDT",
@@ -5491,7 +5392,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "0.0002",
-      "funding_timestamp_ms": 1796219003373
+      "funding_timestamp_ms": 1797066851529
     },
     {
       "symbol": "ZAMA_USDT",
@@ -5500,7 +5401,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002366
+      "funding_timestamp_ms": 1797066850342
     },
     {
       "symbol": "ZBT_USDT",
@@ -5509,7 +5410,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219003030
+      "funding_timestamp_ms": 1797066850857
     },
     {
       "symbol": "ZEC_USD1",
@@ -5517,8 +5418,8 @@
       "base_asset": "ZEC",
       "quote_asset": "USD1",
       "settle_asset": "USD1",
-      "funding_rate": "4.9e-05",
-      "funding_timestamp_ms": 1796219003219
+      "funding_rate": "5.4e-05",
+      "funding_timestamp_ms": 1797066851447
     },
     {
       "symbol": "ZEC_USDC",
@@ -5526,8 +5427,8 @@
       "base_asset": "ZEC",
       "quote_asset": "USDC",
       "settle_asset": "USDC",
-      "funding_rate": "3.2e-05",
-      "funding_timestamp_ms": 1796219002280
+      "funding_rate": "1.7e-05",
+      "funding_timestamp_ms": 1797066850443
     },
     {
       "symbol": "ZEC_USDT",
@@ -5535,8 +5436,8 @@
       "base_asset": "ZEC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "4.9e-05",
-      "funding_timestamp_ms": 1796219001887
+      "funding_rate": "5.4e-05",
+      "funding_timestamp_ms": 1797066849987
     },
     {
       "symbol": "ZEN_USDT",
@@ -5544,8 +5445,8 @@
       "base_asset": "ZEN",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.0001",
-      "funding_timestamp_ms": 1796219002249
+      "funding_rate": "-0.000183",
+      "funding_timestamp_ms": 1797066850456
     },
     {
       "symbol": "ZEREBRO_USDT",
@@ -5554,7 +5455,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002620
+      "funding_timestamp_ms": 1797066850254
     },
     {
       "symbol": "ZEST_USDT",
@@ -5562,8 +5463,8 @@
       "base_asset": "ZEST",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "0.000338",
-      "funding_timestamp_ms": 1796219002768
+      "funding_rate": "0.000571",
+      "funding_timestamp_ms": 1797066850521
     },
     {
       "symbol": "ZETA_USDT",
@@ -5571,8 +5472,8 @@
       "base_asset": "ZETA",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002136
+      "funding_rate": "-4.1e-05",
+      "funding_timestamp_ms": 1797066850017
     },
     {
       "symbol": "ZIL_USDT",
@@ -5581,7 +5482,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002214
+      "funding_timestamp_ms": 1797066850675
     },
     {
       "symbol": "ZKC_USDT",
@@ -5589,8 +5490,8 @@
       "base_asset": "ZKC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002957
+      "funding_rate": "-0.011474",
+      "funding_timestamp_ms": 1797066850044
     },
     {
       "symbol": "ZKP_USDT",
@@ -5599,7 +5500,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002805
+      "funding_timestamp_ms": 1797066850303
     },
     {
       "symbol": "ZKSYNC_USDT",
@@ -5607,8 +5508,8 @@
       "base_asset": "ZKSYNC",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002291
+      "funding_rate": "-3.4e-05",
+      "funding_timestamp_ms": 1797066850478
     },
     {
       "symbol": "ZORA_USDT",
@@ -5617,7 +5518,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002434
+      "funding_timestamp_ms": 1797066850651
     },
     {
       "symbol": "ZRO_USDT",
@@ -5625,8 +5526,8 @@
       "base_asset": "ZRO",
       "quote_asset": "USDT",
       "settle_asset": "USDT",
-      "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002057
+      "funding_rate": "2.9e-05",
+      "funding_timestamp_ms": 1797066850147
     },
     {
       "symbol": "ZRX_USDT",
@@ -5635,7 +5536,7 @@
       "quote_asset": "USDT",
       "settle_asset": "USDT",
       "funding_rate": "5e-05",
-      "funding_timestamp_ms": 1796219002634
+      "funding_timestamp_ms": 1797066851123
     }
   ],
   "collection_status": "ok"
