@@ -20,6 +20,7 @@ from .common import (
     fetch_json,
     generated_at_utc,
     pair_key,
+    string_or_none,
     validate_common_args,
     write_json,
 )
@@ -123,6 +124,8 @@ def build_bitfinex_volume_by_symbol(payload: Any) -> dict[str, dict[str, Any]]:
         volumes[symbol] = {
             "symbol": symbol,
             "last_price": str(last_price) if last_price is not None else None,
+            "bid_price": string_or_none(row[1]),
+            "ask_price": string_or_none(row[3]),
             "base_volume": str(base_volume) if base_volume is not None else None,
             "quote_volume": str(quote_volume) if quote_volume is not None else None,
             "quote_volume_method": "base_volume_times_last_price",

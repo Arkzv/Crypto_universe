@@ -1,7 +1,10 @@
 from __future__ import annotations
 
 import asyncio
+import logging
+from http.client import HTTPException
 from typing import Any
+from urllib.parse import quote
 
 from .common import (
     build_output_parser,
@@ -17,6 +20,9 @@ from .common import (
 EXCHANGE = "upbit"
 MARKETS_URL = "https://api.upbit.com/v1/market/all?is_details=true"
 TICKERS_URL = "https://api.upbit.com/v1/ticker/all?quote_currencies=KRW,BTC,USDT"
+ORDERBOOK_URL = "https://api.upbit.com/v1/orderbook?count=1"
+ORDERBOOK_BATCH_SIZE = 500
+logger = logging.getLogger(__name__)
 
 
 async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, Any]:
@@ -27,6 +33,7 @@ async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, An
 
     rows = extract_list(markets_raw, "markets")
     volume_by_market = build_upbit_volume_by_market(tickers_raw)
+    await add_upbit_quotes(volume_by_market, timeout_seconds)
 
     pairs: list[dict[str, Any]] = []
     seen_pairs: set[str] = set()
@@ -54,6 +61,7 @@ async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, An
         "source": {
             "exchange_info_url": MARKETS_URL,
             "ticker_24hr_url": TICKERS_URL,
+            "orderbook_url": ORDERBOOK_URL,
         },
         "summary": {
             "exchange_info_symbol_rows": len(rows),
@@ -121,6 +129,26 @@ def build_upbit_volume_by_market(payload: Any) -> dict[str, dict[str, Any]]:
             "trade_count": None,
         }
     return volume_by_market
+
+
+async def add_upbit_quotes(tickers: dict[str, dict[str, Any]], timeout_seconds: float) -> None:
+    # Upbit omits quotes from its tickers. Split the market list to fit the URL limit.
+    markets = list(tickers)
+    for start in range(0, len(markets), ORDERBOOK_BATCH_SIZE):
+        batch = markets[start:start + ORDERBOOK_BATCH_SIZE]
+        url = ORDERBOOK_URL + "&markets=" + ",".join(quote(market, safe="") for market in batch)
+        try:
+            books = extract_list(await fetch_json(url, timeout_seconds), "order books")
+        except (OSError, HTTPException, ValueError, TypeError) as exc:
+            logger.warning("Upbit quotes unavailable for %d markets: %s", len(batch), exc)
+            continue
+        for book in books:
+            ticker = tickers.get(str(book.get("market", "")).strip().upper())
+            levels = book.get("orderbook_units")
+            if ticker is None or not isinstance(levels, list) or not levels or not isinstance(levels[0], dict):
+                continue
+            ticker["bid_price"] = string_or_none(levels[0].get("bid_price"))
+            ticker["ask_price"] = string_or_none(levels[0].get("ask_price"))
 
 
 def build_parser():

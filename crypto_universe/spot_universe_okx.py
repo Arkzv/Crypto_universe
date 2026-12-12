@@ -125,6 +125,8 @@ def build_okx_volume_by_inst(payload: Any) -> dict[str, dict[str, Any]]:
         volume_by_inst[inst_id] = {
             "symbol": inst_id,
             "last_price": string_or_none(row.get("last")),
+            "bid_price": string_or_none(row.get("bidPx")),
+            "ask_price": string_or_none(row.get("askPx")),
             "base_volume": string_or_none(row.get("vol24h")),
             "quote_volume": string_or_none(row.get("volCcy24h")),
             "open_time_ms": None,

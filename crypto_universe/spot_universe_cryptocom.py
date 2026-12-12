@@ -117,6 +117,8 @@ def build_cryptocom_volume_by_symbol(payload: Any, spot_symbols: set[str]) -> di
         volume_by_symbol[symbol] = {
             "symbol": symbol,
             "last_price": string_or_none(row.get("a")),
+            "bid_price": string_or_none(row.get("b")),
+            "ask_price": string_or_none(row.get("k")),
             "base_volume": string_or_none(row.get("v")),
             "quote_volume": string_or_none(row.get("vv")),
             "quote_volume_currency": "USD",

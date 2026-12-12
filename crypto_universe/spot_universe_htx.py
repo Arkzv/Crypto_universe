@@ -124,6 +124,8 @@ def build_htx_volume_by_symbol(payload: Any) -> dict[str, dict[str, Any]]:
         volume_by_symbol[symbol] = {
             "symbol": symbol,
             "last_price": string_or_none(row.get("close")),
+            "bid_price": string_or_none(row.get("bid")),
+            "ask_price": string_or_none(row.get("ask")),
             "base_volume": string_or_none(row.get("amount")),
             "quote_volume": string_or_none(row.get("vol")),
             "open_time_ms": None,

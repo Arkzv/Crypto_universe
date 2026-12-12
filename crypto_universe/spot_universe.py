@@ -4,6 +4,7 @@ import argparse
 import asyncio
 import subprocess
 from collections import Counter
+from decimal import Decimal, DecimalException
 from pathlib import Path
 from typing import Any, Awaitable, Callable
 
@@ -419,6 +420,21 @@ def build_transfer_status_index(
     return index
 
 
+def bid_offer_spread_bps(ticker: dict[str, Any] | None) -> float | None:
+    """Best offer minus best bid, relative to their midpoint at collection time."""
+    if not ticker:
+        return None
+    try:
+        bid = Decimal(str(ticker.get("bid_price")))
+        ask = Decimal(str(ticker.get("ask_price")))
+        if not bid.is_finite() or not ask.is_finite() or not 0 < bid <= ask:
+            return None
+        midpoint = (bid + ask) / 2
+        return float((ask - bid) / midpoint * 10_000)
+    except DecimalException:
+        return None
+
+
 def build_combined_json_payload(
     payload: dict[str, Any],
     transfer_status_index: dict[str, dict[str, dict[str, Any]]] | None = None,
@@ -454,6 +470,7 @@ def build_combined_json_payload(
                 "quote_volume": vol,
                 "quote_currency": display_currency,
                 "volume_pct": pct,
+                "bos_bps": bid_offer_spread_bps(pair["by_exchange"][ex_name].get("volume_24h")),
                 "usdt_volume": round(uv, 2) if uv is not None else None,
             }
             base_asset_transfer = None
@@ -490,6 +507,7 @@ def build_combined_json_payload(
     return {
         "schema_version": 3,
         "generated_at": payload["generated_at"],
+        "bos_as_of": payload["generated_at"],
         "exchanges": sorted(payload["requested_exchanges"]),
         "usdt_rates": payload.get("usdt_rates", {}),
         "summary": payload["summary"],

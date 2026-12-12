@@ -86,6 +86,18 @@ a listing or a known USDT volume on that exchange show **—** and sort last in
 either direction; known zero volume remains **0**. The selection works with all
 existing filters and is preserved by **Reset exchange filters**.
 
+**Volume Distribution** lists one spot exchange per row, ranked by 24h
+volume, with its share and **BOS (bps)**. The bid–offer spread is a single
+snapshot estimate calculated as `10,000 × (best ask − best bid) / midpoint`,
+where the midpoint is the average of those two prices. A dash means either
+price was missing or invalid, or the bid exceeded the ask. Equal prices
+produce zero. The combined JSON stores this as `bos_bps` per venue and
+`bos_as_of` for the collection time.
+
+The collector uses each exchange's existing ticker quotes when available.
+Upbit supplies its best prices separately through [batched order books](https://docs.upbit.com/kr/kr/reference/list-orderbooks).
+Coinbase's bulk statistics omit bid and ask, so its spread stays unavailable.
+
 Hover or keyboard-focus an exchange name in **Volume Distribution** to see
 the base asset’s transfer networks on that exchange. Each row shows deposit
 and withdrawal status at the displayed UTC snapshot time. ✓ means enabled,

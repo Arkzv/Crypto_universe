@@ -139,6 +139,8 @@ def build_kucoin_volume_by_symbol(payload: Any) -> dict[str, dict[str, Any]]:
         volume_by_symbol[symbol] = {
             "symbol": symbol,
             "last_price": string_or_none(row.get("last")),
+            "bid_price": string_or_none(row.get("buy")),
+            "ask_price": string_or_none(row.get("sell")),
             "base_volume": string_or_none(row.get("vol")),
             "quote_volume": string_or_none(row.get("volValue")),
             "open_time_ms": None,

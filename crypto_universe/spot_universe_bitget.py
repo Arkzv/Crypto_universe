@@ -135,6 +135,8 @@ def build_bitget_volume_by_symbol(
         volume_by_symbol[symbol] = {
             "symbol": symbol,
             "last_price": string_or_none(row.get("lastPrice")),
+            "bid_price": string_or_none(row.get("bid1Price")),
+            "ask_price": string_or_none(row.get("ask1Price")),
             # No platform base volume is supplied for Reality tokens.
             "base_volume": None if is_reality else string_or_none(row.get("volume24h")),
             "quote_volume": quote_volume,

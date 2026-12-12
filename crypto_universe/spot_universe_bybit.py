@@ -132,6 +132,8 @@ def build_bybit_volume_by_symbol(payload: Any) -> dict[str, dict[str, Any]]:
         volume_by_symbol[symbol] = {
             "symbol": symbol,
             "last_price": string_or_none(row.get("lastPrice")),
+            "bid_price": string_or_none(row.get("bid1Price")),
+            "ask_price": string_or_none(row.get("ask1Price")),
             "base_volume": string_or_none(row.get("volume24h")),
             "quote_volume": string_or_none(row.get("turnover24h")),
             "open_time_ms": None,

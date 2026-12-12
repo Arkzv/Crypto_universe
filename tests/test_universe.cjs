@@ -391,14 +391,45 @@ test('exchange filters compose with search, quote, primary exchange, and sorting
   assert.equal(result.nodes.get('primaryExchangeFilter').value,'bybit');
 });
 
+function pairRows(result){
+  // Only count cells of the main table, excluding each nested venue table.
+  const outer=result.nodes.get('tbody').innerHTML.replace(/<table\b.*?<\/table>/g,'');
+  return [...outer.matchAll(/<tr>(.*?)<\/tr>/g)].map(([,row])=>row);
+}
+
 test('table omits the spot exchanges column while retaining futures and spot trading links',async()=>{
   const result=await exchangeFilterPage();
   assert.doesNotMatch(html,/<th[^>]*>Spot exchanges<\/th>/);
   assert.equal((html.match(/<th data-col=/g)||[]).length,9);
-  const firstRow=result.nodes.get('tbody').innerHTML.match(/<tr>(.*?)<\/tr>/)[1];
+  const firstRow=pairRows(result)[0];
   assert.equal((firstRow.match(/<td[ >]/g)||[]).length,9);
   assert.match(html,/<th data-col="futures">Futures exchanges<\/th>/);
-  assert.match(firstRow,/www.bitget.com\/spot\/BTCUSDT/);
+  assert.match(result.nodes.get('tbody').innerHTML,/www.bitget.com\/spot\/BTCUSDT/);
+});
+
+test('spot distribution keeps the venue, restrictions, volume, share and snapshot BOS together',async()=>{
+  const result=await page({generated_at:'volume-time',bos_as_of:'quote-time',pairs:[spot('BTC','USDT',[
+    {...venue('bybit',1500),volume_pct:75,bos_bps:0.00209,
+      base_asset_transfer:{withdraw:{status:'disabled'}}},
+    {...venue('gate',500),volume_pct:25,bos_bps:10.678},
+    {...venue('okx'),bos_bps:0},
+    {...venue('coinbase'),bos_bps:null},
+    venue('mexc'),
+  ])]});
+  const dist=result.evaluate('allRows[0]._distHTML');
+  assert.ok(result.nodes.get('tbody').innerHTML.includes(dist));
+  assert.match(dist,/<table class="spot-dist" aria-label="BTC\/USDT spot volume distribution">/);
+  assert.deepEqual([...dist.matchAll(/<th scope="col"[^>]*>(.*?)<\/th>/g)].map(m=>m[1]),
+    ['Exchange','24h volume','Share','BOS (bps)']);
+  const rows=[...dist.matchAll(/<tr class="venue">(.*?)<\/tr>/g)].map(m=>m[1]);
+  assert.equal(rows.length,5);
+  assert.match(rows[0],/Bybit<\/a>.*transfer-badge withdraw.*>1.5K USDT<.*>75%<.*class="bos">0.002</);
+  assert.match(rows[1],/Gate<\/a>.*>500.00 USDT<.*>25%<.*class="bos">10.68</);
+  assert.match(rows[2],/OKX<\/a>.*>0 USDT<.*class="bos">0.00</);
+  for(const row of rows.slice(3))assert.match(row,/class="bos">—</);
+  assert.match(result.nodes.get('updated').textContent,/volume-time.*BOS snapshot: quote-time/);
+  assert.equal(result.evaluate('fmtBos(0.0001)'),'&lt;0.001');
+  assert.equal(result.evaluate('fmtBos(-1)'),'—');
 });
 
 function volumeSortPage(){
@@ -436,7 +467,7 @@ function selectVolumeExchange(result,exchange){
 }
 
 function displayedUsdtVolumes(result){
-  return Object.fromEntries([...result.nodes.get('tbody').innerHTML.matchAll(/<tr>(.*?)<\/tr>/g)].map(([,row])=>{
+  return Object.fromEntries(pairRows(result).map(row=>{
     const cells=[...row.matchAll(/<td[^>]*>(.*?)<\/td>/g)].map(([,value])=>value);
     return [cells[1],cells[5]];
   }));

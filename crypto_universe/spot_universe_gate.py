@@ -109,6 +109,8 @@ def build_gate_volume_by_pair(payload: Any) -> dict[str, dict[str, Any]]:
         volume_by_pair[pair_id] = {
             "symbol": pair_id,
             "last_price": string_or_none(row.get("last")),
+            "bid_price": string_or_none(row.get("highest_bid")),
+            "ask_price": string_or_none(row.get("lowest_ask")),
             "base_volume": string_or_none(row.get("base_volume")),
             "quote_volume": string_or_none(row.get("quote_volume")),
             "open_time_ms": None,

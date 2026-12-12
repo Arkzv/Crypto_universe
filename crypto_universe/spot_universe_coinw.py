@@ -135,6 +135,8 @@ def build_coinw_volume_by_symbol(payload: Any) -> dict[str, dict[str, Any]]:
         volume_by_symbol[upper_symbol] = {
             "symbol": upper_symbol,
             "last_price": last_price,
+            "bid_price": string_or_none(ticker.get("highestBid")),
+            "ask_price": string_or_none(ticker.get("lowestAsk")),
             "base_volume": base_volume,
             "quote_volume": quote_volume,
             "open_time_ms": None,

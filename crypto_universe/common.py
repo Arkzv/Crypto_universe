@@ -204,6 +204,8 @@ def build_volume_by_symbol(payload: Any) -> dict[str, dict[str, Any]]:
         volume_by_symbol[symbol] = {
             "symbol": symbol,
             "last_price": string_or_none(row.get("lastPrice")),
+            "bid_price": string_or_none(row.get("bidPrice")),
+            "ask_price": string_or_none(row.get("askPrice")),
             "base_volume": string_or_none(row.get("volume")),
             "quote_volume": string_or_none(row.get("quoteVolume")),
             "open_time_ms": int_or_none(row.get("openTime")),
