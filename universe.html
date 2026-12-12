@@ -63,7 +63,7 @@ td.exchange-list{white-space:normal;min-width:190px;max-width:260px;line-height:
 .pool-details summary:hover,.pool-details summary:focus-visible{color:#a9caff}
 .pool-list{max-height:16rem;max-width:27rem;overflow:auto;white-space:normal;overflow-wrap:anywhere;list-style:none;margin:6px 0;padding:0}
 .pool-list li{padding:5px 4px;border-top:1px solid #333}
-.pool-list small{display:block;color:#b4b9c6}
+.pool-details small{display:block;color:#b4b9c6}
 .unknown{color:#ffd37a}
 th{position:sticky;top:0;background:#1e2028;cursor:pointer;user-select:none;color:#aaa;font-weight:600;font-size:13px}
 th:hover{color:#e8e8e8}
@@ -142,7 +142,7 @@ td.empty-state{text-align:center;color:#aaa;padding:24px;white-space:normal}
 <div class="legend">Exchange filters and availability use active markets at the snapshot time, including zero-volume pairs.</div>
 <div class="legend">Futures exchanges are ranked by 24h USDT volume. Click the header to sort pairs by total futures volume. ≈ uses the last price · Partial means coverage is incomplete · — means volume unavailable.</div>
 <div class="coverage" id="futuresCoverage" role="status">Loading futures availability&hellip;</div>
-<div class="coverage" id="poolCoverage" role="status">Loading PancakeSwap pools&hellip;</div>
+<div class="coverage" id="poolCoverage" role="status">Loading DEX pools&hellip;</div>
 <div id="loading">Loading data&hellip;</div>
 <div class="wrap" id="tableWrap" style="display:none">
 <table>
@@ -154,7 +154,7 @@ td.empty-state{text-align:center;color:#aaa;padding:24px;white-space:normal}
   <th data-col="volume">Total Volume</th>
   <th data-col="usdt"><span id="usdtVolumeLabel">USDT Volume (total)</span></th>
   <th data-col="futures">Futures exchanges</th>
-  <th data-col="pools">PancakeSwap pools (base)</th>
+  <th data-col="pools">DEX pools</th>
   <th data-col="dist">Volume Distribution</th>
 </tr></thead>
 <tbody id="tbody"></tbody>
@@ -463,32 +463,51 @@ function compactVolume(volume){
   return volume>0&&volume<0.0001?volume.toPrecision(3):fmtVol(volume);
 }
 
-function indexPoolAssets(snapshot){
+function combinedPoolStatus(statuses){
+  // A network outside one DEX's scope does not invalidate the other's lookup.
+  const checked=statuses.includes('ok');
+  const issues=statuses.filter(s=>s!=='ok'&&s!=='unsupported');
+  if(!issues.length)return checked?'ok':'unsupported';
+  if(checked||issues.includes('partial'))return 'partial';
+  if(issues.includes('error'))return 'error';
+  return issues.includes('ambiguous')?'ambiguous':'unresolved';
+}
+
+function indexPoolAssets(sources){
   const index=new Map();
-  for(const [base,asset] of Object.entries(snapshot.assets)){
-    let status=asset?.status;
-    if(!['ok','unresolved','ambiguous','partial','error','unsupported'].includes(status)||!Array.isArray(asset.pool_ids)){
-      index.set(base,{status:'error',pools:[],total:null});
-      continue;
-    }
-    const pools=[];
+  const bases=new Set(sources.flatMap(({snapshot})=>Object.keys(snapshot?.assets||{})));
+  for(const base of bases){
+    const pools=[],statuses=[],networks=[],counts=[];
     let subtotal=0;
     let unpriced=0;
-    for(const id of new Set(asset.pool_ids)){
-      const pool=Object.hasOwn(snapshot.pools,id)?snapshot.pools[id]:null;
-      const volume=pool?.volume_24h_usdt;
-      if(Number.isFinite(volume)&&volume>0)subtotal+=volume;
-      else if(Number.isFinite(pool?.volume_24h_quote)&&pool.volume_24h_quote>0)unpriced++;
-      else{
-        if(volume!==0)status='partial';
+    for(const {dex,snapshot} of sources){
+      const asset=snapshot&&Object.hasOwn(snapshot.assets,base)?snapshot.assets[base]:null;
+      if(!asset||!Object.hasOwn(POOL_STATUS_LABELS,asset.status)||!Array.isArray(asset.pool_ids)){
+        statuses.push('error');
         continue;
       }
-      pools.push(pool);
+      let status=asset.status;
+      if(Array.isArray(asset.checked_networks))networks.push(dex+' · '+asset.checked_networks.join(', '));
+      const before=pools.length;
+      // IDs are unique within a DEX. Two DEXes can use the same chain and pool ID.
+      for(const id of new Set(asset.pool_ids)){
+        const pool=Object.hasOwn(snapshot.pools,id)?snapshot.pools[id]:null;
+        const volume=pool?.volume_24h_usdt;
+        if(Number.isFinite(volume)&&volume>0)subtotal+=volume;
+        else if(Number.isFinite(pool?.volume_24h_quote)&&pool.volume_24h_quote>0)unpriced++;
+        else{
+          if(volume!==0)status='partial';
+          continue;
+        }
+        pools.push({...pool,dex});
+      }
+      if(pools.length>before)counts.push(dex+' '+(pools.length-before));
+      statuses.push(status);
     }
+    const status=combinedPoolStatus(statuses);
     pools.sort((a,b)=>(b.volume_24h_usdt||0)-(a.volume_24h_usdt||0));
     const hasTotal=subtotal>0||(pools.length===0&&status==='ok');
-    const networks=Array.isArray(asset.checked_networks)?asset.checked_networks.join(', '):'';
-    index.set(base,{status,pools,total:hasTotal?subtotal:null,unpriced,networks});
+    index.set(base,{status,pools,total:hasTotal?subtotal:null,unpriced,networks:networks.join('\n'),counts});
   }
   return index;
 }
@@ -504,7 +523,7 @@ function poolCellHTML(base){
     const message=poolSnapshotIssue===undefined?'Loading pools…':poolSnapshotIssue||'Base outside snapshot';
     return '<span class="unknown">'+escapeHtml(message)+'</span>';
   }
-  const {status,pools,total,unpriced,networks}=asset;
+  const {status,pools,total,unpriced,networks,counts}=asset;
   const hint=networks?' title="Checked networks: '+escapeHtml(networks)+'"':'';
   if(!pools.length){
     return '<span'+(status==='ok'?'':' class="unknown"')+hint+'>'+POOL_STATUS_LABELS[status]+'</span>';
@@ -517,7 +536,7 @@ function poolCellHTML(base){
   }
   return '<details class="pool-details" data-base="'+escapeHtml(base)+'"><summary'+hint+'>'+pools.length
     +(pools.length===1?' pool':' pools')+' · '+volumeLabel+issue
-    +'</summary><ul class="pool-list" aria-label="Active pools by 24-hour volume"></ul></details>';
+    +'<small>'+escapeHtml(counts.join(' · '))+'</small></summary><ul class="pool-list" aria-label="Active pools by 24-hour volume"></ul></details>';
 }
 
 function poolDetailsHTML(pools){
@@ -535,7 +554,7 @@ function poolDetailsHTML(pools){
     const tvl=Number.isFinite(pool.tvl_usd)?' · TVL $'+compactVolume(pool.tvl_usd):'';
     const volume=pool.volume_24h_usdt>0?'≈ '+compactVolume(pool.volume_24h_usdt)+' USDT'
       :compactVolume(pool.volume_24h_quote)+' '+escapeHtml(pool.volume_quote_symbol);
-    return '<li>'+name+' · '+escapeHtml(pool.chain)+'<small>'+escapeHtml(pool.pool_type)+' · '+fee
+    return '<li>'+escapeHtml(pool.dex)+' · '+name+' · '+escapeHtml(pool.chain)+'<small>'+escapeHtml(pool.pool_type)+' · '+fee
       +' · 24h '+volume+tvl+'</small></li>';
   }).join('');
 }
@@ -736,37 +755,47 @@ function outputJsonUrl(filename){
   return url.toString();
 }
 
-async function loadPoolAssets(spotDate){
-  const coverage=document.getElementById('poolCoverage');
+async function loadPoolSource(dex,spotDate){
   const controller=new AbortController();
   const timer=setTimeout(()=>controller.abort(),15000);
   try{
-    const response=await fetch(outputJsonUrl('pancakeswap_pools.json'),{cache:'no-store',signal:controller.signal});
+    const url=outputJsonUrl(dex.toLowerCase()+'_pools.json');
+    const response=await fetch(url,{cache:'no-store',signal:controller.signal});
     if(!response.ok)throw new Error('Snapshot unavailable (HTTP '+response.status+')');
     const snapshot=await response.json();
     if(snapshot?.schema_version!==1||!['ok','partial','error'].includes(snapshot.collection_status)
+      ||(snapshot.dex!==undefined&&snapshot.dex!==dex)
       ||!snapshot.assets||typeof snapshot.assets!=='object'||Array.isArray(snapshot.assets)
       ||!snapshot.pools||typeof snapshot.pools!=='object'||Array.isArray(snapshot.pools)){
       throw new Error('Invalid pool snapshot');
     }
     if(!spotDate||snapshot.spot_generated_at!==spotDate)throw new Error('Pool and spot snapshots differ');
-    poolAssets=indexPoolAssets(snapshot);
-    poolSnapshotIssue=snapshot.collection_status==='error'?'Lookup failed':'';
-    coverage.textContent='PancakeSwap · '+snapshot.generated_at+' · Only pools with positive 24h volume · USD ≈ USDT';
-    if(snapshot.collection_status!=='ok'){
-      coverage.textContent+=' · '+(snapshot.collection_status==='error'?'Collection failed':'Coverage incomplete');
-      coverage.classList.toggle('incomplete',true);
-    }
-    const notes=Array.isArray(snapshot.networks)?['Networks in scope: '+snapshot.networks.join(', ')]:[];
-    coverage.title=notes.concat(snapshot.errors||[]).join('\n');
+    return {dex,snapshot};
   }catch(error){
-    poolAssets.clear();
-    poolSnapshotIssue=error.name==='AbortError'?'Pool snapshot timed out':error.message||'Snapshot unavailable';
-    coverage.textContent='PancakeSwap · '+poolSnapshotIssue;
-    coverage.classList.toggle('incomplete',true);
+    const issue=error.name==='AbortError'?'Pool snapshot timed out':error.message||'Snapshot unavailable';
+    return {dex,issue};
   }finally{
     clearTimeout(timer);
   }
+}
+
+async function loadPoolAssets(spotDate){
+  const coverage=document.getElementById('poolCoverage');
+  const sources=await Promise.all(['PancakeSwap','Uniswap'].map(dex=>loadPoolSource(dex,spotDate)));
+  poolAssets=indexPoolAssets(sources);
+  poolSnapshotIssue=sources.some(s=>s.snapshot)?'':sources[0].issue;
+  const labels=[],notes=[];
+  for(const {dex,snapshot,issue} of sources){
+    let label=dex+' · '+(issue||snapshot.generated_at);
+    if(snapshot?.collection_status==='error')label+=' · Collection failed';
+    if(snapshot?.collection_status==='partial')label+=' · Coverage incomplete';
+    labels.push(label);
+    if(Array.isArray(snapshot?.networks))notes.push(dex+' · '+snapshot.networks.join(', '));
+    if(Array.isArray(snapshot?.errors))notes.push(...snapshot.errors.map(error=>dex+' · '+error));
+  }
+  coverage.textContent=labels.join('  |  ')+'  |  Only pools with positive 24h volume · USD ≈ USDT';
+  coverage.classList.toggle('incomplete',sources.some(s=>s.snapshot?.collection_status!=='ok'));
+  coverage.title=notes.join('\n');
 }
 
 async function loadFuturesPayload(exchange){

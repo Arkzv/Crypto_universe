@@ -252,14 +252,16 @@ class FuturesCollectionTests(unittest.IsolatedAsyncioTestCase):
                 "base_asset": "BTC", "quote_asset": "USDT", "flags": {}, "volume_24h": None}
         spot = {"exchange": "binance", "pairs": [pair], "summary": {"tradable_spot_pair_count": 1}, "source": {}}
         future = futures.build_payload("binance", [])
-        for no_push in (False, True):
-            with self.subTest(no_push=no_push), tempfile.TemporaryDirectory() as temp:
+        for no_push, uni_status in ((False, "ok"), (True, "ok"), (False, "partial")):
+            with self.subTest(no_push=no_push, uni_status=uni_status), tempfile.TemporaryDirectory() as temp:
                 out = Path(temp)
                 args = argparse.Namespace(exchanges=["binance"], timeout_seconds=1, indent=2,
                                           output=str(out / "spot_universe_combined.json"), no_push=no_push,
-                                          pancakeswap_requests_per_minute=10)
+                                          pancakeswap_requests_per_minute=10, uniswap_requests_per_minute=15)
                 def publish(generated_at):
                     self.assertTrue((out / "pancakeswap_pools.json").is_file())
+                    self.assertEqual(json.loads((out / "uniswap_pools.json").read_text())["collection_status"],
+                                     uni_status)
                     self.assertTrue((out / "fut_universe_binance.json").exists())
                     self.assertTrue((out / "spot_universe_combined.json").exists())
                 with (
@@ -269,16 +271,21 @@ class FuturesCollectionTests(unittest.IsolatedAsyncioTestCase):
                     patch.object(spot_universe, "fetch_requested_exchanges", AsyncMock(return_value=[spot])),
                     patch.object(spot_universe, "fetch_futures_universes", AsyncMock(return_value=[future])) as fetch,
                     patch.object(spot_universe, "collect_transfer_networks", AsyncMock(return_value={})),
-                    patch.object(spot_universe, "collect_pools", AsyncMock(return_value={
+                    patch.object(spot_universe.uniswap_pools, "collect_pools", AsyncMock(return_value={
+                        "pools": {}, "errors": [], "collection_status": uni_status,
+                    })) as uni_fetch,
+                    patch.object(spot_universe.pancakeswap_pools, "collect_pools", AsyncMock(return_value={
                         "pools": {}, "errors": [], "collection_status": "ok",
                     })) as pool_fetch,
                     patch.object(spot_universe, "auto_commit", side_effect=publish) as commit,
                 ):
-                    self.assertEqual(await spot_universe.async_main(), 0)
+                    self.assertEqual(await spot_universe.async_main(), int(uni_status != "ok"))
                 fetch.assert_awaited_once_with(["binance"], 1)
                 self.assertEqual(commit.call_count, int(not no_push))
                 pool_fetch.assert_awaited_once()
+                uni_fetch.assert_awaited_once_with(*pool_fetch.await_args.args[:3], 15)
                 self.assertTrue((out / "pancakeswap_pools.json").is_file())
+                self.assertTrue((out / "uniswap_pools.json").is_file())
                 self.assertFalse((out / "fut_universe_mexc.json").exists())
                 self.assertEqual(json.loads((out / "fut_universe_binance.json").read_text())["collection_status"], "ok")
 

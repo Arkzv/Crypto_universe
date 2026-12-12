@@ -68,14 +68,18 @@ async def fetch_json(url: str, timeout_seconds: float, *, extra_headers: dict[st
 
 
 def fetch_json_sync(url: str, timeout_seconds: float, *, extra_headers: dict[str, str] | None = None,
-                    response_headers: dict[str, str] | None = None) -> Any:
+                    response_headers: dict[str, str] | None = None, json_body: dict | None = None) -> Any:
     headers = {
         "Accept": "application/json",
         "User-Agent": "crypto-universe/0.1.0",
     }
+    data = None
+    if json_body is not None:
+        headers["Content-Type"] = "application/json"
+        data = json.dumps(json_body, allow_nan=False).encode("utf-8")
     if extra_headers:
         headers.update(extra_headers)
-    request = urllib.request.Request(url, headers=headers)
+    request = urllib.request.Request(url, headers=headers, data=data)
     with urllib.request.urlopen(request, timeout=timeout_seconds) as response:
         if response_headers is not None:
             response_headers.update((name.lower(), value) for name, value in response.headers.items())

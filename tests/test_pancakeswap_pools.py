@@ -9,7 +9,7 @@ from pathlib import Path
 from unittest.mock import AsyncMock, Mock, patch
 from urllib.error import HTTPError
 
-from crypto_universe import pancakeswap_pools as pcs
+from crypto_universe import dex_pools as dex, pancakeswap_pools as pcs
 
 
 def addr(i):
@@ -51,7 +51,7 @@ class CollectorTests(unittest.IsolatedAsyncioTestCase):
             page([evm(0.5, pid=101), evm(0.25, pid=102, t1=7),
                   evm(0, pid=103), evm("0.00", pid=104)], "unused"),
         ])
-        with patch.object(pcs.Explorer, "get", get):
+        with patch.object(dex.Explorer, "request", get):
             data = await pcs.collect_pools(spot, {"mexc": source})
         self.assertEqual(get.await_count, 2)
         self.assertIn("after=next", get.await_args_list[1].args[0])
@@ -79,8 +79,8 @@ class CollectorTests(unittest.IsolatedAsyncioTestCase):
             {"coin": base, "chains": [{"chain": "BEP20", "contractAddress": address}]}
             for base, address in [("A", addr(22)), ("B", addr(33)), ("FILLED", addr(5))]
         ]}
-        with (patch.object(pcs, "fetch_json", AsyncMock(return_value=bitget)),
-              patch.object(pcs.Explorer, "get", AsyncMock(return_value=page([evm()])))):
+        with (patch.object(dex, "fetch_json", AsyncMock(return_value=bitget)),
+              patch.object(dex.Explorer, "request", AsyncMock(return_value=page([evm()])))):
             data = await pcs.collect_pools(spot, {"mexc": mexc})
         self.assertEqual({a: v["status"] for a, v in data["assets"].items()},
                          {"A": "ambiguous", "B": "partial", "NOCONTRACT": "unresolved",
@@ -93,12 +93,12 @@ class CollectorTests(unittest.IsolatedAsyncioTestCase):
         mexc = fees("mexc", {"A": [("SOL", mint)]})
         bnb = evm()
         bnb["token0"]["id"] = pcs.WRAPPED_NATIVE[56][1].upper().replace("0X", "0x")
-        bnb["token1"]["id"] = pcs.ZERO
+        bnb["token1"]["id"] = dex.ZERO
         unrelated = {**bnb, "chainId": 8453, "token1": {"id": addr(9), "symbol": "BNB"}}
         solpool = {"id": "Gh51XUdnBHrUTaKa7HK4qjoKXxmJtQNeGYA1eZnnNtA1",
                    "mintA": {"address": pcs.WRAPPED_NATIVE[pcs.SOL][1], "symbol": "SOL"},
                    "mintB": {"address": mint, "symbol": "A"}, "day": {"volume": 9}, "feeRate": 0.003}
-        with patch.object(pcs.Explorer, "get", AsyncMock(side_effect=[
+        with patch.object(dex.Explorer, "request", AsyncMock(side_effect=[
             page([bnb, unrelated]),
             {"success": True, "pagination": {"totalPages": 2, "page": 1},
              "data": [{**solpool, "day": {"volume": 0}}]},
@@ -114,8 +114,8 @@ class CollectorTests(unittest.IsolatedAsyncioTestCase):
     async def test_incomplete_and_failed_lookups(self):
         spot = universe(["A", "B", "SOL"], ["mexc", "bitget"])
         mexc = fees("mexc", {"A": [("BSC", addr(1))], "B": [("BSC", addr(11))]})
-        with (patch.object(pcs, "fetch_json", AsyncMock(return_value={"code": "00000", "data": [None]})),
-              patch.object(pcs.Explorer, "get", AsyncMock(side_effect=[
+        with (patch.object(dex, "fetch_json", AsyncMock(return_value={"code": "00000", "data": [None]})),
+              patch.object(dex.Explorer, "request", AsyncMock(side_effect=[
                   page([evm()], "first"), page([evm()], "first"), ValueError("Solana API unavailable"),
               ]))):
             d = await pcs.collect_pools(spot, {"mexc": mexc})
@@ -128,7 +128,7 @@ class CollectorTests(unittest.IsolatedAsyncioTestCase):
 
     async def test_malformed_targeted_volume_never_reported_as_zero(self):
         spot = universe(["A"], ["mexc"])
-        with patch.object(pcs.Explorer, "get", AsyncMock(return_value=page([evm("nan"), evm(None), evm(-2)]))):
+        with patch.object(dex.Explorer, "request", AsyncMock(return_value=page([evm("nan"), evm(None), evm(-2)]))):
             data = await pcs.collect_pools(spot, {"mexc": fees("mexc", {"A": [("BSC", addr(1))]})})
         self.assertFalse(data["pools"])
         self.assertEqual(data["collection_status"], "partial")
@@ -148,7 +148,7 @@ class CollectorTests(unittest.IsolatedAsyncioTestCase):
             rows.append({"id": "1" * 31 + str(i + 1), "mintA": {"address": a, "symbol": "A"},
                          "mintB": {"address": mint, "symbol": "FAKE"},
                          "feeRate": 0.001, "day": {"volume": usd, "volumeQuote": qty}})
-        with patch.object(pcs.Explorer, "get", AsyncMock(return_value={
+        with patch.object(dex.Explorer, "request", AsyncMock(return_value={
                 "success": True, "pagination": {"totalPages": 1, "page": 1}, "data": rows})):
             data = await pcs.collect_pools(spot, {"mexc": mexc})
         matched = [data["pools"][k] for k in data["assets"]["A"]["pool_ids"]]
@@ -194,14 +194,14 @@ class RateLimitTests(unittest.IsolatedAsyncioTestCase):
             return response
 
         with (
-            patch.object(pcs, "time") as clock,
-            patch.object(pcs.asyncio, "sleep", side_effect=sleep),
-            patch.object(pcs.asyncio, "to_thread", side_effect=dispatch),
+            patch.object(dex, "time") as clock,
+            patch.object(dex.asyncio, "sleep", side_effect=sleep),
+            patch.object(dex.asyncio, "to_thread", side_effect=dispatch),
             patch("urllib.request.urlopen", side_effect=urlopen),
         ):
             clock.monotonic.side_effect = lambda: now
-            api = pcs.Explorer(10, 50)
-            await asyncio.gather(api.get(pcs.EVM_URL), api.get(pcs.SOL_URL))
+            api = dex.Explorer(10, 50, dex=pcs.DEX)
+            await asyncio.gather(api.request(pcs.EVM_URL), api.request(pcs.SOL_URL))
         self.assertEqual(starts, [6.25, 7.45])
 
     async def test_shared_rate_limit_retry_and_pacing_including_success_headers(self):
@@ -213,7 +213,7 @@ class RateLimitTests(unittest.IsolatedAsyncioTestCase):
             nonlocal clock
             clock += delay
 
-        def fetch(url, timeout, *, response_headers):
+        def fetch(url, timeout, *, response_headers, json_body):
             nonlocal calls
             calls += 1
             starts.append(clock)
@@ -223,33 +223,33 @@ class RateLimitTests(unittest.IsolatedAsyncioTestCase):
                 response_headers.update({"ratelimit-remaining": "0", "ratelimit-reset": "10"})
             return {}
 
-        with (patch.object(pcs, "time") as fake_time, patch.object(pcs.asyncio, "sleep", side_effect=sleep),
-              patch.object(pcs, "fetch_json_sync", side_effect=fetch)):
+        with (patch.object(dex, "time") as fake_time, patch.object(dex.asyncio, "sleep", side_effect=sleep),
+              patch.object(dex, "fetch_json_sync", side_effect=fetch)):
             fake_time.monotonic.side_effect = lambda: clock
-            api = pcs.Explorer(10, 20)
-            await api.get(pcs.EVM_URL)
-            await api.get(pcs.SOL_URL)
-            await api.get(pcs.SOL_URL)
+            api = dex.Explorer(10, 20, dex=pcs.DEX)
+            await api.request(pcs.EVM_URL)
+            await api.request(pcs.SOL_URL)
+            await api.request(pcs.SOL_URL)
         self.assertEqual(starts, [0, 15, 25, 28])
         later = datetime.now(UTC) + timedelta(seconds=30)
-        self.assertGreater(pcs.retry_after(format_datetime(later, usegmt=True)), 28)
+        self.assertGreater(dex.retry_after(format_datetime(later, usegmt=True)), 28)
 
     async def test_long_retry_after_stops_all_further_requests(self):
         fetch = Mock(side_effect=HTTPError("test", 429, "", {"Retry-After": "360"}, None))
-        with patch.object(pcs, "fetch_json_sync", fetch):
-            api = pcs.Explorer(10)
+        with patch.object(dex, "fetch_json_sync", fetch):
+            api = dex.Explorer(10, dex=pcs.DEX)
             for url in [pcs.EVM_URL, pcs.SOL_URL]:
                 with self.assertRaisesRegex(RuntimeError, "deferred"):
-                    await api.get(url)
+                    await api.request(url)
         fetch.assert_called_once()
 
     async def test_429_reset_without_retry_after(self):
         for header, value in [("RateLimit-Reset", "22"), ("X-RateLimit-Reset", "1900000022")]:
             with self.subTest(header=header):
                 fetch = Mock(side_effect=[HTTPError("test", 429, "", {header: value}, None), {}])
-                with (patch.object(pcs, "fetch_json_sync", fetch), patch.object(pcs, "time") as clock,
-                      patch.object(pcs.asyncio, "sleep", new_callable=AsyncMock) as sleep):
+                with (patch.object(dex, "fetch_json_sync", fetch), patch.object(dex, "time") as clock,
+                      patch.object(dex.asyncio, "sleep", new_callable=AsyncMock) as sleep):
                     clock.time.return_value = 1900000000
                     clock.monotonic.return_value = 0
-                    await pcs.Explorer(10).get(pcs.EVM_URL)
+                    await dex.Explorer(10, dex=pcs.DEX).request(pcs.EVM_URL)
                 self.assertEqual(sleep.await_args.args[0], 22)

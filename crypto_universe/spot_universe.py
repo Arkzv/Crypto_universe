@@ -36,7 +36,8 @@ from .withdrawal_fee_kucoin import print_summary as print_kucoin_fee_summary
 from .fut_universe import fetch_requested_exchanges as fetch_futures_universes
 from .fut_universe import write_universes as write_futures_universes
 from .futures_volume import price_volumes
-from .pancakeswap_pools import add_rate_argument, collect_pools, save_pools
+from . import pancakeswap_pools, uniswap_pools
+from .dex_pools import add_rate_argument
 from .spot_universe_mexc import fetch_exchange_universe as fetch_mexc_universe
 from .withdrawal_fee_mexc import fetch_withdrawal_fees as fetch_mexc_withdrawal_fees
 from .withdrawal_fee_mexc import print_summary as print_mexc_fee_summary
@@ -94,7 +95,8 @@ def parse_args() -> argparse.Namespace:
         "--no-push", action="store_true",
         help="Write snapshots locally without the automatic git commit and push",
     )
-    add_rate_argument(parser)
+    add_rate_argument(parser, pancakeswap_pools.DEX)
+    add_rate_argument(parser, uniswap_pools.DEX)
     return parser.parse_args()
 
 
@@ -574,12 +576,17 @@ async def async_main() -> int:
     report_path = write_volume_report(combined, out_dir)
     print_summary(combined, output_target)
     print(f"Volume report: {report_path}")
-    pools = await collect_pools(combined_output_payload, currency_payloads, args.timeout_seconds,
-                                args.pancakeswap_requests_per_minute)
-    save_pools(pools, out_dir, args.indent)
+    pancake, uniswap = await asyncio.gather(
+        pancakeswap_pools.collect_pools(combined_output_payload, currency_payloads, args.timeout_seconds,
+                                       args.pancakeswap_requests_per_minute),
+        uniswap_pools.collect_pools(combined_output_payload, currency_payloads, args.timeout_seconds,
+                                    args.uniswap_requests_per_minute),
+    )
+    pancakeswap_pools.save_pools(pancake, out_dir, args.indent)
+    uniswap_pools.save_pools(uniswap, out_dir, args.indent)
     if not args.no_push:
         auto_commit(combined["generated_at"])
-    return int(pools["collection_status"] != "ok"
+    return int(any(snapshot["collection_status"] != "ok" for snapshot in (pancake, uniswap))
                or any(p["collection_status"] in {"partial", "error"} or p.get("volume_errors")
                       for p in futures_payloads))
 

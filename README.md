@@ -103,35 +103,53 @@ without committing or pushing. This command also accepts `--exchanges` and
 `--output-dir`. Collection failures are saved explicitly and return a nonzero
 exit status; the explorer marks the affected coverage as incomplete.
 
-### PancakeSwap pools
+### DEX pools
 
-Each spot row shows the active PancakeSwap pools for its base asset across all
-counter-assets. Expand the cell for each pool's chain, token pair, pool type,
-swap fee, liquidity, 24-hour volume, and pool link. Pools qualify when the
-Explorer reports strictly positive 24-hour turnover. The total counts each
-chain and pool ID once and converts reported USD turnover to USDT at 1:1.
+The **DEX pools** column combines active PancakeSwap and Uniswap pools for the
+spot row's base asset across all counter-assets. Click the header to sort by
+combined 24-hour USDT volume. Each cell shows the pool count per DEX. Expand
+it for each pool's exchange, chain, token pair, pool type, swap fee, liquidity,
+24-hour volume, and link, ordered by volume.
+
+Only pools with positive 24-hour turnover qualify. The total counts each
+DEX, chain and pool ID once and converts reported USD turnover to USDT at 1:1.
 If Solana reports turnover only in its quote token, the collector uses the
 spot snapshot's USDT rate for the verified quote mint, treating wrapped SOL as
 SOL. With no suitable rate, the pool keeps its quote-token volume and the
-USDT total covers only priced pools. Infinity pools can charge dynamic fees.
-A missing fee is shown as unknown.
+USDT total covers only priced pools. PancakeSwap Infinity and Uniswap V4 pools
+can charge dynamic fees. A missing fee is shown as unknown.
 
-The daily refresh writes and publishes [the pool snapshot](output/pancakeswap_pools.json)
-alongside spot and futures. Run `python -m crypto_universe.pancakeswap_pools`
-for a standalone local refresh using the saved spot universe and withdrawal
-metadata. `--output-dir` selects a directory for both inputs and the snapshot.
-Both commands accept `--pancakeswap-requests-per-minute` (1–50, default 50).
-The collector sends Explorer requests serially, including retries, and respects
+The daily refresh collects [PancakeSwap](output/pancakeswap_pools.json) and
+[Uniswap](output/uniswap_pools.json) in parallel. The browser loads each
+snapshot once and checks its spot timestamp. If one is missing or stale, the
+other's confirmed pools remain visible with an incomplete coverage warning.
+
+Run `python -m crypto_universe.pancakeswap_pools` or
+`python -m crypto_universe.uniswap_pools` for a standalone local refresh
+using the saved spot universe and withdrawal metadata. `--output-dir` selects
+the directory for inputs and the snapshot. The daily command accepts
+`--pancakeswap-requests-per-minute` and `--uniswap-requests-per-minute`
+(each 1–50, default 50). Each standalone command accepts its own rate option.
+The collector sends requests serially per DEX, including retries, and respects
 server cooldowns from `Retry-After` and rate-limit reset headers. It stops after
 repeated throttling or a requested wait over two minutes. Incomplete collections
 retain confirmed pools, record the errors, and return a nonzero exit status.
 
-The collector follows descending-volume cursor pages across BNB Chain, Ethereum,
-Base, Arbitrum One, ZKsync Era, opBNB, Linea, Monad, Robinhood, and Arc until
-it reaches zero turnover or exhausts the listing. It reads the Solana Explorer's
-numbered concentrated-liquidity pool pages separately. The browser reads the
-snapshot once. [PancakeSwap pool explorer](https://pancakeswap.finance/liquidity/pools)
+On EVM networks both collectors follow descending-volume pages until zero
+turnover or the end of the listing. PancakeSwap covers BNB Chain, Ethereum,
+Base, Arbitrum One, ZKsync Era, opBNB, Linea, Monad, Robinhood, and Arc.
+It also reads the Solana Explorer's numbered
+concentrated-liquidity pool pages separately.
+[PancakeSwap pool explorer](https://pancakeswap.finance/liquidity/pools)
 and [Explorer API reference](https://github.com/pancakeswap/pancakeswap-ai/blob/main/packages/plugins/pancakeswap-driver/skills/liquidity-planner/references/data-providers.md#pancakeswap-explorer-api).
+
+[Uniswap Explore](https://support.uniswap.org/hc/en-us/articles/9818094509453-How-to-use-the-Uniswap-Explore-page)
+provides V2, V3 and V4 pools through its
+[`ListPools` feed](https://github.com/Uniswap/interface/blob/main/apps/web/src/features/Liquidity/utils/getPoolsListParams.ts).
+The scan excludes flagged spam and includes small pools below Explore's default
+discovery thresholds. It covers Ethereum, BNB Chain, Base, Arbitrum One,
+ZKsync Era, Linea, Monad, Robinhood, Arc, Optimism, Unichain, Polygon, X Layer,
+World Chain, Soneium, MegaETH, Celo, Avalanche, Ink, and Zora.
 
 Asset matching uses chain and contract address. Bybit, KuCoin, and MEXC supply
 addresses in their withdrawal snapshots, and Bitget supplies them through its
