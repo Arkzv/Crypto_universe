@@ -9,7 +9,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import time
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlencode
@@ -28,6 +28,8 @@ from .common import (
     write_json,
 )
 from . import fut_universe_mexc
+from .futures_volume import instrument_key, normalize_volume, price_volumes, ticker_key
+from .spot_universe_bitfinex import build_bitfinex_volume_by_symbol
 
 
 @dataclass(frozen=True)
@@ -38,21 +40,26 @@ class Endpoint:
     code_field: str | None = None
     success_code: str = "0"
     pagination: str | None = None
+    ticker_url: str | None = None
 
 
 ENDPOINTS: dict[str, tuple[Endpoint, ...]] = {
     "binance": (
-        Endpoint("linear", "https://fapi.binance.com/fapi/v1/exchangeInfo", ("symbols",)),
-        Endpoint("inverse", "https://dapi.binance.com/dapi/v1/exchangeInfo", ("symbols",)),
+        Endpoint("linear", "https://fapi.binance.com/fapi/v1/exchangeInfo", ("symbols",),
+                 ticker_url="https://fapi.binance.com/fapi/v1/ticker/24hr"),
+        Endpoint("inverse", "https://dapi.binance.com/dapi/v1/exchangeInfo", ("symbols",),
+                 ticker_url="https://dapi.binance.com/dapi/v1/ticker/24hr"),
     ),
     "bitget": tuple(
         Endpoint(product, f"https://api.bitget.com/api/v2/mix/market/contracts?productType={product}",
-                 ("data",), "code", "00000")
+                 ("data",), "code", "00000",
+                 ticker_url=f"https://api.bitget.com/api/v2/mix/market/tickers?productType={product}")
         for product in ("USDT-FUTURES", "USDC-FUTURES", "COIN-FUTURES")
     ),
     "bybit": tuple(
         Endpoint(category, f"https://api.bybit.com/v5/market/instruments-info?category={category}&limit=1000",
-                 ("result", "list"), "retCode", pagination="cursor")
+                 ("result", "list"), "retCode", pagination="cursor",
+                 ticker_url=f"https://api.bybit.com/v5/market/tickers?category={category}")
         for category in ("linear", "inverse")
     ),
     "coinbase": (
@@ -60,25 +67,31 @@ ENDPOINTS: dict[str, tuple[Endpoint, ...]] = {
                  "?currency=any&kind=future&expired=false", ("result",), "jsonrpc", "2.0"),
     ),
     "coinw": (
-        Endpoint("perpetual", "https://api.coinw.com/v1/perpum/instruments", ("data",), "code"),
+        Endpoint("perpetual", "https://api.coinw.com/v1/perpum/instruments", ("data",), "code",
+                 ticker_url="https://api.coinw.com/v1/perpumPublic/tickers"),
     ),
     "cryptocom": (
         Endpoint("derivatives", "https://api.crypto.com/exchange/v1/public/get-instruments",
-                 ("result", "data"), "code"),
+                 ("result", "data"), "code",
+                 ticker_url="https://api.crypto.com/exchange/v1/public/get-tickers"),
     ),
     "gate": tuple(
         Endpoint(f"{kind}/{settle}", f"https://api.gateio.ws/api/v4/{kind}/{settle}/contracts",
-                 pagination="offset" if kind == "futures" else None)
+                 pagination="offset" if kind == "futures" else None,
+                 ticker_url=f"https://api.gateio.ws/api/v4/{kind}/{settle}/tickers")
         for kind, settle in (("futures", "usdt"), ("futures", "btc"),
                              ("futures", "usd1"), ("delivery", "usdt"))
     ),
     "htx": (
         Endpoint("linear", "https://api.hbdm.com/linear-swap-api/v1/swap_contract_info",
-                 ("data",), "status", "ok"),
+                 ("data",), "status", "ok",
+                 ticker_url="https://api.hbdm.com/linear-swap-ex/market/detail/batch_merged"),
         Endpoint("inverse", "https://api.hbdm.com/swap-api/v1/swap_contract_info",
-                 ("data",), "status", "ok"),
+                 ("data",), "status", "ok",
+                 ticker_url="https://api.hbdm.com/swap-ex/market/detail/batch_merged"),
         Endpoint("delivery", "https://api.hbdm.com/api/v1/contract_contract_info",
-                 ("data",), "status", "ok"),
+                 ("data",), "status", "ok",
+                 ticker_url="https://api.hbdm.com/market/detail/batch_merged"),
     ),
     "kucoin": (
         Endpoint("futures", "https://api-futures.kucoin.com/api/v1/contracts/active",
@@ -86,7 +99,8 @@ ENDPOINTS: dict[str, tuple[Endpoint, ...]] = {
     ),
     "okx": tuple(
         Endpoint(kind, f"https://www.okx.com/api/v5/public/instruments?instType={kind}",
-                 ("data",), "code")
+                 ("data",), "code",
+                 ticker_url=f"https://www.okx.com/api/v5/market/tickers?instType={kind}")
         for kind in ("SWAP", "FUTURES")
     ),
 }
@@ -108,7 +122,7 @@ def extract_rows(payload: Any, endpoint: Endpoint) -> list[dict[str, Any]]:
             raise ValueError(f"missing {'.'.join(endpoint.rows_path)} in {endpoint.market} response")
         rows = rows[key]
     if not isinstance(rows, list) or any(not isinstance(row, dict) for row in rows):
-        raise ValueError(f"expected an instrument list for {endpoint.market}")
+        raise ValueError(f"expected a list of objects for {endpoint.market}")
     return rows
 
 
@@ -312,6 +326,46 @@ def normalize_bitfinex_contract(symbol: Any, aliases: dict[str, str], underlying
     }
 
 
+def ticker_endpoints(exchange: str, endpoints: tuple[Endpoint, ...],
+                     inventories: list[Any]) -> list[Endpoint]:
+    requests = []
+    for endpoint, rows in zip(endpoints, inventories):
+        if isinstance(rows, BaseException) or not rows:
+            continue
+        if exchange == "coinbase":
+            # The summary API requires one settlement currency per request.
+            currencies = {normalize_symbol(row.get("settlement_currency")) for row in rows
+                          if normalize_text(row.get("kind")) == "FUTURE"}
+            for currency in sorted(currencies - {""}):
+                url = ("https://drb.coinbase.com/api/v2/public/get_book_summary_by_currency?"
+                       + urlencode({"currency": currency, "kind": "future"}))
+                requests.append(replace(endpoint, url=url))
+        elif endpoint.ticker_url:
+            path = {"binance": (), "htx": ("ticks",)}.get(exchange, endpoint.rows_path)
+            requests.append(replace(endpoint, url=endpoint.ticker_url, rows_path=path, pagination=None))
+    return requests
+
+
+async def fetch_tickers(
+    exchange: str, endpoints: list[Endpoint], timeout_seconds: float,
+) -> tuple[dict[tuple[str, str], dict[str, Any]], list[dict[str, str]]]:
+    results = await asyncio.gather(*(fetch_json(e.url, timeout_seconds) for e in endpoints),
+                                   return_exceptions=True)
+    tickers = {}
+    errors = []
+    for endpoint, result in zip(endpoints, results):
+        try:
+            if isinstance(result, BaseException):
+                raise result
+            for row in extract_rows(result, endpoint):
+                key = ticker_key(exchange, endpoint.market, row)
+                if key:
+                    tickers[endpoint.market, key] = row
+        except Exception as exc:
+            errors.append({"url": endpoint.url, "message": str(exc)})
+    return tickers, errors
+
+
 async def fetch_bitfinex_universe(timeout_seconds: float) -> dict[str, Any]:
     sources = [bitfinex.FUTURES_CONFIG_URL, bitfinex.PLATFORM_STATUS_URL]
     try:
@@ -321,6 +375,13 @@ async def fetch_bitfinex_universe(timeout_seconds: float) -> dict[str, Any]:
         operative = bitfinex.platform_is_operational(status_raw)
     except Exception as exc:
         return build_payload("bitfinex", [], status="error", sources=sources, errors=[{"message": str(exc)}])
+
+    ticker_errors = []
+    try:
+        volumes = build_bitfinex_volume_by_symbol(await fetch_json(bitfinex.TICKERS_URL, timeout_seconds))
+    except Exception as exc:
+        volumes = {}
+        ticker_errors.append({"url": bitfinex.TICKERS_URL, "message": str(exc)})
 
     pairs: list[dict[str, Any]] = []
     errors: list[dict[str, str]] = []
@@ -339,10 +400,14 @@ async def fetch_bitfinex_universe(timeout_seconds: float) -> dict[str, Any]:
             duplicates += 1
             continue
         seen.add(pair["symbol"])
+        pair["volume_24h"] = normalize_volume(pair, {}, volumes.get(pair["symbol"], {}))
         pairs.append(pair)
     status = ("partial" if pairs else "error") if errors else "ok"
-    return build_payload("bitfinex", pairs, status=status, sources=sources, errors=errors,
-                         skipped=skipped, duplicates=duplicates)
+    payload = build_payload("bitfinex", pairs, status=status, sources=sources, errors=errors,
+                            skipped=skipped, duplicates=duplicates)
+    payload["source"]["ticker_urls"] = [bitfinex.TICKERS_URL]
+    payload["volume_errors"] = ticker_errors
+    return payload
 
 
 async def fetch_exchange_universe(exchange: str, timeout_seconds: float = 20.0) -> dict[str, Any]:
@@ -363,6 +428,8 @@ async def fetch_exchange_universe(exchange: str, timeout_seconds: float = 20.0) 
     endpoints = ENDPOINTS[exchange]
     results = await asyncio.gather(*(fetch_endpoint(e, timeout_seconds) for e in endpoints),
                                    return_exceptions=True)
+    requests = ticker_endpoints(exchange, endpoints, results)
+    tickers, ticker_errors = await fetch_tickers(exchange, requests, timeout_seconds)
     pairs: list[dict[str, Any]] = []
     errors: list[dict[str, str]] = []
     seen: set[tuple[str, str]] = set()
@@ -385,10 +452,15 @@ async def fetch_exchange_universe(exchange: str, timeout_seconds: float = 20.0) 
                 duplicates += 1
                 continue
             seen.add(identity)
+            ticker = tickers.get((endpoint.market, instrument_key(pair, row)), {})
+            pair["volume_24h"] = normalize_volume(pair, row, ticker)
             pairs.append(pair)
     status = ("partial" if pairs else "error") if errors else "ok"
-    return build_payload(exchange, pairs, status=status, sources=[e.url for e in endpoints],
-                         errors=errors, skipped=skipped, duplicates=duplicates)
+    payload = build_payload(exchange, pairs, status=status, sources=[e.url for e in endpoints],
+                            errors=errors, skipped=skipped, duplicates=duplicates)
+    payload["source"]["ticker_urls"] = [e.url for e in requests]
+    payload["volume_errors"] = ticker_errors
+    return payload
 
 
 async def fetch_requested_exchanges(exchange_names: list[str], timeout_seconds: float) -> list[dict[str, Any]]:
@@ -407,11 +479,10 @@ def write_universes(payloads: list[dict[str, Any]], out_dir: Path, indent: int =
         path = write_json(payload, str(out_dir / f"fut_universe_{exchange}.json"), indent)
         count = payload["summary"].get("active_futures_pair_count", 0)
         print(f"{exchange} futures: {count} active contracts ({payload['collection_status']}); {path}")
-        for error in payload.get("errors", []):
+        for error in payload.get("errors", []) + payload.get("volume_errors", []):
             print(f"  {error.get('url', exchange)}: {error['message']}")
         if exchange == "mexc":
             funding = fut_universe_mexc.build_funding_rates_payload(payload)
-            funding["collection_status"] = payload["collection_status"]
             write_json(funding, str(out_dir / fut_universe_mexc.FUNDING_OUTPUT_FILENAME), indent)
 
 
@@ -424,8 +495,9 @@ async def async_main() -> int:
     args = parser.parse_args()
     validate_common_args(args)
     payloads = await fetch_requested_exchanges(args.exchanges, args.timeout_seconds)
+    await price_volumes(payloads, args.timeout_seconds)
     write_universes(payloads, args.output_dir, args.indent)
-    return int(any(p["collection_status"] in {"partial", "error"} for p in payloads))
+    return int(any(p["collection_status"] in {"partial", "error"} or p.get("volume_errors") for p in payloads))
 
 
 def main() -> int:

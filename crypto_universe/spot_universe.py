@@ -35,6 +35,7 @@ from .withdrawal_fee_kucoin import fetch_withdrawal_fees as fetch_kucoin_withdra
 from .withdrawal_fee_kucoin import print_summary as print_kucoin_fee_summary
 from .fut_universe import fetch_requested_exchanges as fetch_futures_universes
 from .fut_universe import write_universes as write_futures_universes
+from .futures_volume import price_volumes
 from .pancakeswap_pools import add_rate_argument, collect_pools, save_pools
 from .spot_universe_mexc import fetch_exchange_universe as fetch_mexc_universe
 from .withdrawal_fee_mexc import fetch_withdrawal_fees as fetch_mexc_withdrawal_fees
@@ -538,6 +539,9 @@ async def async_main() -> int:
         "mexc": print_mexc_fee_summary,
     }
     out_dir = today_output_dir()
+    combined = None if isinstance(exchange_payloads, BaseException) else build_combined_payload(exchange_payloads)
+    usdt_rates = build_usdt_rates(combined) if combined is not None else {}
+    await price_volumes(futures_payloads, args.timeout_seconds, usdt_rates)
     write_futures_universes(futures_payloads, out_dir, args.indent)
     for exchange, fee_data in currency_payloads.items():
         if isinstance(fee_data, BaseException):
@@ -549,7 +553,7 @@ async def async_main() -> int:
             fee_output = write_json(fee_data, fee_path, args.indent)
             fee_writers[exchange](fee_data, fee_output)
 
-    if isinstance(exchange_payloads, BaseException):
+    if combined is None:
         print(f"Spot collection failed; existing spot snapshots retained: {exchange_payloads}")
         if not args.no_push:
             auto_commit(generated_at_utc())
@@ -559,8 +563,6 @@ async def async_main() -> int:
         exchange_path = str(out_dir / f"spot_universe_{payload['exchange']}.json")
         write_json(payload, exchange_path, args.indent)
 
-    combined = build_combined_payload(exchange_payloads)
-    usdt_rates = build_usdt_rates(combined)
     enrich_with_usdt_volume(combined, usdt_rates)
     transfer_status_index = build_transfer_status_index({ex: currency_payloads.get(ex) for ex in fee_writers})
     combined_output_payload = build_combined_json_payload(combined, transfer_status_index)
@@ -578,7 +580,8 @@ async def async_main() -> int:
     if not args.no_push:
         auto_commit(combined["generated_at"])
     return int(pools["collection_status"] != "ok"
-               or any(p["collection_status"] in {"partial", "error"} for p in futures_payloads))
+               or any(p["collection_status"] in {"partial", "error"} or p.get("volume_errors")
+                      for p in futures_payloads))
 
 
 def auto_commit(generated_at: str) -> None:

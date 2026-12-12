@@ -2,13 +2,18 @@
   "schema_version": 1,
   "universe_type": "futures",
   "exchange": "htx",
-  "generated_at": "2026-12-12T09:14:24+00:00",
+  "generated_at": "2026-12-12T10:09:48+00:00",
   "collection_status": "ok",
   "source": {
     "instrument_urls": [
       "https://api.hbdm.com/linear-swap-api/v1/swap_contract_info",
       "https://api.hbdm.com/swap-api/v1/swap_contract_info",
       "https://api.hbdm.com/api/v1/contract_contract_info"
+    ],
+    "ticker_urls": [
+      "https://api.hbdm.com/linear-swap-ex/market/detail/batch_merged",
+      "https://api.hbdm.com/swap-ex/market/detail/batch_merged",
+      "https://api.hbdm.com/market/detail/batch_merged"
     ]
   },
   "errors": [],
@@ -17,7 +22,9 @@
     "active_futures_pair_count": 447,
     "tradable_futures_pair_count": 447,
     "skipped_instrument_rows": 0,
-    "duplicate_symbol_rows": 0
+    "duplicate_symbol_rows": 0,
+    "pairs_with_24h_volume_count": 453,
+    "pairs_with_24h_usdt_volume_count": 453
   },
   "pairs": [
     {
@@ -33,6 +40,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 19374.4126,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 19374.4126
       }
     },
     {
@@ -48,6 +61,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 759.5114,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 759.5114
       }
     },
     {
@@ -63,6 +82,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 103383.811,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 103383.811
       }
     },
     {
@@ -78,6 +103,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 322939.7728,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 322939.7728
       }
     },
     {
@@ -93,6 +124,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 31314.3894,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 31314.3894
       }
     },
     {
@@ -108,6 +145,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 38073.8266,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 38073.8266
       }
     },
     {
@@ -123,6 +166,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 435761.84428,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 435761.84428
       }
     },
     {
@@ -138,6 +187,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 31869.9398,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 31869.9398
       }
     },
     {
@@ -153,6 +208,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 92892.3,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 92892.3
       }
     },
     {
@@ -168,6 +229,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 144742.2192,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 144742.2192
       }
     },
     {
@@ -183,6 +250,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 125041.617,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 125041.617
       }
     },
     {
@@ -198,6 +271,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 313777.3368,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 313777.3368
       }
     },
     {
@@ -213,6 +292,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 371557.8414,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 371557.8414
       }
     },
     {
@@ -228,6 +313,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 28781.2584,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 28781.2584
       }
     },
     {
@@ -243,6 +334,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 329932.0586,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 329932.0586
       }
     },
     {
@@ -258,6 +355,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 50274.3548,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 50274.3548
       }
     },
     {
@@ -273,6 +376,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 38735.402,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 38735.402
       }
     },
     {
@@ -288,6 +397,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 267016.034,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 267016.034
       }
     },
     {
@@ -303,6 +418,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 17024.058,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 17024.058
       }
     },
     {
@@ -318,6 +439,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 180412.74,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 180412.74
       }
     },
     {
@@ -333,6 +460,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 5140.2686,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 5140.2686
       }
     },
     {
@@ -348,6 +481,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 63368.802,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 63368.802
       }
     },
     {
@@ -363,6 +502,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 30475.2508,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 30475.2508
       }
     },
     {
@@ -378,6 +523,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 56590.6796,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 56590.6796
       }
     },
     {
@@ -393,6 +544,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1584378.33508,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1584378.33508
       }
     },
     {
@@ -408,6 +565,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 5257.7,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 5257.7
       }
     },
     {
@@ -423,6 +586,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 106879.057,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 106879.057
       }
     },
     {
@@ -438,6 +607,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 100208.16,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 100208.16
       }
     },
     {
@@ -453,6 +628,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 64832.609,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 64832.609
       }
     },
     {
@@ -468,6 +649,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 18783.69002,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 18783.69002
       }
     },
     {
@@ -483,6 +670,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 17468.28426,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 17468.28426
       }
     },
     {
@@ -498,6 +691,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 135273.59658,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 135273.59658
       }
     },
     {
@@ -513,6 +712,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 10234.9668,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 10234.9668
       }
     },
     {
@@ -528,6 +733,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 41620.5738,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 41620.5738
       }
     },
     {
@@ -543,6 +754,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 66157.97336,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 66157.97336
       }
     },
     {
@@ -558,6 +775,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 36913.7742,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 36913.7742
       }
     },
     {
@@ -573,6 +796,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1274.6866,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1274.6866
       }
     },
     {
@@ -588,6 +817,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 47395.6954,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 47395.6954
       }
     },
     {
@@ -603,6 +838,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 198947.5782,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 198947.5782
       }
     },
     {
@@ -618,6 +859,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 48252.3602,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 48252.3602
       }
     },
     {
@@ -633,6 +880,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 42306.9402,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 42306.9402
       }
     },
     {
@@ -648,6 +901,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1725.8742,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1725.8742
       }
     },
     {
@@ -663,6 +922,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 20395.1426,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 20395.1426
       }
     },
     {
@@ -678,6 +943,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 5900.0584,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 5900.0584
       }
     },
     {
@@ -693,6 +964,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 9985.462,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 9985.462
       }
     },
     {
@@ -708,6 +985,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 12577.6698,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 12577.6698
       }
     },
     {
@@ -723,6 +1006,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 6710.6918,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 6710.6918
       }
     },
     {
@@ -738,6 +1027,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 525693.577,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 525693.577
       }
     },
     {
@@ -753,6 +1048,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 38826.123,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 38826.123
       }
     },
     {
@@ -768,6 +1069,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 5399.2096,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 5399.2096
       }
     },
     {
@@ -783,6 +1090,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 41542.2706,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 41542.2706
       }
     },
     {
@@ -798,6 +1111,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 36806.2428,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 36806.2428
       }
     },
     {
@@ -813,6 +1132,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2499.23878,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2499.23878
       }
     },
     {
@@ -828,6 +1153,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 87406.962,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 87406.962
       }
     },
     {
@@ -843,6 +1174,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4461.9272,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4461.9272
       }
     },
     {
@@ -858,6 +1195,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 56484.1226,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 56484.1226
       }
     },
     {
@@ -873,6 +1216,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2432619.1174,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2432619.1174
       }
     },
     {
@@ -888,6 +1237,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 8691.58,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 8691.58
       }
     },
     {
@@ -903,6 +1258,12 @@
         "status": "3",
         "is_active": false,
         "is_tradable": false
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 0.0
       }
     },
     {
@@ -918,6 +1279,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 49055.1382,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 49055.1382
       }
     },
     {
@@ -933,6 +1300,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 99128.57562,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 99128.57562
       }
     },
     {
@@ -948,6 +1321,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 168547.9164,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 168547.9164
       }
     },
     {
@@ -963,6 +1342,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 59144.5334,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 59144.5334
       }
     },
     {
@@ -978,6 +1363,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 12476.304,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 12476.304
       }
     },
     {
@@ -993,6 +1384,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 8214800.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "contracts_times_face_value",
+        "usdt_volume": 8214800.0
       }
     },
     {
@@ -1008,6 +1405,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 396800.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "contracts_times_face_value",
+        "usdt_volume": 396800.0
       }
     },
     {
@@ -1023,6 +1426,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 370400.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "contracts_times_face_value",
+        "usdt_volume": 370400.0
       }
     },
     {
@@ -1038,6 +1447,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 411000.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "contracts_times_face_value",
+        "usdt_volume": 411000.0
       }
     },
     {
@@ -1053,6 +1468,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 361381756.302,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 361381756.302
       }
     },
     {
@@ -1068,6 +1489,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 36153.602,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 36153.602
       }
     },
     {
@@ -1083,6 +1510,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 9863389.5397,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 9863389.5397
       }
     },
     {
@@ -1098,6 +1531,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 32464.99732,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 32464.99732
       }
     },
     {
@@ -1113,6 +1552,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 7660.0548,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 7660.0548
       }
     },
     {
@@ -1128,6 +1573,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 49341.6882,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 49341.6882
       }
     },
     {
@@ -1143,6 +1594,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 57989.08656,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 57989.08656
       }
     },
     {
@@ -1158,6 +1615,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3309.6582,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3309.6582
       }
     },
     {
@@ -1173,6 +1636,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 36050.1862,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 36050.1862
       }
     },
     {
@@ -1188,6 +1657,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 62982.5,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 62982.5
       }
     },
     {
@@ -1203,6 +1678,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 44430.6716,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 44430.6716
       }
     },
     {
@@ -1218,6 +1699,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 59816.865,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 59816.865
       }
     },
     {
@@ -1233,6 +1720,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 147914.038,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 147914.038
       }
     },
     {
@@ -1248,6 +1741,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 18182.0628,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 18182.0628
       }
     },
     {
@@ -1263,6 +1762,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 51887.7442,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 51887.7442
       }
     },
     {
@@ -1278,6 +1783,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 55129.5862,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 55129.5862
       }
     },
     {
@@ -1293,6 +1804,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 60480.2086,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 60480.2086
       }
     },
     {
@@ -1308,6 +1825,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 7203.444,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 7203.444
       }
     },
     {
@@ -1323,6 +1846,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4444.1684,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4444.1684
       }
     },
     {
@@ -1338,6 +1867,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 377981.994,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 377981.994
       }
     },
     {
@@ -1353,6 +1888,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 51907.45958,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 51907.45958
       }
     },
     {
@@ -1368,6 +1909,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 26064.9682,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 26064.9682
       }
     },
     {
@@ -1383,6 +1930,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 15104.245,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 15104.245
       }
     },
     {
@@ -1398,6 +1951,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 25173.9676,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 25173.9676
       }
     },
     {
@@ -1413,6 +1972,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2366.7882,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2366.7882
       }
     },
     {
@@ -1428,6 +1993,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 48736.7702,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 48736.7702
       }
     },
     {
@@ -1443,6 +2014,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3577.0412,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3577.0412
       }
     },
     {
@@ -1458,6 +2035,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 25613.8296,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 25613.8296
       }
     },
     {
@@ -1473,6 +2056,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 128102.3932,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 128102.3932
       }
     },
     {
@@ -1488,6 +2077,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4209.206,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4209.206
       }
     },
     {
@@ -1503,6 +2098,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 43473.102,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 43473.102
       }
     },
     {
@@ -1518,6 +2119,12 @@
         "status": "3",
         "is_active": false,
         "is_tradable": false
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 0.0
       }
     },
     {
@@ -1533,6 +2140,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 29716.4764,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 29716.4764
       }
     },
     {
@@ -1548,6 +2161,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 161542.3046,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 161542.3046
       }
     },
     {
@@ -1563,6 +2182,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 51773.1268,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 51773.1268
       }
     },
     {
@@ -1578,6 +2203,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 159173.3556,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 159173.3556
       }
     },
     {
@@ -1593,6 +2224,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2184.696,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2184.696
       }
     },
     {
@@ -1608,6 +2245,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 35501.7314,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 35501.7314
       }
     },
     {
@@ -1623,6 +2266,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 162869.0782,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 162869.0782
       }
     },
     {
@@ -1638,6 +2287,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 63065.2624,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 63065.2624
       }
     },
     {
@@ -1653,6 +2308,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 41017.2184,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 41017.2184
       }
     },
     {
@@ -1668,6 +2329,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3733.637,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3733.637
       }
     },
     {
@@ -1683,6 +2350,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 134041.4002,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 134041.4002
       }
     },
     {
@@ -1698,6 +2371,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4699.73,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4699.73
       }
     },
     {
@@ -1713,6 +2392,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 545360.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "contracts_times_face_value",
+        "usdt_volume": 545360.0
       }
     },
     {
@@ -1728,6 +2413,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 5329186.3332,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 5329186.3332
       }
     },
     {
@@ -1743,6 +2434,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 215346.331,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 215346.331
       }
     },
     {
@@ -1758,6 +2455,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 31419.8974,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 31419.8974
       }
     },
     {
@@ -1773,6 +2476,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 42627.2332,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 42627.2332
       }
     },
     {
@@ -1788,6 +2497,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 13980.558,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 13980.558
       }
     },
     {
@@ -1803,6 +2518,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2038.8874,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2038.8874
       }
     },
     {
@@ -1818,6 +2539,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 113144.54426,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 113144.54426
       }
     },
     {
@@ -1833,6 +2560,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 9659.098,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 9659.098
       }
     },
     {
@@ -1848,6 +2581,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 254723.635,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 254723.635
       }
     },
     {
@@ -1863,6 +2602,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1521020.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "contracts_times_face_value",
+        "usdt_volume": 1521020.0
       }
     },
     {
@@ -1878,6 +2623,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 38700.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "contracts_times_face_value",
+        "usdt_volume": 38700.0
       }
     },
     {
@@ -1893,6 +2644,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 37580.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "contracts_times_face_value",
+        "usdt_volume": 37580.0
       }
     },
     {
@@ -1908,6 +2665,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "contracts_times_face_value",
+        "usdt_volume": 0.0
       }
     },
     {
@@ -1923,6 +2686,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 323828276.8786,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 323828276.8786
       }
     },
     {
@@ -1938,6 +2707,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2167.7788,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2167.7788
       }
     },
     {
@@ -1953,6 +2728,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 45436.2028,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 45436.2028
       }
     },
     {
@@ -1968,6 +2749,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 86128.9906,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 86128.9906
       }
     },
     {
@@ -1983,6 +2770,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 739949.96014,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 739949.96014
       }
     },
     {
@@ -1998,6 +2791,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 59199.73222,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 59199.73222
       }
     },
     {
@@ -2013,6 +2812,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 6185.2966,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 6185.2966
       }
     },
     {
@@ -2028,6 +2833,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 66097.023,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 66097.023
       }
     },
     {
@@ -2043,6 +2854,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4925.972,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4925.972
       }
     },
     {
@@ -2058,6 +2875,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 41041.5412,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 41041.5412
       }
     },
     {
@@ -2073,6 +2896,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 40136.9509,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 40136.9509
       }
     },
     {
@@ -2088,6 +2917,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 83732.16,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 83732.16
       }
     },
     {
@@ -2103,6 +2938,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1234678.24706,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1234678.24706
       }
     },
     {
@@ -2118,6 +2959,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 34782.497,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 34782.497
       }
     },
     {
@@ -2133,6 +2980,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 6051.5634,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 6051.5634
       }
     },
     {
@@ -2148,6 +3001,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2198.2394,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2198.2394
       }
     },
     {
@@ -2163,6 +3022,12 @@
         "status": "3",
         "is_active": false,
         "is_tradable": false
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 0.0
       }
     },
     {
@@ -2178,6 +3043,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 29390.562,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 29390.562
       }
     },
     {
@@ -2193,6 +3064,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 78983.064,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 78983.064
       }
     },
     {
@@ -2208,6 +3085,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 10151.1134,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 10151.1134
       }
     },
     {
@@ -2223,6 +3106,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 42795.8894,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 42795.8894
       }
     },
     {
@@ -2238,6 +3127,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 12765.332,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 12765.332
       }
     },
     {
@@ -2253,6 +3148,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 7400.1096,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 7400.1096
       }
     },
     {
@@ -2268,6 +3169,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 82947.7812,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 82947.7812
       }
     },
     {
@@ -2283,6 +3190,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 181193.6646,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 181193.6646
       }
     },
     {
@@ -2298,6 +3211,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 49617.56318,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 49617.56318
       }
     },
     {
@@ -2313,6 +3232,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 161980.94,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 161980.94
       }
     },
     {
@@ -2328,6 +3253,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1626.3354,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1626.3354
       }
     },
     {
@@ -2343,6 +3274,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 99931.427,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 99931.427
       }
     },
     {
@@ -2358,6 +3295,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2457.3088,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2457.3088
       }
     },
     {
@@ -2373,6 +3316,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 6915.142,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 6915.142
       }
     },
     {
@@ -2388,6 +3337,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 159191.6276,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 159191.6276
       }
     },
     {
@@ -2403,6 +3358,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 7564.756,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 7564.756
       }
     },
     {
@@ -2418,6 +3379,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 33894.3976,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 33894.3976
       }
     },
     {
@@ -2433,6 +3400,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 28264.06266,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 28264.06266
       }
     },
     {
@@ -2448,6 +3421,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 161630.994,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 161630.994
       }
     },
     {
@@ -2463,6 +3442,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 15906.212,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 15906.212
       }
     },
     {
@@ -2478,6 +3463,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 109589.2968,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 109589.2968
       }
     },
     {
@@ -2493,6 +3484,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 7954.1526,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 7954.1526
       }
     },
     {
@@ -2508,6 +3505,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 53728.1926,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 53728.1926
       }
     },
     {
@@ -2523,6 +3526,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 59419.5864,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 59419.5864
       }
     },
     {
@@ -2538,6 +3547,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 122681.764,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 122681.764
       }
     },
     {
@@ -2553,6 +3568,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 41211.1882,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 41211.1882
       }
     },
     {
@@ -2568,6 +3589,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 6061.758,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 6061.758
       }
     },
     {
@@ -2583,6 +3610,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 45212.6758,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 45212.6758
       }
     },
     {
@@ -2598,6 +3631,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 27037.4128,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 27037.4128
       }
     },
     {
@@ -2613,6 +3652,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 790.6078,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 790.6078
       }
     },
     {
@@ -2628,6 +3673,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 153463.1344,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 153463.1344
       }
     },
     {
@@ -2643,6 +3694,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2995625.9016,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2995625.9016
       }
     },
     {
@@ -2658,6 +3715,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 45484.33834,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 45484.33834
       }
     },
     {
@@ -2673,6 +3736,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 17682.922,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 17682.922
       }
     },
     {
@@ -2688,6 +3757,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 18990.8038,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 18990.8038
       }
     },
     {
@@ -2703,6 +3778,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 56429.424,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 56429.424
       }
     },
     {
@@ -2718,6 +3799,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 90499.2036,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 90499.2036
       }
     },
     {
@@ -2733,6 +3820,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 34786.507,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 34786.507
       }
     },
     {
@@ -2748,6 +3841,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 42471.3808,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 42471.3808
       }
     },
     {
@@ -2763,6 +3862,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 62664.554,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 62664.554
       }
     },
     {
@@ -2778,6 +3883,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 78769.9072,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 78769.9072
       }
     },
     {
@@ -2793,6 +3904,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 72001.918,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 72001.918
       }
     },
     {
@@ -2808,6 +3925,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 41854.257,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 41854.257
       }
     },
     {
@@ -2823,6 +3946,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 11121.7684,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 11121.7684
       }
     },
     {
@@ -2838,6 +3967,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 14825.458,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 14825.458
       }
     },
     {
@@ -2853,6 +3988,12 @@
         "status": "3",
         "is_active": false,
         "is_tradable": false
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 0.0
       }
     },
     {
@@ -2868,6 +4009,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 358.6392,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 358.6392
       }
     },
     {
@@ -2883,6 +4030,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 36493.636,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 36493.636
       }
     },
     {
@@ -2898,6 +4051,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 55764.6966,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 55764.6966
       }
     },
     {
@@ -2913,6 +4072,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 44138.3472,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 44138.3472
       }
     },
     {
@@ -2928,6 +4093,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 175244.5074,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 175244.5074
       }
     },
     {
@@ -2943,6 +4114,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 43000.658,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 43000.658
       }
     },
     {
@@ -2958,6 +4135,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 25687.1648,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 25687.1648
       }
     },
     {
@@ -2973,6 +4156,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 32000.5466,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 32000.5466
       }
     },
     {
@@ -2988,6 +4177,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 40214.770714,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 40214.770714
       }
     },
     {
@@ -3003,6 +4198,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 59707.0758,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 59707.0758
       }
     },
     {
@@ -3018,6 +4219,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 21628.17246,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 21628.17246
       }
     },
     {
@@ -3033,6 +4240,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 14332.1216,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 14332.1216
       }
     },
     {
@@ -3048,6 +4261,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 24755.8248,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 24755.8248
       }
     },
     {
@@ -3063,6 +4282,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 142185.1058,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 142185.1058
       }
     },
     {
@@ -3078,6 +4303,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 43814.1506,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 43814.1506
       }
     },
     {
@@ -3093,6 +4324,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 31119.601,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 31119.601
       }
     },
     {
@@ -3108,6 +4345,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 137674.5268,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 137674.5268
       }
     },
     {
@@ -3123,6 +4366,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 138547.816,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 138547.816
       }
     },
     {
@@ -3138,6 +4387,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 129713.4988,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 129713.4988
       }
     },
     {
@@ -3153,6 +4408,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3678.086,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3678.086
       }
     },
     {
@@ -3168,6 +4429,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 903.3426,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 903.3426
       }
     },
     {
@@ -3183,6 +4450,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 8326.632,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 8326.632
       }
     },
     {
@@ -3198,6 +4471,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 72189.14806,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 72189.14806
       }
     },
     {
@@ -3213,6 +4492,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 56937.9054,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 56937.9054
       }
     },
     {
@@ -3228,6 +4513,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 348727.6242,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 348727.6242
       }
     },
     {
@@ -3243,6 +4534,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 142166.348,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 142166.348
       }
     },
     {
@@ -3258,6 +4555,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 268740.00688,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 268740.00688
       }
     },
     {
@@ -3273,6 +4576,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 70325.6198,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 70325.6198
       }
     },
     {
@@ -3288,6 +4597,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 24689.9164,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 24689.9164
       }
     },
     {
@@ -3303,6 +4618,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 69267.92898,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 69267.92898
       }
     },
     {
@@ -3318,6 +4639,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 99474.8828,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 99474.8828
       }
     },
     {
@@ -3333,6 +4660,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 46168.681,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 46168.681
       }
     },
     {
@@ -3348,6 +4681,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 171681.6138,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 171681.6138
       }
     },
     {
@@ -3363,6 +4702,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 32326.6425,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 32326.6425
       }
     },
     {
@@ -3378,6 +4723,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2326289.014,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2326289.014
       }
     },
     {
@@ -3393,6 +4744,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 68064.2532,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 68064.2532
       }
     },
     {
@@ -3408,6 +4765,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2347.75,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2347.75
       }
     },
     {
@@ -3423,6 +4786,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 73133.352,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 73133.352
       }
     },
     {
@@ -3438,6 +4807,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 58475.0768,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 58475.0768
       }
     },
     {
@@ -3453,6 +4828,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 42712.5479,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 42712.5479
       }
     },
     {
@@ -3468,6 +4849,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 41360.814,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 41360.814
       }
     },
     {
@@ -3483,6 +4870,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 7224.3822,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 7224.3822
       }
     },
     {
@@ -3498,6 +4891,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 24028.5986,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 24028.5986
       }
     },
     {
@@ -3513,6 +4912,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 42266.836,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 42266.836
       }
     },
     {
@@ -3528,6 +4933,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 155640.3816,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 155640.3816
       }
     },
     {
@@ -3543,6 +4954,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 17192.968,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 17192.968
       }
     },
     {
@@ -3558,6 +4975,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 40031.228,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 40031.228
       }
     },
     {
@@ -3573,6 +4996,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 53007.5928,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 53007.5928
       }
     },
     {
@@ -3588,6 +5017,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 181730.68466,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 181730.68466
       }
     },
     {
@@ -3603,6 +5038,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 303131.75188,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 303131.75188
       }
     },
     {
@@ -3618,6 +5059,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 113611.8258,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 113611.8258
       }
     },
     {
@@ -3633,6 +5080,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 62804.1624,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 62804.1624
       }
     },
     {
@@ -3648,6 +5101,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 34409.3774,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 34409.3774
       }
     },
     {
@@ -3663,6 +5122,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 6041.154,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 6041.154
       }
     },
     {
@@ -3678,6 +5143,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 42166.8856,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 42166.8856
       }
     },
     {
@@ -3693,6 +5164,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 107865.8036,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 107865.8036
       }
     },
     {
@@ -3708,6 +5185,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 191429.56918,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 191429.56918
       }
     },
     {
@@ -3723,6 +5206,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4026.722,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4026.722
       }
     },
     {
@@ -3738,6 +5227,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 43800.9948,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 43800.9948
       }
     },
     {
@@ -3753,6 +5248,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 42484.86886,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 42484.86886
       }
     },
     {
@@ -3768,6 +5269,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 114044.4734,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 114044.4734
       }
     },
     {
@@ -3783,6 +5290,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 59201.294,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 59201.294
       }
     },
     {
@@ -3798,6 +5311,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 45826.3438,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 45826.3438
       }
     },
     {
@@ -3813,6 +5332,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2549.996,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2549.996
       }
     },
     {
@@ -3828,6 +5353,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2301038.8823,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2301038.8823
       }
     },
     {
@@ -3843,6 +5374,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 65070.016,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 65070.016
       }
     },
     {
@@ -3858,6 +5395,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 620.5279,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 620.5279
       }
     },
     {
@@ -3873,6 +5416,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 162841.509896,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 162841.509896
       }
     },
     {
@@ -3888,6 +5437,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 200179.7912,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 200179.7912
       }
     },
     {
@@ -3903,6 +5458,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 106464.957,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 106464.957
       }
     },
     {
@@ -3918,6 +5479,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 69378.7374,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 69378.7374
       }
     },
     {
@@ -3933,6 +5500,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 277640.896,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 277640.896
       }
     },
     {
@@ -3948,6 +5521,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 114271.7958,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 114271.7958
       }
     },
     {
@@ -3963,6 +5542,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 62455.70202,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 62455.70202
       }
     },
     {
@@ -3978,6 +5563,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 17976.918,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 17976.918
       }
     },
     {
@@ -3993,6 +5584,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 100804.922,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 100804.922
       }
     },
     {
@@ -4008,6 +5605,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 46764.3718,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 46764.3718
       }
     },
     {
@@ -4023,6 +5626,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3578.4816,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3578.4816
       }
     },
     {
@@ -4038,6 +5647,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3198.8694,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3198.8694
       }
     },
     {
@@ -4053,6 +5668,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 41824.6496,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 41824.6496
       }
     },
     {
@@ -4068,6 +5689,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 441706.282,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 441706.282
       }
     },
     {
@@ -4083,6 +5710,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1015015.3086,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1015015.3086
       }
     },
     {
@@ -4098,6 +5731,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 16009.948,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 16009.948
       }
     },
     {
@@ -4113,6 +5752,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1133.6112,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1133.6112
       }
     },
     {
@@ -4128,6 +5773,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 42105.193,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 42105.193
       }
     },
     {
@@ -4143,6 +5794,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 124777.4606,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 124777.4606
       }
     },
     {
@@ -4158,6 +5815,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 8435.64,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 8435.64
       }
     },
     {
@@ -4173,6 +5836,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 65503.6008,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 65503.6008
       }
     },
     {
@@ -4188,6 +5857,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 21313.4568,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 21313.4568
       }
     },
     {
@@ -4203,6 +5878,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1174.2844,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1174.2844
       }
     },
     {
@@ -4218,6 +5899,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 8769.482804,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 8769.482804
       }
     },
     {
@@ -4233,6 +5920,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 75930.99622,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 75930.99622
       }
     },
     {
@@ -4248,6 +5941,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 6757.6928,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 6757.6928
       }
     },
     {
@@ -4263,6 +5962,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 180205.4222,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 180205.4222
       }
     },
     {
@@ -4278,6 +5983,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 83125.012,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 83125.012
       }
     },
     {
@@ -4293,6 +6004,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 22959.424,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 22959.424
       }
     },
     {
@@ -4308,6 +6025,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 17174.9526,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 17174.9526
       }
     },
     {
@@ -4323,6 +6046,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 79968.8778,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 79968.8778
       }
     },
     {
@@ -4338,6 +6067,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 66536.076,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 66536.076
       }
     },
     {
@@ -4353,6 +6088,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 196175.44264,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 196175.44264
       }
     },
     {
@@ -4368,6 +6109,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3644.878,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3644.878
       }
     },
     {
@@ -4383,6 +6130,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 21263.218,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 21263.218
       }
     },
     {
@@ -4398,6 +6151,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 82485.217,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 82485.217
       }
     },
     {
@@ -4413,6 +6172,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 121569.8154,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 121569.8154
       }
     },
     {
@@ -4428,6 +6193,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 11943.06,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 11943.06
       }
     },
     {
@@ -4443,6 +6214,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3889.50116,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3889.50116
       }
     },
     {
@@ -4458,6 +6235,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 169887.9692,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 169887.9692
       }
     },
     {
@@ -4473,6 +6256,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1649580.8334,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1649580.8334
       }
     },
     {
@@ -4488,6 +6277,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 32390.8956,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 32390.8956
       }
     },
     {
@@ -4503,6 +6298,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 35892.8098,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 35892.8098
       }
     },
     {
@@ -4518,6 +6319,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 106404.7452,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 106404.7452
       }
     },
     {
@@ -4533,6 +6340,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 13793.549,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 13793.549
       }
     },
     {
@@ -4548,6 +6361,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 16169.8846,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 16169.8846
       }
     },
     {
@@ -4563,6 +6382,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 59172.9,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 59172.9
       }
     },
     {
@@ -4578,6 +6403,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 5351.718,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 5351.718
       }
     },
     {
@@ -4593,6 +6424,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 115367.2582,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 115367.2582
       }
     },
     {
@@ -4608,6 +6445,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4041.8868,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4041.8868
       }
     },
     {
@@ -4623,6 +6466,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 119782.4576,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 119782.4576
       }
     },
     {
@@ -4638,6 +6487,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 12699.395,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 12699.395
       }
     },
     {
@@ -4653,6 +6508,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 93397.28736,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 93397.28736
       }
     },
     {
@@ -4668,6 +6529,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3990.8954,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3990.8954
       }
     },
     {
@@ -4683,6 +6550,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3468.2948,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3468.2948
       }
     },
     {
@@ -4698,6 +6571,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 935.7674,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 935.7674
       }
     },
     {
@@ -4713,6 +6592,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 70248.3078,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 70248.3078
       }
     },
     {
@@ -4728,6 +6613,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2014.5812,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2014.5812
       }
     },
     {
@@ -4743,6 +6634,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 23506.28758,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 23506.28758
       }
     },
     {
@@ -4758,6 +6655,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 143066.035,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 143066.035
       }
     },
     {
@@ -4773,6 +6676,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 7185.479,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 7185.479
       }
     },
     {
@@ -4788,6 +6697,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 165825.5628,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 165825.5628
       }
     },
     {
@@ -4803,6 +6718,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1354471.68542,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1354471.68542
       }
     },
     {
@@ -4818,6 +6739,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1686.154,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1686.154
       }
     },
     {
@@ -4833,6 +6760,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 34171.7998,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 34171.7998
       }
     },
     {
@@ -4848,6 +6781,12 @@
         "status": "3",
         "is_active": false,
         "is_tradable": false
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 0.0
       }
     },
     {
@@ -4863,6 +6802,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 15986.8552,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 15986.8552
       }
     },
     {
@@ -4878,6 +6823,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4787.2174,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4787.2174
       }
     },
     {
@@ -4893,6 +6844,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 113534.12558,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 113534.12558
       }
     },
     {
@@ -4908,6 +6865,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 60771.9486,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 60771.9486
       }
     },
     {
@@ -4923,6 +6886,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1177.56,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1177.56
       }
     },
     {
@@ -4938,6 +6907,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 63400.45234,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 63400.45234
       }
     },
     {
@@ -4953,6 +6928,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 111606.5796,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 111606.5796
       }
     },
     {
@@ -4968,6 +6949,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 19445.680776,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 19445.680776
       }
     },
     {
@@ -4983,6 +6970,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 58631.1,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 58631.1
       }
     },
     {
@@ -4998,6 +6991,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 98973.9196,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 98973.9196
       }
     },
     {
@@ -5013,6 +7012,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 57248.5884,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 57248.5884
       }
     },
     {
@@ -5028,6 +7033,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 117568.903,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 117568.903
       }
     },
     {
@@ -5043,6 +7054,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1993905.7708,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1993905.7708
       }
     },
     {
@@ -5058,6 +7075,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 188719.5282,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 188719.5282
       }
     },
     {
@@ -5073,6 +7096,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 296370.9734,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 296370.9734
       }
     },
     {
@@ -5088,6 +7117,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 86072.816,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 86072.816
       }
     },
     {
@@ -5103,6 +7138,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 30010.5544,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 30010.5544
       }
     },
     {
@@ -5118,6 +7159,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 120118.81,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 120118.81
       }
     },
     {
@@ -5133,6 +7180,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 26214.7,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 26214.7
       }
     },
     {
@@ -5148,6 +7201,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 42198.3596,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 42198.3596
       }
     },
     {
@@ -5163,6 +7222,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4100470.1618,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4100470.1618
       }
     },
     {
@@ -5178,6 +7243,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 59999.875,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 59999.875
       }
     },
     {
@@ -5193,6 +7264,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 371628.1204,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 371628.1204
       }
     },
     {
@@ -5208,6 +7285,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 189788.1122,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 189788.1122
       }
     },
     {
@@ -5223,6 +7306,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2307.046,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2307.046
       }
     },
     {
@@ -5238,6 +7327,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 168896.9038,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 168896.9038
       }
     },
     {
@@ -5253,6 +7348,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 12861703.7542,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 12861703.7542
       }
     },
     {
@@ -5268,6 +7369,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4758.744,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4758.744
       }
     },
     {
@@ -5283,6 +7390,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3421510.7738,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3421510.7738
       }
     },
     {
@@ -5298,6 +7411,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 106341.584,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 106341.584
       }
     },
     {
@@ -5313,6 +7432,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 37220.8178,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 37220.8178
       }
     },
     {
@@ -5328,6 +7453,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 41106.6564,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 41106.6564
       }
     },
     {
@@ -5343,6 +7474,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2666734.6408,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2666734.6408
       }
     },
     {
@@ -5358,6 +7495,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 29655.004,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 29655.004
       }
     },
     {
@@ -5373,6 +7516,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 122076.02638,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 122076.02638
       }
     },
     {
@@ -5388,6 +7537,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2532.25626,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2532.25626
       }
     },
     {
@@ -5403,6 +7558,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 12672.2142,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 12672.2142
       }
     },
     {
@@ -5418,6 +7579,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1490.1051,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1490.1051
       }
     },
     {
@@ -5433,6 +7600,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 25238.258,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 25238.258
       }
     },
     {
@@ -5448,6 +7621,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 177070.0785,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 177070.0785
       }
     },
     {
@@ -5463,6 +7642,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 47114.61576,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 47114.61576
       }
     },
     {
@@ -5478,6 +7663,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1024201.5312,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1024201.5312
       }
     },
     {
@@ -5493,6 +7684,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 14263.2386,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 14263.2386
       }
     },
     {
@@ -5508,6 +7705,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2376.8426,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2376.8426
       }
     },
     {
@@ -5523,6 +7726,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 25663.914,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 25663.914
       }
     },
     {
@@ -5538,6 +7747,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 87472.92966,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 87472.92966
       }
     },
     {
@@ -5553,6 +7768,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 142775.952,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 142775.952
       }
     },
     {
@@ -5568,6 +7789,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 155696.1466,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 155696.1466
       }
     },
     {
@@ -5583,6 +7810,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 92255.4086,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 92255.4086
       }
     },
     {
@@ -5598,6 +7831,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 33669.424,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 33669.424
       }
     },
     {
@@ -5613,6 +7852,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 59715.0594,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 59715.0594
       }
     },
     {
@@ -5628,6 +7873,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 12998.84434,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 12998.84434
       }
     },
     {
@@ -5643,6 +7894,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 28933.78024,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 28933.78024
       }
     },
     {
@@ -5658,6 +7915,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 140193.324,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 140193.324
       }
     },
     {
@@ -5673,6 +7936,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 40367.393,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 40367.393
       }
     },
     {
@@ -5688,6 +7957,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 56454.9158,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 56454.9158
       }
     },
     {
@@ -5703,6 +7978,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 97862.8762,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 97862.8762
       }
     },
     {
@@ -5718,6 +7999,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2218180.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "contracts_times_face_value",
+        "usdt_volume": 2218180.0
       }
     },
     {
@@ -5733,6 +8020,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 43680.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "contracts_times_face_value",
+        "usdt_volume": 43680.0
       }
     },
     {
@@ -5748,6 +8041,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 16480.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "contracts_times_face_value",
+        "usdt_volume": 16480.0
       }
     },
     {
@@ -5763,6 +8062,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 212603.215,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 212603.215
       }
     },
     {
@@ -5778,6 +8083,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 49792.6024,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 49792.6024
       }
     },
     {
@@ -5793,6 +8104,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 195882.2762,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 195882.2762
       }
     },
     {
@@ -5808,6 +8125,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1700.023,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1700.023
       }
     },
     {
@@ -5823,6 +8146,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 33100.70748,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 33100.70748
       }
     },
     {
@@ -5838,6 +8167,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 40908.8526,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 40908.8526
       }
     },
     {
@@ -5853,6 +8188,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 57741.668,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 57741.668
       }
     },
     {
@@ -5868,6 +8209,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 37212.9586,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 37212.9586
       }
     },
     {
@@ -5883,6 +8230,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 49424.1216,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 49424.1216
       }
     },
     {
@@ -5898,6 +8251,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 36334.0918,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 36334.0918
       }
     },
     {
@@ -5913,6 +8272,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 40080.3788,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 40080.3788
       }
     },
     {
@@ -5928,6 +8293,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 26022.226,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 26022.226
       }
     },
     {
@@ -5943,6 +8314,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 43122.773,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 43122.773
       }
     },
     {
@@ -5958,6 +8335,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 23951.0802,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 23951.0802
       }
     },
     {
@@ -5973,6 +8356,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 128294.58,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 128294.58
       }
     },
     {
@@ -5988,6 +8377,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 273781.4752,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 273781.4752
       }
     },
     {
@@ -6003,6 +8398,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 153482.80842,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 153482.80842
       }
     },
     {
@@ -6018,6 +8419,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 711.1304,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 711.1304
       }
     },
     {
@@ -6033,6 +8440,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 7204.0656,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 7204.0656
       }
     },
     {
@@ -6048,6 +8461,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 43071.8676,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 43071.8676
       }
     },
     {
@@ -6063,6 +8482,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 19537.2852,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 19537.2852
       }
     },
     {
@@ -6078,6 +8503,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 125603.3364,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 125603.3364
       }
     },
     {
@@ -6093,6 +8524,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 6616.5466,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 6616.5466
       }
     },
     {
@@ -6108,6 +8545,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 361477.729,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 361477.729
       }
     },
     {
@@ -6123,6 +8566,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 130853.178,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 130853.178
       }
     },
     {
@@ -6138,6 +8587,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 62442.9486,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 62442.9486
       }
     },
     {
@@ -6153,6 +8608,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3683.14218,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3683.14218
       }
     },
     {
@@ -6168,6 +8629,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 48437.5918,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 48437.5918
       }
     },
     {
@@ -6183,6 +8650,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 200280.378,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 200280.378
       }
     },
     {
@@ -6198,6 +8671,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 27628.6862,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 27628.6862
       }
     },
     {
@@ -6213,6 +8692,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 39747.1024,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 39747.1024
       }
     },
     {
@@ -6228,6 +8713,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 26520.1666,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 26520.1666
       }
     },
     {
@@ -6243,6 +8734,12 @@
         "status": "3",
         "is_active": false,
         "is_tradable": false
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 0.0
       }
     },
     {
@@ -6258,6 +8755,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3741.67752,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3741.67752
       }
     },
     {
@@ -6273,6 +8776,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1779.898,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1779.898
       }
     },
     {
@@ -6288,6 +8797,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 111713.9226,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 111713.9226
       }
     },
     {
@@ -6303,6 +8818,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 60583.3398,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 60583.3398
       }
     },
     {
@@ -6318,6 +8839,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 42900.264,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 42900.264
       }
     },
     {
@@ -6333,6 +8860,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 35228.3124,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 35228.3124
       }
     },
     {
@@ -6348,6 +8881,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 94445.228,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 94445.228
       }
     },
     {
@@ -6363,6 +8902,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 43710.986,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 43710.986
       }
     },
     {
@@ -6378,6 +8923,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 843643.6434,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 843643.6434
       }
     },
     {
@@ -6393,6 +8944,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 5198652.27618,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 5198652.27618
       }
     },
     {
@@ -6408,6 +8965,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 633468.3639,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 633468.3639
       }
     },
     {
@@ -6423,6 +8986,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 57062.3592,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 57062.3592
       }
     },
     {
@@ -6438,6 +9007,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 6388.436,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 6388.436
       }
     },
     {
@@ -6453,6 +9028,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 51923.16384,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 51923.16384
       }
     },
     {
@@ -6468,6 +9049,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 15985.4136,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 15985.4136
       }
     },
     {
@@ -6483,6 +9070,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 67815.759,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 67815.759
       }
     },
     {
@@ -6498,6 +9091,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 464493.5006,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 464493.5006
       }
     },
     {
@@ -6513,6 +9112,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 21499.29,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 21499.29
       }
     },
     {
@@ -6528,6 +9133,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 41594.6788,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 41594.6788
       }
     },
     {
@@ -6543,6 +9154,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 789024.8594,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 789024.8594
       }
     },
     {
@@ -6558,6 +9175,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 26154.5408,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 26154.5408
       }
     },
     {
@@ -6573,6 +9196,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 45224.4296,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 45224.4296
       }
     },
     {
@@ -6588,6 +9217,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 49164.19562,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 49164.19562
       }
     },
     {
@@ -6603,6 +9238,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 31043.2534,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 31043.2534
       }
     },
     {
@@ -6618,6 +9259,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 61287.73474,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 61287.73474
       }
     },
     {
@@ -6633,6 +9280,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 472340.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "contracts_times_face_value",
+        "usdt_volume": 472340.0
       }
     },
     {
@@ -6648,6 +9301,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2309539.836,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2309539.836
       }
     },
     {
@@ -6663,6 +9322,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 40739.8342,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 40739.8342
       }
     },
     {
@@ -6678,6 +9343,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 42708.7628,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 42708.7628
       }
     },
     {
@@ -6693,6 +9364,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 99799.24,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 99799.24
       }
     },
     {
@@ -6708,6 +9385,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 8570480.3738,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 8570480.3738
       }
     },
     {
@@ -6723,6 +9406,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 82709.601,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 82709.601
       }
     },
     {
@@ -6738,6 +9427,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 98131.8588,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 98131.8588
       }
     },
     {
@@ -6753,6 +9448,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3461.9082,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3461.9082
       }
     },
     {
@@ -6768,6 +9469,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 167045.5142,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 167045.5142
       }
     },
     {
@@ -6783,6 +9490,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 64194.6306,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 64194.6306
       }
     },
     {
@@ -6798,6 +9511,12 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 108932.0118,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 108932.0118
       }
     },
     {
@@ -6813,7 +9532,18 @@
         "status": "1",
         "is_active": true,
         "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 163142.9178,
+        "quote_volume_currency": "USDT",
+        "quote_volume_method": "reported",
+        "usdt_volume": 163142.9178
       }
     }
-  ]
+  ],
+  "volume_errors": [],
+  "usdt_rates": {
+    "USD": 1.0,
+    "USDT": 1.0
+  }
 }

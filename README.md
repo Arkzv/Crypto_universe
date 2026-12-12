@@ -6,7 +6,7 @@ Daily overview of tradable spot crypto pairs and their 24h volume distribution a
 - [Funding Rate Explorer](https://arkzv.github.io/Crypto_universe/funding_universe.html) — GUI overview of futures funding rates by exchange
 - [Report (Markdown)](output/README.md) — Plain text volume distribution report
 - [Combined Data (JSON)](output/spot_universe_combined.json) — Machine-readable structured data
-- [Futures inventories](crypto_universe/FUTURES.md) — Active contract availability across the exchanges in scope
+- [Futures inventories](crypto_universe/FUTURES.md) — Active contracts and 24h USDT volume by exchange
 
 
 
@@ -55,6 +55,12 @@ pairs listed on any of those exchanges; for example, include Bitget and exclude
 Binance. An empty Include spot selection allows all pairs, so exclusion-only
 searches also work. Selecting an exchange in one spot group clears it from the other.
 
+**Futures exchanges** shows each exchange’s last 24 hours of trading volume in USDT.
+The page adds up active perpetual and dated contracts for the exact spot pair.
+Hover over a value for the amount and contract count. **≈** marks estimates
+based on the last price, **(partial)** marks a subtotal, and **—** beside an
+exchange means volume is unavailable. The spot volume columns remain separate.
+
 Use **Exclude futures** to hide spot pairs with active futures on any selected
 exchange; selecting Binance and KuCoin excludes pairs with futures on either.
 This selection is independent of the spot groups, so you can include an exchange's
@@ -90,7 +96,7 @@ each requested exchange and includes those files in its automatic output commit
 and GitHub push. `--exchanges binance bybit okx` limits both spot and futures to
 those exchanges. Add `--no-push` to write locally without committing or pushing.
 
-Run `python -m crypto_universe.fut_universe` to refresh only futures inventories
+Run `python -m crypto_universe.fut_universe` to refresh futures inventories and 24h volumes
 without committing or pushing. This command also accepts `--exchanges` and
 `--output-dir`. Collection failures are saved explicitly and return a nonzero
 exit status; the explorer marks the affected coverage as incomplete.

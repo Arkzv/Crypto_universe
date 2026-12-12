@@ -1,4 +1,4 @@
-# Futures availability
+# Futures availability and 24h volume
 
 `universe.html` reads the active spot venues from
 `output/spot_universe_combined.json` and loads
@@ -51,6 +51,38 @@ currencies come from the instrument fields. See Coinbase's
 | MEXC | Contract inventory | `state` = 0, `type` = 1, not pre-market | [Contract detail](https://www.mexc.com/api-docs/futures/market-endpoints/get-contract-info) |
 | OKX | Swaps and dated futures | `state` = `live` | [Instruments](https://www.okx.com/docs-v5/en/#public-data-rest-api-get-instruments) |
 | Upbit | No public futures inventory configured | `unsupported` | [Public API scope](https://global-docs.upbit.com/reference/api-overview) |
+
+## Volume calculation
+
+Each snapshot stores `volume_24h` per contract. The object contains
+`quote_volume`, `quote_volume_currency`, `quote_volume_method` and
+`usdt_volume`. A missing ticker or unusable amount gives `volume_24h: null`.
+A missing conversion rate leaves only `usdt_volume` null. Zero stays zero.
+The collector joins bulk tickers by market and native contract identifier.
+The page sums the converted amounts by exchange for each exact active pair.
+The column still sorts by the number of active exchanges.
+
+- Binance linear, Bitget, Bybit linear, Coinbase, Crypto.com, Gate, HTX linear,
+  KuCoin linear and MEXC linear use reported turnover. KuCoin already supplies
+  it in the active contracts response. Coinbase book summaries are requested
+  by settlement currency.
+- Bybit and KuCoin inverse markets report quote units in their volume fields.
+  For Binance, HTX, MEXC and OKX inverse contracts, multiply the contract count
+  by the face value in the quote currency.
+- Bitfinex, CoinW and linear OKX report base volume. The page marks estimates
+  using the last trade price with **≈**.
+
+The combined run uses the spot snapshot’s USDT rates. As in the spot report,
+1 USD is treated as 1 USDT. For missing rates and futures-only runs, a single
+Binance spot price request supplies direct or inverse USDT rates. Each output
+stores the rates used in `usdt_rates`.
+
+Ticker failures and missing rates appear under `volume_errors` and cause a
+nonzero exit. Inventory status stays independent. A dash beside an exchange
+means none of its active contracts have priced volume. **(partial)** means
+the number covers only the contracts with a known USDT value.
+
+## Inventory status
 
 Each normalized contract has `flags.is_active` for the exchange list and
 `flags.is_tradable` for API trading. MEXC's existing API permission requirement

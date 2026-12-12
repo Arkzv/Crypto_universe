@@ -128,6 +128,8 @@ class BitfinexFuturesTests(unittest.IsolatedAsyncioTestCase):
         pairs = {p["pair"]: p for p in payload["pairs"]}
         self.assertEqual(set(pairs), {"BTC/USDT", "BTC/USD", "DASH/USDT", "NEW/USDT", "EURT/USDT"})
         self.assertEqual(pairs["BTC/USDT"]["symbol"], "tBTCF0:USTF0")
+        self.assertEqual(pairs["BTC/USDT"]["volume_24h"]["usdt_volume"], 20)
+        self.assertIsNone(pairs["BTC/USD"]["volume_24h"])
         self.assertEqual(pairs["BTC/USDT"]["settle_asset"], "USDT")
         self.assertEqual(pairs["BTC/USDT"]["contract_type"], "PERPETUAL")
         self.assertTrue(all(p["flags"]["is_active"] and p["flags"]["is_tradable"] for p in pairs.values()))

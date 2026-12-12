@@ -4,6 +4,7 @@ import asyncio
 from collections import Counter
 from typing import Any
 
+from .futures_volume import normalize_volume, price_volumes
 from .common import (
     build_output_parser,
     clean_output_dir,
@@ -41,10 +42,20 @@ async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, An
     contract_detail, ticker = await asyncio.gather(
         fetch_json(CONTRACT_DETAIL_URL, timeout_seconds),
         fetch_json(TICKER_URL, timeout_seconds),
+        return_exceptions=True,
     )
 
+    if isinstance(contract_detail, BaseException):
+        raise contract_detail
     contract_rows = extract_data_rows(contract_detail, "contract/detail")
-    ticker_rows = extract_data_rows(ticker, "contract/ticker")
+    volume_errors = []
+    try:
+        if isinstance(ticker, BaseException):
+            raise ticker
+        ticker_rows = extract_data_rows(ticker, "contract/ticker")
+    except Exception as exc:
+        ticker_rows = []
+        volume_errors.append({"url": TICKER_URL, "message": str(exc)})
     ticker_by_symbol = build_ticker_by_symbol(ticker_rows)
 
     pairs: list[dict[str, Any]] = []
@@ -72,6 +83,7 @@ async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, An
     return {
         "schema_version": 1,
         "universe_type": "futures",
+        "volume_errors": volume_errors,
         "exchange": EXCHANGE,
         "generated_at": generated_at_utc(),
         "source": {
@@ -138,7 +150,7 @@ def normalize_mexc_futures_pair(
     is_tradable = state == 0 and api_allowed and pair_type == 1
     is_active = state == 0 and pair_type == 1 and not coerce_bool(row.get("preMarket"), default=False)
 
-    return {
+    pair = {
         "exchange": EXCHANGE,
         "pair": pair_key(base_asset, quote_asset),
         "base_asset": base_asset,
@@ -178,6 +190,8 @@ def normalize_mexc_futures_pair(
         "ticker_24h": normalize_mexc_futures_ticker(ticker_row) if ticker_row else None,
         "contract_detail": row,
     }
+    pair["volume_24h"] = normalize_volume(pair, row, ticker_row or {})
+    return pair
 
 
 def build_ticker_by_symbol(rows: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
@@ -258,6 +272,8 @@ def build_funding_rates_payload(futures_payload: dict[str, Any]) -> dict[str, An
     return {
         "schema_version": 1,
         "data_type": "futures_funding_rates",
+        "collection_status": ("error" if any(e["url"] == TICKER_URL for e in futures_payload.get("volume_errors", []))
+                              else futures_payload.get("collection_status", "ok")),
         "exchange": EXCHANGE,
         "generated_at": futures_payload.get("generated_at", generated_at_utc()),
         "source": {
@@ -304,7 +320,7 @@ def print_summary(payload: dict[str, Any], output_target: str) -> None:
     print(f"Output: {output_target}")
     print(f"Futures pairs: {summary['futures_pair_count']}")
     print(f"Tradable futures pairs: {summary['tradable_futures_pair_count']}")
-    print(f"Pairs with 24h ticker: {summary['pairs_with_24h_volume_count']}")
+    print(f"Pairs with 24h volume: {summary['pairs_with_24h_volume_count']}")
     print(f"Ticker-only symbols: {summary['ticker_only_symbol_count']}")
 
 
@@ -326,12 +342,13 @@ async def async_main() -> int:
     validate_common_args(args)
     clean_output_dir()
     payload = await fetch_exchange_universe(args.timeout_seconds)
+    await price_volumes([payload], args.timeout_seconds)
     funding_payload = build_funding_rates_payload(payload)
     output_target = write_json(payload, args.output, args.indent)
     funding_output_target = write_json(funding_payload, args.funding_output, args.indent)
     print_summary(payload, output_target)
     print_funding_rates_summary(funding_payload, funding_output_target)
-    return 0
+    return int(bool(payload["volume_errors"]))
 
 
 def main() -> int:

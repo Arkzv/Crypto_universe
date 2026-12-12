@@ -53,7 +53,9 @@ a{color:#5b9cf5}
 table{border-collapse:collapse;width:100%}
 th,td{text-align:left;padding:5px 10px;border-bottom:1px solid #23262f;white-space:nowrap}
 td:last-child{white-space:normal}
-td.exchange-list{white-space:normal;min-width:170px;max-width:260px;line-height:1.6}
+td.exchange-list{white-space:normal;min-width:190px;max-width:260px;line-height:1.4;font-size:13px}
+.future-venue{display:flex;align-items:baseline;justify-content:space-between;gap:8px;white-space:nowrap}
+.future-venue .vol{color:#b4b9c6;font-variant-numeric:tabular-nums}
 .pool-cell{font-variant-numeric:tabular-nums;font-size:13px}
 .pool-details summary{cursor:pointer}
 .pool-details summary:hover,.pool-details summary:focus-visible{color:#a9caff}
@@ -135,7 +137,8 @@ td.empty-state{text-align:center;color:#aaa;padding:24px;white-space:normal}
 <div class="stats" id="stats"></div>
 <div class="legend">Choose a USDT volume exchange to display and sort its volume, highest first. Click the column header to reverse the order. Missing volumes show &mdash; and sort last.</div>
 <div class="legend">Hover or focus an exchange name for the base asset’s transfer networks. ✓ enabled · ✕ disabled · ? unreported. <span class="transfer-badge deposit">D</span> deposit restricted <span class="transfer-badge withdraw">W</span> withdrawal restricted</div>
-<div class="legend">Exchange filters and availability use active markets at the snapshot time, including zero-volume pairs. Futures include perpetual and dated contracts for the same base/quote pair.</div>
+<div class="legend">Exchange filters and availability use active markets at the snapshot time, including zero-volume pairs.</div>
+<div class="legend">Futures exchanges show 24h USDT volume across active perpetual and dated contracts for the same pair. ≈ uses the last price · Partial means some contracts lack volume · — after a name means volume unavailable.</div>
 <div class="coverage" id="futuresCoverage" role="status">Loading futures availability&hellip;</div>
 <div class="coverage" id="poolCoverage" role="status">Loading PancakeSwap pools&hellip;</div>
 <div id="loading">Loading data&hellip;</div>
@@ -410,8 +413,19 @@ function activeFuturesIndex(payloads){
       const active=flags.is_active===undefined?flags.is_tradable===true:flags.is_active===true;
       if(!active||!pair.base_asset||!pair.quote_asset)continue;
       const key=pairKey(pair.base_asset,pair.quote_asset);
-      if(!index.has(key))index.set(key,new Set());
-      index.get(key).add(payload.exchange);
+      if(!index.has(key))index.set(key,new Map());
+      const venues=index.get(key);
+      if(!venues.has(payload.exchange)){
+        venues.set(payload.exchange,{total:0,priced:0,missing:0,estimated:false});
+      }
+      const venue=venues.get(payload.exchange);
+      const volume=pair.volume_24h;
+      const value=volume?.usdt_volume;
+      if(Number.isFinite(value)&&value>=0){
+        venue.total+=value;
+        venue.priced++;
+        if(value>0&&volume.quote_volume_method==='base_volume_times_last_price')venue.estimated=true;
+      }else venue.missing++;
     }
   }
   return index;
@@ -421,15 +435,25 @@ function sortedExchangeIds(exchanges){
   return [...new Set(exchanges)].sort((a,b)=>exchangeLabel(a).localeCompare(exchangeLabel(b)));
 }
 
-function futuresExchangesHTML(row){
-  const names=row._futuresExchanges.map(exchange=>escapeHtml(exchangeLabel(exchange))).join(', ');
+const futuresNumber=new Intl.NumberFormat('en-US',{maximumFractionDigits:8});
+function futuresExchangesHTML(exchanges,venues){
+  const names=exchanges.map(exchange=>{
+    const label=escapeHtml(exchangeLabel(exchange));
+    const venue=venues.get(exchange);
+    const value=venue.priced
+      ?(venue.estimated?'≈ ':'')+compactVolume(venue.total)+' USDT'+(venue.missing?' <span class="unknown">(partial)</span>':'')
+      :'—';
+    const title=(venue.priced?futuresNumber.format(venue.total)+' USDT · ':'')
+      +'24h volume available for '+venue.priced+' of '+(venue.priced+venue.missing)+' active contracts';
+    return '<span class="future-venue" title="'+title+'">'+label+' <span class="vol">'+value+'</span></span>';
+  }).join(' ');
   if(!futuresIncomplete)return names||'—';
   const unknown='<span class="unknown" title="Futures coverage is incomplete; see the status above the table.">'
     +(names?' + ?':'Unknown')+'</span>';
   return names+unknown;
 }
 
-function poolVolumeText(volume){
+function compactVolume(volume){
   return volume>0&&volume<0.0001?volume.toPrecision(3):fmtVol(volume);
 }
 
@@ -482,7 +506,7 @@ function poolCellHTML(base){
   const issue=status==='ok'?'':' · <span class="unknown">'+POOL_STATUS_LABELS[status]+'</span>';
   let volumeLabel='24h USDT volume unavailable';
   if(total!==null){
-    volumeLabel='24h volume ≈ '+poolVolumeText(total)+' USDT';
+    volumeLabel='24h volume ≈ '+compactVolume(total)+' USDT';
     if(unpriced)volumeLabel+=' + '+unpriced+' unpriced';
   }
   return '<details class="pool-details" data-base="'+escapeHtml(base)+'"><summary'+hint+'>'+pools.length
@@ -502,9 +526,9 @@ function poolDetailsHTML(pools){
     let fee='Fee unknown';
     if(pool.dynamic_fee)fee='Dynamic fee';
     else if(Number.isFinite(pool.fee_percent))fee=Number(pool.fee_percent.toPrecision(8))+'% fee';
-    const tvl=Number.isFinite(pool.tvl_usd)?' · TVL $'+poolVolumeText(pool.tvl_usd):'';
-    const volume=pool.volume_24h_usdt>0?'≈ '+poolVolumeText(pool.volume_24h_usdt)+' USDT'
-      :poolVolumeText(pool.volume_24h_quote)+' '+escapeHtml(pool.volume_quote_symbol);
+    const tvl=Number.isFinite(pool.tvl_usd)?' · TVL $'+compactVolume(pool.tvl_usd):'';
+    const volume=pool.volume_24h_usdt>0?'≈ '+compactVolume(pool.volume_24h_usdt)+' USDT'
+      :compactVolume(pool.volume_24h_quote)+' '+escapeHtml(pool.volume_quote_symbol);
     return '<li>'+name+' · '+escapeHtml(pool.chain)+'<small>'+escapeHtml(pool.pool_type)+' · '+fee
       +' · 24h '+volume+tvl+'</small></li>';
   }).join('');
@@ -798,8 +822,9 @@ async function loadUniverse(){
   allRows.forEach(r=>{
     r._distHTML=buildDistHTML(r);
     r._exchanges=new Set(r.venues.map(v=>v.exchange));
-    r._futuresExchanges=sortedExchangeIds(futuresIndex.get(pairKey(r.base_asset,r.quote_asset))||[]);
-    r._futuresHTML=futuresExchangesHTML(r);
+    const futures=futuresIndex.get(pairKey(r.base_asset,r.quote_asset))||new Map();
+    r._futuresExchanges=sortedExchangeIds(futures.keys());
+    r._futuresHTML=futuresExchangesHTML(r._futuresExchanges,futures);
     r._primaryExchange=findPrimaryExchange(r);
     quotes.add(r.quote_asset);
   });

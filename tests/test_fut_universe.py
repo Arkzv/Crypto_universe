@@ -6,7 +6,7 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import AsyncMock, patch
+from unittest.mock import AsyncMock, call, patch
 
 from crypto_universe import fut_universe as futures, fut_universe_mexc, spot_universe
 from crypto_universe.spot_universe_mexc import normalize_mexc_pair
@@ -163,12 +163,18 @@ class FuturesCollectionTests(unittest.IsolatedAsyncioTestCase):
                "base_currency": "BTC", "quote_currency": "USDC", "settlement_currency": "USDC",
                "settlement_period": "perpetual", "state": "open", "is_active": True,
                "expiration_timestamp": 32503708800000}
-        fetch = AsyncMock(return_value={"jsonrpc": "2.0", "result": [row, {"kind": "option"}]})
+        fetch = AsyncMock(side_effect=[
+            {"jsonrpc": "2.0", "result": [row, {"kind": "option"}]},
+            {"jsonrpc": "2.0", "result": [{"instrument_name": row["instrument_name"], "volume_notional": 42}]},
+        ])
         with patch.object(futures, "fetch_json", fetch):
             payload = await futures.fetch_exchange_universe("coinbase", 1)
         url = "https://drb.coinbase.com/api/v2/public/get_instruments?currency=any&kind=future&expired=false"
-        fetch.assert_awaited_once_with(url, 1)
+        ticker = "https://drb.coinbase.com/api/v2/public/get_book_summary_by_currency?currency=USDC&kind=future"
+        self.assertEqual(fetch.await_args_list, [call(url, 1), call(ticker, 1)])
         self.assertEqual(payload["source"]["instrument_urls"], [url])
+        self.assertEqual(payload["source"]["ticker_urls"], [ticker])
+        self.assertEqual(payload["pairs"][0]["volume_24h"]["quote_volume"], 42)
         self.assertEqual(payload["collection_status"], "ok")
         self.assertEqual(payload["summary"]["active_futures_pair_count"], 1)
         self.assertEqual(payload["summary"]["skipped_instrument_rows"], 1)
@@ -217,8 +223,10 @@ class FuturesCollectionTests(unittest.IsolatedAsyncioTestCase):
     async def test_partial_failure_keeps_successful_contracts_and_reports_gap(self):
         row = {"symbol": "BTCUSDT", "baseAsset": "BTC", "quoteAsset": "USDT", "status": "TRADING"}
         fetch = AsyncMock(side_effect=[[row, row], TimeoutError("inverse unavailable")])
-        with patch.object(futures, "fetch_endpoint", fetch):
+        with (patch.object(futures, "fetch_endpoint", fetch),
+              patch.object(futures, "fetch_json", AsyncMock(return_value=[{"symbol": "BTCUSDT", "quoteVolume": "0"}]))):
             payload = await futures.fetch_exchange_universe("binance", 1)
+        self.assertEqual(payload["pairs"][0]["volume_24h"]["usdt_volume"], 0)
         self.assertEqual(payload["collection_status"], "partial")
         self.assertEqual(payload["summary"]["duplicate_symbol_rows"], 1)
         self.assertEqual(len(payload["pairs"]), 1)
