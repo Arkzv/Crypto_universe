@@ -68,6 +68,7 @@ td.exchange-list{white-space:normal;min-width:190px;max-width:260px;line-height:
 th{position:sticky;top:0;background:#1e2028;cursor:pointer;user-select:none;color:#aaa;font-weight:600;font-size:13px}
 th:hover{color:#e8e8e8}
 th .arrow{font-size:10px;margin-left:3px}
+#tbody>tr:hover>td:not(.empty-state){background:#222934}
 #tbody>tr>td:first-child:not(.empty-state){color:#888;text-align:right;width:50px}
 #tbody>tr>td:is(:nth-child(2),:nth-child(3)){white-space:normal;overflow-wrap:anywhere;min-width:80px}
 #tbody>tr>td:nth-child(2){min-width:122px}
@@ -82,7 +83,7 @@ th[data-col="dist"]{width:30%;cursor:default}
 .spot-dist :is(th,td):nth-child(3){width:15%}
 .spot-dist :is(th,td):last-child{padding-right:0}
 .spot-dist th{position:static;cursor:default;background:none;color:#aab3c3;font-size:11px;border-bottom:1px solid #333}
-.venue:hover{background:#23262f}
+.venue:hover{background:#ffffff0d}
 .venue .nm{color:#5b9cf5;text-decoration:none}
 .venue .nm:hover,.venue .nm:focus-visible{text-decoration:underline}
 .network-tip{position:fixed;z-index:10;width:max-content;max-width:min(23rem,calc(100vw - 16px));max-height:min(20rem,48vh);overflow:auto;overscroll-behavior:contain;padding:8px 10px;background:#23262f;border:1px solid #495163;border-radius:6px;box-shadow:0 4px 14px #0006;font-size:12px;line-height:1.4}
