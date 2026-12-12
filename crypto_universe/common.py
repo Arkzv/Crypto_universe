@@ -2,15 +2,22 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import errno
 import json
+import logging
 import re
 import shutil
+import socket
 import urllib.request
 from datetime import UTC, datetime
+from http.client import IncompleteRead
 from pathlib import Path
 from typing import Any
+from urllib.error import URLError
+from urllib.parse import urlsplit
 
 OUTPUT_DIR = Path("output")
+logger = logging.getLogger(__name__)
 
 
 def build_output_parser(description: str, prefix: str) -> argparse.ArgumentParser:
@@ -61,10 +68,30 @@ def generated_at_utc() -> str:
     return datetime.now(tz=UTC).replace(microsecond=0).isoformat()
 
 
+def is_transient_network_error(error: Exception) -> bool:
+    # urllib wraps connection failures, but reads can fail directly on the socket.
+    reason = error.reason if isinstance(error, URLError) else error
+    if isinstance(reason, (TimeoutError, ConnectionError, IncompleteRead)):
+        return True
+    return isinstance(reason, OSError) and reason.errno in {
+        errno.ENETUNREACH, errno.EHOSTUNREACH, errno.ENETDOWN, socket.EAI_AGAIN,
+    }
+
+
 async def fetch_json(url: str, timeout_seconds: float, *, extra_headers: dict[str, str] | None = None,
                      response_headers: dict[str, str] | None = None) -> Any:
-    return await asyncio.to_thread(fetch_json_sync, url, timeout_seconds, extra_headers=extra_headers,
-                                   response_headers=response_headers)
+    """Retry transient failures on public GETs. Signed requests and DEX feeds handle retries separately."""
+    for attempt in range(1, 4):
+        try:
+            return await asyncio.to_thread(fetch_json_sync, url, timeout_seconds, extra_headers=extra_headers,
+                                           response_headers=response_headers)
+        except (OSError, IncompleteRead) as exc:
+            if attempt == 3 or not is_transient_network_error(exc):
+                raise
+            endpoint = urlsplit(url)
+            logger.warning("GET %s%s failed (attempt %d/3): %s. Retrying in %ds",
+                           endpoint.hostname, endpoint.path, attempt, exc, attempt)
+            await asyncio.sleep(attempt)
 
 
 def fetch_json_sync(url: str, timeout_seconds: float, *, extra_headers: dict[str, str] | None = None,
@@ -81,9 +108,10 @@ def fetch_json_sync(url: str, timeout_seconds: float, *, extra_headers: dict[str
         headers.update(extra_headers)
     request = urllib.request.Request(url, headers=headers, data=data)
     with urllib.request.urlopen(request, timeout=timeout_seconds) as response:
+        payload = json.load(response)
         if response_headers is not None:
             response_headers.update((name.lower(), value) for name, value in response.headers.items())
-        return json.load(response)
+        return payload
 
 
 def write_json(payload: dict[str, Any], output_path: str, indent: int) -> str:

@@ -18,14 +18,17 @@ from .common import (
 
 EXCHANGE = "coinbase"
 PRODUCTS_URL = "https://api.exchange.coinbase.com/products"
-MAX_CONCURRENT_TICKERS = 20
+TICKERS_URL = f"{PRODUCTS_URL}/stats"
 
 
 async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, Any]:
-    products_raw = await fetch_json(PRODUCTS_URL, timeout_seconds)
+    products_raw, stats_raw = await asyncio.gather(
+        fetch_json(PRODUCTS_URL, timeout_seconds),
+        fetch_json(TICKERS_URL, timeout_seconds),
+    )
 
     rows = extract_product_list(products_raw)
-    volume_by_id = await fetch_all_tickers(rows, timeout_seconds)
+    volume_by_id = build_coinbase_volume_by_id(stats_raw)
 
     pairs: list[dict[str, Any]] = []
     seen_pairs: set[str] = set()
@@ -44,6 +47,8 @@ async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, An
         normalized["volume_24h"] = volume_by_id.get(normalized["symbol"])
         pairs.append(normalized)
 
+    if pairs and not any(pair["volume_24h"] for pair in pairs):
+        raise ValueError("Coinbase stats did not match any active products")
     pairs.sort(key=lambda item: item["pair"])
     return {
         "schema_version": 1,
@@ -52,7 +57,7 @@ async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, An
         "generated_at": generated_at_utc(),
         "source": {
             "exchange_info_url": PRODUCTS_URL,
-            "ticker_24hr_url": f"{PRODUCTS_URL}/{{product_id}}/stats",
+            "ticker_24hr_url": TICKERS_URL,
         },
         "summary": {
             "exchange_info_symbol_rows": len(rows),
@@ -103,25 +108,16 @@ def extract_product_list(payload: Any) -> list[dict[str, Any]]:
     return [row for row in payload if isinstance(row, dict)]
 
 
-async def fetch_all_tickers(
-    products: list[dict[str, Any]],
-    timeout_seconds: float,
-) -> dict[str, dict[str, Any]]:
-    sem = asyncio.Semaphore(MAX_CONCURRENT_TICKERS)
-    volume_by_id: dict[str, dict[str, Any]] = {}
-
-    async def fetch_one(product_id: str) -> None:
-        async with sem:
-            try:
-                data = await fetch_json(
-                    f"{PRODUCTS_URL}/{product_id}/stats",
-                    timeout_seconds,
-                )
-            except Exception:
-                return
+def build_coinbase_volume_by_id(payload: Any) -> dict[str, dict[str, Any]]:
+    """Read the bulk 24-hour stats without sending a separate request per product."""
+    if not isinstance(payload, dict):
+        raise TypeError("expected Coinbase stats by product ID")
+    volume_by_id = {}
+    for product_id, stats in payload.items():
+        data = stats.get("stats_24hour") if isinstance(stats, dict) else None
         if not isinstance(data, dict):
-            return
-        upper_id = product_id.upper()
+            continue
+        upper_id = normalize_symbol(product_id)
         last_price = string_or_none(data.get("last"))
         base_volume = string_or_none(data.get("volume"))
         quote_volume = None
@@ -140,8 +136,6 @@ async def fetch_all_tickers(
             "trade_count": None,
         }
 
-    ids = [str(row.get("id", "")) for row in products if row.get("id")]
-    await asyncio.gather(*(fetch_one(pid) for pid in ids))
     return volume_by_id
 
 

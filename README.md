@@ -39,6 +39,10 @@ turnover instead of substituting stock-market volume. Platform base volume is
 unavailable for Reality tokens and is stored as `null`.
 See [Bitget's volume field definitions](https://www.bitget.com/docs/catalog/market/market-data).
 
+Coinbase spot uses the [bulk product statistics feed](https://api.exchange.coinbase.com/products/stats)
+to fetch all 24-hour volumes in one request. Quote volume is estimated as
+24-hour base volume × last price. Missing statistics remain unavailable.
+
 ### Features
 - Spot crypto pairs
     - Conversion of traded volumes to USDT
@@ -97,6 +101,12 @@ withdrawal fees. The collector saves `output/fut_universe_<exchange>.json` for
 each requested exchange and includes those files in its automatic output commit
 and GitHub push. `--exchanges binance bybit okx` limits both spot and futures to
 those exchanges. Add `--no-push` to write locally without committing or pushing.
+
+For temporary network failures, the collector retries a failed public GET
+after one second and again after two seconds. If any requested spot exchange
+still fails, the log names the affected exchanges and the command exits with
+a nonzero status. The previous spot report and DEX snapshots stay in place.
+Futures and successful withdrawal fee updates are saved independently.
 
 Run `python -m crypto_universe.fut_universe` to refresh futures inventories and 24h volumes
 without committing or pushing. This command also accepts `--exchanges` and

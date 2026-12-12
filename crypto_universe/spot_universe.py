@@ -110,9 +110,22 @@ async def fetch_requested_exchanges(exchange_names: list[str], timeout_seconds: 
         raise SystemExit(f"unknown exchanges: {', '.join(unknown)}")
 
     ordered_unique_names = list(dict.fromkeys(normalized_names))
-    return await asyncio.gather(
+    results = await asyncio.gather(
         *(EXCHANGE_FETCHERS[name](timeout_seconds) for name in ordered_unique_names),
+        return_exceptions=True,
     )
+    payloads = []
+    failures = []
+    for name, result in zip(ordered_unique_names, results):
+        if isinstance(result, asyncio.CancelledError):
+            raise result
+        if isinstance(result, Exception):
+            failures.append(f"{name}: {str(result) or type(result).__name__}")
+        else:
+            payloads.append(result)
+    if failures:
+        raise RuntimeError(" | ".join(failures))
+    return payloads
 
 
 def build_combined_payload(exchange_payloads: list[dict[str, Any]]) -> dict[str, Any]:
