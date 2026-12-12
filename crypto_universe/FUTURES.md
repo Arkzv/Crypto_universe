@@ -60,7 +60,10 @@ Each snapshot stores `volume_24h` per contract. The object contains
 A missing conversion rate leaves only `usdt_volume` null. Zero stays zero.
 The collector joins bulk tickers by market and native contract identifier.
 The page sums the converted amounts by exchange for each exact active pair.
-The column still sorts by the number of active exchanges.
+Each cell shows the sum across exchanges followed by venues in descending
+volume order. The column header sorts pairs by this total. Missing volumes
+sort last in both directions. Totals use unrounded values and carry forward
+estimate and partial coverage indicators.
 
 - Binance linear, Bitget, Bybit linear, Coinbase, Crypto.com, Gate, HTX linear,
   KuCoin linear and MEXC linear use reported turnover. KuCoin already supplies

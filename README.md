@@ -55,7 +55,9 @@ pairs listed on any of those exchanges; for example, include Bitget and exclude
 Binance. An empty Include spot selection allows all pairs, so exclusion-only
 searches also work. Selecting an exchange in one spot group clears it from the other.
 
-**Futures exchanges** shows each exchange’s last 24 hours of trading volume in USDT.
+**Futures exchanges** shows the pair’s 24h USDT total above the exchanges,
+ranked by volume from highest to lowest. Click the header to sort pairs by
+that total. Click again to reverse the pair order.
 The page adds up active perpetual and dated contracts for the exact spot pair.
 Hover over a value for the amount and contract count. **≈** marks estimates
 based on the last price, **(partial)** marks a subtotal, and **—** beside an

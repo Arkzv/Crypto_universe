@@ -133,21 +133,25 @@ test('mismatched payloads are rejected and only in-scope files are requested',as
   assert.deepEqual(result.requests,['spot_universe_combined.json','fut_universe_bybit.json','pancakeswap_pools.json']);
 });
 
-test('futures availability survives filtering and futures exchange count sorting',async()=>{
-  const data={exchanges:['mexc','okx'],pairs:[
-    spot('BTC','USDT',[venue('mexc',10),venue('okx')]),spot('ETH','USDT',[venue('okx',20)]),
-  ]};
+test('futures header sorts by unrounded USDT totals, keeping missing values last and venue ranking fixed',async()=>{
+  const data={exchanges:['mexc','okx'],pairs:['BTC','ETH','SOL','DOT'].map(base=>spot(base,'USDT',[venue('okx')]))};
+  const priced=(base,usdt_volume)=>({...contract(base,'USDT'),volume_24h:{usdt_volume}});
   const result=await page(data,{
-    'fut_universe_mexc.json':futures('mexc',[contract('ETH','USDT',{is_tradable:true})]),
-    'fut_universe_okx.json':futures('okx',[contract('ETH','USDT'),contract('BTC','USDT')]),
+    'fut_universe_mexc.json':futures('mexc',[priced('ETH',400),priced('SOL',0)]),
+    'fut_universe_okx.json':futures('okx',[priced('ETH',600),priced('BTC',1001),contract('DOT','USDT')]),
   });
-  result.evaluate("sortCol='futures';sortAsc=false;doSort()");
-  assert.equal(result.evaluate('filtered[0].pair'),'ETH/USDT');
-  result.nodes.get('search').value='BTC';
+  const header=result.headers.get('futures');
+  header.dispatchEvent({type:'click'});
+  assert.deepEqual(shownPairs(result),['BTC/USDT','ETH/USDT','SOL/USDT','DOT/USDT']);
+  assert.equal(header.getAttribute('aria-sort'),'descending');
+  assert.match(result.evaluate('allRows[2]._futuresHTML'),/Total <span class="vol">0 USDT/);
+  assert.equal(result.evaluate('allRows[3]._futuresTotal'),null);
+  header.dispatchEvent({type:'click'});
+  assert.deepEqual(shownPairs(result),['SOL/USDT','ETH/USDT','BTC/USDT','DOT/USDT']);
+  result.nodes.get('search').value='ETH';
   result.evaluate('applyFilters()');
-  assert.equal(result.evaluate('filtered.length'),1);
-  assert.equal(result.evaluate('filtered[0].pair'),'BTC/USDT');
-  assert.match(result.nodes.get('tbody').innerHTML,/class="exchange-list"><span class="future-venue" [^>]+>OKX <span class="vol">—<\/span>/);
+  assert.deepEqual(shownPairs(result),['ETH/USDT']);
+  assert.match(result.nodes.get('tbody').innerHTML,/Total .*1.0K USDT.*OKX .*600.00 USDT.*MEXC .*400.00 USDT/);
 });
 
 test('malformed futures contracts cannot break the spot table',async()=>{
@@ -634,7 +638,8 @@ test('futures sum active perpetual and dated turnover by venue and exact pair, s
       volume_24h:{usdt_volume:42,quote_volume_method:'base_volume_times_last_price'}}]),
   });
   const text=result.evaluate('allRows[0]._futuresHTML').replace(/<[^>]*>/g,'');
-  assert.equal(text,'Binance 1.5K USDT Bybit 0 USDT OKX ≈ 42.00 USDT');
+  assert.equal(text,'Total ≈ 1.5K USDT Binance 1.5K USDT OKX ≈ 42.00 USDT Bybit 0 USDT');
+  assert.equal(result.evaluate('allRows[0]._futuresTotal'),1542);
   assert.equal(result.evaluate('allRows[0].total_usdt_volume'),0);
   assert.equal(result.evaluate('allRows[0]._futuresExchanges.length'),3);
 });
@@ -650,8 +655,21 @@ test('missing or malformed futures volumes leave availability intact and mark pa
   });
   const rendered=result.evaluate('allRows[0]._futuresHTML');
   assert.match(rendered,/1 of 5 active contracts/);
-  assert.equal(rendered.replace(/<[^>]*>/g,''),'MEXC — OKX 10.00 USDT (partial)');
+  assert.equal(rendered.replace(/<[^>]*>/g,''),'Total 10.00 USDT (partial) OKX 10.00 USDT (partial) MEXC —');
   assert.equal(result.evaluate('futuresIncomplete'),false);
   selectExchange(result,'excludeFutures','mexc');
   assert.deepEqual(shownPairs(result),[]);
+});
+
+test('incomplete coverage marks the total partial and keeps known zeroes above missing volumes',async()=>{
+  const data={exchanges:['binance','bybit','mexc','okx'],pairs:[spot('ETH','USD',[venue('okx')])]};
+  const eth=contract('ETH','USD');
+  const zero={...eth,volume_24h:{usdt_volume:0}};
+  const result=await page(data,{
+    'fut_universe_binance.json':futures('binance',[eth]),
+    'fut_universe_okx.json':futures('okx',[zero]),
+    'fut_universe_mexc.json':futures('mexc',[zero]),
+  });
+  const text=result.evaluate('allRows[0]._futuresHTML').replace(/<[^>]*>/g,'');
+  assert.equal(text,'Total 0 USDT (partial) MEXC 0 USDT OKX 0 USDT Binance — + ?');
 });
