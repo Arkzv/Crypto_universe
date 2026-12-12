@@ -80,15 +80,13 @@ const EXCHANGE_LABELS={
   cryptocom:'Crypto.com',
   gate:'Gate',
   htx:'HTX',
+  hyperliquid:'Hyperliquid',
   kucoin:'KuCoin',
   mexc:'MEXC',
   okx:'OKX',
   upbit:'Upbit'
 };
-const EXCHANGE_CANDIDATES=[
-  'binance','bitfinex','bitget','bybit','coinbase','coinw','cryptocom',
-  'gate','htx','kucoin','mexc','okx','upbit'
-];
+const EXCHANGE_CANDIDATES=Object.keys(EXCHANGE_LABELS);
 
 let allRows=[];
 let filtered=[];
@@ -133,6 +131,8 @@ function spotUrl(exchange){
 function futuresTradeUrl(exchange,symbol){
   if(!symbol)return null;
   switch(exchange){
+    case 'hyperliquid':
+      return 'https://app.hyperliquid.xyz/trade/'+encodeURIComponent(symbol);
     case 'mexc':
       return 'https://www.mexc.com/futures/'+encodeURIComponent(symbol);
     default:
@@ -228,13 +228,15 @@ function buildRows(payloads,spotPairsByExchange){
   };
 }
 
-function buildHeader(){
+function buildHeader(payloads){
   const headRow=document.getElementById('headRow');
   let html='' +
     '<th data-col="idx">#</th>' +
     '<th data-col="pair">Pair</th>';
   loadedExchanges.forEach(exchange=>{
-    html+='<th data-col="'+exchange+'">'+exchangeLabel(exchange)+'</th>';
+    const hours=payloads.find(p=>p.exchange===exchange)?.source?.funding_interval_hours;
+    const interval=Number.isFinite(hours)?' ('+hours+'h)':'';
+    html+='<th data-col="'+exchange+'">'+exchangeLabel(exchange)+interval+'</th>';
   });
   headRow.innerHTML=html;
 
@@ -353,7 +355,7 @@ Promise.all(EXCHANGE_CANDIDATES.map(loadFundingPayload)).then(payloads=>{
       quoteFilter.appendChild(option);
     });
 
-    buildHeader();
+    buildHeader(available);
     filtered=allRows.slice();
     document.getElementById('loading').style.display='none';
     document.getElementById('tableWrap').style.display='block';

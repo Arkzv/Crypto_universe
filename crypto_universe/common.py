@@ -5,6 +5,7 @@ import asyncio
 import errno
 import json
 import logging
+import math
 import re
 import shutil
 import socket
@@ -79,17 +80,18 @@ def is_transient_network_error(error: Exception) -> bool:
 
 
 async def fetch_json(url: str, timeout_seconds: float, *, extra_headers: dict[str, str] | None = None,
-                     response_headers: dict[str, str] | None = None) -> Any:
-    """Retry transient failures on public GETs. Signed requests and DEX feeds handle retries separately."""
+                     response_headers: dict[str, str] | None = None, json_body: dict | None = None) -> Any:
+    """Retry transient failures on public, read-only requests, including JSON queries."""
     for attempt in range(1, 4):
         try:
             return await asyncio.to_thread(fetch_json_sync, url, timeout_seconds, extra_headers=extra_headers,
-                                           response_headers=response_headers)
+                                           response_headers=response_headers, json_body=json_body)
         except (OSError, IncompleteRead) as exc:
             if attempt == 3 or not is_transient_network_error(exc):
                 raise
             endpoint = urlsplit(url)
-            logger.warning("GET %s%s failed (attempt %d/3): %s. Retrying in %ds",
+            logger.warning("%s %s%s failed (attempt %d/3): %s. Retrying in %ds",
+                           "POST" if json_body is not None else "GET",
                            endpoint.hostname, endpoint.path, attempt, exc, attempt)
             await asyncio.sleep(attempt)
 
@@ -139,6 +141,16 @@ def normalize_symbol(value: Any) -> str:
 def string_or_none(value: Any) -> str | None:
     text = str(value).strip() if value is not None else ""
     return text or None
+
+
+def nonnegative_number(value: Any) -> float | None:
+    if isinstance(value, bool):
+        return None
+    try:
+        n = float(value)
+    except (ValueError, TypeError, OverflowError):
+        return None
+    return n if math.isfinite(n) and n >= 0 else None
 
 
 def int_or_none(value: Any) -> int | None:

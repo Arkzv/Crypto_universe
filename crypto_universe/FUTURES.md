@@ -23,6 +23,21 @@ Paper-trading assets (`TEST*`) are excluded before applying the alias mappings.
 The `F0` suffix is removed when a new contract is not yet in the
 underlying map. Fiat USD and Tether USDT remain distinct.
 
+Hyperliquid’s [native perps](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/contract-specifications)
+settle in USDC. The matching quote follows the oracle denomination, USDT for
+BTC and most other assets, USDC for HYPE and PURR. Native symbols keep their
+case, including the multiplier in `kPEPE`. The collector also queries each
+[HIP-3 market](https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals)
+listed by `perpDexs`. For these contracts the report uses the DEX collateral
+token as the quote and keeps the DEX prefix on the base, e.g. `XYZ:COIN/USDC`.
+This keeps independently defined contracts with similar tickers separate.
+
+Hyperliquid’s `metaAndAssetCtxs` response aligns contracts and contexts by
+position, including delisted rows. The collector takes 24h turnover from
+`dayNtlVlm` and writes the current [hourly funding rate](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding)
+from `funding` to `fut_funding_rates_hyperliquid.json` for tradable contracts.
+The Funding Rate Explorer displays rates for the exchange’s own interval.
+
 The inventories contain perpetual and dated futures where exposed by the
 public APIs below; spot instruments and options are excluded. Coinbase coverage
 is the Global Derivatives perpetual and dated futures inventory. Exchange status describes
@@ -47,6 +62,7 @@ currencies come from the instrument fields. See Coinbase's
 | Crypto.com | Perpetual swaps and futures | `tradable` = true | [Instruments](https://exchange-docs.crypto.com/exchange/v1/rest-ws/index.html#public-get-instruments) |
 | Gate | USDT, BTC, USD1 perpetuals; USDT delivery, all offset pages | `status` = `trading`, no delisting or pre-market; delivery contracts must be unexpired and not delisting | [Contracts](https://www.gate.com/docs/developers/apiv4/en/futures/) |
 | HTX | Linear swaps/futures, inverse swaps, coin delivery | `contract_status` = 1 | [Contract info](https://huobiapi.github.io/docs/usdt_swap/v1/en/#get-contract-info) |
+| Hyperliquid | Native and builder-deployed perpetuals | Listed with `isDelisted` absent or false | [Perpetuals Info API](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals) |
 | KuCoin | Active futures inventory | `status` = `Open`, normal market stage | [Symbols](https://www.kucoin.com/docs-new/rest/futures-trading/market-data/get-all-symbols) |
 | MEXC | Contract inventory | `state` = 0, `type` = 1, not pre-market | [Contract detail](https://www.mexc.com/api-docs/futures/market-endpoints/get-contract-info) |
 | OKX | Swaps and dated futures | `state` = `live` | [Instruments](https://www.okx.com/docs-v5/en/#public-data-rest-api-get-instruments) |

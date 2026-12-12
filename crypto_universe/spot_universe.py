@@ -31,6 +31,7 @@ from .spot_universe_coinw import fetch_exchange_universe as fetch_coinw_universe
 from .spot_universe_cryptocom import fetch_exchange_universe as fetch_cryptocom_universe
 from .spot_universe_gate import fetch_exchange_universe as fetch_gate_universe
 from .spot_universe_htx import fetch_exchange_universe as fetch_htx_universe
+from .spot_universe_hyperliquid import fetch_exchange_universe as fetch_hyperliquid_universe
 from .spot_universe_kucoin import fetch_exchange_universe as fetch_kucoin_universe
 from .withdrawal_fee_kucoin import fetch_withdrawal_fees as fetch_kucoin_withdrawal_fees
 from .withdrawal_fee_kucoin import print_summary as print_kucoin_fee_summary
@@ -57,6 +58,7 @@ EXCHANGE_FETCHERS: dict[str, ExchangeFetcher] = {
     "cryptocom": fetch_cryptocom_universe,
     "gate": fetch_gate_universe,
     "htx": fetch_htx_universe,
+    "hyperliquid": fetch_hyperliquid_universe,
     "kucoin": fetch_kucoin_universe,
     "mexc": fetch_mexc_universe,
     "okx": fetch_okx_universe,
@@ -268,6 +270,24 @@ def build_usdt_rates(payload: dict[str, Any]) -> dict[str, float]:
         if best_price > 0:
             rates[quote] = 1.0 / best_price
 
+    # Hyperliquid quotes in USDC and other tokens traded against USDC.
+    # Its bulk feed exposes marks, so prefer observed USDT trades above.
+    marks = {}
+    quotes = set()
+    for pair in payload["pairs"]:
+        venue = pair["by_exchange"].get("hyperliquid")
+        if not venue:
+            continue
+        quotes.add(pair["quote_asset"])
+        if pair["quote_asset"] == "USDC":
+            price = _parse_float((venue.get("volume_24h") or {}).get("mark_price"))
+            if price > 0:
+                marks[pair["base_asset"]] = price
+    if "USDT" in marks:
+        rates.setdefault("USDC", 1 / marks["USDT"])
+    if "USDC" in rates:
+        for asset in quotes & marks.keys():
+            rates.setdefault(asset, marks[asset] * rates["USDC"])
     return rates
 
 

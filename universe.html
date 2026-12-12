@@ -222,6 +222,7 @@ const EXCHANGE_LABELS={
   cryptocom:'Crypto.com',
   gate:'Gate',
   htx:'HTX',
+  hyperliquid:'Hyperliquid',
   kucoin:'KuCoin',
   mexc:'MEXC',
   okx:'OKX',
@@ -307,6 +308,8 @@ function tradeUrl(exchange, baseAsset, quoteAsset, symbol){
       return 'https://www.htx.com/trade/'
         +encodeURIComponent(base.toLowerCase())+'_'
         +encodeURIComponent(quote.toLowerCase());
+    case 'hyperliquid':
+      return 'https://app.hyperliquid.xyz/trade/'+baseEnc+'/'+quoteEnc;
     case 'kucoin':
       return 'https://www.kucoin.com/trade/'+pairHyphen;
     case 'mexc':

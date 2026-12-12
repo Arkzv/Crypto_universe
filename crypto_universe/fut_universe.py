@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlencode
 
-from . import bitfinex
+from . import bitfinex, funding_rates, hyperliquid
 from .common import (
     coerce_bool,
     fetch_json,
@@ -23,6 +23,7 @@ from .common import (
     normalize_symbol,
     normalize_text,
     pair_key,
+    string_or_none,
     today_output_dir,
     validate_common_args,
     write_json,
@@ -107,7 +108,7 @@ ENDPOINTS: dict[str, tuple[Endpoint, ...]] = {
 UNSUPPORTED_EXCHANGES = {
     "upbit": "Upbit's public market API covers spot; no futures inventory is available.",
 }
-EXCHANGES = tuple(sorted({*ENDPOINTS, "bitfinex", "mexc", *UNSUPPORTED_EXCHANGES}))
+EXCHANGES = tuple(sorted({*ENDPOINTS, "bitfinex", "hyperliquid", "mexc", *UNSUPPORTED_EXCHANGES}))
 
 
 def extract_rows(payload: Any, endpoint: Endpoint) -> list[dict[str, Any]]:
@@ -410,9 +411,79 @@ async def fetch_bitfinex_universe(timeout_seconds: float) -> dict[str, Any]:
     return payload
 
 
+async def fetch_hyperliquid_universe(timeout_seconds: float) -> dict[str, Any]:
+    url = hyperliquid.INFO_URL
+    errors = []
+    volume_errors = []
+    try:
+        builders = hyperliquid.perp_dexes(await hyperliquid.info("perpDexs", timeout_seconds))
+    except Exception as exc:
+        builders = []
+        errors.append({"url": url, "message": f"perpDexs: {exc}"})
+
+    markets = ["", *builders]
+    results = await asyncio.gather(
+        hyperliquid.info("metaAndAssetCtxs", timeout_seconds),
+        *(hyperliquid.info("metaAndAssetCtxs", timeout_seconds, dex=dex) for dex in builders),
+        return_exceptions=True,
+    )
+    pairs = []
+    seen = set()
+    duplicates = 0
+    tokens = {0: "USDC"}
+    looked_up_tokens = False
+    for dex, result in zip(markets, results):
+        label = dex or "native"
+        try:
+            if isinstance(result, BaseException):
+                raise result
+            meta, contexts = hyperliquid.unpack_contexts(result)
+            collateral = meta.get("collateralToken", None if dex else 0)
+            if type(collateral) is not int:
+                raise ValueError("missing or invalid collateral token")
+            if collateral not in tokens and not looked_up_tokens:
+                looked_up_tokens = True
+                tokens.update(hyperliquid.token_names(await hyperliquid.info("spotMeta", timeout_seconds)))
+            if collateral not in tokens:
+                raise ValueError(f"unknown collateral token {collateral}")
+        except Exception as exc:
+            errors.append({"url": url, "message": f"{label}: {exc}"})
+            continue
+
+        rows = meta["universe"]
+        # Perp contexts have no symbols. Never shift ticker data onto another
+        # contract if one is missing. Delisted rows also occupy a position.
+        if len(contexts) != len(rows):
+            volume_errors.append({"url": url, "message": f"{label}: mismatched Hyperliquid context count"})
+            contexts = []
+        for index, row in enumerate(rows):
+            try:
+                pair = hyperliquid.normalize_perp(row, dex, tokens[collateral])
+            except ValueError as exc:
+                errors.append({"url": url, "message": f"{label} row {index}: {exc}"})
+                continue
+            if pair["symbol"] in seen:
+                duplicates += 1
+                continue
+            seen.add(pair["symbol"])
+            ctx = contexts[index] if contexts else {}
+            pair["volume_24h"] = normalize_volume(pair, row, ctx)
+            pair["ticker_24h"] = {"funding_rate": string_or_none(ctx.get("funding"))}
+            pairs.append(pair)
+
+    status = ("partial" if pairs else "error") if errors else "ok"
+    payload = build_payload("hyperliquid", pairs, status=status, sources=[url], errors=errors,
+                            duplicates=duplicates)
+    payload["source"].update(ticker_urls=[url], request_type="metaAndAssetCtxs", perp_dexes=markets)
+    payload["volume_errors"] = volume_errors
+    return payload
+
+
 async def fetch_exchange_universe(exchange: str, timeout_seconds: float = 20.0) -> dict[str, Any]:
     if exchange == "bitfinex":
         return await fetch_bitfinex_universe(timeout_seconds)
+    if exchange == "hyperliquid":
+        return await fetch_hyperliquid_universe(timeout_seconds)
     if exchange in UNSUPPORTED_EXCHANGES:
         payload = build_payload(exchange, [], status="unsupported")
         payload["reason"] = UNSUPPORTED_EXCHANGES[exchange]
@@ -483,7 +554,15 @@ def write_universes(payloads: list[dict[str, Any]], out_dir: Path, indent: int =
             print(f"  {error.get('url', exchange)}: {error['message']}")
         if exchange == "mexc":
             funding = fut_universe_mexc.build_funding_rates_payload(payload)
-            write_json(funding, str(out_dir / fut_universe_mexc.FUNDING_OUTPUT_FILENAME), indent)
+        elif exchange == "hyperliquid":
+            funding = funding_rates.build_funding_rates_payload(
+                payload, status=payload["collection_status"],
+                source={**payload["source"], "funding_rate_source": "assetCtx.funding",
+                        "funding_interval_hours": 1},
+            )
+        else:
+            continue
+        write_json(funding, str(out_dir / f"fut_funding_rates_{exchange}.json"), indent)
 
 
 async def async_main() -> int:

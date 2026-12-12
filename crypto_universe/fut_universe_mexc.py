@@ -4,6 +4,7 @@ import asyncio
 from collections import Counter
 from typing import Any
 
+from . import funding_rates
 from .futures_volume import normalize_volume, price_volumes
 from .common import (
     build_output_parser,
@@ -227,74 +228,18 @@ def normalize_mexc_futures_ticker(row: dict[str, Any]) -> dict[str, Any]:
 
 
 def build_funding_rates_payload(futures_payload: dict[str, Any]) -> dict[str, Any]:
-    tradable_pairs: list[dict[str, Any]] = []
-    positive_count = 0
-    negative_count = 0
-    zero_count = 0
-    missing_count = 0
-
-    for pair in futures_payload.get("pairs", []):
-        if not pair.get("flags", {}).get("is_tradable"):
-            continue
-
-        ticker = pair.get("ticker_24h")
-        funding_rate = None if not isinstance(ticker, dict) else ticker.get("funding_rate")
-        funding_timestamp_ms = None if not isinstance(ticker, dict) else ticker.get("timestamp_ms")
-        if funding_rate is None:
-            missing_count += 1
-        else:
-            try:
-                funding_rate_value = float(funding_rate)
-            except (TypeError, ValueError):
-                missing_count += 1
-            else:
-                if funding_rate_value > 0:
-                    positive_count += 1
-                elif funding_rate_value < 0:
-                    negative_count += 1
-                else:
-                    zero_count += 1
-
-        tradable_pairs.append(
-            {
-                "symbol": pair["symbol"],
-                "pair": pair["pair"],
-                "base_asset": pair["base_asset"],
-                "quote_asset": pair["quote_asset"],
-                "settle_asset": pair.get("settle_asset"),
-                "funding_rate": funding_rate,
-                "funding_timestamp_ms": funding_timestamp_ms,
-            }
-        )
-
-    tradable_pairs.sort(key=lambda item: item["symbol"])
-    summary = futures_payload.get("summary", {})
-    return {
-        "schema_version": 1,
-        "data_type": "futures_funding_rates",
-        "collection_status": ("error" if any(e["url"] == TICKER_URL for e in futures_payload.get("volume_errors", []))
-                              else futures_payload.get("collection_status", "ok")),
-        "exchange": EXCHANGE,
-        "generated_at": futures_payload.get("generated_at", generated_at_utc()),
-        "source": {
+    status = futures_payload.get("collection_status", "ok")
+    if any(e["url"] == TICKER_URL for e in futures_payload.get("volume_errors", [])):
+        status = "error"
+    return funding_rates.build_funding_rates_payload(
+        futures_payload, status=status,
+        source={
             "contract_detail_url": CONTRACT_DETAIL_URL,
             "ticker_url": TICKER_URL,
             "funding_rate_source": "ticker.fundingRate",
             "tradable_filter": "state == 0 and apiAllowed == true and type == 1",
         },
-        "summary": {
-            "contract_detail_rows": summary.get("contract_detail_rows"),
-            "ticker_rows": summary.get("ticker_rows"),
-            "futures_pair_count": summary.get("futures_pair_count"),
-            "tradable_futures_pair_count": len(tradable_pairs),
-            "pairs_with_funding_rate_count": len(tradable_pairs) - missing_count,
-            "pairs_missing_funding_rate_count": missing_count,
-            "positive_funding_rate_count": positive_count,
-            "negative_funding_rate_count": negative_count,
-            "zero_funding_rate_count": zero_count,
-        },
-        "pairs": tradable_pairs,
-    }
+    )
 
 
 def build_parser():

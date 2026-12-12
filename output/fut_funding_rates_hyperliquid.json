@@ -1,0 +1,3372 @@
+{
+  "schema_version": 1,
+  "data_type": "futures_funding_rates",
+  "collection_status": "ok",
+  "exchange": "hyperliquid",
+  "generated_at": "2026-12-12T22:16:34+00:00",
+  "source": {
+    "instrument_urls": [
+      "https://api.hyperliquid.xyz/info"
+    ],
+    "ticker_urls": [
+      "https://api.hyperliquid.xyz/info"
+    ],
+    "request_type": "metaAndAssetCtxs",
+    "perp_dexes": [
+      "",
+      "xyz",
+      "flx",
+      "vntl",
+      "hyna",
+      "km",
+      "abcd",
+      "cash",
+      "para",
+      "mkts",
+      "io"
+    ],
+    "funding_rate_source": "assetCtx.funding",
+    "funding_interval_hours": 1
+  },
+  "summary": {
+    "futures_pair_count": 581,
+    "tradable_futures_pair_count": 370,
+    "pairs_with_funding_rate_count": 370,
+    "pairs_missing_funding_rate_count": 0,
+    "positive_funding_rate_count": 246,
+    "negative_funding_rate_count": 122,
+    "zero_funding_rate_count": 2
+  },
+  "pairs": [
+    {
+      "symbol": "0G",
+      "pair": "0G/USDT",
+      "base_asset": "0G",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000660087",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "2Z",
+      "pair": "2Z/USDT",
+      "base_asset": "2Z",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "AAVE",
+      "pair": "AAVE/USDT",
+      "base_asset": "AAVE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.000013063",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ACE",
+      "pair": "ACE/USDT",
+      "base_asset": "ACE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ADA",
+      "pair": "ADA/USDT",
+      "base_asset": "ADA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000310671",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "AERO",
+      "pair": "AERO/USDT",
+      "base_asset": "AERO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "AIXBT",
+      "pair": "AIXBT/USDT",
+      "base_asset": "AIXBT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ALGO",
+      "pair": "ALGO/USDT",
+      "base_asset": "ALGO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ALT",
+      "pair": "ALT/USDT",
+      "base_asset": "ALT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000141692",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ANIME",
+      "pair": "ANIME/USDT",
+      "base_asset": "ANIME",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "APE",
+      "pair": "APE/USDT",
+      "base_asset": "APE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000295674",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "APEX",
+      "pair": "APEX/USDT",
+      "base_asset": "APEX",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "APT",
+      "pair": "APT/USDT",
+      "base_asset": "APT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000206759",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "AR",
+      "pair": "AR/USDT",
+      "base_asset": "AR",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000235977",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ARB",
+      "pair": "ARB/USDT",
+      "base_asset": "ARB",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000056",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ASTER",
+      "pair": "ASTER/USDT",
+      "base_asset": "ASTER",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000062773",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ATOM",
+      "pair": "ATOM/USDT",
+      "base_asset": "ATOM",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000997698",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "AVAX",
+      "pair": "AVAX/USDT",
+      "base_asset": "AVAX",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000304221",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "AVNT",
+      "pair": "AVNT/USDT",
+      "base_asset": "AVNT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001503638",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "AXS",
+      "pair": "AXS/USDT",
+      "base_asset": "AXS",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "AZTEC",
+      "pair": "AZTEC/USDT",
+      "base_asset": "AZTEC",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000308608",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "BABY",
+      "pair": "BABY/USDT",
+      "base_asset": "BABY",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0006086004",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "BANANA",
+      "pair": "BANANA/USDT",
+      "base_asset": "BANANA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000090612",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "BCH",
+      "pair": "BCH/USDT",
+      "base_asset": "BCH",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000101174",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "BERA",
+      "pair": "BERA/USDT",
+      "base_asset": "BERA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0003891155",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "BIGTIME",
+      "pair": "BIGTIME/USDT",
+      "base_asset": "BIGTIME",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000174008",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "BIO",
+      "pair": "BIO/USDT",
+      "base_asset": "BIO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "BLUR",
+      "pair": "BLUR/USDT",
+      "base_asset": "BLUR",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000101561",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "BNB",
+      "pair": "BNB/USDT",
+      "base_asset": "BNB",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000029753",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "BOME",
+      "pair": "BOME/USDT",
+      "base_asset": "BOME",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "BRETT",
+      "pair": "BRETT/USDT",
+      "base_asset": "BRETT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "BSV",
+      "pair": "BSV/USDT",
+      "base_asset": "BSV",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "BTC",
+      "pair": "BTC/USDT",
+      "base_asset": "BTC",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "CAKE",
+      "pair": "CAKE/USDT",
+      "base_asset": "CAKE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "CASHCAT",
+      "pair": "CASHCAT/USDT",
+      "base_asset": "CASHCAT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "CC",
+      "pair": "CC/USDT",
+      "base_asset": "CC",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000310121",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "CELO",
+      "pair": "CELO/USDT",
+      "base_asset": "CELO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "CFX",
+      "pair": "CFX/USDT",
+      "base_asset": "CFX",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000268319",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "CHIP",
+      "pair": "CHIP/USDT",
+      "base_asset": "CHIP",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "COMP",
+      "pair": "COMP/USDT",
+      "base_asset": "COMP",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "CRV",
+      "pair": "CRV/USDT",
+      "base_asset": "CRV",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000173454",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "DASH",
+      "pair": "DASH/USDT",
+      "base_asset": "DASH",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000882",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "DOGE",
+      "pair": "DOGE/USDT",
+      "base_asset": "DOGE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000014731",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "DOT",
+      "pair": "DOT/USDT",
+      "base_asset": "DOT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000078334",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "DYDX",
+      "pair": "DYDX/USDT",
+      "base_asset": "DYDX",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "DYM",
+      "pair": "DYM/USDT",
+      "base_asset": "DYM",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0002630436",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "EIGEN",
+      "pair": "EIGEN/USDT",
+      "base_asset": "EIGEN",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000320075",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ENA",
+      "pair": "ENA/USDT",
+      "base_asset": "ENA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ENS",
+      "pair": "ENS/USDT",
+      "base_asset": "ENS",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ETC",
+      "pair": "ETC/USDT",
+      "base_asset": "ETC",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ETH",
+      "pair": "ETH/USDT",
+      "base_asset": "ETH",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ETHFI",
+      "pair": "ETHFI/USDT",
+      "base_asset": "ETHFI",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "FARTCOIN",
+      "pair": "FARTCOIN/USDT",
+      "base_asset": "FARTCOIN",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000044161",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "FET",
+      "pair": "FET/USDT",
+      "base_asset": "FET",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "FIL",
+      "pair": "FIL/USDT",
+      "base_asset": "FIL",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000025982",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "FOGO",
+      "pair": "FOGO/USDT",
+      "base_asset": "FOGO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000421272",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "GALA",
+      "pair": "GALA/USDT",
+      "base_asset": "GALA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "GAS",
+      "pair": "GAS/USDT",
+      "base_asset": "GAS",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001723925",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "GMT",
+      "pair": "GMT/USDT",
+      "base_asset": "GMT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001021244",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "GMX",
+      "pair": "GMX/USDT",
+      "base_asset": "GMX",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.000014635",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "GOAT",
+      "pair": "GOAT/USDT",
+      "base_asset": "GOAT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "GRAM",
+      "pair": "GRAM/USDT",
+      "base_asset": "GRAM",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000061603",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "GRASS",
+      "pair": "GRASS/USDT",
+      "base_asset": "GRASS",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "GRIFFAIN",
+      "pair": "GRIFFAIN/USDT",
+      "base_asset": "GRIFFAIN",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "HBAR",
+      "pair": "HBAR/USDT",
+      "base_asset": "HBAR",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.000018832",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "HEMI",
+      "pair": "HEMI/USDT",
+      "base_asset": "HEMI",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "HMSTR",
+      "pair": "HMSTR/USDT",
+      "base_asset": "HMSTR",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "HYPE",
+      "pair": "HYPE/USDC",
+      "base_asset": "HYPE",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000193961",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "HYPER",
+      "pair": "HYPER/USDT",
+      "base_asset": "HYPER",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ICP",
+      "pair": "ICP/USDT",
+      "base_asset": "ICP",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000518092",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "IMX",
+      "pair": "IMX/USDT",
+      "base_asset": "IMX",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000632283",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "INIT",
+      "pair": "INIT/USDT",
+      "base_asset": "INIT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "INJ",
+      "pair": "INJ/USDT",
+      "base_asset": "INJ",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000595568",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "IO",
+      "pair": "IO/USDT",
+      "base_asset": "IO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "IOTA",
+      "pair": "IOTA/USDT",
+      "base_asset": "IOTA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "JTO",
+      "pair": "JTO/USDT",
+      "base_asset": "JTO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "JUP",
+      "pair": "JUP/USDT",
+      "base_asset": "JUP",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "KAITO",
+      "pair": "KAITO/USDT",
+      "base_asset": "KAITO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000031456",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "KAS",
+      "pair": "KAS/USDT",
+      "base_asset": "KAS",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "LAYER",
+      "pair": "LAYER/USDT",
+      "base_asset": "LAYER",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000091764",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "LDO",
+      "pair": "LDO/USDT",
+      "base_asset": "LDO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "LINEA",
+      "pair": "LINEA/USDT",
+      "base_asset": "LINEA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "LINK",
+      "pair": "LINK/USDT",
+      "base_asset": "LINK",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "LIT",
+      "pair": "LIT/USDT",
+      "base_asset": "LIT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "LTC",
+      "pair": "LTC/USDT",
+      "base_asset": "LTC",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000036709",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "MANTA",
+      "pair": "MANTA/USDT",
+      "base_asset": "MANTA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ME",
+      "pair": "ME/USDT",
+      "base_asset": "ME",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000095545",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "MEGA",
+      "pair": "MEGA/USDT",
+      "base_asset": "MEGA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "MELANIA",
+      "pair": "MELANIA/USDT",
+      "base_asset": "MELANIA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "MEME",
+      "pair": "MEME/USDT",
+      "base_asset": "MEME",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001390133",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "MERL",
+      "pair": "MERL/USDT",
+      "base_asset": "MERL",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "MET",
+      "pair": "MET/USDT",
+      "base_asset": "MET",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "MINA",
+      "pair": "MINA/USDT",
+      "base_asset": "MINA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001042784",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "MNT",
+      "pair": "MNT/USDT",
+      "base_asset": "MNT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "MON",
+      "pair": "MON/USDT",
+      "base_asset": "MON",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "MOODENG",
+      "pair": "MOODENG/USDT",
+      "base_asset": "MOODENG",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "MORPHO",
+      "pair": "MORPHO/USDT",
+      "base_asset": "MORPHO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "MOVE",
+      "pair": "MOVE/USDT",
+      "base_asset": "MOVE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001268772",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "NEAR",
+      "pair": "NEAR/USDT",
+      "base_asset": "NEAR",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "NEO",
+      "pair": "NEO/USDT",
+      "base_asset": "NEO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "NIL",
+      "pair": "NIL/USDT",
+      "base_asset": "NIL",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "NOT",
+      "pair": "NOT/USDT",
+      "base_asset": "NOT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "NXPC",
+      "pair": "NXPC/USDT",
+      "base_asset": "NXPC",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ONDO",
+      "pair": "ONDO/USDT",
+      "base_asset": "ONDO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "OP",
+      "pair": "OP/USDT",
+      "base_asset": "OP",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000103513",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ORDI",
+      "pair": "ORDI/USDT",
+      "base_asset": "ORDI",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000327168",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "PAXG",
+      "pair": "PAXG/USDT",
+      "base_asset": "PAXG",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "PENDLE",
+      "pair": "PENDLE/USDT",
+      "base_asset": "PENDLE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "PENGU",
+      "pair": "PENGU/USDT",
+      "base_asset": "PENGU",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.000025448",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "PEOPLE",
+      "pair": "PEOPLE/USDT",
+      "base_asset": "PEOPLE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "PNUT",
+      "pair": "PNUT/USDT",
+      "base_asset": "PNUT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "POL",
+      "pair": "POL/USDT",
+      "base_asset": "POL",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "POLYX",
+      "pair": "POLYX/USDT",
+      "base_asset": "POLYX",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000541291",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "PONS",
+      "pair": "PONS/USDT",
+      "base_asset": "PONS",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "POPCAT",
+      "pair": "POPCAT/USDT",
+      "base_asset": "POPCAT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "PROVE",
+      "pair": "PROVE/USDT",
+      "base_asset": "PROVE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.000003177",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "PUMP",
+      "pair": "PUMP/USDT",
+      "base_asset": "PUMP",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "PURR",
+      "pair": "PURR/USDC",
+      "base_asset": "PURR",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "PYTH",
+      "pair": "PYTH/USDT",
+      "base_asset": "PYTH",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000064766",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "RENDER",
+      "pair": "RENDER/USDT",
+      "base_asset": "RENDER",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000001523",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "RESOLV",
+      "pair": "RESOLV/USDT",
+      "base_asset": "RESOLV",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "REZ",
+      "pair": "REZ/USDT",
+      "base_asset": "REZ",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000927409",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "RSR",
+      "pair": "RSR/USDT",
+      "base_asset": "RSR",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "RUNE",
+      "pair": "RUNE/USDT",
+      "base_asset": "RUNE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001475338",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "S",
+      "pair": "S/USDT",
+      "base_asset": "S",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000047278",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "SAGA",
+      "pair": "SAGA/USDT",
+      "base_asset": "SAGA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0002304665",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "SAND",
+      "pair": "SAND/USDT",
+      "base_asset": "SAND",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000054149",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "SEI",
+      "pair": "SEI/USDT",
+      "base_asset": "SEI",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000495189",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "SKR",
+      "pair": "SKR/USDT",
+      "base_asset": "SKR",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "SKY",
+      "pair": "SKY/USDT",
+      "base_asset": "SKY",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "SNX",
+      "pair": "SNX/USDT",
+      "base_asset": "SNX",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000099912",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "SOL",
+      "pair": "SOL/USDT",
+      "base_asset": "SOL",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000033306",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "SOPH",
+      "pair": "SOPH/USDT",
+      "base_asset": "SOPH",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "SPX",
+      "pair": "SPX/USDT",
+      "base_asset": "SPX",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000577242",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "STABLE",
+      "pair": "STABLE/USDT",
+      "base_asset": "STABLE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.000112764",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "STBL",
+      "pair": "STBL/USDT",
+      "base_asset": "STBL",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000359913",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "STRK",
+      "pair": "STRK/USDT",
+      "base_asset": "STRK",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000738566",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "STX",
+      "pair": "STX/USDT",
+      "base_asset": "STX",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000107476",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "SUI",
+      "pair": "SUI/USDT",
+      "base_asset": "SUI",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "SUPER",
+      "pair": "SUPER/USDT",
+      "base_asset": "SUPER",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000783036",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "SUSHI",
+      "pair": "SUSHI/USDT",
+      "base_asset": "SUSHI",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000472781",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "SYRUP",
+      "pair": "SYRUP/USDT",
+      "base_asset": "SYRUP",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "TAO",
+      "pair": "TAO/USDT",
+      "base_asset": "TAO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "TIA",
+      "pair": "TIA/USDT",
+      "base_asset": "TIA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.000004938",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "TNSR",
+      "pair": "TNSR/USDT",
+      "base_asset": "TNSR",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0002693148",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "TRB",
+      "pair": "TRB/USDT",
+      "base_asset": "TRB",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "TRUMP",
+      "pair": "TRUMP/USDT",
+      "base_asset": "TRUMP",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001187746",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "TRX",
+      "pair": "TRX/USDT",
+      "base_asset": "TRX",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000091409",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "TURBO",
+      "pair": "TURBO/USDT",
+      "base_asset": "TURBO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000184261",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "UMA",
+      "pair": "UMA/USDT",
+      "base_asset": "UMA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001289683",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "UNI",
+      "pair": "UNI/USDT",
+      "base_asset": "UNI",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000060353",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "USELESS",
+      "pair": "USELESS/USDT",
+      "base_asset": "USELESS",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "USUAL",
+      "pair": "USUAL/USDT",
+      "base_asset": "USUAL",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "VIRTUAL",
+      "pair": "VIRTUAL/USDT",
+      "base_asset": "VIRTUAL",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000112589",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "VVV",
+      "pair": "VVV/USDT",
+      "base_asset": "VVV",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "W",
+      "pair": "W/USDT",
+      "base_asset": "W",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "WCT",
+      "pair": "WCT/USDT",
+      "base_asset": "WCT",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "WIF",
+      "pair": "WIF/USDT",
+      "base_asset": "WIF",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "WLD",
+      "pair": "WLD/USDT",
+      "base_asset": "WLD",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000425145",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "WLFI",
+      "pair": "WLFI/USDT",
+      "base_asset": "WLFI",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0003233147",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "XAI",
+      "pair": "XAI/USDT",
+      "base_asset": "XAI",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "XLM",
+      "pair": "XLM/USDT",
+      "base_asset": "XLM",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000090601",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "XMR",
+      "pair": "XMR/USDT",
+      "base_asset": "XMR",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "XPL",
+      "pair": "XPL/USDT",
+      "base_asset": "XPL",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "XRP",
+      "pair": "XRP/USDT",
+      "base_asset": "XRP",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000077688",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "XTEN",
+      "pair": "XTEN/USDT",
+      "base_asset": "XTEN",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "YGG",
+      "pair": "YGG/USDT",
+      "base_asset": "YGG",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ZEC",
+      "pair": "ZEC/USDT",
+      "base_asset": "ZEC",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000070049",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ZEN",
+      "pair": "ZEN/USDT",
+      "base_asset": "ZEN",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ZETA",
+      "pair": "ZETA/USDT",
+      "base_asset": "ZETA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ZK",
+      "pair": "ZK/USDT",
+      "base_asset": "ZK",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000521948",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ZORA",
+      "pair": "ZORA/USDT",
+      "base_asset": "ZORA",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000042489",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "ZRO",
+      "pair": "ZRO/USDT",
+      "base_asset": "ZRO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:AAPL",
+      "pair": "IO:AAPL/USDC",
+      "base_asset": "IO:AAPL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000015625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:AMD",
+      "pair": "IO:AMD/USDC",
+      "base_asset": "IO:AMD",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000015625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:ANTH",
+      "pair": "IO:ANTH/USDC",
+      "base_asset": "IO:ANTH",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000175812",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:CRCL",
+      "pair": "IO:CRCL/USDC",
+      "base_asset": "IO:CRCL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000090135",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:DRAM",
+      "pair": "IO:DRAM/USDC",
+      "base_asset": "IO:DRAM",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000015625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:EWY",
+      "pair": "IO:EWY/USDC",
+      "base_asset": "IO:EWY",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000083087",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:GOOGL",
+      "pair": "IO:GOOGL/USDC",
+      "base_asset": "IO:GOOGL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000015625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:GPRO",
+      "pair": "IO:GPRO/USDC",
+      "base_asset": "IO:GPRO",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000607133",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:INTC",
+      "pair": "IO:INTC/USDC",
+      "base_asset": "IO:INTC",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000004169",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:IONQ",
+      "pair": "IO:IONQ/USDC",
+      "base_asset": "IO:IONQ",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000015625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:META",
+      "pair": "IO:META/USDC",
+      "base_asset": "IO:META",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000015625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:MU",
+      "pair": "IO:MU/USDC",
+      "base_asset": "IO:MU",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000015625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:NBIS",
+      "pair": "IO:NBIS/USDC",
+      "base_asset": "IO:NBIS",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000030877",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:NVDA",
+      "pair": "IO:NVDA/USDC",
+      "base_asset": "IO:NVDA",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.000000889",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:NVDL",
+      "pair": "IO:NVDL/USDC",
+      "base_asset": "IO:NVDL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000251965",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:OAI",
+      "pair": "IO:OAI/USDC",
+      "base_asset": "IO:OAI",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.000020518",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:PRL",
+      "pair": "IO:PRL/USDC",
+      "base_asset": "IO:PRL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000289516",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:SKHX",
+      "pair": "IO:SKHX/USDC",
+      "base_asset": "IO:SKHX",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000264247",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:SNDK",
+      "pair": "IO:SNDK/USDC",
+      "base_asset": "IO:SNDK",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000015625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:SOXL",
+      "pair": "IO:SOXL/USDC",
+      "base_asset": "IO:SOXL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000144439",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:SOXS",
+      "pair": "IO:SOXS/USDC",
+      "base_asset": "IO:SOXS",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000208586",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:TCNT",
+      "pair": "IO:TCNT/USDC",
+      "base_asset": "IO:TCNT",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000147259",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "io:XIAOMI",
+      "pair": "IO:XIAOMI/USDC",
+      "base_asset": "IO:XIAOMI",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000089279",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "kBONK",
+      "pair": "KBONK/USDT",
+      "base_asset": "KBONK",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000088897",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "kFLOKI",
+      "pair": "KFLOKI/USDT",
+      "base_asset": "KFLOKI",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000206203",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "kLUNC",
+      "pair": "KLUNC/USDT",
+      "base_asset": "KLUNC",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001272696",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "kNEIRO",
+      "pair": "KNEIRO/USDT",
+      "base_asset": "KNEIRO",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "kPEPE",
+      "pair": "KPEPE/USDT",
+      "base_asset": "KPEPE",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000761417",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "kSHIB",
+      "pair": "KSHIB/USDT",
+      "base_asset": "KSHIB",
+      "quote_asset": "USDT",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000264161",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "mkts:BVIV",
+      "pair": "MKTS:BVIV/USDC",
+      "base_asset": "MKTS:BVIV",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0005856139",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:10Y",
+      "pair": "PARA:10Y/USDC",
+      "base_asset": "PARA:10Y",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:2Y",
+      "pair": "PARA:2Y/USDC",
+      "base_asset": "PARA:2Y",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000125",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:30Y",
+      "pair": "PARA:30Y/USDC",
+      "base_asset": "PARA:30Y",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0001030398",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:AAOI",
+      "pair": "PARA:AAOI/USDC",
+      "base_asset": "PARA:AAOI",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.000072001",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:ANSEM",
+      "pair": "PARA:ANSEM/USDC",
+      "base_asset": "PARA:ANSEM",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0003259215",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:ANTH",
+      "pair": "PARA:ANTH/USDC",
+      "base_asset": "PARA:ANTH",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0002105047",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:AVGO",
+      "pair": "PARA:AVGO/USDC",
+      "base_asset": "PARA:AVGO",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0001568333",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:BTCD",
+      "pair": "PARA:BTCD/USDC",
+      "base_asset": "PARA:BTCD",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000064206",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:CIEN",
+      "pair": "PARA:CIEN/USDC",
+      "base_asset": "PARA:CIEN",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0001983293",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:CIFR",
+      "pair": "PARA:CIFR/USDC",
+      "base_asset": "PARA:CIFR",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000025053",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:COHR",
+      "pair": "PARA:COHR/USDC",
+      "base_asset": "PARA:COHR",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000616882",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:CRDO",
+      "pair": "PARA:CRDO/USDC",
+      "base_asset": "PARA:CRDO",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000572585",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:CRWD",
+      "pair": "PARA:CRWD/USDC",
+      "base_asset": "PARA:CRWD",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000881752",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:DRV",
+      "pair": "PARA:DRV/USDC",
+      "base_asset": "PARA:DRV",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.000001711",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:GDX",
+      "pair": "PARA:GDX/USDC",
+      "base_asset": "PARA:GDX",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000418424",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:GLW",
+      "pair": "PARA:GLW/USDC",
+      "base_asset": "PARA:GLW",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0001404619",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:HYPE2",
+      "pair": "PARA:HYPE2/USDC",
+      "base_asset": "PARA:HYPE2",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000137486",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:IGV",
+      "pair": "PARA:IGV/USDC",
+      "base_asset": "PARA:IGV",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000269456",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:IREN",
+      "pair": "PARA:IREN/USDC",
+      "base_asset": "PARA:IREN",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0001585008",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:LRCX",
+      "pair": "PARA:LRCX/USDC",
+      "base_asset": "PARA:LRCX",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000227462",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:MELI",
+      "pair": "PARA:MELI/USDC",
+      "base_asset": "PARA:MELI",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000816955",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:NET",
+      "pair": "PARA:NET/USDC",
+      "base_asset": "PARA:NET",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0004630262",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:OTHERS",
+      "pair": "PARA:OTHERS/USDC",
+      "base_asset": "PARA:OTHERS",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.00018039",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:RDDT",
+      "pair": "PARA:RDDT/USDC",
+      "base_asset": "PARA:RDDT",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0001570654",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:SMCI",
+      "pair": "PARA:SMCI/USDC",
+      "base_asset": "PARA:SMCI",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.000147538",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:SMH",
+      "pair": "PARA:SMH/USDC",
+      "base_asset": "PARA:SMH",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0002127252",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:SOFI",
+      "pair": "PARA:SOFI/USDC",
+      "base_asset": "PARA:SOFI",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.000145214",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:STX",
+      "pair": "PARA:STX/USDC",
+      "base_asset": "PARA:STX",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000527862",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:TER",
+      "pair": "PARA:TER/USDC",
+      "base_asset": "PARA:TER",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0001192352",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:TOTAL2",
+      "pair": "PARA:TOTAL2/USDC",
+      "base_asset": "PARA:TOTAL2",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000657572",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:TREAD",
+      "pair": "PARA:TREAD/USDC",
+      "base_asset": "PARA:TREAD",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0011314604",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:TTWO",
+      "pair": "PARA:TTWO/USDC",
+      "base_asset": "PARA:TTWO",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000807264",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:UNITREE",
+      "pair": "PARA:UNITREE/USDC",
+      "base_asset": "PARA:UNITREE",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000130363",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:VAR",
+      "pair": "PARA:VAR/USDC",
+      "base_asset": "PARA:VAR",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000075",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "para:VST",
+      "pair": "PARA:VST/USDC",
+      "base_asset": "PARA:VST",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000754325",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:AAOI",
+      "pair": "XYZ:AAOI/USDC",
+      "base_asset": "XYZ:AAOI",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000013224",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:AAPL",
+      "pair": "XYZ:AAPL/USDC",
+      "base_asset": "XYZ:AAPL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:ACN",
+      "pair": "XYZ:ACN/USDC",
+      "base_asset": "XYZ:ACN",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0001141005",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:AMAT",
+      "pair": "XYZ:AMAT/USDC",
+      "base_asset": "XYZ:AMAT",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000128196",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:AMD",
+      "pair": "XYZ:AMD/USDC",
+      "base_asset": "XYZ:AMD",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:AMZN",
+      "pair": "XYZ:AMZN/USDC",
+      "base_asset": "XYZ:AMZN",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000052339",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:ANT",
+      "pair": "XYZ:ANT/USDC",
+      "base_asset": "XYZ:ANT",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001375381",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:APP",
+      "pair": "XYZ:APP/USDC",
+      "base_asset": "XYZ:APP",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:ARM",
+      "pair": "XYZ:ARM/USDC",
+      "base_asset": "XYZ:ARM",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.000005573",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:ASML",
+      "pair": "XYZ:ASML/USDC",
+      "base_asset": "XYZ:ASML",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.000006627",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:AVGO",
+      "pair": "XYZ:AVGO/USDC",
+      "base_asset": "XYZ:AVGO",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:BABA",
+      "pair": "XYZ:BABA/USDC",
+      "base_asset": "XYZ:BABA",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:BB",
+      "pair": "XYZ:BB/USDC",
+      "base_asset": "XYZ:BB",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000197156",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:BE",
+      "pair": "XYZ:BE/USDC",
+      "base_asset": "XYZ:BE",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:BIRD",
+      "pair": "XYZ:BIRD/USDC",
+      "base_asset": "XYZ:BIRD",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001570493",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:BMNR",
+      "pair": "XYZ:BMNR/USDC",
+      "base_asset": "XYZ:BMNR",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000647837",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:BOT",
+      "pair": "XYZ:BOT/USDC",
+      "base_asset": "XYZ:BOT",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:BRENTOIL",
+      "pair": "XYZ:BRENTOIL/USDC",
+      "base_asset": "XYZ:BRENTOIL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:BX",
+      "pair": "XYZ:BX/USDC",
+      "base_asset": "XYZ:BX",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:CAMBRICON",
+      "pair": "XYZ:CAMBRICON/USDC",
+      "base_asset": "XYZ:CAMBRICON",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001606846",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:CBRS",
+      "pair": "XYZ:CBRS/USDC",
+      "base_asset": "XYZ:CBRS",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:CL",
+      "pair": "XYZ:CL/USDC",
+      "base_asset": "XYZ:CL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:COHR",
+      "pair": "XYZ:COHR/USDC",
+      "base_asset": "XYZ:COHR",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:COIN",
+      "pair": "XYZ:COIN/USDC",
+      "base_asset": "XYZ:COIN",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000158925",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:COPPER",
+      "pair": "XYZ:COPPER/USDC",
+      "base_asset": "XYZ:COPPER",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:COST",
+      "pair": "XYZ:COST/USDC",
+      "base_asset": "XYZ:COST",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:CRCL",
+      "pair": "XYZ:CRCL/USDC",
+      "base_asset": "XYZ:CRCL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.000040574",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:CRWD",
+      "pair": "XYZ:CRWD/USDC",
+      "base_asset": "XYZ:CRWD",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:CRWV",
+      "pair": "XYZ:CRWV/USDC",
+      "base_asset": "XYZ:CRWV",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:CVX",
+      "pair": "XYZ:CVX/USDC",
+      "base_asset": "XYZ:CVX",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:CXMT",
+      "pair": "XYZ:CXMT/USDC",
+      "base_asset": "XYZ:CXMT",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000100316",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:DELL",
+      "pair": "XYZ:DELL/USDC",
+      "base_asset": "XYZ:DELL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:DKNG",
+      "pair": "XYZ:DKNG/USDC",
+      "base_asset": "XYZ:DKNG",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:DRAM",
+      "pair": "XYZ:DRAM/USDC",
+      "base_asset": "XYZ:DRAM",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:EBAY",
+      "pair": "XYZ:EBAY/USDC",
+      "base_asset": "XYZ:EBAY",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000136246",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:EUR",
+      "pair": "XYZ:EUR/USDC",
+      "base_asset": "XYZ:EUR",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:EWJ",
+      "pair": "XYZ:EWJ/USDC",
+      "base_asset": "XYZ:EWJ",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:EWT",
+      "pair": "XYZ:EWT/USDC",
+      "base_asset": "XYZ:EWT",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:EWY",
+      "pair": "XYZ:EWY/USDC",
+      "base_asset": "XYZ:EWY",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000210319",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:EWZ",
+      "pair": "XYZ:EWZ/USDC",
+      "base_asset": "XYZ:EWZ",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000145033",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:GBP",
+      "pair": "XYZ:GBP/USDC",
+      "base_asset": "XYZ:GBP",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000192346",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:GEV",
+      "pair": "XYZ:GEV/USDC",
+      "base_asset": "XYZ:GEV",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000077162",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:GIGADEV",
+      "pair": "XYZ:GIGADEV/USDC",
+      "base_asset": "XYZ:GIGADEV",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001053179",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:GLW",
+      "pair": "XYZ:GLW/USDC",
+      "base_asset": "XYZ:GLW",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000287843",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:GME",
+      "pair": "XYZ:GME/USDC",
+      "base_asset": "XYZ:GME",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:GOLD",
+      "pair": "XYZ:GOLD/USDC",
+      "base_asset": "XYZ:GOLD",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:GOOGL",
+      "pair": "XYZ:GOOGL/USDC",
+      "base_asset": "XYZ:GOOGL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:HIMS",
+      "pair": "XYZ:HIMS/USDC",
+      "base_asset": "XYZ:HIMS",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000188869",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:HO",
+      "pair": "XYZ:HO/USDC",
+      "base_asset": "XYZ:HO",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000558533",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:HOOD",
+      "pair": "XYZ:HOOD/USDC",
+      "base_asset": "XYZ:HOOD",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:HYUNDAI",
+      "pair": "XYZ:HYUNDAI/USDC",
+      "base_asset": "XYZ:HYUNDAI",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000672661",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:IBM",
+      "pair": "XYZ:IBM/USDC",
+      "base_asset": "XYZ:IBM",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000012743",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:ICE",
+      "pair": "XYZ:ICE/USDC",
+      "base_asset": "XYZ:ICE",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000498233",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:INTC",
+      "pair": "XYZ:INTC/USDC",
+      "base_asset": "XYZ:INTC",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:IREN",
+      "pair": "XYZ:IREN/USDC",
+      "base_asset": "XYZ:IREN",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000079107",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:JIO",
+      "pair": "XYZ:JIO/USDC",
+      "base_asset": "XYZ:JIO",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000143302",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:JP225",
+      "pair": "XYZ:JP225/USDC",
+      "base_asset": "XYZ:JP225",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:JPY",
+      "pair": "XYZ:JPY/USDC",
+      "base_asset": "XYZ:JPY",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:KIOXIA",
+      "pair": "XYZ:KIOXIA/USDC",
+      "base_asset": "XYZ:KIOXIA",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000366553",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:KORU",
+      "pair": "XYZ:KORU/USDC",
+      "base_asset": "XYZ:KORU",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:KR200",
+      "pair": "XYZ:KR200/USDC",
+      "base_asset": "XYZ:KR200",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000133494",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:KSTR",
+      "pair": "XYZ:KSTR/USDC",
+      "base_asset": "XYZ:KSTR",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000437905",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:LITE",
+      "pair": "XYZ:LITE/USDC",
+      "base_asset": "XYZ:LITE",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:LLY",
+      "pair": "XYZ:LLY/USDC",
+      "base_asset": "XYZ:LLY",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:LRCX",
+      "pair": "XYZ:LRCX/USDC",
+      "base_asset": "XYZ:LRCX",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.000053791",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:LYTE",
+      "pair": "XYZ:LYTE/USDC",
+      "base_asset": "XYZ:LYTE",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000048331",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:MAGS",
+      "pair": "XYZ:MAGS/USDC",
+      "base_asset": "XYZ:MAGS",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:META",
+      "pair": "XYZ:META/USDC",
+      "base_asset": "XYZ:META",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:MINIMAX",
+      "pair": "XYZ:MINIMAX/USDC",
+      "base_asset": "XYZ:MINIMAX",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0001007288",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:MRNA",
+      "pair": "XYZ:MRNA/USDC",
+      "base_asset": "XYZ:MRNA",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:MRVL",
+      "pair": "XYZ:MRVL/USDC",
+      "base_asset": "XYZ:MRVL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:MSFT",
+      "pair": "XYZ:MSFT/USDC",
+      "base_asset": "XYZ:MSFT",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:MSTR",
+      "pair": "XYZ:MSTR/USDC",
+      "base_asset": "XYZ:MSTR",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000892324",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:MU",
+      "pair": "XYZ:MU/USDC",
+      "base_asset": "XYZ:MU",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000061097",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:MUU",
+      "pair": "XYZ:MUU/USDC",
+      "base_asset": "XYZ:MUU",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000399457",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:NATGAS",
+      "pair": "XYZ:NATGAS/USDC",
+      "base_asset": "XYZ:NATGAS",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000201242",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:NBIS",
+      "pair": "XYZ:NBIS/USDC",
+      "base_asset": "XYZ:NBIS",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:NCLD",
+      "pair": "XYZ:NCLD/USDC",
+      "base_asset": "XYZ:NCLD",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0001561715",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:NET",
+      "pair": "XYZ:NET/USDC",
+      "base_asset": "XYZ:NET",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0001837789",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:NFLX",
+      "pair": "XYZ:NFLX/USDC",
+      "base_asset": "XYZ:NFLX",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000216555",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:NIFTY",
+      "pair": "XYZ:NIFTY/USDC",
+      "base_asset": "XYZ:NIFTY",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.000161104",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:NOK",
+      "pair": "XYZ:NOK/USDC",
+      "base_asset": "XYZ:NOK",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000077576",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:NOW",
+      "pair": "XYZ:NOW/USDC",
+      "base_asset": "XYZ:NOW",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000120309",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:NVDA",
+      "pair": "XYZ:NVDA/USDC",
+      "base_asset": "XYZ:NVDA",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:ORCL",
+      "pair": "XYZ:ORCL/USDC",
+      "base_asset": "XYZ:ORCL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:PALLADIUM",
+      "pair": "XYZ:PALLADIUM/USDC",
+      "base_asset": "XYZ:PALLADIUM",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:PANW",
+      "pair": "XYZ:PANW/USDC",
+      "base_asset": "XYZ:PANW",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000094496",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:PLATINUM",
+      "pair": "XYZ:PLATINUM/USDC",
+      "base_asset": "XYZ:PLATINUM",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:PLTR",
+      "pair": "XYZ:PLTR/USDC",
+      "base_asset": "XYZ:PLTR",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:PURRDAT",
+      "pair": "XYZ:PURRDAT/USDC",
+      "base_asset": "XYZ:PURRDAT",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.000066244",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:QCOM",
+      "pair": "XYZ:QCOM/USDC",
+      "base_asset": "XYZ:QCOM",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:QNT",
+      "pair": "XYZ:QNT/USDC",
+      "base_asset": "XYZ:QNT",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000125426",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:RBLX",
+      "pair": "XYZ:RBLX/USDC",
+      "base_asset": "XYZ:RBLX",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:RDDT",
+      "pair": "XYZ:RDDT/USDC",
+      "base_asset": "XYZ:RDDT",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:RELIANCE",
+      "pair": "XYZ:RELIANCE/USDC",
+      "base_asset": "XYZ:RELIANCE",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0005824141",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:RIVN",
+      "pair": "XYZ:RIVN/USDC",
+      "base_asset": "XYZ:RIVN",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000392995",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:RKLB",
+      "pair": "XYZ:RKLB/USDC",
+      "base_asset": "XYZ:RKLB",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SHAZ",
+      "pair": "XYZ:SHAZ/USDC",
+      "base_asset": "XYZ:SHAZ",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000444435",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SHEIN",
+      "pair": "XYZ:SHEIN/USDC",
+      "base_asset": "XYZ:SHEIN",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0001018314",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SILVER",
+      "pair": "XYZ:SILVER/USDC",
+      "base_asset": "XYZ:SILVER",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SKHX",
+      "pair": "XYZ:SKHX/USDC",
+      "base_asset": "XYZ:SKHX",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SKHY",
+      "pair": "XYZ:SKHY/USDC",
+      "base_asset": "XYZ:SKHY",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SMCI",
+      "pair": "XYZ:SMCI/USDC",
+      "base_asset": "XYZ:SMCI",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0002005738",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SMH",
+      "pair": "XYZ:SMH/USDC",
+      "base_asset": "XYZ:SMH",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000269252",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SMSN",
+      "pair": "XYZ:SMSN/USDC",
+      "base_asset": "XYZ:SMSN",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SNDK",
+      "pair": "XYZ:SNDK/USDC",
+      "base_asset": "XYZ:SNDK",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SNOW",
+      "pair": "XYZ:SNOW/USDC",
+      "base_asset": "XYZ:SNOW",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000255155",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SNXX",
+      "pair": "XYZ:SNXX/USDC",
+      "base_asset": "XYZ:SNXX",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000095348",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SOFTBANK",
+      "pair": "XYZ:SOFTBANK/USDC",
+      "base_asset": "XYZ:SOFTBANK",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.000079021",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SOXL",
+      "pair": "XYZ:SOXL/USDC",
+      "base_asset": "XYZ:SOXL",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.000007429",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SOXS",
+      "pair": "XYZ:SOXS/USDC",
+      "base_asset": "XYZ:SOXS",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SP500",
+      "pair": "XYZ:SP500/USDC",
+      "base_asset": "XYZ:SP500",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:SPCX",
+      "pair": "XYZ:SPCX/USDC",
+      "base_asset": "XYZ:SPCX",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:STRC",
+      "pair": "XYZ:STRC/USDC",
+      "base_asset": "XYZ:STRC",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000044943",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:STX",
+      "pair": "XYZ:STX/USDC",
+      "base_asset": "XYZ:STX",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:TLT",
+      "pair": "XYZ:TLT/USDC",
+      "base_asset": "XYZ:TLT",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:TQQQ",
+      "pair": "XYZ:TQQQ/USDC",
+      "base_asset": "XYZ:TQQQ",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:TSLA",
+      "pair": "XYZ:TSLA/USDC",
+      "base_asset": "XYZ:TSLA",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:TSM",
+      "pair": "XYZ:TSM/USDC",
+      "base_asset": "XYZ:TSM",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:TTWO",
+      "pair": "XYZ:TTWO/USDC",
+      "base_asset": "XYZ:TTWO",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000120296",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:TWST",
+      "pair": "XYZ:TWST/USDC",
+      "base_asset": "XYZ:TWST",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:UMC",
+      "pair": "XYZ:UMC/USDC",
+      "base_asset": "XYZ:UMC",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000194378",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:UNITREE",
+      "pair": "XYZ:UNITREE/USDC",
+      "base_asset": "XYZ:UNITREE",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:URNM",
+      "pair": "XYZ:URNM/USDC",
+      "base_asset": "XYZ:URNM",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.0000208114",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:USAR",
+      "pair": "XYZ:USAR/USDC",
+      "base_asset": "XYZ:USAR",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:WDC",
+      "pair": "XYZ:WDC/USDC",
+      "base_asset": "XYZ:WDC",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:WULF",
+      "pair": "XYZ:WULF/USDC",
+      "base_asset": "XYZ:WULF",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0002503645",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:XBI",
+      "pair": "XYZ:XBI/USDC",
+      "base_asset": "XYZ:XBI",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000134902",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:XLE",
+      "pair": "XYZ:XLE/USDC",
+      "base_asset": "XYZ:XLE",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000088648",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:XYZ100",
+      "pair": "XYZ:XYZ100/USDC",
+      "base_asset": "XYZ:XYZ100",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "0.00000625",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:ZHIPU",
+      "pair": "XYZ:ZHIPU/USDC",
+      "base_asset": "XYZ:ZHIPU",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000713174",
+      "funding_timestamp_ms": null
+    },
+    {
+      "symbol": "xyz:ZM",
+      "pair": "XYZ:ZM/USDC",
+      "base_asset": "XYZ:ZM",
+      "quote_asset": "USDC",
+      "settle_asset": "USDC",
+      "funding_rate": "-0.0000426042",
+      "funding_timestamp_ms": null
+    }
+  ]
+}

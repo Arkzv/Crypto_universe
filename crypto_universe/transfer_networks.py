@@ -171,6 +171,8 @@ async def collect_transfer_networks(spot, currency_payloads, timeout):
             payload = await okx_currencies(timeout)
         elif exchange == "bitget" and exchange in currency_payloads:
             payload = currency_payloads[exchange]
+        elif exchange not in PUBLIC_URLS:
+            return None
         else:
             payload = await fetch_json(PUBLIC_URLS[exchange], timeout)
         return {"as_of": generated_at_utc(), "assets": index_networks(public_networks(exchange, payload), bases)}

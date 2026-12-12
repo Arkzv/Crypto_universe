@@ -11,7 +11,25 @@ Daily overview of tradable spot crypto pairs and their 24h volume distribution a
 
 
 
-Exchanges: Binance, Bitfinex, Bitget, Bybit, Coinbase, CoinW, Crypto.com, Gate, HTX, KuCoin, MEXC, OKX, Upbit
+Exchanges: Binance, Bitfinex, Bitget, Bybit, Coinbase, CoinW, Crypto.com, Gate, HTX, Hyperliquid, KuCoin, MEXC, OKX, Upbit
+
+Hyperliquid is included in the default spot and futures collections. To refresh
+only its files without replacing the combined report, run
+`python -m crypto_universe.spot_universe_hyperliquid` and
+`python -m crypto_universe.fut_universe --exchanges hyperliquid`. The latter
+also writes hourly rates for the Funding Rate Explorer. To build a combined
+report scoped to Hyperliquid, use
+`python -m crypto_universe --exchanges hyperliquid --no-push`.
+
+The [Hyperliquid spot feed](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/spot)
+provides token indices, market symbols and 24h turnover. The collector matches
+each listed market to its native symbol, such as `@107` for HYPE/USDC. It
+excludes outcome markets and uses the trading app’s
+[display names](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint)
+for known mainnet tokens, including `UBTC` → `BTC` and `USDT0` → `USDT`.
+When a direct or inverse USDT trade price is missing, Hyperliquid’s USDC
+market marks supply conversion rates for its quote tokens. Its bulk feed
+omits best bid, best ask and transfer status, so those fields stay unavailable.
 
 Bitfinex spot and perpetual inventories use its public V2 API, including its
 currency mappings (`UST` → `USDT`, `UDC` → `USDC`, `DSH` → `DASH`). Paper-trading
@@ -115,6 +133,7 @@ and GitHub push. `--exchanges binance bybit okx` limits both spot and futures to
 those exchanges. Add `--no-push` to write locally without committing or pushing.
 
 For temporary network failures, the collector retries a failed public GET
+or read-only Hyperliquid Info POST
 after one second and again after two seconds. If any requested spot exchange
 still fails, the log names the affected exchanges and the command exits with
 a nonzero status. The previous spot report and DEX snapshots stay in place.

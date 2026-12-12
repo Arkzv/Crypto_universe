@@ -1,22 +1,11 @@
 """Normalize rolling futures turnover before converting it with spot rates."""
 from __future__ import annotations
 
-import math
 from typing import Any
 
-from .common import fetch_json, normalize_symbol
+from .common import fetch_json, nonnegative_number, normalize_symbol
 
 SPOT_PRICES_URL = "https://api.binance.com/api/v3/ticker/price"
-
-
-def nonnegative_number(value: Any) -> float | None:
-    if isinstance(value, bool):
-        return None
-    try:
-        n = float(value)
-    except (ValueError, TypeError, OverflowError):
-        return None
-    return n if math.isfinite(n) and n >= 0 else None
 
 
 def scaled(quantity: Any, multiplier: Any) -> float | None:
@@ -77,6 +66,8 @@ def normalize_volume(pair: dict[str, Any], instrument: dict[str, Any],
         else:
             amount = scaled(ticker.get("vol"), instrument.get("contract_size"))
             method = "contracts_times_face_value"
+    elif exchange == "hyperliquid":
+        amount = nonnegative_number(ticker.get("dayNtlVlm"))
     elif exchange == "kucoin":
         # These fields are already included in the active contracts response.
         inverse = pair["settle_asset"] == pair["base_asset"]

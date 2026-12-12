@@ -21,7 +21,7 @@ function futures(exchange,pairs,collection_status='ok'){
   return {exchange,pairs,collection_status,universe_type:'futures',generated_at:'2026-09-25T12:00:00Z'};
 }
 
-async function page(data,responses={},frames=null){
+async function page(data,responses={},frames=null,pageScript=script){
   const nodes=new Map();
   const requests=[];
   function element(){
@@ -72,7 +72,7 @@ async function page(data,responses={},frames=null){
       return {ok:payload!==undefined,status:payload===undefined?404:200,json:async()=>payload};
     },
   });
-  vm.runInContext(script,context);
+  vm.runInContext(pageScript,context);
   // Allow the initial fetch, JSON parsing, and parallel futures requests to settle.
   await new Promise(resolve=>setImmediate(resolve));
   return {context,nodes,headers,requests,evaluate:code=>vm.runInContext(code,context)};
@@ -193,6 +193,44 @@ test('Bitfinex is listed at zero volume and links use native asset codes',async(
   }
   assert.match(result.nodes.get('includeExchanges').innerHTML,/Bitfinex/);
   assert.match(result.nodes.get('excludeExchanges').innerHTML,/Bitfinex/);
+});
+
+test('Hyperliquid links use display pairs and the perp filter respects the quote',async()=>{
+  const data={exchanges:['hyperliquid','bybit'],pairs:[
+    spot('HYPE','USDC',[{...venue('hyperliquid',10),symbol:'@107'}]),
+    spot('BTC','USDC',[{...venue('hyperliquid'),symbol:'@142'}]),
+    spot('BTC','USDT',[venue('bybit')]),
+  ]};
+  const result=await page(data,{
+    'fut_universe_hyperliquid.json':futures('hyperliquid',[
+      contract('BTC','USDT'),{...contract('HYPE','USDC'),volume_24h:{usdt_volume:25}},
+    ]),
+    'fut_universe_bybit.json':futures('bybit',[]),
+  });
+  assert.ok(result.evaluate('allRows[1]._distHTML').includes('https://app.hyperliquid.xyz/trade/BTC/USDC'));
+  assert.match(result.evaluate('allRows[0]._futuresHTML'),/Hyperliquid .*25.00 USDT/);
+  assert.match(result.nodes.get('excludeFuturesExchanges').innerHTML,/Hyperliquid/);
+  selectExchange(result,'include','hyperliquid');
+  assert.equal(shownPairs(result).length,2);
+  selectExchange(result,'excludeFutures','hyperliquid');
+  assert.deepEqual(shownPairs(result),['BTC/USDC']);
+});
+
+test('funding explorer loads hourly Hyperliquid rates and preserves native perp symbols',async()=>{
+  const funding=fs.readFileSync(path.join(__dirname,'../funding_universe.html'),'utf8');
+  const result=await page(null,{
+    'fut_funding_rates_hyperliquid.json':{exchange:'hyperliquid',source:{funding_interval_hours:1},pairs:[
+      {...contract('HYPE','USDC'),symbol:'HYPE',funding_rate:'0'},
+      {...contract('KPEPE','USDT'),symbol:'kPEPE',funding_rate:'-0.0001'},
+    ]},
+    'spot_universe_hyperliquid.json':{pairs:[spot('HYPE','USDC',[])]},
+  },null,funding.match(/<script>([\s\S]*?)<\/script>/)[1]);
+  assert.match(result.nodes.get('headRow').innerHTML,/Hyperliquid \(1h\)/);
+  const table=result.nodes.get('tbody').innerHTML;
+  assert.ok(table.includes('https://app.hyperliquid.xyz/trade/kPEPE'));
+  assert.match(table,/-0.0100%/);
+  assert.match(table,/0.0000%/);
+  assert.equal(table.match(/class="spot-gap"/g).length,1);
 });
 
 function exchangeFilterPage(){
