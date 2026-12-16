@@ -1,0 +1,5479 @@
+{
+  "schema_version": 1,
+  "universe_type": "futures",
+  "exchange": "kraken",
+  "generated_at": "2026-12-16T13:59:43+00:00",
+  "collection_status": "ok",
+  "source": {
+    "instrument_urls": [
+      "https://futures.kraken.com/derivatives/api/v3/instruments"
+    ],
+    "ticker_urls": [
+      "https://futures.kraken.com/derivatives/api/v3/tickers"
+    ]
+  },
+  "errors": [],
+  "summary": {
+    "futures_pair_count": 213,
+    "active_futures_pair_count": 213,
+    "tradable_futures_pair_count": 213,
+    "skipped_instrument_rows": 0,
+    "duplicate_symbol_rows": 0,
+    "pairs_with_24h_volume_count": 213,
+    "pairs_with_24h_usdt_volume_count": 213
+  },
+  "pairs": [
+    {
+      "exchange": "kraken",
+      "symbol": "PF_AAPLXUSD",
+      "pair": "AAPLX/USD",
+      "base_asset": "AAPLX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 803354.0681,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 803354.0681
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.0446845833333e-05",
+        "predicted_funding_rate": "-2.5393966666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_AAVEUSD",
+      "pair": "AAVE/USD",
+      "base_asset": "AAVE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1036472.3406,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1036472.3406
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.9730620833333e-05",
+        "predicted_funding_rate": "-6.3518e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ADAUSD",
+      "pair": "ADA/USD",
+      "base_asset": "ADA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3847462.23938,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3847462.23938
+      },
+      "ticker_24h": {
+        "funding_rate": "1.9078404166667e-05",
+        "predicted_funding_rate": "1.3297716666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ALGOUSD",
+      "pair": "ALGO/USD",
+      "base_asset": "ALGO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3094219.62286,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3094219.62286
+      },
+      "ticker_24h": {
+        "funding_rate": "1.26752625e-05",
+        "predicted_funding_rate": "-3.9313495833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ALICEUSD",
+      "pair": "ALICE/USD",
+      "base_asset": "ALICE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 7692.79662,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 7692.79662
+      },
+      "ticker_24h": {
+        "funding_rate": "5.57385e-06",
+        "predicted_funding_rate": "-2.5339454166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_AMDUSD",
+      "pair": "AMD/USD",
+      "base_asset": "AMD",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 109660.8547,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 109660.8547
+      },
+      "ticker_24h": {
+        "funding_rate": "8.1174316666667e-05",
+        "predicted_funding_rate": "0.0001251457625",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_AMZNXUSD",
+      "pair": "AMZNX/USD",
+      "base_asset": "AMZNX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 252953.1231,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 252953.1231
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.1095875e-05",
+        "predicted_funding_rate": "-2.1614758333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ANTXUSD",
+      "pair": "ANTX/USD",
+      "base_asset": "ANTX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 16225952.521,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 16225952.521
+      },
+      "ticker_24h": {
+        "funding_rate": "-7.5933391666667e-05",
+        "predicted_funding_rate": "-4.0584275e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_APEUSD",
+      "pair": "APE/USD",
+      "base_asset": "APE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 122984.192,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 122984.192
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.000288044279166667",
+        "predicted_funding_rate": "-0.000264763933333333",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_APTUSD",
+      "pair": "APT/USD",
+      "base_asset": "APT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 889768.35768,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 889768.35768
+      },
+      "ticker_24h": {
+        "funding_rate": "1.6362104166667e-05",
+        "predicted_funding_rate": "-6.1976804166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ARBUSD",
+      "pair": "ARB/USD",
+      "base_asset": "ARB",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 893550.4728,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 893550.4728
+      },
+      "ticker_24h": {
+        "funding_rate": "-2.9766816666667e-05",
+        "predicted_funding_rate": "-2.448075e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ARCUSD",
+      "pair": "ARC/USD",
+      "base_asset": "ARC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 10911.71167,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 10911.71167
+      },
+      "ticker_24h": {
+        "funding_rate": "2.90164875e-05",
+        "predicted_funding_rate": "5.7657133333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ASTERUSD",
+      "pair": "ASTER/USD",
+      "base_asset": "ASTER",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 91703.3033,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 91703.3033
+      },
+      "ticker_24h": {
+        "funding_rate": "-3.100079166667e-06",
+        "predicted_funding_rate": "-5.2792908333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ATOMUSD",
+      "pair": "ATOM/USD",
+      "base_asset": "ATOM",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 288353.1099,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 288353.1099
+      },
+      "ticker_24h": {
+        "funding_rate": "-8.97055e-06",
+        "predicted_funding_rate": "-6.496525e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_AVAXUSD",
+      "pair": "AVAX/USD",
+      "base_asset": "AVAX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1045514.54904,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1045514.54904
+      },
+      "ticker_24h": {
+        "funding_rate": "-2.1876666666667e-05",
+        "predicted_funding_rate": "-5.656679166667e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_AXSUSD",
+      "pair": "AXS/USD",
+      "base_asset": "AXS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 86905.05312,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 86905.05312
+      },
+      "ticker_24h": {
+        "funding_rate": "-4.18153625e-05",
+        "predicted_funding_rate": "-3.3781783333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_BATUSD",
+      "pair": "BAT/USD",
+      "base_asset": "BAT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 27051.24949,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 27051.24949
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.78190375e-05",
+        "predicted_funding_rate": "-1.79161e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_BCHUSD",
+      "pair": "BCH/USD",
+      "base_asset": "BCH",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 357478.9292,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 357478.9292
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.0220670833333e-05",
+        "predicted_funding_rate": "-2.6239795833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_BICOUSD",
+      "pair": "BICO/USD",
+      "base_asset": "BICO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 16529.11534,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 16529.11534
+      },
+      "ticker_24h": {
+        "funding_rate": "3.4860775e-05",
+        "predicted_funding_rate": "1.7261820833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_BIOUSD",
+      "pair": "BIO/USD",
+      "base_asset": "BIO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 6434.6218,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 6434.6218
+      },
+      "ticker_24h": {
+        "funding_rate": "1.0192729166667e-05",
+        "predicted_funding_rate": "4.176716666667e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_BNBUSD",
+      "pair": "BNB/USD",
+      "base_asset": "BNB",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 771742.6397,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 771742.6397
+      },
+      "ticker_24h": {
+        "funding_rate": "-5.458783333333e-06",
+        "predicted_funding_rate": "-8.896316666667e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_BOMEUSD",
+      "pair": "BOME/USD",
+      "base_asset": "BOME",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 28644.0472488,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 28644.0472488
+      },
+      "ticker_24h": {
+        "funding_rate": "4.6845220833333e-05",
+        "predicted_funding_rate": "1.0408433333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_BONKUSD",
+      "pair": "BONK/USD",
+      "base_asset": "BONK",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 15972.005181,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 15972.005181
+      },
+      "ticker_24h": {
+        "funding_rate": "-4.1464204166667e-05",
+        "predicted_funding_rate": "2.2739045833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_BRENTOILUSD",
+      "pair": "BRENTOIL/USD",
+      "base_asset": "BRENTOIL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 357957.0718,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 357957.0718
+      },
+      "ticker_24h": {
+        "funding_rate": "2.76181125e-05",
+        "predicted_funding_rate": "3.3177683333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_BRETTUSD",
+      "pair": "BRETT/USD",
+      "base_asset": "BRETT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3586.053387,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3586.053387
+      },
+      "ticker_24h": {
+        "funding_rate": "0.000125882391666667",
+        "predicted_funding_rate": "0.000110581641666667",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_XBTUSD_261217",
+      "pair": "BTC/USD",
+      "base_asset": "BTC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 660.7584,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 660.7584
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_XBTUSD_261218",
+      "pair": "BTC/USD",
+      "base_asset": "BTC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4741.1224,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4741.1224
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_XBTUSD_261219",
+      "pair": "BTC/USD",
+      "base_asset": "BTC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 0.0
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_XBTUSD_261225",
+      "pair": "BTC/USD",
+      "base_asset": "BTC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 6765.778,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 6765.778
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_XBTUSD_270326",
+      "pair": "BTC/USD",
+      "base_asset": "BTC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 431191.349,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 431191.349
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_XBTUSD_270625",
+      "pair": "BTC/USD",
+      "base_asset": "BTC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 109043.8743,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 109043.8743
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_XBTUSD",
+      "pair": "BTC/USD",
+      "base_asset": "BTC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 544047558.5527,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 544047558.5527
+      },
+      "ticker_24h": {
+        "funding_rate": "6.54975e-07",
+        "predicted_funding_rate": "-9.635366666667e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_C98USD",
+      "pair": "C98/USD",
+      "base_asset": "C98",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 5237.2596,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 5237.2596
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.18792875e-05",
+        "predicted_funding_rate": "8.731641666667e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_CAKEUSD",
+      "pair": "CAKE/USD",
+      "base_asset": "CAKE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 10153.3359,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 10153.3359
+      },
+      "ticker_24h": {
+        "funding_rate": "1.3811458333333e-05",
+        "predicted_funding_rate": "1.08615e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_CATIUSD",
+      "pair": "CATI/USD",
+      "base_asset": "CATI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 22013.19033,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 22013.19033
+      },
+      "ticker_24h": {
+        "funding_rate": "4.6464854166667e-05",
+        "predicted_funding_rate": "5.7944991666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_CFGUSD",
+      "pair": "CFG/USD",
+      "base_asset": "CFG",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 140616.3068,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 140616.3068
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.000560511004166667",
+        "predicted_funding_rate": "-0.000463355520833333",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_CFXUSD",
+      "pair": "CFX/USD",
+      "base_asset": "CFX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 157016.49042,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 157016.49042
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.000468423345833333",
+        "predicted_funding_rate": "-0.000905874275",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_CHFUSD",
+      "pair": "CHF/USD",
+      "base_asset": "CHF",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 0.0
+      },
+      "ticker_24h": {
+        "funding_rate": "0",
+        "predicted_funding_rate": "0",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_CHILLGUYUSD",
+      "pair": "CHILLGUY/USD",
+      "base_asset": "CHILLGUY",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 112349.339329,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 112349.339329
+      },
+      "ticker_24h": {
+        "funding_rate": "2.97265375e-05",
+        "predicted_funding_rate": "-2.3530079166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_CHZUSD",
+      "pair": "CHZ/USD",
+      "base_asset": "CHZ",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 17857.394382,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 17857.394382
+      },
+      "ticker_24h": {
+        "funding_rate": "0.000106326091666667",
+        "predicted_funding_rate": "5.25034e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_COINXUSD",
+      "pair": "COINX/USD",
+      "base_asset": "COINX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 681977.9408,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 681977.9408
+      },
+      "ticker_24h": {
+        "funding_rate": "-6.8264325e-05",
+        "predicted_funding_rate": "-6.1709825e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_COMPUSD",
+      "pair": "COMP/USD",
+      "base_asset": "COMP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 69352.2352,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 69352.2352
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.0001159000125",
+        "predicted_funding_rate": "-0.000185155041666667",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_COOKIEUSD",
+      "pair": "COOKIE/USD",
+      "base_asset": "COOKIE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 12960.356124,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 12960.356124
+      },
+      "ticker_24h": {
+        "funding_rate": "6.1466804166667e-05",
+        "predicted_funding_rate": "3.0638295833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_CRCLXUSD",
+      "pair": "CRCLX/USD",
+      "base_asset": "CRCLX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1283594.3339,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1283594.3339
+      },
+      "ticker_24h": {
+        "funding_rate": "3.080245833333e-06",
+        "predicted_funding_rate": "2.16752875e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_CROUSD",
+      "pair": "CRO/USD",
+      "base_asset": "CRO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 25456.4164,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 25456.4164
+      },
+      "ticker_24h": {
+        "funding_rate": "-8.32394375e-05",
+        "predicted_funding_rate": "-6.533515e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_CRVUSD",
+      "pair": "CRV/USD",
+      "base_asset": "CRV",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 574629.5946,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 574629.5946
+      },
+      "ticker_24h": {
+        "funding_rate": "1.6491033333333e-05",
+        "predicted_funding_rate": "6.841366666667e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_CSPRUSD",
+      "pair": "CSPR/USD",
+      "base_asset": "CSPR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2048.821078,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2048.821078
+      },
+      "ticker_24h": {
+        "funding_rate": "-3.1981616666667e-05",
+        "predicted_funding_rate": "-0.000159011158333333",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_CTSIUSD",
+      "pair": "CTSI/USD",
+      "base_asset": "CTSI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1576.86719,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1576.86719
+      },
+      "ticker_24h": {
+        "funding_rate": "-2.494825e-06",
+        "predicted_funding_rate": "-1.3783291666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_CVXUSD",
+      "pair": "CVX/USD",
+      "base_asset": "CVX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 12598.1559,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 12598.1559
+      },
+      "ticker_24h": {
+        "funding_rate": "-2.2706416666667e-05",
+        "predicted_funding_rate": "-5.37183125e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_DASHUSD",
+      "pair": "DASH/USD",
+      "base_asset": "DASH",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 677077.586,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 677077.586
+      },
+      "ticker_24h": {
+        "funding_rate": "2.2540758333333e-05",
+        "predicted_funding_rate": "8.73335e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_DEXEUSD",
+      "pair": "DEXE/USD",
+      "base_asset": "DEXE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 43114.9255,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 43114.9255
+      },
+      "ticker_24h": {
+        "funding_rate": "-2.9584995833333e-05",
+        "predicted_funding_rate": "2.2767345833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_DOGEUSD",
+      "pair": "DOGE/USD",
+      "base_asset": "DOGE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4616205.91439,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4616205.91439
+      },
+      "ticker_24h": {
+        "funding_rate": "-7.845658333333e-06",
+        "predicted_funding_rate": "-2.1490341666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_DOTUSD",
+      "pair": "DOT/USD",
+      "base_asset": "DOT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2493781.50591,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2493781.50591
+      },
+      "ticker_24h": {
+        "funding_rate": "-2.10675625e-05",
+        "predicted_funding_rate": "-7.298333333333e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_DYDXUSD",
+      "pair": "DYDX/USD",
+      "base_asset": "DYDX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 33640.74244,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 33640.74244
+      },
+      "ticker_24h": {
+        "funding_rate": "-6.248095833333e-06",
+        "predicted_funding_rate": "3.83838375e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_EGLDUSD",
+      "pair": "EGLD/USD",
+      "base_asset": "EGLD",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 10243.23019,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 10243.23019
+      },
+      "ticker_24h": {
+        "funding_rate": "-6.4887375e-06",
+        "predicted_funding_rate": "-6.1981558333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_EIGENUSD",
+      "pair": "EIGEN/USD",
+      "base_asset": "EIGEN",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 12885.3034,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 12885.3034
+      },
+      "ticker_24h": {
+        "funding_rate": "2.43748875e-05",
+        "predicted_funding_rate": "2.88649875e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ENAUSD",
+      "pair": "ENA/USD",
+      "base_asset": "ENA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2676220.21974,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2676220.21974
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.2887625e-06",
+        "predicted_funding_rate": "-1.1432575e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ENSUSD",
+      "pair": "ENS/USD",
+      "base_asset": "ENS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 7721.9864,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 7721.9864
+      },
+      "ticker_24h": {
+        "funding_rate": "-4.0572875e-06",
+        "predicted_funding_rate": "-5.2531266666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ETCUSD",
+      "pair": "ETC/USD",
+      "base_asset": "ETC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 820892.8529,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 820892.8529
+      },
+      "ticker_24h": {
+        "funding_rate": "-4.720458333333e-06",
+        "predicted_funding_rate": "-6.582058333333e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_ETHUSD_261217",
+      "pair": "ETH/USD",
+      "base_asset": "ETH",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 181.1862,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 181.1862
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_ETHUSD_261218",
+      "pair": "ETH/USD",
+      "base_asset": "ETH",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 86.1259,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 86.1259
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_ETHUSD_261219",
+      "pair": "ETH/USD",
+      "base_asset": "ETH",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 0.0
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_ETHUSD_261225",
+      "pair": "ETH/USD",
+      "base_asset": "ETH",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2003.4404,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2003.4404
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_ETHUSD_270326",
+      "pair": "ETH/USD",
+      "base_asset": "ETH",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4881.5656,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4881.5656
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_ETHUSD_270625",
+      "pair": "ETH/USD",
+      "base_asset": "ETH",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 37.9512,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 37.9512
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ETHUSD",
+      "pair": "ETH/USD",
+      "base_asset": "ETH",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 149777929.4892,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 149777929.4892
+      },
+      "ticker_24h": {
+        "funding_rate": "-2.609016666667e-06",
+        "predicted_funding_rate": "-8.210179166667e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ETHFIUSD",
+      "pair": "ETHFI/USD",
+      "base_asset": "ETHFI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 22288.40758,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 22288.40758
+      },
+      "ticker_24h": {
+        "funding_rate": "4.7065658333333e-05",
+        "predicted_funding_rate": "5.75573125e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_EURUSD",
+      "pair": "EUR/USD",
+      "base_asset": "EUR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 920.97861,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 920.97861
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.0775302419355e-05",
+        "predicted_funding_rate": "-4.632169354839e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_EWYUSD",
+      "pair": "EWY/USD",
+      "base_asset": "EWY",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 296432.5282,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 296432.5282
+      },
+      "ticker_24h": {
+        "funding_rate": "0.0001236974",
+        "predicted_funding_rate": "4.0895375e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_EWZUSD",
+      "pair": "EWZ/USD",
+      "base_asset": "EWZ",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 19756.984,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 19756.984
+      },
+      "ticker_24h": {
+        "funding_rate": "1.134458333333e-06",
+        "predicted_funding_rate": "6.6039983333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_FARTCOINUSD",
+      "pair": "FARTCOIN/USD",
+      "base_asset": "FARTCOIN",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1201526.1407,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1201526.1407
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.7343254166667e-05",
+        "predicted_funding_rate": "1.4051875e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_FETUSD",
+      "pair": "FET/USD",
+      "base_asset": "FET",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1072045.35771,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1072045.35771
+      },
+      "ticker_24h": {
+        "funding_rate": "-3.20544e-05",
+        "predicted_funding_rate": "-8.8038e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_FILUSD",
+      "pair": "FIL/USD",
+      "base_asset": "FIL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1104550.7755,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1104550.7755
+      },
+      "ticker_24h": {
+        "funding_rate": "-5.434375e-07",
+        "predicted_funding_rate": "9.78166666667e-07",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_FLOKIUSD",
+      "pair": "FLOKI/USD",
+      "base_asset": "FLOKI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 26023.13139,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 26023.13139
+      },
+      "ticker_24h": {
+        "funding_rate": "8.280395833333e-06",
+        "predicted_funding_rate": "1.428208333333e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_FLOWUSD",
+      "pair": "FLOW/USD",
+      "base_asset": "FLOW",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 23527.64428,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 23527.64428
+      },
+      "ticker_24h": {
+        "funding_rate": "0.000156803745833333",
+        "predicted_funding_rate": "9.3669883333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_GALAUSD",
+      "pair": "GALA/USD",
+      "base_asset": "GALA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 43435.150646,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 43435.150646
+      },
+      "ticker_24h": {
+        "funding_rate": "-3.962705e-05",
+        "predicted_funding_rate": "-3.1872091666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_GBPUSD",
+      "pair": "GBP/USD",
+      "base_asset": "GBP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 126.48923,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 126.48923
+      },
+      "ticker_24h": {
+        "funding_rate": "0",
+        "predicted_funding_rate": "0",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_GLDXUSD",
+      "pair": "GLDX/USD",
+      "base_asset": "GLDX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 36584.7181,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 36584.7181
+      },
+      "ticker_24h": {
+        "funding_rate": "1.8651995833333e-05",
+        "predicted_funding_rate": "2.0492083333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_GOATUSD",
+      "pair": "GOAT/USD",
+      "base_asset": "GOAT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 7661.27876,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 7661.27876
+      },
+      "ticker_24h": {
+        "funding_rate": "0.000113779879166667",
+        "predicted_funding_rate": "0.0001127032",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_GOOGLXUSD",
+      "pair": "GOOGLX/USD",
+      "base_asset": "GOOGLX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1608960.7172,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1608960.7172
+      },
+      "ticker_24h": {
+        "funding_rate": "4.56031e-05",
+        "predicted_funding_rate": "3.5661133333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_GPSUSD",
+      "pair": "GPS/USD",
+      "base_asset": "GPS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 6579.876078,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 6579.876078
+      },
+      "ticker_24h": {
+        "funding_rate": "-3.2208375e-05",
+        "predicted_funding_rate": "1.4305654166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_GRASSUSD",
+      "pair": "GRASS/USD",
+      "base_asset": "GRASS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 47292.3155,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 47292.3155
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.45554875e-05",
+        "predicted_funding_rate": "4.9842625e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_GRTUSD",
+      "pair": "GRT/USD",
+      "base_asset": "GRT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 10128.1716,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 10128.1716
+      },
+      "ticker_24h": {
+        "funding_rate": "-9.193441666667e-06",
+        "predicted_funding_rate": "-4.27922e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_HBARUSD",
+      "pair": "HBAR/USD",
+      "base_asset": "HBAR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 596978.08333,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 596978.08333
+      },
+      "ticker_24h": {
+        "funding_rate": "-2.0287620833333e-05",
+        "predicted_funding_rate": "-7.463875e-07",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_HOODXUSD",
+      "pair": "HOODX/USD",
+      "base_asset": "HOODX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 333305.6642,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 333305.6642
+      },
+      "ticker_24h": {
+        "funding_rate": "2.606825e-06",
+        "predicted_funding_rate": "-1.0764170833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_HYPEUSD_261218",
+      "pair": "HYPE/USD",
+      "base_asset": "HYPE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 0.0
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_HYPEUSD_261225",
+      "pair": "HYPE/USD",
+      "base_asset": "HYPE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 0.0
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_HYPEUSD_270326",
+      "pair": "HYPE/USD",
+      "base_asset": "HYPE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 968.462,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 968.462
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_HYPEUSD",
+      "pair": "HYPE/USD",
+      "base_asset": "HYPE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 23304326.142,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 23304326.142
+      },
+      "ticker_24h": {
+        "funding_rate": "-2.2858141666667e-05",
+        "predicted_funding_rate": "-2.60946625e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ICPUSD",
+      "pair": "ICP/USD",
+      "base_asset": "ICP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1551075.0713,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1551075.0713
+      },
+      "ticker_24h": {
+        "funding_rate": "-8.4435e-06",
+        "predicted_funding_rate": "1.5891729166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_IMXUSD",
+      "pair": "IMX/USD",
+      "base_asset": "IMX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 75333.87699,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 75333.87699
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.000340958545833333",
+        "predicted_funding_rate": "-0.000332425579166667",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_INJUSD",
+      "pair": "INJ/USD",
+      "base_asset": "INJ",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1320484.9706,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1320484.9706
+      },
+      "ticker_24h": {
+        "funding_rate": "2.2796483333333e-05",
+        "predicted_funding_rate": "1.2033304166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_INTCUSD",
+      "pair": "INTC/USD",
+      "base_asset": "INTC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 249268.215,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 249268.215
+      },
+      "ticker_24h": {
+        "funding_rate": "4.4427191666667e-05",
+        "predicted_funding_rate": "3.3235904166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_IOTXUSD",
+      "pair": "IOTX/USD",
+      "base_asset": "IOTX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 84967.33727,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 84967.33727
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.000392470991666667",
+        "predicted_funding_rate": "-0.000519303433333333",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_JASMYUSD",
+      "pair": "JASMY/USD",
+      "base_asset": "JASMY",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 38819.411789,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 38819.411789
+      },
+      "ticker_24h": {
+        "funding_rate": "-3.34108375e-05",
+        "predicted_funding_rate": "-4.28822625e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_JTOUSD",
+      "pair": "JTO/USD",
+      "base_asset": "JTO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 26225.207,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 26225.207
+      },
+      "ticker_24h": {
+        "funding_rate": "-4.0856191666667e-05",
+        "predicted_funding_rate": "-2.1377220833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_JUPUSD",
+      "pair": "JUP/USD",
+      "base_asset": "JUP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 24511.5551,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 24511.5551
+      },
+      "ticker_24h": {
+        "funding_rate": "-3.2864675e-05",
+        "predicted_funding_rate": "-2.7436175e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_KAIAUSD",
+      "pair": "KAIA/USD",
+      "base_asset": "KAIA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 42321.58752,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 42321.58752
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.000368473220833333",
+        "predicted_funding_rate": "-0.000285117616666667",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_KAITOUSD",
+      "pair": "KAITO/USD",
+      "base_asset": "KAITO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 69800.732,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 69800.732
+      },
+      "ticker_24h": {
+        "funding_rate": "5.761483333333e-06",
+        "predicted_funding_rate": "-6.5773241666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_KASUSD",
+      "pair": "KAS/USD",
+      "base_asset": "KAS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 226552.52761,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 226552.52761
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.000239861075",
+        "predicted_funding_rate": "-0.000103400770833333",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_LDOUSD",
+      "pair": "LDO/USD",
+      "base_asset": "LDO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 413600.3954,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 413600.3954
+      },
+      "ticker_24h": {
+        "funding_rate": "1.59099375e-05",
+        "predicted_funding_rate": "-2.268908333333e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_LINKUSD",
+      "pair": "LINK/USD",
+      "base_asset": "LINK",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2306468.772,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2306468.772
+      },
+      "ticker_24h": {
+        "funding_rate": "1.0222920833333e-05",
+        "predicted_funding_rate": "3.901770833333e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_LPTUSD",
+      "pair": "LPT/USD",
+      "base_asset": "LPT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 11098.34707,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 11098.34707
+      },
+      "ticker_24h": {
+        "funding_rate": "-4.2787295833333e-05",
+        "predicted_funding_rate": "-4.3953504166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_LTCUSD",
+      "pair": "LTC/USD",
+      "base_asset": "LTC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 8149369.6191,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 8149369.6191
+      },
+      "ticker_24h": {
+        "funding_rate": "2.3404995833333e-05",
+        "predicted_funding_rate": "9.364341666667e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_LUNA2USD",
+      "pair": "LUNA/USD",
+      "base_asset": "LUNA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 452.651956,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 452.651956
+      },
+      "ticker_24h": {
+        "funding_rate": "6.66397875e-05",
+        "predicted_funding_rate": "3.1231229166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_MANAUSD",
+      "pair": "MANA/USD",
+      "base_asset": "MANA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 5983.56133,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 5983.56133
+      },
+      "ticker_24h": {
+        "funding_rate": "-2.90142125e-05",
+        "predicted_funding_rate": "-1.8160433333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_MELANIAUSD",
+      "pair": "MELANIA/USD",
+      "base_asset": "MELANIA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 43641.385377,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 43641.385377
+      },
+      "ticker_24h": {
+        "funding_rate": "1.19275625e-05",
+        "predicted_funding_rate": "-2.2349504166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_METAXUSD",
+      "pair": "METAX/USD",
+      "base_asset": "METAX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 267389.1888,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 267389.1888
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.000146959658333333",
+        "predicted_funding_rate": "-8.4507370833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_MEWUSD",
+      "pair": "MEW/USD",
+      "base_asset": "MEW",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 13455.3219753,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 13455.3219753
+      },
+      "ticker_24h": {
+        "funding_rate": "-5.028125e-07",
+        "predicted_funding_rate": "-2.539720833333e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_MNTUSD",
+      "pair": "MNT/USD",
+      "base_asset": "MNT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 7540.3463,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 7540.3463
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.000294248633333333",
+        "predicted_funding_rate": "3.2630933333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_MOGUSD",
+      "pair": "MOG/USD",
+      "base_asset": "MOG",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 47963.97068309,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 47963.97068309
+      },
+      "ticker_24h": {
+        "funding_rate": "5.99452e-05",
+        "predicted_funding_rate": "2.99234375e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_MONUSD",
+      "pair": "MON/USD",
+      "base_asset": "MON",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 167653.07309,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 167653.07309
+      },
+      "ticker_24h": {
+        "funding_rate": "3.0667208333333e-05",
+        "predicted_funding_rate": "5.0516604166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_MOODENGUSD",
+      "pair": "MOODENG/USD",
+      "base_asset": "MOODENG",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 8495.60282,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 8495.60282
+      },
+      "ticker_24h": {
+        "funding_rate": "-6.4248541666667e-05",
+        "predicted_funding_rate": "4.66905875e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_MOONSHOTXUSD",
+      "pair": "MOONSHOTX/USD",
+      "base_asset": "MOONSHOTX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 0.0
+      },
+      "ticker_24h": {
+        "funding_rate": "6.25e-06",
+        "predicted_funding_rate": "6.25e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_MORPHOUSD",
+      "pair": "MORPHO/USD",
+      "base_asset": "MORPHO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 40758.4686,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 40758.4686
+      },
+      "ticker_24h": {
+        "funding_rate": "2.0377875e-05",
+        "predicted_funding_rate": "5.01145625e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_MOVRUSD",
+      "pair": "MOVR/USD",
+      "base_asset": "MOVR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 60550.68473,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 60550.68473
+      },
+      "ticker_24h": {
+        "funding_rate": "0.0012933648125",
+        "predicted_funding_rate": "0.001452180725",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_MRVLUSD",
+      "pair": "MRVL/USD",
+      "base_asset": "MRVL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 46881.7937,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 46881.7937
+      },
+      "ticker_24h": {
+        "funding_rate": "3.8182279166667e-05",
+        "predicted_funding_rate": "5.5734145833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_MSTRXUSD",
+      "pair": "MSTRX/USD",
+      "base_asset": "MSTRX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2592497.853,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2592497.853
+      },
+      "ticker_24h": {
+        "funding_rate": "-4.837408333333e-06",
+        "predicted_funding_rate": "-5.255745833333e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_MUUSD",
+      "pair": "MU/USD",
+      "base_asset": "MU",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 349929.701,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 349929.701
+      },
+      "ticker_24h": {
+        "funding_rate": "3.1475141666667e-05",
+        "predicted_funding_rate": "2.4412245833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_MUBARAKUSD",
+      "pair": "MUBARAK/USD",
+      "base_asset": "MUBARAK",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 233664.293273,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 233664.293273
+      },
+      "ticker_24h": {
+        "funding_rate": "0.0002373231125",
+        "predicted_funding_rate": "0.000218332454166667",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_NATGASUSD",
+      "pair": "NATGAS/USD",
+      "base_asset": "NATGAS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 234643.307,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 234643.307
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.9507216666667e-05",
+        "predicted_funding_rate": "-1.4885504166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_NBISUSD",
+      "pair": "NBIS/USD",
+      "base_asset": "NBIS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 387159.6674,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 387159.6674
+      },
+      "ticker_24h": {
+        "funding_rate": "6.43701875e-05",
+        "predicted_funding_rate": "1.9648083333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_NEARUSD",
+      "pair": "NEAR/USD",
+      "base_asset": "NEAR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 8555689.0631,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 8555689.0631
+      },
+      "ticker_24h": {
+        "funding_rate": "2.804125e-07",
+        "predicted_funding_rate": "8.12255e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_NEIROUSD",
+      "pair": "NEIRO/USD",
+      "base_asset": "NEIRO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 5652.90044106,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 5652.90044106
+      },
+      "ticker_24h": {
+        "funding_rate": "-2.13445125e-05",
+        "predicted_funding_rate": "1.3014458333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_NIGHTUSD",
+      "pair": "NIGHT/USD",
+      "base_asset": "NIGHT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 403877.90028,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 403877.90028
+      },
+      "ticker_24h": {
+        "funding_rate": "0.000119817816666667",
+        "predicted_funding_rate": "0.000109075320833333",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_NOTUSD",
+      "pair": "NOT/USD",
+      "base_asset": "NOT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 43994.3694898,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 43994.3694898
+      },
+      "ticker_24h": {
+        "funding_rate": "1.7442358333333e-05",
+        "predicted_funding_rate": "1.27022375e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_NVDAXUSD",
+      "pair": "NVDAX/USD",
+      "base_asset": "NVDAX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 11369170.35,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 11369170.35
+      },
+      "ticker_24h": {
+        "funding_rate": "2.529875e-05",
+        "predicted_funding_rate": "-3.2365033333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ONDOUSD",
+      "pair": "ONDO/USD",
+      "base_asset": "ONDO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1355054.4043,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1355054.4043
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.68391666667e-07",
+        "predicted_funding_rate": "2.0544e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_OPUSD",
+      "pair": "OP/USD",
+      "base_asset": "OP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 467646.07265,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 467646.07265
+      },
+      "ticker_24h": {
+        "funding_rate": "1.8961229166667e-05",
+        "predicted_funding_rate": "2.8126283333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_OPENUSD",
+      "pair": "OPEN/USD",
+      "base_asset": "OPEN",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 6822.2351,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 6822.2351
+      },
+      "ticker_24h": {
+        "funding_rate": "2.2084204166667e-05",
+        "predicted_funding_rate": "-3.496425e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_OPENAIXUSD",
+      "pair": "OPENAIX/USD",
+      "base_asset": "OPENAIX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 261.4629,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 261.4629
+      },
+      "ticker_24h": {
+        "funding_rate": "6.25e-06",
+        "predicted_funding_rate": "6.25e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_OPNUSD",
+      "pair": "OPN/USD",
+      "base_asset": "OPN",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4703.87907,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4703.87907
+      },
+      "ticker_24h": {
+        "funding_rate": "0.0001607652875",
+        "predicted_funding_rate": "2.22082125e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ORDIUSD",
+      "pair": "ORDI/USD",
+      "base_asset": "ORDI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 10773.55672,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 10773.55672
+      },
+      "ticker_24h": {
+        "funding_rate": "-4.810235e-05",
+        "predicted_funding_rate": "-6.2941291666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_OURAXUSD",
+      "pair": "OURAX/USD",
+      "base_asset": "OURAX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 0.0
+      },
+      "ticker_24h": {
+        "funding_rate": "6.25e-06",
+        "predicted_funding_rate": "6.25e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_PAXGUSD",
+      "pair": "PAXG/USD",
+      "base_asset": "PAXG",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 603913.627,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 603913.627
+      },
+      "ticker_24h": {
+        "funding_rate": "2.140129166667e-06",
+        "predicted_funding_rate": "-1.5323283333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_PENDLEUSD",
+      "pair": "PENDLE/USD",
+      "base_asset": "PENDLE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 27930.85264,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 27930.85264
+      },
+      "ticker_24h": {
+        "funding_rate": "9.181283333333e-06",
+        "predicted_funding_rate": "-1.23855e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_PENGUUSD",
+      "pair": "PENGU/USD",
+      "base_asset": "PENGU",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1003649.01219,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1003649.01219
+      },
+      "ticker_24h": {
+        "funding_rate": "2.4484545833333e-05",
+        "predicted_funding_rate": "7.876975e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_PEPEUSD",
+      "pair": "PEPE/USD",
+      "base_asset": "PEPE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2895009.5326764,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2895009.5326764
+      },
+      "ticker_24h": {
+        "funding_rate": "4.889691666667e-06",
+        "predicted_funding_rate": "2.4388425e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_PLTRUSD",
+      "pair": "PLTR/USD",
+      "base_asset": "PLTR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 100284.4664,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 100284.4664
+      },
+      "ticker_24h": {
+        "funding_rate": "3.71757375e-05",
+        "predicted_funding_rate": "3.86414125e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_POLUSD",
+      "pair": "POL/USD",
+      "base_asset": "POL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 301824.19678,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 301824.19678
+      },
+      "ticker_24h": {
+        "funding_rate": "-3.6221383333333e-05",
+        "predicted_funding_rate": "-2.63508625e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_PONSUSD",
+      "pair": "PONS/USD",
+      "base_asset": "PONS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 264006.9144,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 264006.9144
+      },
+      "ticker_24h": {
+        "funding_rate": "2.3002870833333e-05",
+        "predicted_funding_rate": "5.9551625e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_POPCATUSD",
+      "pair": "POPCAT/USD",
+      "base_asset": "POPCAT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 73562.40273,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 73562.40273
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.00019740905",
+        "predicted_funding_rate": "-0.0001596677875",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_PORTALUSD",
+      "pair": "PORTAL/USD",
+      "base_asset": "PORTAL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 281692.05829,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 281692.05829
+      },
+      "ticker_24h": {
+        "funding_rate": "3.8801758333333e-05",
+        "predicted_funding_rate": "1.95823875e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_PUMPUSD",
+      "pair": "PUMP/USD",
+      "base_asset": "PUMP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1869991.8379,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1869991.8379
+      },
+      "ticker_24h": {
+        "funding_rate": "1.72085375e-05",
+        "predicted_funding_rate": "4.2031545833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_PYTHUSD",
+      "pair": "PYTH/USD",
+      "base_asset": "PYTH",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 11986.04761,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 11986.04761
+      },
+      "ticker_24h": {
+        "funding_rate": "5.90480875e-05",
+        "predicted_funding_rate": "4.6835608333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_QNTUSD",
+      "pair": "QNT/USD",
+      "base_asset": "QNT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1285876.7737,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1285876.7737
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.3559875e-05",
+        "predicted_funding_rate": "8.183754166667e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_QQQXUSD",
+      "pair": "QQQX/USD",
+      "base_asset": "QQQX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 434835.1183,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 434835.1183
+      },
+      "ticker_24h": {
+        "funding_rate": "4.0789733333333e-05",
+        "predicted_funding_rate": "2.7677629166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_QTUMUSD",
+      "pair": "QTUM/USD",
+      "base_asset": "QTUM",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 12494.7261,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 12494.7261
+      },
+      "ticker_24h": {
+        "funding_rate": "3.1316408333333e-05",
+        "predicted_funding_rate": "9.639645833333e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_RAYUSD",
+      "pair": "RAY/USD",
+      "base_asset": "RAY",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 305651.7226,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 305651.7226
+      },
+      "ticker_24h": {
+        "funding_rate": "4.7022183333333e-05",
+        "predicted_funding_rate": "4.3908245833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_RENDERUSD",
+      "pair": "RENDER/USD",
+      "base_asset": "RENDER",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 317164.44765,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 317164.44765
+      },
+      "ticker_24h": {
+        "funding_rate": "-2.6697816666667e-05",
+        "predicted_funding_rate": "-2.70721375e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_RIVERUSD",
+      "pair": "RIVER/USD",
+      "base_asset": "RIVER",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2748582.24175,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2748582.24175
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.000128478154166667",
+        "predicted_funding_rate": "-8.77813e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ROSEUSD",
+      "pair": "ROSE/USD",
+      "base_asset": "ROSE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4924.688899,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4924.688899
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.182885e-05",
+        "predicted_funding_rate": "-1.8528729166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_RSRUSD",
+      "pair": "RSR/USD",
+      "base_asset": "RSR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 7262.413869,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 7262.413869
+      },
+      "ticker_24h": {
+        "funding_rate": "1.7372220833333e-05",
+        "predicted_funding_rate": "8.21975e-07",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_RUNEUSD",
+      "pair": "RUNE/USD",
+      "base_asset": "RUNE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 21157.3801,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 21157.3801
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.000171077433333333",
+        "predicted_funding_rate": "-0.0002588129375",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SAGAUSD",
+      "pair": "SAGA/USD",
+      "base_asset": "SAGA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 5921.745728,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 5921.745728
+      },
+      "ticker_24h": {
+        "funding_rate": "3.1107391666667e-05",
+        "predicted_funding_rate": "7.08623875e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SAMSUNGUSD",
+      "pair": "SAMSUNG/USD",
+      "base_asset": "SAMSUNG",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 474515.0341,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 474515.0341
+      },
+      "ticker_24h": {
+        "funding_rate": "4.8190404166667e-05",
+        "predicted_funding_rate": "1.2913229166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SANDUSD",
+      "pair": "SAND/USD",
+      "base_asset": "SAND",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 38169.85655,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 38169.85655
+      },
+      "ticker_24h": {
+        "funding_rate": "-7.780608333333e-06",
+        "predicted_funding_rate": "-2.0138379166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SEIUSD",
+      "pair": "SEI/USD",
+      "base_asset": "SEI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 519266.74928,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 519266.74928
+      },
+      "ticker_24h": {
+        "funding_rate": "1.5667725e-05",
+        "predicted_funding_rate": "4.240904166667e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SHIBUSD",
+      "pair": "SHIB/USD",
+      "base_asset": "SHIB",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 66525.527366,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 66525.527366
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.8051804166667e-05",
+        "predicted_funding_rate": "2.0129e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SKHYUSD",
+      "pair": "SKHY/USD",
+      "base_asset": "SKHY",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 853637.6589,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 853637.6589
+      },
+      "ticker_24h": {
+        "funding_rate": "4.93995375e-05",
+        "predicted_funding_rate": "1.819015e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SNDKUSD",
+      "pair": "SNDK/USD",
+      "base_asset": "SNDK",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 487897.76072,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 487897.76072
+      },
+      "ticker_24h": {
+        "funding_rate": "2.8886525e-05",
+        "predicted_funding_rate": "2.8462520833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SNXUSD",
+      "pair": "SNX/USD",
+      "base_asset": "SNX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 11400.5384,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 11400.5384
+      },
+      "ticker_24h": {
+        "funding_rate": "5.4585154166667e-05",
+        "predicted_funding_rate": "-2.1835045833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_SOLUSD_261218",
+      "pair": "SOL/USD",
+      "base_asset": "SOL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 0.0,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 0.0
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_SOLUSD_261225",
+      "pair": "SOL/USD",
+      "base_asset": "SOL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 13434.9388,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 13434.9388
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "FF_SOLUSD_270326",
+      "pair": "SOL/USD",
+      "base_asset": "SOL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "FUTURES",
+      "market": "fixed_maturity",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3027.2727,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3027.2727
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SOLUSD",
+      "pair": "SOL/USD",
+      "base_asset": "SOL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 45742845.0559,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 45742845.0559
+      },
+      "ticker_24h": {
+        "funding_rate": "7.9084125e-06",
+        "predicted_funding_rate": "-2.267370833333e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SOONUSD",
+      "pair": "SOON/USD",
+      "base_asset": "SOON",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 20236.6239,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 20236.6239
+      },
+      "ticker_24h": {
+        "funding_rate": "5.6109225e-05",
+        "predicted_funding_rate": "5.2437058333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SOXLUSD",
+      "pair": "SOXL/USD",
+      "base_asset": "SOXL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1950415.5264,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1950415.5264
+      },
+      "ticker_24h": {
+        "funding_rate": "-3.13100125e-05",
+        "predicted_funding_rate": "-1.72618375e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SOXSUSD",
+      "pair": "SOXS/USD",
+      "base_asset": "SOXS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 355129.5536,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 355129.5536
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.8601375e-05",
+        "predicted_funding_rate": "9.799408333333e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SPCXXUSD",
+      "pair": "SPCXX/USD",
+      "base_asset": "SPCXX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1710243.3953,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1710243.3953
+      },
+      "ticker_24h": {
+        "funding_rate": "2.216954166667e-06",
+        "predicted_funding_rate": "-1.384555e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SPKUSD",
+      "pair": "SPK/USD",
+      "base_asset": "SPK",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 235381.30169,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 235381.30169
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.000131336125",
+        "predicted_funding_rate": "-6.7227120833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SPXUSD",
+      "pair": "SPX/USD",
+      "base_asset": "SPX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 43313.6968,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 43313.6968
+      },
+      "ticker_24h": {
+        "funding_rate": "4.129516666667e-06",
+        "predicted_funding_rate": "8.863133333333e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SPYXUSD",
+      "pair": "SPYX/USD",
+      "base_asset": "SPYX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 204307.0204,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 204307.0204
+      },
+      "ticker_24h": {
+        "funding_rate": "1.4011891666667e-05",
+        "predicted_funding_rate": "1.8228379166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_STRKUSD",
+      "pair": "STRK/USD",
+      "base_asset": "STRK",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 5743321.06691,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 5743321.06691
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.000176476570833333",
+        "predicted_funding_rate": "-0.000175105758333333",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_STXUSD",
+      "pair": "STX/USD",
+      "base_asset": "STX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3361.26934,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3361.26934
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.9392266666667e-05",
+        "predicted_funding_rate": "2.3761466666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SUIUSD",
+      "pair": "SUI/USD",
+      "base_asset": "SUI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 4619628.4303,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 4619628.4303
+      },
+      "ticker_24h": {
+        "funding_rate": "-5.1420095833333e-05",
+        "predicted_funding_rate": "-3.5280154166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SUPERUSD",
+      "pair": "SUPER/USD",
+      "base_asset": "SUPER",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 8534.3762,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 8534.3762
+      },
+      "ticker_24h": {
+        "funding_rate": "-3.1221091666667e-05",
+        "predicted_funding_rate": "-1.6113679166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SUSHIUSD",
+      "pair": "SUSHI/USD",
+      "base_asset": "SUSHI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 6910.944,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 6910.944
+      },
+      "ticker_24h": {
+        "funding_rate": "-2.0814979166667e-05",
+        "predicted_funding_rate": "-2.6107983333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SYNUSD",
+      "pair": "SYN/USD",
+      "base_asset": "SYN",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 150293.03257,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 150293.03257
+      },
+      "ticker_24h": {
+        "funding_rate": "0.000118864941666667",
+        "predicted_funding_rate": "9.7726791666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_SYRUPUSD",
+      "pair": "SYRUP/USD",
+      "base_asset": "SYRUP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 44305.81557,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 44305.81557
+      },
+      "ticker_24h": {
+        "funding_rate": "4.8609620833333e-05",
+        "predicted_funding_rate": "5.8366916666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_TAOUSD",
+      "pair": "TAO/USD",
+      "base_asset": "TAO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 5075810.4776,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 5075810.4776
+      },
+      "ticker_24h": {
+        "funding_rate": "2.0767404166667e-05",
+        "predicted_funding_rate": "1.3878175e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_TIAUSD",
+      "pair": "TIA/USD",
+      "base_asset": "TIA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 305383.86489,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 305383.86489
+      },
+      "ticker_24h": {
+        "funding_rate": "2.7066416666667e-05",
+        "predicted_funding_rate": "1.7056270833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_TLMUSD",
+      "pair": "TLM/USD",
+      "base_asset": "TLM",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 11898.93028,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 11898.93028
+      },
+      "ticker_24h": {
+        "funding_rate": "-9.1351354166667e-05",
+        "predicted_funding_rate": "-9.2338595833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_TRBUSD",
+      "pair": "TRB/USD",
+      "base_asset": "TRB",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 9455.7669,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 9455.7669
+      },
+      "ticker_24h": {
+        "funding_rate": "3.8073320833333e-05",
+        "predicted_funding_rate": "2.90829625e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_TRUMPUSD",
+      "pair": "TRUMP/USD",
+      "base_asset": "TRUMP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1568999.281,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1568999.281
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.6359583333333e-05",
+        "predicted_funding_rate": "-3.7873466666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_TRXUSD",
+      "pair": "TRX/USD",
+      "base_asset": "TRX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 814783.05572,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 814783.05572
+      },
+      "ticker_24h": {
+        "funding_rate": "-4.4398641666667e-05",
+        "predicted_funding_rate": "-5.97466125e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_TSLAXUSD",
+      "pair": "TSLAX/USD",
+      "base_asset": "TSLAX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 957463.3902,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 957463.3902
+      },
+      "ticker_24h": {
+        "funding_rate": "1.9028829166667e-05",
+        "predicted_funding_rate": "3.0866e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_TURBOUSD",
+      "pair": "TURBO/USD",
+      "base_asset": "TURBO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 8107.09357,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 8107.09357
+      },
+      "ticker_24h": {
+        "funding_rate": "9.52791375e-05",
+        "predicted_funding_rate": "4.04431875e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_UNIUSD",
+      "pair": "UNI/USD",
+      "base_asset": "UNI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1926188.2198,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1926188.2198
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.769515e-05",
+        "predicted_funding_rate": "-1.48122375e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_US100USD",
+      "pair": "US100/USD",
+      "base_asset": "US100",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 424407.4682,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 424407.4682
+      },
+      "ticker_24h": {
+        "funding_rate": "-3.968070833333e-06",
+        "predicted_funding_rate": "-1.531004166667e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_USDCUSD",
+      "pair": "USDC/USD",
+      "base_asset": "USDC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 11.9976,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 11.9976
+      },
+      "ticker_24h": {
+        "funding_rate": "5.00075e-06",
+        "predicted_funding_rate": "7.50125e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_USDTUSD",
+      "pair": "USDT/USD",
+      "base_asset": "USDT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 11709.4206,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 11709.4206
+      },
+      "ticker_24h": {
+        "funding_rate": "-4.5595716666667e-05",
+        "predicted_funding_rate": "-4.1754908333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_VIRTUALUSD",
+      "pair": "VIRTUAL/USD",
+      "base_asset": "VIRTUAL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 261873.2098,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 261873.2098
+      },
+      "ticker_24h": {
+        "funding_rate": "3.197341666667e-06",
+        "predicted_funding_rate": "-9.890691666667e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_WUSD",
+      "pair": "W/USD",
+      "base_asset": "W",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 126323.803926,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 126323.803926
+      },
+      "ticker_24h": {
+        "funding_rate": "6.6056554166667e-05",
+        "predicted_funding_rate": "1.3452483333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_WIFUSD",
+      "pair": "WIF/USD",
+      "base_asset": "WIF",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1019003.2623,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1019003.2623
+      },
+      "ticker_24h": {
+        "funding_rate": "4.2553791666667e-05",
+        "predicted_funding_rate": "2.768785e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_WLDUSD",
+      "pair": "WLD/USD",
+      "base_asset": "WLD",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 809275.9556,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 809275.9556
+      },
+      "ticker_24h": {
+        "funding_rate": "-6.220715e-05",
+        "predicted_funding_rate": "-8.5972666666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_WLFIUSD",
+      "pair": "WLFI/USD",
+      "base_asset": "WLFI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 134005.83645,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 134005.83645
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.000184429420833333",
+        "predicted_funding_rate": "-8.0086616666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_WTIOILUSD",
+      "pair": "WTIOIL/USD",
+      "base_asset": "WTIOIL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 1246881.0195,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 1246881.0195
+      },
+      "ticker_24h": {
+        "funding_rate": "3.9433308333333e-05",
+        "predicted_funding_rate": "6.11057375e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_XAGUSD",
+      "pair": "XAG/USD",
+      "base_asset": "XAG",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2385325.06013,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2385325.06013
+      },
+      "ticker_24h": {
+        "funding_rate": "3.1513975e-05",
+        "predicted_funding_rate": "6.167755e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_XAUUSD",
+      "pair": "XAU/USD",
+      "base_asset": "XAU",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2800469.77682,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2800469.77682
+      },
+      "ticker_24h": {
+        "funding_rate": "3.73847375e-05",
+        "predicted_funding_rate": "3.07953375e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_XAUTUSD",
+      "pair": "XAUT/USD",
+      "base_asset": "XAUT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2410313.6079,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2410313.6079
+      },
+      "ticker_24h": {
+        "funding_rate": "9.515629166667e-06",
+        "predicted_funding_rate": "6.31065e-06",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_XCUUSD",
+      "pair": "XCU/USD",
+      "base_asset": "XCU",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 15940.7671,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 15940.7671
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.3784095833333e-05",
+        "predicted_funding_rate": "9.1453179166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_XLMUSD",
+      "pair": "XLM/USD",
+      "base_asset": "XLM",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 913237.73207,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 913237.73207
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.4545966666667e-05",
+        "predicted_funding_rate": "-1.4801616666667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_XMRUSD",
+      "pair": "XMR/USD",
+      "base_asset": "XMR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 3355918.8303,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 3355918.8303
+      },
+      "ticker_24h": {
+        "funding_rate": "-7.653066666667e-06",
+        "predicted_funding_rate": "4.49706875e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_XPLUSD",
+      "pair": "XPL/USD",
+      "base_asset": "XPL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 132915.59057,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 132915.59057
+      },
+      "ticker_24h": {
+        "funding_rate": "8.033070833333e-06",
+        "predicted_funding_rate": "2.7016404166667e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_XRPUSD",
+      "pair": "XRP/USD",
+      "base_asset": "XRP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 8765396.1409,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 8765396.1409
+      },
+      "ticker_24h": {
+        "funding_rate": "-7.20045e-06",
+        "predicted_funding_rate": "-1.3078895833333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_XTZUSD",
+      "pair": "XTZ/USD",
+      "base_asset": "XTZ",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 31735.5149,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 31735.5149
+      },
+      "ticker_24h": {
+        "funding_rate": "-0.0001473958875",
+        "predicted_funding_rate": "-8.6685075e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_YFIUSD",
+      "pair": "YFI/USD",
+      "base_asset": "YFI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 525.3624,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 525.3624
+      },
+      "ticker_24h": {
+        "funding_rate": "-4.6515366666667e-05",
+        "predicted_funding_rate": "-5.3173558333333e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ZECUSD",
+      "pair": "ZEC/USD",
+      "base_asset": "ZEC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 31154866.2452,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 31154866.2452
+      },
+      "ticker_24h": {
+        "funding_rate": "-3.498875e-06",
+        "predicted_funding_rate": "-1.01938625e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ZENUSD",
+      "pair": "ZEN/USD",
+      "base_asset": "ZEN",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 16403.5121,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 16403.5121
+      },
+      "ticker_24h": {
+        "funding_rate": "-2.4232745833333e-05",
+        "predicted_funding_rate": "-4.24735e-05",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ZIGUSD",
+      "pair": "ZIG/USD",
+      "base_asset": "ZIG",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 2608.88331,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 2608.88331
+      },
+      "ticker_24h": {
+        "funding_rate": "0.002154094120833333",
+        "predicted_funding_rate": "0.002285291891666667",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ZKUSD",
+      "pair": "ZK/USD",
+      "base_asset": "ZK",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 13916.261574,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 13916.261574
+      },
+      "ticker_24h": {
+        "funding_rate": "-9.937765e-05",
+        "predicted_funding_rate": "-0.0001281396",
+        "funding_interval_hours": 1
+      }
+    },
+    {
+      "exchange": "kraken",
+      "symbol": "PF_ZROUSD",
+      "pair": "ZRO/USD",
+      "base_asset": "ZRO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "contract_type": "PERPETUAL",
+      "market": "perpetual",
+      "flags": {
+        "status": "TRADING",
+        "is_active": true,
+        "is_tradable": true
+      },
+      "volume_24h": {
+        "quote_volume": 452816.8069,
+        "quote_volume_currency": "USD",
+        "quote_volume_method": "reported",
+        "usdt_volume": 452816.8069
+      },
+      "ticker_24h": {
+        "funding_rate": "-1.0238254166667e-05",
+        "predicted_funding_rate": "-2.058729166667e-06",
+        "funding_interval_hours": 1
+      }
+    }
+  ],
+  "volume_errors": [],
+  "usdt_rates": {
+    "USD": 1.0
+  }
+}

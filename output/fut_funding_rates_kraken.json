@@ -1,0 +1,1978 @@
+{
+  "schema_version": 1,
+  "data_type": "futures_funding_rates",
+  "collection_status": "ok",
+  "exchange": "kraken",
+  "generated_at": "2026-12-16T13:59:43+00:00",
+  "source": {
+    "instrument_urls": [
+      "https://futures.kraken.com/derivatives/api/v3/instruments"
+    ],
+    "ticker_urls": [
+      "https://futures.kraken.com/derivatives/api/v3/tickers"
+    ],
+    "funding_rate_source": "tickers.relativeFundingRate",
+    "funding_interval_hours": 1
+  },
+  "summary": {
+    "futures_pair_count": 213,
+    "tradable_futures_pair_count": 195,
+    "pairs_with_funding_rate_count": 195,
+    "pairs_missing_funding_rate_count": 0,
+    "positive_funding_rate_count": 97,
+    "negative_funding_rate_count": 96,
+    "zero_funding_rate_count": 2
+  },
+  "pairs": [
+    {
+      "symbol": "PF_AAPLXUSD",
+      "pair": "AAPLX/USD",
+      "base_asset": "AAPLX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.0446845833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_AAVEUSD",
+      "pair": "AAVE/USD",
+      "base_asset": "AAVE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.9730620833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ADAUSD",
+      "pair": "ADA/USD",
+      "base_asset": "ADA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.9078404166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ALGOUSD",
+      "pair": "ALGO/USD",
+      "base_asset": "ALGO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.26752625e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ALICEUSD",
+      "pair": "ALICE/USD",
+      "base_asset": "ALICE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "5.57385e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_AMDUSD",
+      "pair": "AMD/USD",
+      "base_asset": "AMD",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "8.1174316666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_AMZNXUSD",
+      "pair": "AMZNX/USD",
+      "base_asset": "AMZNX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.1095875e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ANTXUSD",
+      "pair": "ANTX/USD",
+      "base_asset": "ANTX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-7.5933391666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_APEUSD",
+      "pair": "APE/USD",
+      "base_asset": "APE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.000288044279166667",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_APTUSD",
+      "pair": "APT/USD",
+      "base_asset": "APT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.6362104166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ARBUSD",
+      "pair": "ARB/USD",
+      "base_asset": "ARB",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-2.9766816666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ARCUSD",
+      "pair": "ARC/USD",
+      "base_asset": "ARC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.90164875e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ASTERUSD",
+      "pair": "ASTER/USD",
+      "base_asset": "ASTER",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-3.100079166667e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ATOMUSD",
+      "pair": "ATOM/USD",
+      "base_asset": "ATOM",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-8.97055e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_AVAXUSD",
+      "pair": "AVAX/USD",
+      "base_asset": "AVAX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-2.1876666666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_AXSUSD",
+      "pair": "AXS/USD",
+      "base_asset": "AXS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-4.18153625e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_BATUSD",
+      "pair": "BAT/USD",
+      "base_asset": "BAT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.78190375e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_BCHUSD",
+      "pair": "BCH/USD",
+      "base_asset": "BCH",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.0220670833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_BICOUSD",
+      "pair": "BICO/USD",
+      "base_asset": "BICO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "3.4860775e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_BIOUSD",
+      "pair": "BIO/USD",
+      "base_asset": "BIO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.0192729166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_BNBUSD",
+      "pair": "BNB/USD",
+      "base_asset": "BNB",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-5.458783333333e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_BOMEUSD",
+      "pair": "BOME/USD",
+      "base_asset": "BOME",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "4.6845220833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_BONKUSD",
+      "pair": "BONK/USD",
+      "base_asset": "BONK",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-4.1464204166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_BRENTOILUSD",
+      "pair": "BRENTOIL/USD",
+      "base_asset": "BRENTOIL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.76181125e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_BRETTUSD",
+      "pair": "BRETT/USD",
+      "base_asset": "BRETT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "0.000125882391666667",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_C98USD",
+      "pair": "C98/USD",
+      "base_asset": "C98",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.18792875e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_CAKEUSD",
+      "pair": "CAKE/USD",
+      "base_asset": "CAKE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.3811458333333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_CATIUSD",
+      "pair": "CATI/USD",
+      "base_asset": "CATI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "4.6464854166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_CFGUSD",
+      "pair": "CFG/USD",
+      "base_asset": "CFG",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.000560511004166667",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_CFXUSD",
+      "pair": "CFX/USD",
+      "base_asset": "CFX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.000468423345833333",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_CHFUSD",
+      "pair": "CHF/USD",
+      "base_asset": "CHF",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "0",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_CHILLGUYUSD",
+      "pair": "CHILLGUY/USD",
+      "base_asset": "CHILLGUY",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.97265375e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_CHZUSD",
+      "pair": "CHZ/USD",
+      "base_asset": "CHZ",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "0.000106326091666667",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_COINXUSD",
+      "pair": "COINX/USD",
+      "base_asset": "COINX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-6.8264325e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_COMPUSD",
+      "pair": "COMP/USD",
+      "base_asset": "COMP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.0001159000125",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_COOKIEUSD",
+      "pair": "COOKIE/USD",
+      "base_asset": "COOKIE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "6.1466804166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_CRCLXUSD",
+      "pair": "CRCLX/USD",
+      "base_asset": "CRCLX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "3.080245833333e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_CROUSD",
+      "pair": "CRO/USD",
+      "base_asset": "CRO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-8.32394375e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_CRVUSD",
+      "pair": "CRV/USD",
+      "base_asset": "CRV",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.6491033333333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_CSPRUSD",
+      "pair": "CSPR/USD",
+      "base_asset": "CSPR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-3.1981616666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_CTSIUSD",
+      "pair": "CTSI/USD",
+      "base_asset": "CTSI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-2.494825e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_CVXUSD",
+      "pair": "CVX/USD",
+      "base_asset": "CVX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-2.2706416666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_DASHUSD",
+      "pair": "DASH/USD",
+      "base_asset": "DASH",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.2540758333333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_DEXEUSD",
+      "pair": "DEXE/USD",
+      "base_asset": "DEXE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-2.9584995833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_DOGEUSD",
+      "pair": "DOGE/USD",
+      "base_asset": "DOGE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-7.845658333333e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_DOTUSD",
+      "pair": "DOT/USD",
+      "base_asset": "DOT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-2.10675625e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_DYDXUSD",
+      "pair": "DYDX/USD",
+      "base_asset": "DYDX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-6.248095833333e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_EGLDUSD",
+      "pair": "EGLD/USD",
+      "base_asset": "EGLD",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-6.4887375e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_EIGENUSD",
+      "pair": "EIGEN/USD",
+      "base_asset": "EIGEN",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.43748875e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ENAUSD",
+      "pair": "ENA/USD",
+      "base_asset": "ENA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.2887625e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ENSUSD",
+      "pair": "ENS/USD",
+      "base_asset": "ENS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-4.0572875e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ETCUSD",
+      "pair": "ETC/USD",
+      "base_asset": "ETC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-4.720458333333e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ETHFIUSD",
+      "pair": "ETHFI/USD",
+      "base_asset": "ETHFI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "4.7065658333333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ETHUSD",
+      "pair": "ETH/USD",
+      "base_asset": "ETH",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-2.609016666667e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_EURUSD",
+      "pair": "EUR/USD",
+      "base_asset": "EUR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.0775302419355e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_EWYUSD",
+      "pair": "EWY/USD",
+      "base_asset": "EWY",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "0.0001236974",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_EWZUSD",
+      "pair": "EWZ/USD",
+      "base_asset": "EWZ",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.134458333333e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_FARTCOINUSD",
+      "pair": "FARTCOIN/USD",
+      "base_asset": "FARTCOIN",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.7343254166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_FETUSD",
+      "pair": "FET/USD",
+      "base_asset": "FET",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-3.20544e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_FILUSD",
+      "pair": "FIL/USD",
+      "base_asset": "FIL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-5.434375e-07",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_FLOKIUSD",
+      "pair": "FLOKI/USD",
+      "base_asset": "FLOKI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "8.280395833333e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_FLOWUSD",
+      "pair": "FLOW/USD",
+      "base_asset": "FLOW",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "0.000156803745833333",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_GALAUSD",
+      "pair": "GALA/USD",
+      "base_asset": "GALA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-3.962705e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_GBPUSD",
+      "pair": "GBP/USD",
+      "base_asset": "GBP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "0",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_GLDXUSD",
+      "pair": "GLDX/USD",
+      "base_asset": "GLDX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.8651995833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_GOATUSD",
+      "pair": "GOAT/USD",
+      "base_asset": "GOAT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "0.000113779879166667",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_GOOGLXUSD",
+      "pair": "GOOGLX/USD",
+      "base_asset": "GOOGLX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "4.56031e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_GPSUSD",
+      "pair": "GPS/USD",
+      "base_asset": "GPS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-3.2208375e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_GRASSUSD",
+      "pair": "GRASS/USD",
+      "base_asset": "GRASS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.45554875e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_GRTUSD",
+      "pair": "GRT/USD",
+      "base_asset": "GRT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-9.193441666667e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_HBARUSD",
+      "pair": "HBAR/USD",
+      "base_asset": "HBAR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-2.0287620833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_HOODXUSD",
+      "pair": "HOODX/USD",
+      "base_asset": "HOODX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.606825e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_HYPEUSD",
+      "pair": "HYPE/USD",
+      "base_asset": "HYPE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-2.2858141666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ICPUSD",
+      "pair": "ICP/USD",
+      "base_asset": "ICP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-8.4435e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_IMXUSD",
+      "pair": "IMX/USD",
+      "base_asset": "IMX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.000340958545833333",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_INJUSD",
+      "pair": "INJ/USD",
+      "base_asset": "INJ",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.2796483333333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_INTCUSD",
+      "pair": "INTC/USD",
+      "base_asset": "INTC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "4.4427191666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_IOTXUSD",
+      "pair": "IOTX/USD",
+      "base_asset": "IOTX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.000392470991666667",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_JASMYUSD",
+      "pair": "JASMY/USD",
+      "base_asset": "JASMY",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-3.34108375e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_JTOUSD",
+      "pair": "JTO/USD",
+      "base_asset": "JTO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-4.0856191666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_JUPUSD",
+      "pair": "JUP/USD",
+      "base_asset": "JUP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-3.2864675e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_KAIAUSD",
+      "pair": "KAIA/USD",
+      "base_asset": "KAIA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.000368473220833333",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_KAITOUSD",
+      "pair": "KAITO/USD",
+      "base_asset": "KAITO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "5.761483333333e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_KASUSD",
+      "pair": "KAS/USD",
+      "base_asset": "KAS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.000239861075",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_LDOUSD",
+      "pair": "LDO/USD",
+      "base_asset": "LDO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.59099375e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_LINKUSD",
+      "pair": "LINK/USD",
+      "base_asset": "LINK",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.0222920833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_LPTUSD",
+      "pair": "LPT/USD",
+      "base_asset": "LPT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-4.2787295833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_LTCUSD",
+      "pair": "LTC/USD",
+      "base_asset": "LTC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.3404995833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_LUNA2USD",
+      "pair": "LUNA/USD",
+      "base_asset": "LUNA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "6.66397875e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_MANAUSD",
+      "pair": "MANA/USD",
+      "base_asset": "MANA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-2.90142125e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_MELANIAUSD",
+      "pair": "MELANIA/USD",
+      "base_asset": "MELANIA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.19275625e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_METAXUSD",
+      "pair": "METAX/USD",
+      "base_asset": "METAX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.000146959658333333",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_MEWUSD",
+      "pair": "MEW/USD",
+      "base_asset": "MEW",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-5.028125e-07",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_MNTUSD",
+      "pair": "MNT/USD",
+      "base_asset": "MNT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.000294248633333333",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_MOGUSD",
+      "pair": "MOG/USD",
+      "base_asset": "MOG",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "5.99452e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_MONUSD",
+      "pair": "MON/USD",
+      "base_asset": "MON",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "3.0667208333333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_MOODENGUSD",
+      "pair": "MOODENG/USD",
+      "base_asset": "MOODENG",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-6.4248541666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_MOONSHOTXUSD",
+      "pair": "MOONSHOTX/USD",
+      "base_asset": "MOONSHOTX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "6.25e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_MORPHOUSD",
+      "pair": "MORPHO/USD",
+      "base_asset": "MORPHO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.0377875e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_MOVRUSD",
+      "pair": "MOVR/USD",
+      "base_asset": "MOVR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "0.0012933648125",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_MRVLUSD",
+      "pair": "MRVL/USD",
+      "base_asset": "MRVL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "3.8182279166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_MSTRXUSD",
+      "pair": "MSTRX/USD",
+      "base_asset": "MSTRX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-4.837408333333e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_MUBARAKUSD",
+      "pair": "MUBARAK/USD",
+      "base_asset": "MUBARAK",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "0.0002373231125",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_MUUSD",
+      "pair": "MU/USD",
+      "base_asset": "MU",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "3.1475141666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_NATGASUSD",
+      "pair": "NATGAS/USD",
+      "base_asset": "NATGAS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.9507216666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_NBISUSD",
+      "pair": "NBIS/USD",
+      "base_asset": "NBIS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "6.43701875e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_NEARUSD",
+      "pair": "NEAR/USD",
+      "base_asset": "NEAR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.804125e-07",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_NEIROUSD",
+      "pair": "NEIRO/USD",
+      "base_asset": "NEIRO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-2.13445125e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_NIGHTUSD",
+      "pair": "NIGHT/USD",
+      "base_asset": "NIGHT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "0.000119817816666667",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_NOTUSD",
+      "pair": "NOT/USD",
+      "base_asset": "NOT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.7442358333333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_NVDAXUSD",
+      "pair": "NVDAX/USD",
+      "base_asset": "NVDAX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.529875e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ONDOUSD",
+      "pair": "ONDO/USD",
+      "base_asset": "ONDO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.68391666667e-07",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_OPENAIXUSD",
+      "pair": "OPENAIX/USD",
+      "base_asset": "OPENAIX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "6.25e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_OPENUSD",
+      "pair": "OPEN/USD",
+      "base_asset": "OPEN",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.2084204166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_OPNUSD",
+      "pair": "OPN/USD",
+      "base_asset": "OPN",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "0.0001607652875",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_OPUSD",
+      "pair": "OP/USD",
+      "base_asset": "OP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.8961229166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ORDIUSD",
+      "pair": "ORDI/USD",
+      "base_asset": "ORDI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-4.810235e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_OURAXUSD",
+      "pair": "OURAX/USD",
+      "base_asset": "OURAX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "6.25e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_PAXGUSD",
+      "pair": "PAXG/USD",
+      "base_asset": "PAXG",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.140129166667e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_PENDLEUSD",
+      "pair": "PENDLE/USD",
+      "base_asset": "PENDLE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "9.181283333333e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_PENGUUSD",
+      "pair": "PENGU/USD",
+      "base_asset": "PENGU",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.4484545833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_PEPEUSD",
+      "pair": "PEPE/USD",
+      "base_asset": "PEPE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "4.889691666667e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_PLTRUSD",
+      "pair": "PLTR/USD",
+      "base_asset": "PLTR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "3.71757375e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_POLUSD",
+      "pair": "POL/USD",
+      "base_asset": "POL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-3.6221383333333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_PONSUSD",
+      "pair": "PONS/USD",
+      "base_asset": "PONS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.3002870833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_POPCATUSD",
+      "pair": "POPCAT/USD",
+      "base_asset": "POPCAT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.00019740905",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_PORTALUSD",
+      "pair": "PORTAL/USD",
+      "base_asset": "PORTAL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "3.8801758333333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_PUMPUSD",
+      "pair": "PUMP/USD",
+      "base_asset": "PUMP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.72085375e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_PYTHUSD",
+      "pair": "PYTH/USD",
+      "base_asset": "PYTH",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "5.90480875e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_QNTUSD",
+      "pair": "QNT/USD",
+      "base_asset": "QNT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.3559875e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_QQQXUSD",
+      "pair": "QQQX/USD",
+      "base_asset": "QQQX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "4.0789733333333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_QTUMUSD",
+      "pair": "QTUM/USD",
+      "base_asset": "QTUM",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "3.1316408333333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_RAYUSD",
+      "pair": "RAY/USD",
+      "base_asset": "RAY",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "4.7022183333333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_RENDERUSD",
+      "pair": "RENDER/USD",
+      "base_asset": "RENDER",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-2.6697816666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_RIVERUSD",
+      "pair": "RIVER/USD",
+      "base_asset": "RIVER",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.000128478154166667",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ROSEUSD",
+      "pair": "ROSE/USD",
+      "base_asset": "ROSE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.182885e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_RSRUSD",
+      "pair": "RSR/USD",
+      "base_asset": "RSR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.7372220833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_RUNEUSD",
+      "pair": "RUNE/USD",
+      "base_asset": "RUNE",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.000171077433333333",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SAGAUSD",
+      "pair": "SAGA/USD",
+      "base_asset": "SAGA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "3.1107391666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SAMSUNGUSD",
+      "pair": "SAMSUNG/USD",
+      "base_asset": "SAMSUNG",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "4.8190404166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SANDUSD",
+      "pair": "SAND/USD",
+      "base_asset": "SAND",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-7.780608333333e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SEIUSD",
+      "pair": "SEI/USD",
+      "base_asset": "SEI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.5667725e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SHIBUSD",
+      "pair": "SHIB/USD",
+      "base_asset": "SHIB",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.8051804166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SKHYUSD",
+      "pair": "SKHY/USD",
+      "base_asset": "SKHY",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "4.93995375e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SNDKUSD",
+      "pair": "SNDK/USD",
+      "base_asset": "SNDK",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.8886525e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SNXUSD",
+      "pair": "SNX/USD",
+      "base_asset": "SNX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "5.4585154166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SOLUSD",
+      "pair": "SOL/USD",
+      "base_asset": "SOL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "7.9084125e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SOONUSD",
+      "pair": "SOON/USD",
+      "base_asset": "SOON",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "5.6109225e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SOXLUSD",
+      "pair": "SOXL/USD",
+      "base_asset": "SOXL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-3.13100125e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SOXSUSD",
+      "pair": "SOXS/USD",
+      "base_asset": "SOXS",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.8601375e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SPCXXUSD",
+      "pair": "SPCXX/USD",
+      "base_asset": "SPCXX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.216954166667e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SPKUSD",
+      "pair": "SPK/USD",
+      "base_asset": "SPK",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.000131336125",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SPXUSD",
+      "pair": "SPX/USD",
+      "base_asset": "SPX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "4.129516666667e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SPYXUSD",
+      "pair": "SPYX/USD",
+      "base_asset": "SPYX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.4011891666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_STRKUSD",
+      "pair": "STRK/USD",
+      "base_asset": "STRK",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.000176476570833333",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_STXUSD",
+      "pair": "STX/USD",
+      "base_asset": "STX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.9392266666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SUIUSD",
+      "pair": "SUI/USD",
+      "base_asset": "SUI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-5.1420095833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SUPERUSD",
+      "pair": "SUPER/USD",
+      "base_asset": "SUPER",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-3.1221091666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SUSHIUSD",
+      "pair": "SUSHI/USD",
+      "base_asset": "SUSHI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-2.0814979166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SYNUSD",
+      "pair": "SYN/USD",
+      "base_asset": "SYN",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "0.000118864941666667",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_SYRUPUSD",
+      "pair": "SYRUP/USD",
+      "base_asset": "SYRUP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "4.8609620833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_TAOUSD",
+      "pair": "TAO/USD",
+      "base_asset": "TAO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.0767404166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_TIAUSD",
+      "pair": "TIA/USD",
+      "base_asset": "TIA",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "2.7066416666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_TLMUSD",
+      "pair": "TLM/USD",
+      "base_asset": "TLM",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-9.1351354166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_TRBUSD",
+      "pair": "TRB/USD",
+      "base_asset": "TRB",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "3.8073320833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_TRUMPUSD",
+      "pair": "TRUMP/USD",
+      "base_asset": "TRUMP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.6359583333333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_TRXUSD",
+      "pair": "TRX/USD",
+      "base_asset": "TRX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-4.4398641666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_TSLAXUSD",
+      "pair": "TSLAX/USD",
+      "base_asset": "TSLAX",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "1.9028829166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_TURBOUSD",
+      "pair": "TURBO/USD",
+      "base_asset": "TURBO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "9.52791375e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_UNIUSD",
+      "pair": "UNI/USD",
+      "base_asset": "UNI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.769515e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_US100USD",
+      "pair": "US100/USD",
+      "base_asset": "US100",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-3.968070833333e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_USDCUSD",
+      "pair": "USDC/USD",
+      "base_asset": "USDC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "5.00075e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_USDTUSD",
+      "pair": "USDT/USD",
+      "base_asset": "USDT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-4.5595716666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_VIRTUALUSD",
+      "pair": "VIRTUAL/USD",
+      "base_asset": "VIRTUAL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "3.197341666667e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_WIFUSD",
+      "pair": "WIF/USD",
+      "base_asset": "WIF",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "4.2553791666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_WLDUSD",
+      "pair": "WLD/USD",
+      "base_asset": "WLD",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-6.220715e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_WLFIUSD",
+      "pair": "WLFI/USD",
+      "base_asset": "WLFI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.000184429420833333",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_WTIOILUSD",
+      "pair": "WTIOIL/USD",
+      "base_asset": "WTIOIL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "3.9433308333333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_WUSD",
+      "pair": "W/USD",
+      "base_asset": "W",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "6.6056554166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_XAGUSD",
+      "pair": "XAG/USD",
+      "base_asset": "XAG",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "3.1513975e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_XAUTUSD",
+      "pair": "XAUT/USD",
+      "base_asset": "XAUT",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "9.515629166667e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_XAUUSD",
+      "pair": "XAU/USD",
+      "base_asset": "XAU",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "3.73847375e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_XBTUSD",
+      "pair": "BTC/USD",
+      "base_asset": "BTC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "6.54975e-07",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_XCUUSD",
+      "pair": "XCU/USD",
+      "base_asset": "XCU",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.3784095833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_XLMUSD",
+      "pair": "XLM/USD",
+      "base_asset": "XLM",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.4545966666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_XMRUSD",
+      "pair": "XMR/USD",
+      "base_asset": "XMR",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-7.653066666667e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_XPLUSD",
+      "pair": "XPL/USD",
+      "base_asset": "XPL",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "8.033070833333e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_XRPUSD",
+      "pair": "XRP/USD",
+      "base_asset": "XRP",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-7.20045e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_XTZUSD",
+      "pair": "XTZ/USD",
+      "base_asset": "XTZ",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-0.0001473958875",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_YFIUSD",
+      "pair": "YFI/USD",
+      "base_asset": "YFI",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-4.6515366666667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ZECUSD",
+      "pair": "ZEC/USD",
+      "base_asset": "ZEC",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-3.498875e-06",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ZENUSD",
+      "pair": "ZEN/USD",
+      "base_asset": "ZEN",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-2.4232745833333e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ZIGUSD",
+      "pair": "ZIG/USD",
+      "base_asset": "ZIG",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "0.002154094120833333",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ZKUSD",
+      "pair": "ZK/USD",
+      "base_asset": "ZK",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-9.937765e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    },
+    {
+      "symbol": "PF_ZROUSD",
+      "pair": "ZRO/USD",
+      "base_asset": "ZRO",
+      "quote_asset": "USD",
+      "settle_asset": "USD",
+      "funding_rate": "-1.0238254166667e-05",
+      "funding_timestamp_ms": null,
+      "funding_interval_hours": 1
+    }
+  ]
+}
