@@ -72,6 +72,9 @@ def normalize_volume(pair: dict[str, Any], instrument: dict[str, Any],
             method = "contracts_times_face_value"
     elif exchange == "hyperliquid":
         amount = nonnegative_number(ticker.get("dayNtlVlm"))
+    elif exchange == "kraken":
+        # Flexible futures trade one unit of the base asset per contract.
+        amount = nonnegative_number(ticker.get("volumeQuote"))
     elif exchange == "kucoin":
         # These fields are already included in the active contracts response.
         inverse = pair["settle_asset"] == pair["base_asset"]

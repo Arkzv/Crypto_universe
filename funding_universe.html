@@ -82,6 +82,7 @@ const EXCHANGE_LABELS={
   gate:'Gate',
   htx:'HTX',
   hyperliquid:'Hyperliquid',
+  kraken:'Kraken',
   kucoin:'KuCoin',
   mexc:'MEXC',
   okx:'OKX',
@@ -136,6 +137,13 @@ function futuresTradeUrl(exchange,symbol){
       return 'https://bingx.com/en/perpetual/'+encodeURIComponent(symbol);
     case 'hyperliquid':
       return 'https://app.hyperliquid.xyz/trade/'+encodeURIComponent(symbol);
+    case 'kraken':{
+      // Perpetuals only: PF_XBTUSD trades at futures-btc-usd-perp.
+      const match=/^PF_(.+)USD$/i.exec(symbol);
+      if(!match)return null;
+      const base=match[1].toUpperCase()==='XBT'?'BTC':match[1];
+      return 'https://pro.kraken.com/app/trade/futures-'+encodeURIComponent(base.toLowerCase())+'-usd-perp';
+    }
     case 'mexc':
       return 'https://www.mexc.com/futures/'+encodeURIComponent(symbol);
     default:

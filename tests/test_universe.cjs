@@ -273,6 +273,40 @@ test('funding explorer shows per-contract BingX intervals and perpetual links',a
   assert.equal(table.match(/class="spot-gap"/g).length,1);
 });
 
+test('Kraken spot links use display tickers and its USD futures match USD spot pairs',async()=>{
+  const data={exchanges:['kraken'],pairs:[
+    spot('BTC','USD',[{...venue('kraken',10),symbol:'XBT/USD'}]),
+    spot('DOGE','EUR',[{...venue('kraken',5),symbol:'XDG/EUR'}]),
+    spot('AAPLX','USD',[{...venue('kraken',3),symbol:'AAPLx/USD'}]),
+  ]};
+  const result=await page(data,{
+    'fut_universe_kraken.json':futures('kraken',[{...contract('BTC','USD'),volume_24h:{usdt_volume:70}}]),
+  });
+  assert.ok(result.evaluate('allRows[0]._distHTML').includes('https://pro.kraken.com/app/trade/btc-usd'));
+  assert.ok(result.evaluate('allRows[1]._distHTML').includes('https://pro.kraken.com/app/trade/doge-eur'));
+  // Tokenized stocks have no Kraken Pro page.
+  assert.ok(!result.evaluate('allRows[2]._distHTML').includes('kraken.com'));
+  assert.match(result.evaluate('allRows[0]._futuresHTML'),/Kraken .*70.00 USDT/);
+  assert.match(result.nodes.get('excludeFuturesExchanges').innerHTML,/Kraken/);
+});
+
+test('funding explorer shows hourly Kraken rates with perpetual links',async()=>{
+  const funding=fs.readFileSync(path.join(__dirname,'../funding_universe.html'),'utf8');
+  const result=await page(null,{
+    'fut_funding_rates_kraken.json':{exchange:'kraken',source:{funding_interval_hours:1},pairs:[
+      {...contract('BTC','USD'),symbol:'PF_XBTUSD',funding_rate:'-0.00001'},
+      {...contract('AAPLX','USD'),symbol:'PF_AAPLXUSD',funding_rate:'0.00002'},
+    ]},
+    'spot_universe_kraken.json':{pairs:[spot('BTC','USD',[])]},
+  },null,funding.match(/<script>([\s\S]*?)<\/script>/)[1]);
+  assert.match(result.nodes.get('headRow').innerHTML,/Kraken \(1h\)/);
+  const table=result.nodes.get('tbody').innerHTML;
+  assert.ok(table.includes('https://pro.kraken.com/app/trade/futures-btc-usd-perp'));
+  assert.ok(table.includes('https://pro.kraken.com/app/trade/futures-aaplx-usd-perp'));
+  assert.match(table,/-0.0010%/);
+  assert.equal(table.match(/class="spot-gap"/g).length,1);
+});
+
 function exchangeFilterPage(){
   return page({exchanges:['binance','bitget','bybit'],pairs:[
     spot('BTC','USDT',[venue('bitget'),venue('binance',10),venue('bybit',20)]),

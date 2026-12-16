@@ -33,6 +33,7 @@ from .spot_universe_cryptocom import fetch_exchange_universe as fetch_cryptocom_
 from .spot_universe_gate import fetch_exchange_universe as fetch_gate_universe
 from .spot_universe_htx import fetch_exchange_universe as fetch_htx_universe
 from .spot_universe_hyperliquid import fetch_exchange_universe as fetch_hyperliquid_universe
+from .spot_universe_kraken import fetch_exchange_universe as fetch_kraken_universe
 from .spot_universe_kucoin import fetch_exchange_universe as fetch_kucoin_universe
 from .withdrawal_fee_kucoin import fetch_withdrawal_fees as fetch_kucoin_withdrawal_fees
 from .withdrawal_fee_kucoin import print_summary as print_kucoin_fee_summary
@@ -61,6 +62,7 @@ EXCHANGE_FETCHERS: dict[str, ExchangeFetcher] = {
     "gate": fetch_gate_universe,
     "htx": fetch_htx_universe,
     "hyperliquid": fetch_hyperliquid_universe,
+    "kraken": fetch_kraken_universe,
     "kucoin": fetch_kucoin_universe,
     "mexc": fetch_mexc_universe,
     "okx": fetch_okx_universe,

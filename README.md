@@ -11,7 +11,7 @@ Daily overview of tradable spot crypto pairs and their 24h volume distribution a
 
 
 
-Exchanges: Binance, BingX, Bitfinex, Bitget, Bybit, Coinbase, CoinW, Crypto.com, Gate, HTX, Hyperliquid, KuCoin, MEXC, OKX, Upbit
+Exchanges: Binance, BingX, Bitfinex, Bitget, Bybit, Coinbase, CoinW, Crypto.com, Gate, HTX, Hyperliquid, Kraken, KuCoin, MEXC, OKX, Upbit
 
 BingX is included in the default spot and futures collections. To refresh only
 its files, run `python -m crypto_universe.spot_universe_bingx` and
@@ -29,6 +29,29 @@ the display ticker on other exchanges, e.g. `TRUMPSOL` → `TRUMP`,
 `crypto_universe/bingx.py`. Trading links use native symbols. BingX publishes
 wallet network status only through signed endpoints, so transfer networks
 are unavailable.
+
+Kraken is included in the default spot and futures collections. To refresh
+only its files, run `python -m crypto_universe.spot_universe_kraken` and
+`python -m crypto_universe.fut_universe --exchanges kraken`. The futures command
+also writes hourly rates to `fut_funding_rates_kraken.json` for the Funding
+Rate Explorer. Spot covers crypto pairs and tokenized stocks (xStocks such as
+`AAPLx`) from the public [AssetPairs](https://docs.kraken.com/api/docs/rest-api/get-tradable-asset-pairs)
+and [Ticker](https://docs.kraken.com/api/docs/rest-api/get-ticker-information)
+feeds. Pairs count when their status is `online`, `limit_only` or
+`reduce_only`; `post_only` and `cancel_only` books do not match orders.
+Kraken also lists each xStock as an SPV-issued mirror (`AAPLSPV`) whose ticker
+repeats the xStock's trades, so mirrors are excluded to count volume once.
+Quote volume is the 24h base volume × 24h VWAP. Kraken uses its own codes for
+some assets. The collector maps `XBT` → `BTC` and `XDG` → `DOGE`. It also maps
+codes whose Kraken price matches a different ticker on other exchanges:
+`LUNA` → `LUNC` (Terra Classic), and `ONE` → `CROSS` (ONEchain, formerly
+CROSS, not Harmony). Kraken's `LIT` is Litentry. It trades at a different price
+from both Lighter (`LIT`) and the migrated Heima token (`HEI`), so it is
+listed as `LITENTRY`. See `SPOT_ALIASES` in `crypto_universe/kraken.py`.
+Symbols keep Kraken's codes, e.g. `XBT/USD`. Trading links use Kraken Pro's
+display tickers. xStocks have no Kraken Pro page, so they are not linked.
+Kraken reports wallet status only through signed endpoints, so transfer
+networks are unavailable.
 
 Hyperliquid is included in the default spot and futures collections. To refresh
 only its files without replacing the combined report, run

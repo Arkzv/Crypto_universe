@@ -224,6 +224,7 @@ const EXCHANGE_LABELS={
   gate:'Gate',
   htx:'HTX',
   hyperliquid:'Hyperliquid',
+  kraken:'Kraken',
   kucoin:'KuCoin',
   mexc:'MEXC',
   okx:'OKX',
@@ -315,6 +316,14 @@ function tradeUrl(exchange, baseAsset, quoteAsset, symbol){
         +encodeURIComponent(quote.toLowerCase());
     case 'hyperliquid':
       return 'https://app.hyperliquid.xyz/trade/'+baseEnc+'/'+quoteEnc;
+    case 'kraken':{
+      // Symbols keep Kraken's codes (XBT/USD); Kraken Pro uses display tickers.
+      const [nativeBase,nativeQuote]=String(symbol||base+'/'+quote).split('/');
+      // Tokenized stocks (e.g. AAPLx) have no Kraken Pro trading page.
+      if(!nativeQuote||/[a-z]$/.test(nativeBase))return null;
+      const code=asset=>({XBT:'BTC',XDG:'DOGE'}[asset]||asset).toLowerCase();
+      return 'https://pro.kraken.com/app/trade/'+encodeURIComponent(code(nativeBase))+'-'+encodeURIComponent(code(nativeQuote));
+    }
     case 'kucoin':
       return 'https://www.kucoin.com/trade/'+pairHyphen;
     case 'mexc':

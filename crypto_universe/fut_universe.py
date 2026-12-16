@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlencode
 
-from . import bingx, bitfinex, funding_rates, hyperliquid
+from . import bingx, bitfinex, funding_rates, hyperliquid, kraken
 from .common import (
     coerce_bool,
     fetch_json,
@@ -108,7 +108,7 @@ ENDPOINTS: dict[str, tuple[Endpoint, ...]] = {
 UNSUPPORTED_EXCHANGES = {
     "upbit": "Upbit's public market API covers spot; no futures inventory is available.",
 }
-EXCHANGES = tuple(sorted({*ENDPOINTS, "bingx", "bitfinex", "hyperliquid", "mexc", *UNSUPPORTED_EXCHANGES}))
+EXCHANGES = tuple(sorted({*ENDPOINTS, "bingx", "bitfinex", "hyperliquid", "kraken", "mexc", *UNSUPPORTED_EXCHANGES}))
 
 
 def extract_rows(payload: Any, endpoint: Endpoint) -> list[dict[str, Any]]:
@@ -536,6 +536,62 @@ async def fetch_bingx_universe(timeout_seconds: float) -> dict[str, Any]:
     return payload
 
 
+async def fetch_kraken_universe(timeout_seconds: float) -> dict[str, Any]:
+    instruments_url, tickers_url = kraken.FUTURES_INSTRUMENTS_URL, kraken.FUTURES_TICKERS_URL
+    instruments_raw, tickers_raw = await asyncio.gather(
+        fetch_json(instruments_url, timeout_seconds), fetch_json(tickers_url, timeout_seconds),
+        return_exceptions=True)
+    try:
+        if isinstance(instruments_raw, BaseException):
+            raise instruments_raw
+        rows = kraken.futures_rows(instruments_raw, "instruments")
+    except Exception as exc:
+        return build_payload("kraken", [], status="error", sources=[instruments_url],
+                             errors=[{"url": instruments_url, "message": str(exc)}])
+    # A failed ticker feed leaves contracts listed without volume or funding.
+    volume_errors: list[dict[str, str]] = []
+    tickers: dict[str, dict[str, Any]] = {}
+    try:
+        if isinstance(tickers_raw, BaseException):
+            raise tickers_raw
+        tickers = {row.get("symbol"): row for row in kraken.futures_rows(tickers_raw, "tickers")}
+    except Exception as exc:
+        volume_errors.append({"url": tickers_url, "message": str(exc)})
+
+    pairs: list[dict[str, Any]] = []
+    errors: list[dict[str, str]] = []
+    seen: set[str] = set()
+    duplicates = 0
+    for row in rows:
+        try:
+            pair = kraken.normalize_futures_contract(row)
+        except ValueError as exc:
+            errors.append({"url": instruments_url, "message": str(exc)})
+            continue
+        if pair["symbol"] in seen:
+            duplicates += 1
+            continue
+        seen.add(pair["symbol"])
+        ticker = tickers.get(pair["symbol"], {})
+        pair["volume_24h"] = normalize_volume(pair, row, ticker)
+        if pair["contract_type"] == "PERPETUAL":
+            # relativeFundingRate is the hourly rate as a fraction of the index
+            # price; fundingRate is the same rate in USD per contract.
+            pair["ticker_24h"] = {
+                "funding_rate": string_or_none(ticker.get("relativeFundingRate")),
+                "predicted_funding_rate": string_or_none(ticker.get("relativeFundingRatePrediction")),
+                "funding_interval_hours": 1,
+            }
+        pairs.append(pair)
+
+    status = ("partial" if pairs else "error") if errors else "ok"
+    payload = build_payload("kraken", pairs, status=status, sources=[instruments_url], errors=errors,
+                            duplicates=duplicates)
+    payload["source"]["ticker_urls"] = [tickers_url]
+    payload["volume_errors"] = volume_errors
+    return payload
+
+
 async def fetch_exchange_universe(exchange: str, timeout_seconds: float = 20.0) -> dict[str, Any]:
     if exchange == "bingx":
         return await fetch_bingx_universe(timeout_seconds)
@@ -543,6 +599,8 @@ async def fetch_exchange_universe(exchange: str, timeout_seconds: float = 20.0) 
         return await fetch_bitfinex_universe(timeout_seconds)
     if exchange == "hyperliquid":
         return await fetch_hyperliquid_universe(timeout_seconds)
+    if exchange == "kraken":
+        return await fetch_kraken_universe(timeout_seconds)
     if exchange in UNSUPPORTED_EXCHANGES:
         payload = build_payload(exchange, [], status="unsupported")
         payload["reason"] = UNSUPPORTED_EXCHANGES[exchange]
@@ -620,6 +678,15 @@ def write_universes(payloads: list[dict[str, Any]], out_dir: Path, indent: int =
             funding = funding_rates.build_funding_rates_payload(
                 payload, status=status,
                 source={**payload["source"], "funding_rate_source": "premiumIndex.lastFundingRate"},
+            )
+        elif exchange == "kraken":
+            ticker_failed = any(e["url"] in payload["source"]["ticker_urls"] for e in payload.get("volume_errors", []))
+            # Dated futures have no funding; keep only perpetuals in the explorer.
+            perpetuals = {**payload, "pairs": [p for p in payload["pairs"] if p["contract_type"] == "PERPETUAL"]}
+            funding = funding_rates.build_funding_rates_payload(
+                perpetuals, status="error" if ticker_failed else payload["collection_status"],
+                source={**payload["source"], "funding_rate_source": "tickers.relativeFundingRate",
+                        "funding_interval_hours": 1},
             )
         elif exchange == "hyperliquid":
             funding = funding_rates.build_funding_rates_payload(

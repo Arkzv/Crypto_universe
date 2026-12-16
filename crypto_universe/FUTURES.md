@@ -51,6 +51,18 @@ mostly 8h or 4h, some 1h. `fut_funding_rates_bingx.json` stores the predicted
 `funding_interval_hours` and `next_funding_time_ms`. The Funding Rate Explorer
 shows both when you hover over a rate. Coin-M rows have no interval field.
 
+Kraken Futures lists USD flexible futures: perpetuals (`PF_`) and dated
+futures (`FF_`), including tokenized stocks, equities, forex and commodities.
+Contracts are multi-collateral and settle in USD. Pairs use the instrument's
+`base` field, which already shows display tickers (`PF_XBTUSD` → `BTC/USD`),
+except `LUNA2`, which is mapped to `LUNA`. Each contract trades one unit of
+the base asset, and 24h turnover comes from `volumeQuote` in USD. Funding is
+paid hourly. `fut_funding_rates_kraken.json` stores each perpetual's current
+`relativeFundingRate`, the hourly rate as a fraction of the index price, with
+`funding_interval_hours` = 1. The ticker's absolute `fundingRate` is the same
+rate in USD per contract. The predicted rate for the next hour is kept in the
+futures snapshot as `ticker_24h.predicted_funding_rate`.
+
 The inventories contain perpetual and dated futures where exposed by the
 public APIs below; spot instruments and options are excluded. Coinbase coverage
 is the Global Derivatives perpetual and dated futures inventory. Exchange status describes
@@ -77,6 +89,7 @@ currencies come from the instrument fields. See Coinbase's
 | Gate | USDT, BTC, USD1 perpetuals; USDT delivery, all offset pages | `status` = `trading`, no delisting or pre-market; delivery contracts must be unexpired and not delisting | [Contracts](https://www.gate.com/docs/developers/apiv4/en/futures/) |
 | HTX | Linear swaps/futures, inverse swaps, coin delivery | `contract_status` = 1 | [Contract info](https://huobiapi.github.io/docs/usdt_swap/v1/en/#get-contract-info) |
 | Hyperliquid | Native and builder-deployed perpetuals | Listed with `isDelisted` absent or false | [Perpetuals Info API](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals) |
+| Kraken | Flexible perpetual and dated futures | `tradeable` = `true`, not `suspended` or expired; `is_tradable` also needs `postOnly` = `false` | [Instruments](https://docs.kraken.com/api/docs/futures-api/trading/get-instruments) |
 | KuCoin | Active futures inventory | `status` = `Open`, normal market stage | [Symbols](https://www.kucoin.com/docs-new/rest/futures-trading/market-data/get-all-symbols) |
 | MEXC | Contract inventory | `state` = 0, `type` = 1, not pre-market | [Contract detail](https://www.mexc.com/api-docs/futures/market-endpoints/get-contract-info) |
 | OKX | Swaps and dated futures | `state` = `live` | [Instruments](https://www.okx.com/docs-v5/en/#public-data-rest-api-get-instruments) |
@@ -96,7 +109,7 @@ sort last in both directions. Totals use unrounded values and carry forward
 estimate and partial coverage indicators.
 
 - Binance linear, BingX USDT-M, Bitget, Bybit linear, Coinbase, Crypto.com, Gate, HTX linear,
-  KuCoin linear and MEXC linear use reported turnover. KuCoin already supplies
+  Kraken, KuCoin linear and MEXC linear use reported turnover. KuCoin already supplies
   it in the active contracts response. Coinbase book summaries are requested
   by settlement currency.
 - Bybit and KuCoin inverse markets report quote units in their volume fields.
