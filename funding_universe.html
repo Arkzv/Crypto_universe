@@ -72,6 +72,7 @@ td:nth-child(1){color:#888;text-align:right;width:50px}
 <script>
 const EXCHANGE_LABELS={
   binance:'Binance',
+  bingx:'BingX',
   bitfinex:'Bitfinex',
   bitget:'Bitget',
   bybit:'Bybit',
@@ -131,6 +132,8 @@ function spotUrl(exchange){
 function futuresTradeUrl(exchange,symbol){
   if(!symbol)return null;
   switch(exchange){
+    case 'bingx':
+      return 'https://bingx.com/en/perpetual/'+encodeURIComponent(symbol);
     case 'hyperliquid':
       return 'https://app.hyperliquid.xyz/trade/'+encodeURIComponent(symbol);
     case 'mexc':
@@ -208,6 +211,8 @@ function buildRows(payloads,spotPairsByExchange){
         symbol:pair.symbol||'',
         funding_rate:rate,
         funding_timestamp_ms:pair.funding_timestamp_ms??null,
+        next_funding_time_ms:pair.next_funding_time_ms??null,
+        funding_interval_hours:pair.funding_interval_hours??null,
         spot_available:spotPairsByExchange[exchange] ? spotPairsByExchange[exchange].has(key) : null
       };
       if(row.base_asset==='')row.base_asset=pair.base_asset||'';
@@ -271,6 +276,8 @@ function renderTable(){
       const title=cell
         ? (cell.symbol
           +(cell.funding_timestamp_ms?' | '+formatTimestamp(cell.funding_timestamp_ms):'')
+          +(cell.funding_interval_hours?' | '+cell.funding_interval_hours+'h interval':'')
+          +(cell.next_funding_time_ms?' | Next funding '+formatTimestamp(cell.next_funding_time_ms):'')
           +(cell.spot_available===false?' | No spot pair on this exchange':''))
         : '';
       const rateHtml=href

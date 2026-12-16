@@ -34,17 +34,20 @@ def build_funding_rates_payload(futures_payload: dict[str, Any], *, source: dict
         else:
             zero_count += 1
 
-        tradable_pairs.append(
-            {
-                "symbol": pair["symbol"],
-                "pair": pair["pair"],
-                "base_asset": pair["base_asset"],
-                "quote_asset": pair["quote_asset"],
-                "settle_asset": pair.get("settle_asset"),
-                "funding_rate": funding_rate,
-                "funding_timestamp_ms": funding_timestamp_ms,
-            }
-        )
+        row = {
+            "symbol": pair["symbol"],
+            "pair": pair["pair"],
+            "base_asset": pair["base_asset"],
+            "quote_asset": pair["quote_asset"],
+            "settle_asset": pair.get("settle_asset"),
+            "funding_rate": funding_rate,
+            "funding_timestamp_ms": funding_timestamp_ms,
+        }
+        # Exchanges with per-contract schedules report them with each rate.
+        for key in ("next_funding_time_ms", "funding_interval_hours"):
+            if isinstance(ticker, dict) and ticker.get(key) is not None:
+                row[key] = ticker[key]
+        tradable_pairs.append(row)
 
     tradable_pairs.sort(key=lambda item: item["symbol"])
     summary = futures_payload.get("summary", {})

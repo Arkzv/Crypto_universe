@@ -20,6 +20,7 @@ from .common import (
     write_json,
 )
 from .spot_universe_binance import fetch_exchange_universe as fetch_binance_universe
+from .spot_universe_bingx import fetch_exchange_universe as fetch_bingx_universe
 from .spot_universe_bitfinex import fetch_exchange_universe as fetch_bitfinex_universe
 from .spot_universe_bitget import COINS_URL as BITGET_COINS_URL, fetch_exchange_universe as fetch_bitget_universe
 from .transfer_networks import collect_transfer_networks
@@ -50,6 +51,7 @@ ExchangeFetcher = Callable[[float], Awaitable[dict[str, Any]]]
 
 EXCHANGE_FETCHERS: dict[str, ExchangeFetcher] = {
     "binance": fetch_binance_universe,
+    "bingx": fetch_bingx_universe,
     "bitfinex": fetch_bitfinex_universe,
     "bitget": fetch_bitget_universe,
     "bybit": fetch_bybit_universe,

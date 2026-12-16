@@ -43,7 +43,11 @@ def normalize_volume(pair: dict[str, Any], instrument: dict[str, Any],
     if exchange == "binance" and market == "inverse":
         amount = scaled(ticker.get("volume"), instrument.get("contractSize"))
         method = "contracts_times_face_value"
-    elif exchange in {"binance", "bitget"}:
+    elif exchange == "bingx" and market == "coinm":
+        # Coin-M volume counts contracts, each worth minTradeValue USD (100 for BTC, otherwise 10).
+        amount = scaled(ticker.get("volume"), instrument.get("minTradeValue"))
+        method = "contracts_times_face_value"
+    elif exchange in {"binance", "bingx", "bitget"}:
         amount = nonnegative_number(ticker.get("quoteVolume"))
         if exchange == "bitget" and amount is None:
             amount, currency = nonnegative_number(ticker.get("usdtVolume")), "USDT"

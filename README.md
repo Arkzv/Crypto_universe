@@ -11,7 +11,24 @@ Daily overview of tradable spot crypto pairs and their 24h volume distribution a
 
 
 
-Exchanges: Binance, Bitfinex, Bitget, Bybit, Coinbase, CoinW, Crypto.com, Gate, HTX, Hyperliquid, KuCoin, MEXC, OKX, Upbit
+Exchanges: Binance, BingX, Bitfinex, Bitget, Bybit, Coinbase, CoinW, Crypto.com, Gate, HTX, Hyperliquid, KuCoin, MEXC, OKX, Upbit
+
+BingX is included in the default spot and futures collections. To refresh only
+its files, run `python -m crypto_universe.spot_universe_bingx` and
+`python -m crypto_universe.fut_universe --exchanges bingx`. The futures command
+also writes `fut_funding_rates_bingx.json` for the Funding Rate Explorer.
+Spot covers markets with `status` = 1 from the public
+[symbols](https://bingx-api.github.io/docs/) and 24h ticker feeds,
+excluding `TEST*` markets. API buy and sell permissions are stored in
+`flags`, since some markets accept app orders only. BingX labels some assets
+with internal codes, such as `TRUMPSOL` and `MONAD`. Its app shows display
+tickers, but some name a different asset: `CROSS` appears as `ONE`, and
+`SPORTFUN` as `FUN`. The collector maps only codes whose BingX price matches
+the display ticker on other exchanges, e.g. `TRUMPSOL` → `TRUMP`,
+`MONAD` → `MON`, `LIGHTER` → `LIT`. See `ASSET_ALIASES` in
+`crypto_universe/bingx.py`. Trading links use native symbols. BingX publishes
+wallet network status only through signed endpoints, so transfer networks
+are unavailable.
 
 Hyperliquid is included in the default spot and futures collections. To refresh
 only its files without replacing the combined report, run

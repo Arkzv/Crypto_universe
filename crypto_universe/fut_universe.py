@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlencode
 
-from . import bitfinex, funding_rates, hyperliquid
+from . import bingx, bitfinex, funding_rates, hyperliquid
 from .common import (
     coerce_bool,
     fetch_json,
@@ -108,7 +108,7 @@ ENDPOINTS: dict[str, tuple[Endpoint, ...]] = {
 UNSUPPORTED_EXCHANGES = {
     "upbit": "Upbit's public market API covers spot; no futures inventory is available.",
 }
-EXCHANGES = tuple(sorted({*ENDPOINTS, "bitfinex", "hyperliquid", "mexc", *UNSUPPORTED_EXCHANGES}))
+EXCHANGES = tuple(sorted({*ENDPOINTS, "bingx", "bitfinex", "hyperliquid", "mexc", *UNSUPPORTED_EXCHANGES}))
 
 
 def extract_rows(payload: Any, endpoint: Endpoint) -> list[dict[str, Any]]:
@@ -479,7 +479,66 @@ async def fetch_hyperliquid_universe(timeout_seconds: float) -> dict[str, Any]:
     return payload
 
 
+async def fetch_bingx_universe(timeout_seconds: float) -> dict[str, Any]:
+    # The coin-margined contract list rejects requests without a timestamp.
+    stamp = urlencode({"timestamp": int(time.time() * 1000)})
+    markets = (
+        ("perpetual", bingx.SWAP_CONTRACTS_URL, bingx.SWAP_TICKERS_URL, bingx.SWAP_FUNDING_URL),
+        ("coinm", f"{bingx.COINM_CONTRACTS_URL}?{stamp}", bingx.COINM_TICKERS_URL, bingx.COINM_FUNDING_URL),
+    )
+    urls = [url for _, *market_urls in markets for url in market_urls]
+    results = iter(await asyncio.gather(*(fetch_json(url, timeout_seconds) for url in urls),
+                                        return_exceptions=True))
+    pairs: list[dict[str, Any]] = []
+    errors: list[dict[str, str]] = []
+    # Failed ticker and funding feeds leave contracts listed without those values.
+    volume_errors: list[dict[str, str]] = []
+    seen: set[str] = set()
+    duplicates = 0
+    for market, contracts_url, tickers_url, funding_url in markets:
+        responses = {}
+        for url, failures in ((contracts_url, errors), (tickers_url, volume_errors), (funding_url, volume_errors)):
+            result = next(results)
+            try:
+                if isinstance(result, BaseException):
+                    raise result
+                responses[url] = bingx.response_data(result)
+            except Exception as exc:
+                failures.append({"url": url, "message": str(exc)})
+        if contracts_url not in responses:
+            continue
+        tickers, funding = ({row.get("symbol"): row for row in responses.get(url, [])}
+                            for url in (tickers_url, funding_url))
+        for row in responses[contracts_url]:
+            try:
+                pair = bingx.normalize_perp(row, market)
+            except ValueError as exc:
+                errors.append({"url": contracts_url, "message": str(exc)})
+                continue
+            if pair["symbol"] in seen:
+                duplicates += 1
+                continue
+            seen.add(pair["symbol"])
+            pair["volume_24h"] = normalize_volume(pair, row, tickers.get(pair["symbol"], {}))
+            rate = funding.get(pair["symbol"], {})
+            pair["ticker_24h"] = {
+                "funding_rate": string_or_none(rate.get("lastFundingRate")),
+                "next_funding_time_ms": int_or_none(rate.get("nextFundingTime")),
+                "funding_interval_hours": int_or_none(rate.get("fundingIntervalHours")),
+            }
+            pairs.append(pair)
+
+    status = ("partial" if pairs else "error") if errors else "ok"
+    payload = build_payload("bingx", pairs, status=status, errors=errors, duplicates=duplicates,
+                            sources=[bingx.SWAP_CONTRACTS_URL, bingx.COINM_CONTRACTS_URL])
+    payload["source"].update(ticker_urls=[m[2] for m in markets], funding_urls=[m[3] for m in markets])
+    payload["volume_errors"] = volume_errors
+    return payload
+
+
 async def fetch_exchange_universe(exchange: str, timeout_seconds: float = 20.0) -> dict[str, Any]:
+    if exchange == "bingx":
+        return await fetch_bingx_universe(timeout_seconds)
     if exchange == "bitfinex":
         return await fetch_bitfinex_universe(timeout_seconds)
     if exchange == "hyperliquid":
@@ -554,6 +613,14 @@ def write_universes(payloads: list[dict[str, Any]], out_dir: Path, indent: int =
             print(f"  {error.get('url', exchange)}: {error['message']}")
         if exchange == "mexc":
             funding = fut_universe_mexc.build_funding_rates_payload(payload)
+        elif exchange == "bingx":
+            funding_urls = payload["source"]["funding_urls"]
+            failed = sum(e["url"] in funding_urls for e in payload.get("volume_errors", []))
+            status = ("partial" if failed < len(funding_urls) else "error") if failed else payload["collection_status"]
+            funding = funding_rates.build_funding_rates_payload(
+                payload, status=status,
+                source={**payload["source"], "funding_rate_source": "premiumIndex.lastFundingRate"},
+            )
         elif exchange == "hyperliquid":
             funding = funding_rates.build_funding_rates_payload(
                 payload, status=payload["collection_status"],

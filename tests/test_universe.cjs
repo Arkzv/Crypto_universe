@@ -233,6 +233,46 @@ test('funding explorer loads hourly Hyperliquid rates and preserves native perp 
   assert.equal(table.match(/class="spot-gap"/g).length,1);
 });
 
+test('BingX spot links use native symbols and its perps feed the futures filter',async()=>{
+  const data={exchanges:['bingx','bybit'],pairs:[
+    spot('BTC','USDT',[{...venue('bingx',10),symbol:'BTC-USDT'},venue('bybit',20)]),
+    spot('TRUMP','USDT',[{...venue('bingx',5),symbol:'TRUMPSOL-USDT'}]),
+  ]};
+  const result=await page(data,{
+    'fut_universe_bingx.json':futures('bingx',[
+      {...contract('TRUMP','USDT'),volume_24h:{usdt_volume:40}},contract('BTC','USD'),
+    ]),
+    'fut_universe_bybit.json':futures('bybit',[]),
+  });
+  assert.ok(result.evaluate('allRows[0]._distHTML').includes('https://bingx.com/en/spot/BTCUSDT'));
+  assert.ok(result.evaluate('allRows[1]._distHTML').includes('https://bingx.com/en/spot/TRUMPSOLUSDT'));
+  assert.match(result.evaluate('allRows[0]._distHTML'),/>BingX<\/a>/);
+  assert.match(result.evaluate('allRows[1]._futuresHTML'),/BingX .*40.00 USDT/);
+  assert.equal(result.evaluate('allRows[0]._futuresHTML'),'—');
+  assert.match(result.nodes.get('excludeFuturesExchanges').innerHTML,/BingX/);
+  selectExchange(result,'excludeFutures','bingx');
+  assert.deepEqual(shownPairs(result),['BTC/USDT']);
+});
+
+test('funding explorer shows per-contract BingX intervals and perpetual links',async()=>{
+  const funding=fs.readFileSync(path.join(__dirname,'../funding_universe.html'),'utf8');
+  const result=await page(null,{
+    'fut_funding_rates_bingx.json':{exchange:'bingx',source:{},pairs:[
+      {...contract('TRUMP','USDT'),symbol:'TRUMPSOL-USDT',funding_rate:'-0.00002',
+        funding_interval_hours:4,next_funding_time_ms:Date.UTC(2026,11,16,12)},
+      {...contract('BTC','USD'),symbol:'BTC-USD',funding_rate:'0.00005'},
+    ]},
+    'spot_universe_bingx.json':{pairs:[spot('TRUMP','USDT',[])]},
+  },null,funding.match(/<script>([\s\S]*?)<\/script>/)[1]);
+  assert.match(result.nodes.get('headRow').innerHTML,/>BingX</);
+  const table=result.nodes.get('tbody').innerHTML;
+  assert.ok(table.includes('https://bingx.com/en/perpetual/TRUMPSOL-USDT'));
+  assert.ok(table.includes('https://bingx.com/en/perpetual/BTC-USD'));
+  assert.ok(table.includes('TRUMPSOL-USDT | 4h interval | Next funding 2026-12-16T12:00:00.000Z'));
+  assert.match(table,/-0.0020%/);
+  assert.equal(table.match(/class="spot-gap"/g).length,1);
+});
+
 function exchangeFilterPage(){
   return page({exchanges:['binance','bitget','bybit'],pairs:[
     spot('BTC','USDT',[venue('bitget'),venue('binance',10),venue('bybit',20)]),

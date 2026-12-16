@@ -38,6 +38,19 @@ position, including delisted rows. The collector takes 24h turnover from
 from `funding` to `fut_funding_rates_hyperliquid.json` for tradable contracts.
 The Funding Rate Explorer displays rates for the exchange’s own interval.
 
+BingX’s USDT-M list covers USDT- and USDC-margined perpetuals; the collector
+also reads coin-margined `-USD` perpetuals, which settle in the base asset. Its
+TradFi perps use internal codes such as `NCSKTSLA2USD` (stocks), `NCFXEUR2USD`
+(forex), `NCCOGOLD2USD` (commodities) and `NCSISP5002USD` (indices). Their pairs
+use BingX’s display ticker, e.g. `TSLA/USDT`, `EURUSD/USDT` and `XAU/USDT` from
+`GOLD(XAU)`. Stocks that share a crypto ticker keep BingX’s `US` suffix, such as
+`AMDUS`. Crypto contracts use the same asset aliases as BingX spot (see the
+README). Native symbols are kept for links. BingX intervals differ by contract,
+mostly 8h or 4h, some 1h. `fut_funding_rates_bingx.json` stores the predicted
+`lastFundingRate` from `premiumIndex` with each contract’s
+`funding_interval_hours` and `next_funding_time_ms`. The Funding Rate Explorer
+shows both when you hover over a rate. Coin-M rows have no interval field.
+
 The inventories contain perpetual and dated futures where exposed by the
 public APIs below; spot instruments and options are excluded. Coinbase coverage
 is the Global Derivatives perpetual and dated futures inventory. Exchange status describes
@@ -54,6 +67,7 @@ currencies come from the instrument fields. See Coinbase's
 | Exchange | Markets queried | Active status | API reference |
 | --- | --- | --- | --- |
 | Binance | USD-M and coin-M | `status` or `contractStatus` = `TRADING` | [Exchange information](https://developers.binance.com/docs/derivatives/usds-margined-futures/market-data/rest-api/Exchange-Information) |
+| BingX | USDT-M (USDT and USDC margin) and coin-M perpetuals | `status` = 1; `is_tradable` also needs `apiStateOpen` = `true` | [API docs](https://bingx-api.github.io/docs/) |
 | Bitfinex | Public perpetual inventory | Listed in `pub:list:pair:futures`, excluding paper trading; platform status = 1 | [Configurations](https://docs.bitfinex.com/reference/rest-public-conf), [Platform status](https://docs.bitfinex.com/reference/rest-public-platform-status) |
 | Bitget | USDT, USDC, coin futures | `symbolStatus` = `normal` or `restrictedAPI` | [Contract config](https://www.bitget.com/docs/catalog/classic-contract-market/classic-contract-market) |
 | Bybit | Linear and inverse, all cursor pages | `status` = `Trading`, not pre-listing | [Instruments info](https://bybit-exchange.github.io/docs/v5/market/instrument) |
@@ -81,13 +95,15 @@ volume order. The column header sorts pairs by this total. Missing volumes
 sort last in both directions. Totals use unrounded values and carry forward
 estimate and partial coverage indicators.
 
-- Binance linear, Bitget, Bybit linear, Coinbase, Crypto.com, Gate, HTX linear,
+- Binance linear, BingX USDT-M, Bitget, Bybit linear, Coinbase, Crypto.com, Gate, HTX linear,
   KuCoin linear and MEXC linear use reported turnover. KuCoin already supplies
   it in the active contracts response. Coinbase book summaries are requested
   by settlement currency.
 - Bybit and KuCoin inverse markets report quote units in their volume fields.
   For Binance, HTX, MEXC and OKX inverse contracts, multiply the contract count
-  by the face value in the quote currency.
+  by the face value in the quote currency. BingX coin-M tickers report
+  contracts in `volume` and coins in `quoteVolume`; the face value is
+  `minTradeValue` (100 USD for BTC, 10 USD otherwise).
 - Bitfinex, CoinW and linear OKX report base volume. The page marks estimates
   using the last trade price with **≈**.
 
@@ -106,7 +122,8 @@ the number covers only the contracts with a known USDT value.
 Each normalized contract has `flags.is_active` for the exchange list and
 `flags.is_tradable` for API trading. MEXC's existing API permission requirement
 and funding-rate output are retained. Bitget's `restrictedAPI` status can be
-active on the exchange while disallowing API trading. Missing or unrecognized
+active on the exchange while disallowing API trading. The same applies to
+BingX contracts with `apiStateOpen` = `false`. Missing or unrecognized
 statuses do not qualify as active.
 
 Each snapshot includes its timestamp and a `collection_status`:
