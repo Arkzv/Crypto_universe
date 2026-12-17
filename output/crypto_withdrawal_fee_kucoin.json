@@ -2,14 +2,14 @@
   "schema_version": 1,
   "data_type": "withdrawal_fees",
   "exchange": "kucoin",
-  "generated_at": "2026-12-16T14:09:12+00:00",
+  "generated_at": "2026-12-17T11:08:28+00:00",
   "source": {
     "currencies_url": "https://api.kucoin.com/api/v3/currencies"
   },
   "summary": {
     "total_currency_rows": 2302,
     "currencies_with_chains": 2205,
-    "total_chains": 2527,
+    "total_chains": 2526,
     "skipped_rows": 97
   },
   "currencies": [
@@ -1386,7 +1386,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "uakt"
         }
@@ -11198,7 +11198,7 @@
         {
           "chain_id": "eth",
           "chain_name": "ERC20",
-          "withdrawal_min_fee": "20",
+          "withdrawal_min_fee": "22",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "40",
           "is_withdraw_enabled": true,
@@ -16925,8 +16925,8 @@
           "withdrawal_min_fee": "5",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "uinit"
         }
       ]
@@ -18382,9 +18382,9 @@
         {
           "chain_id": "eth",
           "chain_name": "ERC20",
-          "withdrawal_min_fee": "6",
+          "withdrawal_min_fee": "17",
           "withdraw_fee_rate": "0",
-          "withdrawal_min_size": "12",
+          "withdrawal_min_size": "30",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x118b70df4f06fa5678e7d543e6066e028c8ea0c0"
@@ -21446,8 +21446,8 @@
           "withdrawal_min_fee": "0.1722",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "0.3444",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": null
         }
       ]
@@ -23055,7 +23055,7 @@
     {
       "currency": "NAORIS",
       "name": "NAORIS",
-      "full_name": "Naoris Protocol",
+      "full_name": "NaoX Protocol",
       "chains": [
         {
           "chain_id": "eth",
@@ -23353,7 +23353,7 @@
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "21.703744",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x863f08a3d3b14fbd3d42ffd061d0e290f7dbc538"
         }
       ]
@@ -24286,7 +24286,7 @@
           "withdrawal_min_fee": "3",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "6",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "0xf2b51cc1850fed939658317a22d73d3482767591"
         },
@@ -25400,9 +25400,9 @@
         {
           "chain_id": "btc",
           "chain_name": "BTC",
-          "withdrawal_min_fee": "1.7",
+          "withdrawal_min_fee": "1",
           "withdraw_fee_rate": "0",
-          "withdrawal_min_size": "3.4",
+          "withdrawal_min_size": "3",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "ordi"
@@ -26595,9 +26595,9 @@
         {
           "chain_id": "eth",
           "chain_name": "ERC20",
-          "withdrawal_min_fee": "133.6055",
+          "withdrawal_min_fee": "480",
           "withdraw_fee_rate": "0",
-          "withdrawal_min_size": "267.211",
+          "withdrawal_min_size": "900",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x3429d03c6f7521aec737a0bbf2e5ddcef2c3ae31"
@@ -33505,9 +33505,9 @@
         {
           "chain_id": "eth",
           "chain_name": "ERC20",
-          "withdrawal_min_fee": "15.243903",
+          "withdrawal_min_fee": "17",
           "withdraw_fee_rate": "0",
-          "withdrawal_min_size": "30.487806",
+          "withdrawal_min_size": "30",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x643c4e15d7d62ad0abec4a9bd4b001aa3ef52d66"
@@ -34277,23 +34277,13 @@
       "full_name": "Telos",
       "chains": [
         {
-          "chain_id": "tlosevm",
-          "chain_name": "TELOS(EVM)",
-          "withdrawal_min_fee": "35",
-          "withdraw_fee_rate": "0",
-          "withdrawal_min_size": "70",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
-          "contract_address": null
-        },
-        {
           "chain_id": "bsc",
           "chain_name": "BEP20",
           "withdrawal_min_fee": "50",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "100",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x193f4a4a6ea24102f49b931deeeb931f6e32405d"
         },
         {
@@ -34303,7 +34293,7 @@
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "72",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x193f4a4a6ea24102f49b931deeeb931f6e32405d"
         },
         {
@@ -34313,7 +34303,7 @@
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "70",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "eosio.token"
         }
       ]
@@ -37017,7 +37007,7 @@
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "3",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x4cf53e07e940e35a5c9ecb781af40cea0682b081"
         }
       ]
@@ -39969,8 +39959,8 @@
           "withdrawal_min_fee": "0.005",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "0.01",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": null
         }
       ]
