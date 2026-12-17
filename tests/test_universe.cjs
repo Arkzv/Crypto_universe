@@ -860,6 +860,35 @@ test('exchange tooltip uses the base and venue, keeps trade links, and distingui
   }
 });
 
+test('exchange tooltip shows withdrawal fees in the base asset and marks missing fees',async()=>{
+  const data={pairs:[spot('FIGHT','USDT',[venue('mexc'),venue('okx')])],
+    transfer_networks:{
+      mexc:{as_of:spotDate,assets:{FIGHT:{
+        'BNB Smart Chain(BEP20)':{deposit:true,withdraw:true,withdraw_fee:'100'},
+        Big:{deposit:true,withdraw:true,withdraw_fee:'1891252955.08'},
+        Rate:{deposit:true,withdraw:true,withdraw_fee:'1.6',withdraw_fee_rate:'0.002'},
+        Bounded:{deposit:true,withdraw:false,withdraw_fee_rate:'0.035',withdraw_fee_min:'10',withdraw_fee_max:'150'},
+        Range:{deposit:true,withdraw:true,withdraw_fee_min:'1',withdraw_fee_max:'5'},
+        Missing:{deposit:true,withdraw:true},
+        Quoted:{deposit:true,withdraw:true,withdraw_fee:'0.0004',withdraw_fee_estimate:true},
+      }}},
+      okx:{as_of:spotDate,assets:{FIGHT:{ERC20:{deposit:true,withdraw:true}}}},
+    }};
+  const result=await page(data);
+  const html=result.evaluate("networkTipHTML('mexc','FIGHT')");
+  assert.match(html,/<th scope="col">Withdrawal fee<\/th>/);
+  assert.match(html,/BNB Smart Chain\(BEP20\)<\/td>.*?<td class="fee">100 FIGHT<\/td>/);
+  assert.match(html,/<td class="fee">1,891,252,955.08 FIGHT<\/td>/);
+  assert.match(html,/title="% of the withdrawn amount">1.6 FIGHT \+ 0.2%<\/td>/);
+  assert.match(html,/>3.5% \(min 10, max 150 FIGHT\)<\/td>/);
+  assert.match(html,/>1–5 FIGHT<\/td>/);
+  assert.match(html,/title="Quoted at withdrawal time">≈ 0.0004 FIGHT<\/td>/);
+  assert.match(html,/Missing<\/td>(<td>.*?<\/td>){2}<td class="fee"><span class="unreported"/);
+  const okx=result.evaluate("networkTipHTML('okx','FIGHT')");
+  assert.doesNotMatch(okx,/<th scope="col">Withdrawal fee/);
+  assert.match(okx,/<p>Withdrawal fees unavailable<\/p>/);
+});
+
 test('futures sum active perpetual and dated turnover by venue and exact pair, separately from spot',async()=>{
   const data={exchanges:['binance','bybit','okx'],pairs:[spot('BTC','USDT',[venue('bybit',99)])]};
   const btc=(symbol,usdt_volume,quote='USDT',active=true)=>({

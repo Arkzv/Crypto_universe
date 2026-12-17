@@ -166,6 +166,22 @@ flags, so only a coin-wide suspension confirms a direction is closed on every
 network. [Coinbase currencies](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/currencies/get-all-known-currencies)
 and [CoinW transfer flags](https://www.coinw.com/api-doc/en/spot-trading/market/get-coin-deposits-withdrawal-limits).
 
+The same tooltip shows each network's withdrawal fee in units of the base
+asset, e.g. `100 FIGHT` for FIGHT on MEXC's BNB Smart Chain route. Routes store
+it as `withdraw_fee` in `transfer_networks`. Some exchanges charge a percentage
+of the withdrawn amount instead or in addition, stored as `withdraw_fee_rate`
+(`0.002` = 0.2%). `withdraw_fee_min` and `withdraw_fee_max` bound percentage
+fees: KuCoin's flat fee becomes the minimum when its rate applies, and HTX
+reports bounds directly. Bybit and Bitget add their rate to the flat fee, as
+for tokens with transfer taxes. Fees come from Binance, Bitfinex, Bitget,
+Crypto.com and HTX public currency feeds and from the Bybit, KuCoin and MEXC
+withdrawal fee snapshots; Bybit and MEXC need the read-only keys described in
+`crypto_universe/BYBIT_WITHDRAWAL_FEES.md` and `MEXC_WITHDRAWAL_FEES.md`.
+Crypto.com re-quotes some fees when a withdrawal is placed; these are marked
+`withdraw_fee_estimate` and shown with **≈**. A **?** means that route's fee
+is unreported. Coinbase, CoinW, Gate, OKX and Upbit publish no withdrawal fees
+in their public feeds, so their tooltips say fees are unavailable.
+
 Run `python -m crypto_universe` to refresh spot data, futures inventories, and
 withdrawal fees. The collector saves `output/fut_universe_<exchange>.json` for
 each requested exchange and includes those files in its automatic output commit

@@ -1,9 +1,10 @@
-"""Per-exchange deposit and withdrawal status for the bases in the spot universe."""
+"""Per-exchange deposit and withdrawal status and fees for the bases in the spot universe."""
 
 from __future__ import annotations
 
 import asyncio
 from collections import Counter, defaultdict
+from decimal import Decimal, InvalidOperation
 
 from . import bitfinex
 from .common import fetch_json, generated_at_utc, normalize_text, transfer_enabled
@@ -13,7 +14,8 @@ from .spot_universe_bitget import extract_data_list as bitget_coins
 PUBLIC_URLS = {
     "binance": "https://www.binance.com/bapi/capital/v1/public/capital/getNetworkCoinAll",
     "bitfinex": (f"{bitfinex.API_URL}/conf/pub:info:tx:status,pub:map:tx:method,pub:map:currency:sym,"
-                 "pub:map:currency:pool,pub:map:tx:method:currency,pub:map:currency:label"),
+                 "pub:map:currency:pool,pub:map:tx:method:currency,pub:map:currency:label,"
+                 "pub:map:currency:tx:fee"),
     "bitget": BITGET_URL,
     "coinbase": "https://api.exchange.coinbase.com/currencies",
     "coinw": "https://api.coinw.com/api/v1/public?command=returnCurrencies",
@@ -25,6 +27,42 @@ PUBLIC_URLS = {
 }
 
 
+FEE_KEYS = ("withdraw_fee", "withdraw_fee_rate", "withdraw_fee_min", "withdraw_fee_max", "withdraw_fee_estimate")
+
+
+def fee_amount(value):
+    """Return a plain decimal string for a non-negative reported amount, else None."""
+    if value is None or isinstance(value, bool):
+        return None
+    try:
+        amount = Decimal(str(value).strip())
+    except InvalidOperation:
+        return None
+    if not amount.is_finite() or amount < 0:
+        return None
+    return format(abs(amount).normalize(), "f")
+
+
+def withdrawal_fee(fixed=None, rate=None, minimum=None, maximum=None, estimate=False):
+    """Describe a withdrawal fee in base-asset units.
+
+    ``fixed`` is a flat fee. ``rate`` is a fraction of the withdrawn amount (0.002 = 0.2%),
+    charged on top of any flat fee; ``minimum`` and ``maximum`` bound a rate-based fee.
+    ``estimate`` marks a reference amount that the exchange re-quotes at withdrawal time.
+    """
+    rate = fee_amount(rate)
+    fee = {
+        "withdraw_fee": fee_amount(fixed),
+        "withdraw_fee_rate": None if rate == "0" else rate,
+        "withdraw_fee_min": fee_amount(minimum),
+        "withdraw_fee_max": fee_amount(maximum),
+    }
+    fee = {key: value for key, value in fee.items() if value is not None}
+    if fee and estimate:
+        fee["withdraw_fee_estimate"] = True
+    return fee or None
+
+
 def response_data(payload, success_code):
     if str(payload.get("code")) != success_code:
         raise ValueError(f"unexpected currency response code {payload.get('code')!r}")
@@ -32,6 +70,8 @@ def response_data(payload, success_code):
 
 
 def fee_networks(payload):
+    # KuCoin's flat fee is the minimum charge when a rate applies; Bybit adds its rate to the flat fee.
+    min_with_rate = payload.get("exchange") == "kucoin"
     for coin in payload["currencies"]:
         chains = coin["chains"]
         names = Counter(c.get("network") or c.get("chain_name") for c in chains)
@@ -40,16 +80,24 @@ def fee_networks(payload):
             if name and names[name] > 1 and chain.get("chain_id"):
                 name = f"{name} ({chain['chain_id']})"
             name = name or chain.get("chain_id")
-            yield coin["currency"], name, chain.get("is_deposit_enabled"), chain.get("is_withdraw_enabled")
+            flat, rate = chain.get("withdrawal_min_fee"), chain.get("withdraw_fee_rate")
+            if min_with_rate and withdrawal_fee(rate=rate):
+                fee = withdrawal_fee(rate=rate, minimum=flat)
+            else:
+                fee = withdrawal_fee(flat, rate)
+            yield coin["currency"], name, chain.get("is_deposit_enabled"), chain.get("is_withdraw_enabled"), fee
 
 
 def bitfinex_networks(payload):
-    statuses, methods, symbols, protocols, route_codes, labels = bitfinex.extract_config(payload, 6)
+    statuses, methods, symbols, protocols, route_codes, labels, fee_rows = bitfinex.extract_config(payload, 7)
     flags = {method: (deposit, withdraw) for method, deposit, withdraw, *_ in statuses}
     aliases = bitfinex.currency_map(symbols)
     underlying = bitfinex.currency_map(protocols)
     codes = dict(route_codes)
     names = dict(labels)
+    # Fees are keyed by currency, or by route code for multi-chain assets (UST via TETHERUSE -> USE).
+    fees = {row[0]: row[1][1] for row in fee_rows
+            if isinstance(row, list) and len(row) == 2 and isinstance(row[1], list) and len(row[1]) == 2}
     for method, currencies in methods:
         if method == "WIRE":
             continue
@@ -61,7 +109,9 @@ def bitfinex_networks(payload):
                 code = native[0]
                 label_code = underlying.get(code, code) if code == coin else code
                 network = names.get(label_code, label_code)
-            yield aliases.get(coin, coin), network, *flags.get(method, (None, None))
+            fee_code = coin if coin in fees or len(native) != 1 else native[0]
+            yield (aliases.get(coin, coin), network, *flags.get(method, (None, None)),
+                   withdrawal_fee(fees.get(fee_code)))
 
 
 def public_networks(exchange, payload):
@@ -71,16 +121,21 @@ def public_networks(exchange, payload):
         for coin in response_data(payload, "000000"):
             for chain in coin.get("networkList") or []:
                 yield (coin["coin"], chain.get("name") or chain["network"],
-                       chain.get("depositEnable"), chain.get("withdrawEnable"))
+                       chain.get("depositEnable"), chain.get("withdrawEnable"),
+                       withdrawal_fee(chain.get("withdrawFee")))
     elif exchange == "bitget":
         for coin in bitget_coins(payload):
             for chain in coin.get("chains") or []:
-                yield coin["coin"], chain["chain"], chain.get("rechargeable"), chain.get("withdrawable")
+                # extraWithdrawFee is a rate on top of the flat fee, e.g. for taxed tokens.
+                yield (coin["coin"], chain["chain"], chain.get("rechargeable"), chain.get("withdrawable"),
+                       withdrawal_fee(chain.get("withdrawFee"), chain.get("extraWithdrawFee")))
     elif exchange == "cryptocom":
         for coin, data in response_data(payload, "0")["symbols"].items():
             for chain in data["networks"]:
                 yield (coin, chain.get("networkDisplayName") or chain["network"],
-                       chain.get("deposit_open"), chain.get("withdraw_open"))
+                       chain.get("deposit_open"), chain.get("withdraw_open"),
+                       withdrawal_fee(chain.get("withdrawalFees"),
+                                      estimate=chain.get("require_quoted_withdrawal_fee") is True))
     elif exchange == "gate":
         enabled = {True: False, False: True}
         for coin in payload:
@@ -92,7 +147,8 @@ def public_networks(exchange, payload):
         for coin in response_data(payload, "200"):
             for chain in coin.get("chains") or []:
                 yield (coin["currency"], chain.get("displayName") or chain["chain"],
-                       enabled.get(chain.get("depositStatus")), enabled.get(chain.get("withdrawStatus")))
+                       enabled.get(chain.get("depositStatus")), enabled.get(chain.get("withdrawStatus")),
+                       htx_fee(chain))
     elif exchange == "okx":
         for coin in payload:
             symbol = coin["symbol"]
@@ -121,6 +177,18 @@ def public_networks(exchange, payload):
                 yield coin["symbol"], name, deposit, withdraw
 
 
+def htx_fee(chain):
+    kind = chain.get("withdrawFeeType")
+    if kind == "fixed":
+        return withdrawal_fee(chain.get("transactFeeWithdraw"))
+    if kind in ("ratio", "circulated"):
+        # A ratio fee may be bounded; a circulated fee varies within the range.
+        return withdrawal_fee(rate=chain.get("transactFeeRateWithdraw") if kind == "ratio" else None,
+                              minimum=chain.get("minTransactFeeWithdraw"),
+                              maximum=chain.get("maxTransactFeeWithdraw"))
+    return None
+
+
 async def okx_currencies(timeout):
     rows = []
     seen = set()
@@ -140,18 +208,22 @@ async def okx_currencies(timeout):
 
 
 def index_networks(rows, bases):
+    """Index (currency, network, deposit, withdraw[, fee]) rows by base and network."""
     assets = {}
-    for currency, network, deposit, withdraw in rows:
+    for currency, network, deposit, withdraw, *fee in rows:
         base = normalize_text(currency)
         if base not in bases or not isinstance(network, str) or not network.strip():
             continue
         routes = assets.setdefault(base, {})
         flags = {"deposit": transfer_enabled(deposit), "withdraw": transfer_enabled(withdraw)}
+        fee = (fee[0] if fee else None) or {}
         name = network.strip()
         if name in routes:
             # Conflicting observations for an indistinguishable route are unknown.
             flags = {k: v if routes[name][k] == v else None for k, v in flags.items()}
-        routes[name] = flags
+            previous = {k: routes[name][k] for k in FEE_KEYS if k in routes[name]}
+            fee = {} if fee and previous and fee != previous else fee or previous
+        routes[name] = {**flags, **fee}
     return {base: dict(sorted(routes.items())) for base, routes in sorted(assets.items())}
 
 

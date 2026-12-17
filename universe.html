@@ -101,7 +101,7 @@ th[data-col="dist"]{cursor:default}
 .venue:hover{background:#ffffff0d}
 .venue .nm{color:#5b9cf5;text-decoration:none}
 .venue .nm:hover,.venue .nm:focus-visible{text-decoration:underline}
-.network-tip{position:fixed;z-index:10;width:max-content;max-width:min(23rem,calc(100vw - 16px));max-height:min(20rem,48vh);overflow:auto;overscroll-behavior:contain;padding:8px 10px;background:#23262f;border:1px solid #495163;border-radius:6px;box-shadow:0 4px 14px #0006;font-size:12px;line-height:1.4}
+.network-tip{position:fixed;z-index:10;width:max-content;max-width:min(28rem,calc(100vw - 16px));max-height:min(20rem,48vh);overflow:auto;overscroll-behavior:contain;padding:8px 10px;background:#23262f;border:1px solid #495163;border-radius:6px;box-shadow:0 4px 14px #0006;font-size:12px;line-height:1.4}
 .network-tip strong{display:block;color:#e3e9f4}
 .network-tip small{color:#aab3c3;font-size:10px}
 .network-tip table{margin-top:5px;width:100%}
@@ -109,6 +109,8 @@ th[data-col="dist"]{cursor:default}
 .network-tip th{position:sticky;top:-8px;background:#23262f;color:#b9c3d4;font-size:11px}
 .network-tip :is(th,td):first-child{text-align:left;padding-left:0;width:auto;color:inherit;white-space:normal;overflow-wrap:anywhere}
 .network-tip td:last-child{white-space:nowrap}
+.network-tip td:first-child{min-width:6rem}
+.network-tip td.fee{text-align:right;white-space:normal;font-variant-numeric:tabular-nums}
 .network-tip .yes{color:#8bd5a6}
 .network-tip .no{color:#ff979d}
 .network-tip .unreported,.network-tip p{color:#acb3c1}
@@ -170,7 +172,7 @@ th[data-col="dist"]{cursor:default}
 </section>
 <div class="stats" id="stats"></div>
 <div class="legend">Choose a USDT volume exchange to display and sort its volume, highest first. Click the column header to reverse the order. Missing volumes show &mdash; and sort last.</div>
-<div class="legend">Hover or focus an exchange name for the base asset’s transfer networks. ✓ enabled · ✕ disabled · ? unreported. <span class="transfer-badge deposit">D</span> deposit restricted <span class="transfer-badge withdraw">W</span> withdrawal restricted</div>
+<div class="legend">Hover or focus an exchange name for the base asset’s transfer networks and withdrawal fees, in units of that asset (≈ re-quoted at withdrawal). ✓ enabled · ✕ disabled · ? unreported. <span class="transfer-badge deposit">D</span> deposit restricted <span class="transfer-badge withdraw">W</span> withdrawal restricted</div>
 <div class="legend">Exchange filters and availability use active markets at the snapshot time, including zero-volume pairs.</div>
 <div class="legend">BOS (bps) estimates the bid–offer spread from one snapshot. — means no valid two-sided quote.</div>
 <div class="legend">Futures exchanges are ranked by 24h USDT volume. Click the header to sort pairs by total futures volume. ≈ uses the last price · Partial means coverage is incomplete · — means volume unavailable.</div>
@@ -398,6 +400,38 @@ function networkStatusIcon(value){
   return '<span class="unreported" role="img" aria-label="Unreported">?</span>';
 }
 
+const FEE_KEYS=['withdraw_fee','withdraw_fee_rate','withdraw_fee_min','withdraw_fee_max'];
+
+function feeAmount(value){
+  const text=String(value);
+  return /^\d+(\.\d+)?$/.test(text)?text.replace(/^\d+/,digits=>digits.replace(/\B(?=(\d{3})+$)/g,',')):text;
+}
+
+// Fees are in the base asset. A rate is a fraction of the withdrawn amount, added to any flat fee.
+function withdrawalFeeText(flags,base){
+  const unit=' '+base;
+  const fixed=flags?.withdraw_fee,rate=flags?.withdraw_fee_rate,min=flags?.withdraw_fee_min,max=flags?.withdraw_fee_max;
+  if(rate!=null){
+    const bounds=[min!=null?'min '+feeAmount(min):'',max!=null?'max '+feeAmount(max):''].filter(Boolean);
+    return (fixed!=null?feeAmount(fixed)+unit+' + ':'')+parseFloat((Number(rate)*100).toPrecision(6))+'%'
+      +(bounds.length?' ('+bounds.join(', ')+unit+')':'');
+  }
+  if(fixed!=null)return feeAmount(fixed)+unit;
+  if(min!=null&&max!=null)return feeAmount(min)+'–'+feeAmount(max)+unit;
+  if(min!=null)return 'min '+feeAmount(min)+unit;
+  if(max!=null)return 'max '+feeAmount(max)+unit;
+  return null;
+}
+
+function withdrawalFeeCell(flags,base){
+  const text=withdrawalFeeText(flags,base);
+  if(text===null)return '<td class="fee">'+networkStatusIcon(null)+'</td>';
+  const estimate=flags.withdraw_fee_estimate===true;
+  const hints=[flags.withdraw_fee_rate!=null?'% of the withdrawn amount':'',estimate?'Quoted at withdrawal time':''];
+  const hint=hints.filter(Boolean).join('. ');
+  return '<td class="fee"'+(hint?' title="'+hint+'"':'')+'>'+(estimate?'≈ ':'')+escapeHtml(text)+'</td>';
+}
+
 function networkTipHTML(exchange,base){
   const source=transferNetworks[exchange];
   const routes=Object.entries(source?.assets?.[base]||{}).sort(([a],[b])=>a.localeCompare(b));
@@ -405,10 +439,12 @@ function networkTipHTML(exchange,base){
   if(!routes.length)return heading+'<p>Network data unavailable</p>';
   const date=new Date(source.as_of);
   const stamp=Number.isFinite(date.getTime())?'<small>'+date.toISOString().slice(0,16).replace('T',' ')+' UTC</small>':'';
+  const fees=routes.some(([,flags])=>FEE_KEYS.some(key=>flags?.[key]!=null));
   return heading+stamp+'<table><thead><tr><th scope="col">Network</th><th scope="col">Deposit</th>'
-    +'<th scope="col">Withdraw</th></tr></thead><tbody>'
+    +'<th scope="col">Withdraw</th>'+(fees?'<th scope="col">Withdrawal fee</th>':'')+'</tr></thead><tbody>'
     +routes.map(([name,flags])=>'<tr><td>'+escapeHtml(name)+'</td><td>'+networkStatusIcon(flags?.deposit)
-      +'</td><td>'+networkStatusIcon(flags?.withdraw)+'</td></tr>').join('')+'</tbody></table>';
+      +'</td><td>'+networkStatusIcon(flags?.withdraw)+'</td>'+(fees?withdrawalFeeCell(flags,base):'')+'</tr>').join('')
+    +'</tbody></table>'+(fees?'':'<p>Withdrawal fees unavailable</p>');
 }
 
 function closeNetworkTip(){
