@@ -2,14 +2,14 @@
   "schema_version": 1,
   "data_type": "withdrawal_fees",
   "exchange": "kucoin",
-  "generated_at": "2026-12-18T09:50:16+00:00",
+  "generated_at": "2026-12-18T11:23:17+00:00",
   "source": {
     "currencies_url": "https://api.kucoin.com/api/v3/currencies"
   },
   "summary": {
-    "total_currency_rows": 2303,
-    "currencies_with_chains": 2206,
-    "total_chains": 2527,
+    "total_currency_rows": 2304,
+    "currencies_with_chains": 2207,
+    "total_chains": 2528,
     "skipped_rows": 97
   },
   "currencies": [
@@ -438,6 +438,23 @@
           "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xc27a719105a987b4c34116223cae8bd8f4b5def4"
+        }
+      ]
+    },
+    {
+      "currency": "ACENEW",
+      "name": "ACENEW",
+      "full_name": "Fusionist",
+      "chains": [
+        {
+          "chain_id": "bsc",
+          "chain_name": "BEP20",
+          "withdrawal_min_fee": "0",
+          "withdraw_fee_rate": null,
+          "withdrawal_min_size": "0",
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
+          "contract_address": "0xaa1487fad055c96ba211182e451eec0648e79910"
         }
       ]
     },
@@ -14983,8 +15000,8 @@
           "withdrawal_min_fee": "8",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "16",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": null
         }
       ]
@@ -27241,7 +27258,7 @@
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "14889.5128",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0xa3cfb853339b77f385b994799b015cb04b208fe6"
         }
       ]
@@ -32075,9 +32092,9 @@
         {
           "chain_id": "sol",
           "chain_name": "SOL",
-          "withdrawal_min_fee": "0.001",
+          "withdrawal_min_fee": "0.01",
           "withdraw_fee_rate": "0",
-          "withdrawal_min_size": "0.002",
+          "withdrawal_min_size": "0.1",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W"

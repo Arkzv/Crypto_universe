@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T09:52:26+00:00",
-  "spot_generated_at": "2026-12-18T09:50:38+00:00",
+  "generated_at": "2026-12-18T11:25:27+00:00",
+  "spot_generated_at": "2026-12-18T11:23:43+00:00",
   "collection_status": "partial",
   "errors": [
     "EVM pool listing: HTTP Error 500: Internal Server Error"
@@ -1032,6 +1032,10 @@
     },
     "ARDR": {
       "status": "unresolved",
+      "pool_ids": []
+    },
+    "AREA": {
+      "status": "unsupported",
       "pool_ids": []
     },
     "ARG": {
@@ -4380,7 +4384,7 @@
       "pool_ids": []
     },
     "CUDIS": {
-      "status": "error",
+      "status": "unresolved",
       "pool_ids": []
     },
     "CVAULTCORE": {
@@ -10500,8 +10504,12 @@
       "pool_ids": []
     },
     "POWER": {
-      "status": "error",
-      "pool_ids": []
+      "status": "partial",
+      "pool_ids": [
+        "56:0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
+        "56:0xd7c00b30b43d6a279f0e898ba37b7bb2ee4f7a8b9496d55cf008468acd96ac9f",
+        "56:0x45260bf8e46d251aa9a857ad3b0e8822ba21dfe4"
+      ]
     },
     "POWR": {
       "status": "unresolved",
@@ -10726,8 +10734,8 @@
     "PYUSD": {
       "status": "partial",
       "pool_ids": [
-        "8000001001:GkHA145UisxDroyugJqh5hZq5g1FBLCmDwH8q4NQFaRL",
         "8000001001:7g7jvFvYuTFJgdQzMq3V16ZWgSjoY2aEXstSkfMndhZS",
+        "8000001001:GkHA145UisxDroyugJqh5hZq5g1FBLCmDwH8q4NQFaRL",
         "8000001001:9xrtw5ZPV1gZwVm2WzZZKygctUt8Vt4vnwQ62DRiuLzq"
       ],
       "checked_networks": [
@@ -24222,6 +24230,7 @@
     "SKR": {
       "status": "ok",
       "pool_ids": [
+        "8000001001:DyVJF1A3C6uDarg6sGjxCynYt5ENwRAyiaYwXKMoFVau",
         "8000001001:8AbFJQXjBVYqoZjSyi1XfV7eX9mcmT4hWxcdGzmtwXnQ"
       ],
       "checked_networks": [
@@ -24502,41 +24511,42 @@
         "8000001001:4WbZ1HKeRqDNbtftbage6cqNnzTXL7nRBokY4wZTffwv",
         "8000001001:4DRwovSL7X4gWN94CrZQrDvgY2ytdMveWDHQU6LEGWg3",
         "8000001001:CLYniVN83ZnFL6EAmwwtVViCsvjqdZGfqst8fQPT3fpz",
-        "8000001001:4Z4zdfKGWuT2SzoJHqazNf1PYPmE4HHr6ZDAff2vkYn2",
         "8000001001:4VRU7Tg89GpzmCbSqf2bUN4WX8ycKQ9MdWCd4oGDEiBf",
+        "8000001001:4Z4zdfKGWuT2SzoJHqazNf1PYPmE4HHr6ZDAff2vkYn2",
         "8000001001:21xzJuNiW7pikhcYRp9WSUVQvE21CsVJSrTS6fm8r3iu",
         "8000001001:8VXj6uz61v8yAu7m9pVEYNYjJwjK7WfFbRCs3YyXY6Bb",
         "8000001001:G6poaZR1MnvKvm4P1wMoqPyuokQbBTVXtWjqfRcWXHU9",
         "8000001001:fEcraMALcKnajiM8haLrZx1qAnvAXeMH7ocuPAYcgRY",
         "8000001001:Hgj59JRW4Qc6b34h5TvnZEDVktTg4m2wF9BgfshtHTRB",
-        "8000001001:8h7povQuZLYK25CESQwLswW6f3r5gF9FAHBDVHzyD8xY",
         "8000001001:8tpmZEtYup1UEXNqaKoXWE5eiK7yqxh9cGfh76YeCtuC",
+        "8000001001:8h7povQuZLYK25CESQwLswW6f3r5gF9FAHBDVHzyD8xY",
         "8000001001:3WKm6bWJAsJCG7K9Qtkp5TKCwtSc7rj1NPzkNtR2jC4e",
+        "8000001001:Eqfw7zRGSZkCRsPFFJhdAAFmEiCqrzQ6zvmCYPntpQ2E",
         "8000001001:4PvKXcESQCumQxmyQ9b5hiZ4tt4yAKuvVsooKzSXEgGm",
         "8000001001:6hCfcsZoFjY9s6MEcnQ5QWKgSFy4DPsEXffjvdyMEAr3",
         "8000001001:69hWrXYnZUaeWk87Stui2HpVtSoTVRhyvV1x9Q1h8vxY",
-        "8000001001:6QbVDjJCePXfM4XY5duetP73hQmFL7Q3vPYk6MgXdqtN",
         "8000001001:PetcxhQomv82z1sGqrbhWiG3F6LKtukDxiBMPbqNz8B",
+        "8000001001:6QbVDjJCePXfM4XY5duetP73hQmFL7Q3vPYk6MgXdqtN",
         "8000001001:2T9c9i9dmjrvx6HziBT5xyM6DsFposYeYrHbeFiyrUzX",
         "8000001001:CZaEM2u7khbja7reUQbCuHnfrsh1e6KBahQsvWCKR1dz",
         "8000001001:ECiDvrsCuPx5qe5N2WWWeczExPaaLFzBdCKNjPYpptJ4",
         "8000001001:CHhMAT5e8iJ9WBxdfKig3FZoA8Ajp8Zs4aY8ETgVqFPb",
         "8000001001:4yTQ8Z4wCp6y7ca5ZkPBZ6haNLfXPUXjzVzbnvvqbQcn",
-        "8000001001:7nJUTTtgA2DUePmsPjKKDbJSGV4jVkR1g47oRtnUyjKb",
         "8000001001:HvR1zQfA98YKT4qAnRvvhJkTTyzr9YZ9NshKVN71GVr2",
         "8000001001:hZSXjPRoWmMnbup756nsoasfNCFizkFybWHCvyYr1FR",
-        "8000001001:8W7Zf7JEzVaekYEXvrgZdQoFwJXkdpNmUUX8FvWqF2XH",
+        "8000001001:7nJUTTtgA2DUePmsPjKKDbJSGV4jVkR1g47oRtnUyjKb",
         "8000001001:4mJiwZFdjeHMHCdJf5WBD3GjbUoDKpeAn3QqwhcyN6z2",
         "8000001001:FHMPCT46miY7sKno1DDDoCJLZTZgh2ikZfr6EuZrCdAJ",
+        "8000001001:HpuMubGLJFcZTWGMgLdopfNgcyxbs1rhP5bVgwfWkmeu",
         "8000001001:EYF6xVtA8EGqjFdx5bgc3i6jMmyr8t6rXMTyqbyvKaW3",
         "8000001001:H774bSrRtD5QzJ18pV9y5PxSmWVU1i6Y4FZWZVu1adiF",
-        "8000001001:HpuMubGLJFcZTWGMgLdopfNgcyxbs1rhP5bVgwfWkmeu",
+        "8000001001:8W7Zf7JEzVaekYEXvrgZdQoFwJXkdpNmUUX8FvWqF2XH",
         "8000001001:7DYHBVJNBSu3pZZkSt6Sdq3rbGuCQH2MJAuHqVY6oG2Q",
-        "8000001001:3G9tjpSVvaKDVwgjJyEcChtD3Uj6qVxs6Z8fNPDiUNNV",
         "8000001001:AsjjCtYGQTg6ARhHVsxrF8wXonSo49TQV8q9fMWp4MVJ",
+        "8000001001:3G9tjpSVvaKDVwgjJyEcChtD3Uj6qVxs6Z8fNPDiUNNV",
         "8000001001:Cva1HNXyyd1CjKrxDaAY9UkJfo5DTAzvRRfzqzXgvGSP",
-        "8000001001:5P6FbAyyoV5oYdksuqJUR8peTMy2RZu7kncCdwvb5a76",
         "8000001001:EqNzMLPJaYA1vN65foWEfvzufu9c3SW3zN3kx46ponBR",
+        "8000001001:5P6FbAyyoV5oYdksuqJUR8peTMy2RZu7kncCdwvb5a76",
         "8000001001:GZp6RZrRhQocBgtogRf8YWx8PQHbh39LMtveAXs6tqyb",
         "8000001001:zCfKyN7EDdpvQHfHZnjPkXSvv3thcFU7ABaGjjurgxF",
         "8000001001:BsasTH4sNqmHzxh5TNByB1LqrdUVWnuti4iauKtn2haV",
@@ -25666,6 +25676,10 @@
       "status": "error",
       "pool_ids": []
     },
+    "TRUSTSWAP": {
+      "status": "error",
+      "pool_ids": []
+    },
     "TRUTH": {
       "status": "unsupported",
       "pool_ids": []
@@ -26191,9 +26205,9 @@
         "1:0xf1657e004da2c8808bd4aecbe61486f1c373fe44",
         "56:0x2bb2d84c4686999b231ac5f783b6db5c3df29a78",
         "56:0x29f9148a8518e327e8677ba21c3fa3a55dd1e6bc",
-        "8000001001:J734vwZxCrrFLhGxwkZdFo3537snbYtLbkvtM15HkETr",
         "56:0xb652630648cd0f98b9977c3b15d0bd693cf5f84f",
         "42161:0xd5d1f85e65ce58a4782852f4a845b1d6ca71f1a2",
+        "8000001001:J734vwZxCrrFLhGxwkZdFo3537snbYtLbkvtM15HkETr",
         "56:0x8dd7c0bd568bf519b17d49fffd91aa464fb0a958",
         "56:0x007ec643c7cc33a70c083fc305c283dd009c8b94",
         "1:0x11a6713b702817db0aa0964d1afee4e641319732",
@@ -26235,11 +26249,11 @@
         "8000001001:9nNFpeunPGfqJS6uFpb7Z7WVxVVVnfHfrhDu1AsWLFTP",
         "8000001001:7g7jvFvYuTFJgdQzMq3V16ZWgSjoY2aEXstSkfMndhZS",
         "8000001001:GuaLthm8FCmMymqL1UHaeFmSaszC8jsqguhoXkNLM8Sd",
-        "8000001001:CTEAv2N8jFzZvVRAPxK9AxJp83cEFyMpbDA4iRNckbva",
         "8000001001:4yTQ8Z4wCp6y7ca5ZkPBZ6haNLfXPUXjzVzbnvvqbQcn",
+        "8000001001:CTEAv2N8jFzZvVRAPxK9AxJp83cEFyMpbDA4iRNckbva",
         "8000001001:EVPU8XTSVb8oQYvYHoiEE4uXsPy7eqwyvRPiX9v1d33v",
-        "8000001001:7ENJsaWAy4PRs24NYd1WqUdY3DWi43rHvyZXhCjEiNWE",
         "8000001001:6VPNpKZYdoJrderpyRth8zrPC55udMVe53kFgTLht7aN",
+        "8000001001:7ENJsaWAy4PRs24NYd1WqUdY3DWi43rHvyZXhCjEiNWE",
         "8000001001:GMLz8Rpu3GH7tMVKyGMhUnkCoGPd7rQX1GV8J838CEDP",
         "8000001001:DYyTX2wU6ANArJnCZrZ7xrKiBsiEmp9yfKJrAd1Piq6g",
         "8000001001:77WRPLVPK5Vx4pPRimwQiqFiBViFvus8vRupP2yig29L",
@@ -26247,6 +26261,7 @@
         "8000001001:3M5vVLykKgNMr5FXucLKkRiyE5uq2msEfvD2haYH1rhw",
         "8000001001:BkQGEMhH3Ni6uvLruogDSe7PK9L3s2fQHTZtY3Jmnptr",
         "8000001001:48spnHBocKV39FCTHiTuxfowUYDLvqvvqQcWsZU6x8sQ",
+        "8000001001:DyVJF1A3C6uDarg6sGjxCynYt5ENwRAyiaYwXKMoFVau",
         "8000001001:Fz93aT92XayG2BHau7WuPFZ1JmwZ279Hws1T2BaEN832"
       ],
       "checked_networks": [
@@ -26459,10 +26474,10 @@
         "56:0x32c51041f3d7a66ac14aba7485444efb6e15efe1",
         "56:0x4f3126d5de26413abdcf6948943fb9d0847d9818",
         "56:0x45260bf8e46d251aa9a857ad3b0e8822ba21dfe4",
+        "8000001001:4sC7TFsmHodm4sfFFBcKXKbL1K2V5pav52zAiokufnQy",
         "56:0x915caebb8c213a47e2532b248e6565a659fcf6d0",
         "56:0xcc2bffaec373a6004bb6ccc8a62cdd66061f7c6a",
         "56:0xf9452bb9b8b119dc08094b8b3b191bc88e94b319",
-        "8000001001:4sC7TFsmHodm4sfFFBcKXKbL1K2V5pav52zAiokufnQy",
         "56:0xde66f1b24002c1d743ad1ef13cd4b2474295a6f6",
         "56:0x8563572a9604f246b7f8835ecfc5e2a0ff9a68b5",
         "56:0x06a64f26fdfd75d0955d6d871bbfb036c4a417cf",
@@ -26845,7 +26860,6 @@
         "56:0x2df0e4a328e2f6a88ea3e6d08745cb16291a4c41",
         "56:0xc3a743b3a5a41727b87d65bd4b555126cac17d33",
         "56:0x749e2cff6164f2d1e7545094305b1ef5fcbdeab5",
-        "8000001001:22HUWiJaTNph96KQTKZVy2wg8KzfCems5nyW7E5H5J6w",
         "56:0x96c08b74d99046a3f8e144fc8360adbbce5c3e83",
         "56:0xbc483af06dd1cf2841f4375c9c05e7a1bb2692cd",
         "56:0x0fb2f4765a9c718e30a1b419279bac4bd4e27cc0",
@@ -26856,6 +26870,7 @@
         "56:0xf7a66e5dc762c6406ca52baa08dd27203a9628f0",
         "56:0x6b5871218a52cb5c1758a4956197e68e03fa67f8",
         "56:0x733a82a3a1257257241d09e581e38d505101d6b3",
+        "8000001001:22HUWiJaTNph96KQTKZVy2wg8KzfCems5nyW7E5H5J6w",
         "1:0x6ca298d2983ab03aa1da7679389d955a4efee15c",
         "56:0x4423d4c29e0207f9dc8330b70667c81299c145ee",
         "56:0xf15cea7ca945a71cf0808a592498ae704e6a95fa",
@@ -27016,17 +27031,17 @@
         "56:0x29f23c6d2ada5b3ec40bfb8336cbfb07af8561f6",
         "56:0xd3ceda5db7ce1f9bd7cc4e6a90398e8b313a7ffd84cf89d4cf19e0428ee04f12",
         "56:0x5faf30e8ef6bba8fc84b74b40ee01aaf8c1898ba",
-        "8000001001:CswgRRrExvwQCrt5Q5QPYAfkf4ksezkEPACcsDbSpuYC",
         "56:0xa60d8e17fddc8c1dcef80d4f236ccb206ca9c8e9",
         "56:0xb3a91cf5a1c0e22b26adba2dbbb726e790a579fd",
         "56:0xea22e212c727f2d8c95060c09d62cb2e4601c1d9",
-        "8000001001:5455YeNwDtgXrAhWZjE4epAbuKVpbGH2yhUrqJ4EYGMw",
         "56:0x2f74ad2c64be7dc07c9f51e9d338ecb7c1ee0b18",
+        "8000001001:CswgRRrExvwQCrt5Q5QPYAfkf4ksezkEPACcsDbSpuYC",
         "56:0xf69760e797a7ccb8dde867ced92c32ee92b9e78b",
         "56:0x2c8ae22be343b430f1f1ea2dc975e973d24d14c2",
         "56:0x4dd1474bb3281a56f52b6beee66f7478617bfb0e",
         "56:0x54f81e577c9c3d22b8e49a127a8e2e47e9360f11",
         "56:0xfaba9f685d9e36f4fa049cbedc91a8cd5c27bdb8f701c09783ccea701b637d82",
+        "8000001001:5455YeNwDtgXrAhWZjE4epAbuKVpbGH2yhUrqJ4EYGMw",
         "56:0x2cee7239921be4f46023d5f7311db17d80589002",
         "56:0x2955e33bb120714abf11ace2766e614e6e5955b2",
         "56:0x5aa69a664b10a6c3685b1c81840affc9b4d66103",
@@ -27123,12 +27138,12 @@
         "8000001001:2b9DtfAL3i61b1LWfwqQpuArg1Wg89ums5nY6kHM7usg",
         "8000001001:3Tj8wdQZt8FrQ3vzVzcJ3prjV5ED3GPkYSceDQTCDvCo",
         "8000001001:5N7aA479N7Xp6NVEnZzEP5D9vvDg42L1HekgZcr8mvra",
-        "8000001001:6j9sdsJLc9FxnNZVpspjDqCZxeKLszx6gYX4Xrzpow1b",
         "8000001001:4D2Tazy9hy1MaBmzNyyV3JY8z6VF48JiHXGdWuVgtv33",
+        "8000001001:6j9sdsJLc9FxnNZVpspjDqCZxeKLszx6gYX4Xrzpow1b",
         "8000001001:4gZyvhbU2SpZN6WC6Yw73zwnsi61HEVpZqqjRivbiHAV",
-        "8000001001:7QHiB19FZmwDwsYe2xj4pDXKH9qy66UDcXgax5bjhGS2",
-        "8000001001:DxpA2qSKNgsSwisGZpZ2zxhFdmBwB8NUz8pFMajfMgv9",
         "8000001001:9xrtw5ZPV1gZwVm2WzZZKygctUt8Vt4vnwQ62DRiuLzq",
+        "8000001001:DxpA2qSKNgsSwisGZpZ2zxhFdmBwB8NUz8pFMajfMgv9",
+        "8000001001:7QHiB19FZmwDwsYe2xj4pDXKH9qy66UDcXgax5bjhGS2",
         "8000001001:93mnMSder8YXAex1CQPVexpgryrThJ5GfoxmHg2iSZeV",
         "8000001001:4txdfNePu1L4k3onmKQHoU3AVLPbriQRH1PjxJzPKhj4"
       ],
@@ -27749,8 +27764,8 @@
       "status": "partial",
       "pool_ids": [
         "8000001001:FHMPCT46miY7sKno1DDDoCJLZTZgh2ikZfr6EuZrCdAJ",
-        "8000001001:DYyTX2wU6ANArJnCZrZ7xrKiBsiEmp9yfKJrAd1Piq6g",
         "8000001001:DxpA2qSKNgsSwisGZpZ2zxhFdmBwB8NUz8pFMajfMgv9",
+        "8000001001:DYyTX2wU6ANArJnCZrZ7xrKiBsiEmp9yfKJrAd1Piq6g",
         "8000001001:HqvvjZS7fdMbcHW3nLowPmYzHKdsw7CNjUTj9DPZfz1Q"
       ],
       "checked_networks": [
@@ -29306,7 +29321,7 @@
       ]
     },
     "ZKL": {
-      "status": "error",
+      "status": "unresolved",
       "pool_ids": []
     },
     "ZKP": {
@@ -51861,8 +51876,8 @@
       "pool_type": "V3",
       "fee_percent": 0.2,
       "dynamic_fee": false,
-      "volume_24h_usdt": 190.7577632713675,
-      "tvl_usd": 999.1188918402548,
+      "volume_24h_usdt": 182.96237787800473,
+      "tvl_usd": 1001.8931920367648,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/21xzJuNiW7pikhcYRp9WSUVQvE21CsVJSrTS6fm8r3iu"
     },
     "8000001001:22HUWiJaTNph96KQTKZVy2wg8KzfCems5nyW7E5H5J6w": {
@@ -51873,8 +51888,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 4015.3739129999985,
-      "tvl_usd": 115087.20972631789,
+      "volume_24h_usdt": 3790.8749289999987,
+      "tvl_usd": 115448.61348458187,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/22HUWiJaTNph96KQTKZVy2wg8KzfCems5nyW7E5H5J6w"
     },
     "8000001001:2NkymNvrvVwaV3pXo41Mxwc91gLnyAkcM3k71TLw9WGY": {
@@ -51885,8 +51900,8 @@
       "pool_type": "V3",
       "fee_percent": 0.4,
       "dynamic_fee": false,
-      "volume_24h_usdt": 1.6922050749634558,
-      "tvl_usd": 103.8689262474236,
+      "volume_24h_usdt": 1.5614210298036766,
+      "tvl_usd": 103.75177429514225,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/2NkymNvrvVwaV3pXo41Mxwc91gLnyAkcM3k71TLw9WGY"
     },
     "8000001001:2T9c9i9dmjrvx6HziBT5xyM6DsFposYeYrHbeFiyrUzX": {
@@ -51897,8 +51912,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.8720684928056707,
-      "tvl_usd": 26.403351574844336,
+      "volume_24h_usdt": 0.8251349415913384,
+      "tvl_usd": 26.454725329704754,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/2T9c9i9dmjrvx6HziBT5xyM6DsFposYeYrHbeFiyrUzX"
     },
     "8000001001:2b9DtfAL3i61b1LWfwqQpuArg1Wg89ums5nY6kHM7usg": {
@@ -51909,8 +51924,8 @@
       "pool_type": "V3",
       "fee_percent": 1.0,
       "dynamic_fee": false,
-      "volume_24h_usdt": 3.612831,
-      "tvl_usd": 313.84207806669554,
+      "volume_24h_usdt": 4.074388,
+      "tvl_usd": 314.359726972784,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/2b9DtfAL3i61b1LWfwqQpuArg1Wg89ums5nY6kHM7usg"
     },
     "8000001001:2whz6W5RSeNekBvBXViK9KonXfRQSLcEytiDS1moTb2L": {
@@ -51921,8 +51936,8 @@
       "pool_type": "V3",
       "fee_percent": 1.0,
       "dynamic_fee": false,
-      "volume_24h_usdt": 32.280782,
-      "tvl_usd": 203.2717535395361,
+      "volume_24h_usdt": 27.481549000000008,
+      "tvl_usd": 202.17098440516227,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/2whz6W5RSeNekBvBXViK9KonXfRQSLcEytiDS1moTb2L"
     },
     "8000001001:3G9tjpSVvaKDVwgjJyEcChtD3Uj6qVxs6Z8fNPDiUNNV": {
@@ -51933,8 +51948,8 @@
       "pool_type": "V3",
       "fee_percent": 0.03,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.015620317355926276,
-      "tvl_usd": 4.976374542838291,
+      "volume_24h_usdt": 0.010120589257566384,
+      "tvl_usd": 4.991187028903676,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/3G9tjpSVvaKDVwgjJyEcChtD3Uj6qVxs6Z8fNPDiUNNV"
     },
     "8000001001:3M5vVLykKgNMr5FXucLKkRiyE5uq2msEfvD2haYH1rhw": {
@@ -51946,7 +51961,7 @@
       "fee_percent": 0.05,
       "dynamic_fee": false,
       "volume_24h_usdt": 0.0074730000000000005,
-      "tvl_usd": 246.896126334432,
+      "tvl_usd": 246.04373859398487,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/3M5vVLykKgNMr5FXucLKkRiyE5uq2msEfvD2haYH1rhw"
     },
     "8000001001:3Tj8wdQZt8FrQ3vzVzcJ3prjV5ED3GPkYSceDQTCDvCo": {
@@ -51957,8 +51972,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 2.172061,
-      "tvl_usd": 75.83623933155855,
+      "volume_24h_usdt": 2.1952779999999996,
+      "tvl_usd": 75.8600093707896,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/3Tj8wdQZt8FrQ3vzVzcJ3prjV5ED3GPkYSceDQTCDvCo"
     },
     "8000001001:3WKm6bWJAsJCG7K9Qtkp5TKCwtSc7rj1NPzkNtR2jC4e": {
@@ -51969,8 +51984,8 @@
       "pool_type": "V3",
       "fee_percent": 0.25,
       "dynamic_fee": false,
-      "volume_24h_usdt": 8.408083643283081,
-      "tvl_usd": 208.39974340268284,
+      "volume_24h_usdt": 8.183221032983647,
+      "tvl_usd": 209.06673750094012,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/3WKm6bWJAsJCG7K9Qtkp5TKCwtSc7rj1NPzkNtR2jC4e"
     },
     "8000001001:3nLR2KnqC4ZHmPbjJgZCmfKazPjyxZEeqQv77sctcs4P": {
@@ -51981,8 +51996,8 @@
       "pool_type": "V3",
       "fee_percent": 0.02,
       "dynamic_fee": false,
-      "volume_24h_usdt": 410917.71311337495,
-      "tvl_usd": 76830.04443362672,
+      "volume_24h_usdt": 374504.410091696,
+      "tvl_usd": 97935.2953190411,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/3nLR2KnqC4ZHmPbjJgZCmfKazPjyxZEeqQv77sctcs4P"
     },
     "8000001001:48spnHBocKV39FCTHiTuxfowUYDLvqvvqQcWsZU6x8sQ": {
@@ -52005,8 +52020,8 @@
       "pool_type": "V3",
       "fee_percent": 0.04,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.100813,
-      "tvl_usd": 4.262966488325005,
+      "volume_24h_usdt": 0.120724,
+      "tvl_usd": 4.259991339337348,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4D2Tazy9hy1MaBmzNyyV3JY8z6VF48JiHXGdWuVgtv33"
     },
     "8000001001:4DRwovSL7X4gWN94CrZQrDvgY2ytdMveWDHQU6LEGWg3": {
@@ -52017,8 +52032,8 @@
       "pool_type": "V3",
       "fee_percent": 0.25,
       "dynamic_fee": false,
-      "volume_24h_usdt": 508.6555177896552,
-      "tvl_usd": 1941.7262749347906,
+      "volume_24h_usdt": 478.7891004881029,
+      "tvl_usd": 1938.2062289371206,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4DRwovSL7X4gWN94CrZQrDvgY2ytdMveWDHQU6LEGWg3"
     },
     "8000001001:4PvKXcESQCumQxmyQ9b5hiZ4tt4yAKuvVsooKzSXEgGm": {
@@ -52030,7 +52045,7 @@
       "fee_percent": 0.01,
       "dynamic_fee": false,
       "volume_24h_usdt": 1.6179029792245445,
-      "tvl_usd": 1.6221801343712494,
+      "tvl_usd": 1.6221869669930513,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4PvKXcESQCumQxmyQ9b5hiZ4tt4yAKuvVsooKzSXEgGm"
     },
     "8000001001:4QBWoZFAGEQWxTV2XFVwvnJJkwjuxK3u6CXPWVd8GTw9": {
@@ -52041,9 +52056,9 @@
       "pool_type": "V3",
       "fee_percent": 4.0,
       "dynamic_fee": false,
-      "volume_24h_usdt": 23.325165866778,
-      "tvl_usd": 0.0,
-      "volume_24h_quote": 8396.388001,
+      "volume_24h_usdt": 18.614077163439998,
+      "tvl_usd": 75.30571327663557,
+      "volume_24h_quote": 6662.160759999999,
       "volume_quote_symbol": "UNKNOWN",
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4QBWoZFAGEQWxTV2XFVwvnJJkwjuxK3u6CXPWVd8GTw9"
     },
@@ -52055,8 +52070,8 @@
       "pool_type": "V3",
       "fee_percent": 0.03,
       "dynamic_fee": false,
-      "volume_24h_usdt": 25618.22528000001,
-      "tvl_usd": 143117.18257619414,
+      "volume_24h_usdt": 23585.04635300001,
+      "tvl_usd": 143562.72662879212,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4QU2NpRaqmKMvPSwVKQDeW4V6JFEKJdkzbzdauumD9qN"
     },
     "8000001001:4VRU7Tg89GpzmCbSqf2bUN4WX8ycKQ9MdWCd4oGDEiBf": {
@@ -52067,8 +52082,8 @@
       "pool_type": "V3",
       "fee_percent": 1.0,
       "dynamic_fee": false,
-      "volume_24h_usdt": 217.4322886549401,
-      "tvl_usd": 18261.960762598024,
+      "volume_24h_usdt": 200.8207686865179,
+      "tvl_usd": 18268.8165768813,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4VRU7Tg89GpzmCbSqf2bUN4WX8ycKQ9MdWCd4oGDEiBf"
     },
     "8000001001:4WbZ1HKeRqDNbtftbage6cqNnzTXL7nRBokY4wZTffwv": {
@@ -52079,8 +52094,8 @@
       "pool_type": "V3",
       "fee_percent": 0.25,
       "dynamic_fee": false,
-      "volume_24h_usdt": 863.3030654175468,
-      "tvl_usd": 10003.123333008934,
+      "volume_24h_usdt": 794.2914935527092,
+      "tvl_usd": 10033.95832581173,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4WbZ1HKeRqDNbtftbage6cqNnzTXL7nRBokY4wZTffwv"
     },
     "8000001001:4Z4zdfKGWuT2SzoJHqazNf1PYPmE4HHr6ZDAff2vkYn2": {
@@ -52091,8 +52106,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 220.47719360738242,
-      "tvl_usd": 1038.2220963241596,
+      "volume_24h_usdt": 188.38131608581426,
+      "tvl_usd": 1041.5584152612769,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4Z4zdfKGWuT2SzoJHqazNf1PYPmE4HHr6ZDAff2vkYn2"
     },
     "8000001001:4gZyvhbU2SpZN6WC6Yw73zwnsi61HEVpZqqjRivbiHAV": {
@@ -52103,8 +52118,8 @@
       "pool_type": "V3",
       "fee_percent": 0.4,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.078323,
-      "tvl_usd": 2.480842456694619,
+      "volume_24h_usdt": 0.046690999999999996,
+      "tvl_usd": 2.464324949106882,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4gZyvhbU2SpZN6WC6Yw73zwnsi61HEVpZqqjRivbiHAV"
     },
     "8000001001:4mJiwZFdjeHMHCdJf5WBD3GjbUoDKpeAn3QqwhcyN6z2": {
@@ -52116,7 +52131,7 @@
       "fee_percent": 1.0,
       "dynamic_fee": false,
       "volume_24h_usdt": 0.05291355879059545,
-      "tvl_usd": 1.554330908192122,
+      "tvl_usd": 1.557294320573466,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4mJiwZFdjeHMHCdJf5WBD3GjbUoDKpeAn3QqwhcyN6z2"
     },
     "8000001001:4nDy9TQUTfqbmexZi25ujv11KMkDfFMmGeKPRw8HryWY": {
@@ -52127,8 +52142,8 @@
       "pool_type": "V3",
       "fee_percent": 0.1,
       "dynamic_fee": false,
-      "volume_24h_usdt": 50001.3074513646,
-      "tvl_usd": 30499.351509346143,
+      "volume_24h_usdt": 46949.57364985654,
+      "tvl_usd": 30599.21070670645,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4nDy9TQUTfqbmexZi25ujv11KMkDfFMmGeKPRw8HryWY"
     },
     "8000001001:4sC7TFsmHodm4sfFFBcKXKbL1K2V5pav52zAiokufnQy": {
@@ -52139,8 +52154,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 145391.82379799997,
-      "tvl_usd": 2203514.011075,
+      "volume_24h_usdt": 156898.38063000003,
+      "tvl_usd": 2203510.677331,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4sC7TFsmHodm4sfFFBcKXKbL1K2V5pav52zAiokufnQy"
     },
     "8000001001:4txdfNePu1L4k3onmKQHoU3AVLPbriQRH1PjxJzPKhj4": {
@@ -52163,8 +52178,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 1.064674,
-      "tvl_usd": 49.80832588050272,
+      "volume_24h_usdt": 1.027106,
+      "tvl_usd": 49.68228341308079,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4v1xbgtWqV8Rmq8ysc99JJh9ZvRtNUDDfCQmVwG4KCNK"
     },
     "8000001001:4wThJANBcPPdZirA63bhB7H5hBuoEA7DpuaKXV9AxPPv": {
@@ -52176,7 +52191,7 @@
       "fee_percent": 0.16,
       "dynamic_fee": false,
       "volume_24h_usdt": 0.0027591439729903948,
-      "tvl_usd": 0.04064782992821957,
+      "tvl_usd": 0.040732586869880336,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4wThJANBcPPdZirA63bhB7H5hBuoEA7DpuaKXV9AxPPv"
     },
     "8000001001:4yTQ8Z4wCp6y7ca5ZkPBZ6haNLfXPUXjzVzbnvvqbQcn": {
@@ -52187,8 +52202,8 @@
       "pool_type": "V3",
       "fee_percent": 0.08,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.128465,
-      "tvl_usd": 315.61836715156124,
+      "volume_24h_usdt": 0.12526700000000002,
+      "tvl_usd": 316.57435364031045,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/4yTQ8Z4wCp6y7ca5ZkPBZ6haNLfXPUXjzVzbnvvqbQcn"
     },
     "8000001001:5361GLiyAKmsuonwCMueUiBCmXeiApLxYCd6uRXAa6Md": {
@@ -52200,7 +52215,7 @@
       "fee_percent": 0.01,
       "dynamic_fee": false,
       "volume_24h_usdt": 1.5870256669920193,
-      "tvl_usd": 160.2383608058983,
+      "tvl_usd": 160.28870007860078,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/5361GLiyAKmsuonwCMueUiBCmXeiApLxYCd6uRXAa6Md"
     },
     "8000001001:5455YeNwDtgXrAhWZjE4epAbuKVpbGH2yhUrqJ4EYGMw": {
@@ -52211,8 +52226,8 @@
       "pool_type": "V3",
       "fee_percent": 0.25,
       "dynamic_fee": false,
-      "volume_24h_usdt": 1440.5621770000002,
-      "tvl_usd": 20799.007770419794,
+      "volume_24h_usdt": 1351.4392460000001,
+      "tvl_usd": 20842.489841995626,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/5455YeNwDtgXrAhWZjE4epAbuKVpbGH2yhUrqJ4EYGMw"
     },
     "8000001001:5N7aA479N7Xp6NVEnZzEP5D9vvDg42L1HekgZcr8mvra": {
@@ -52223,8 +52238,8 @@
       "pool_type": "V3",
       "fee_percent": 0.25,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.5137482756364872,
-      "tvl_usd": 30.320406292213296,
+      "volume_24h_usdt": 0.3989405331577128,
+      "tvl_usd": 30.217293860279188,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/5N7aA479N7Xp6NVEnZzEP5D9vvDg42L1HekgZcr8mvra"
     },
     "8000001001:5P6FbAyyoV5oYdksuqJUR8peTMy2RZu7kncCdwvb5a76": {
@@ -52235,8 +52250,8 @@
       "pool_type": "V3",
       "fee_percent": 0.18,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.005582078199333151,
-      "tvl_usd": 0.11020937525131189,
+      "volume_24h_usdt": 0.005107403703292222,
+      "tvl_usd": 0.11043073128242191,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/5P6FbAyyoV5oYdksuqJUR8peTMy2RZu7kncCdwvb5a76"
     },
     "8000001001:5YPxToTobawvkbn5rkWKYDhZqHf5v6LAtRLNPGiq6U2A": {
@@ -52247,8 +52262,8 @@
       "pool_type": "V3",
       "fee_percent": 0.03,
       "dynamic_fee": false,
-      "volume_24h_usdt": 293916.26204293803,
-      "tvl_usd": 29637.50190275611,
+      "volume_24h_usdt": 285283.7885646836,
+      "tvl_usd": 29738.38632927953,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/5YPxToTobawvkbn5rkWKYDhZqHf5v6LAtRLNPGiq6U2A"
     },
     "8000001001:5oWBfZpEEbKCc2CNH8Dd1aGZZKeWiLSv9NarDZk4rBkT": {
@@ -52259,8 +52274,8 @@
       "pool_type": "V3",
       "fee_percent": 0.18,
       "dynamic_fee": false,
-      "volume_24h_usdt": 169.59230100000002,
-      "tvl_usd": 136.73580624277903,
+      "volume_24h_usdt": 168.473588,
+      "tvl_usd": 136.31915569292923,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/5oWBfZpEEbKCc2CNH8Dd1aGZZKeWiLSv9NarDZk4rBkT"
     },
     "8000001001:5oZgSzTdJWQqTdXatzTJan6uUmiw8J2umZq9qx5jzHAg": {
@@ -52283,8 +52298,8 @@
       "pool_type": "V3",
       "fee_percent": 0.2,
       "dynamic_fee": false,
-      "volume_24h_usdt": 1.2468332846269476,
-      "tvl_usd": 2.4587267389477505,
+      "volume_24h_usdt": 1.2741542187061627,
+      "tvl_usd": 2.4636131303950957,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/69hWrXYnZUaeWk87Stui2HpVtSoTVRhyvV1x9Q1h8vxY"
     },
     "8000001001:6QbVDjJCePXfM4XY5duetP73hQmFL7Q3vPYk6MgXdqtN": {
@@ -52295,8 +52310,8 @@
       "pool_type": "V3",
       "fee_percent": 0.25,
       "dynamic_fee": false,
-      "volume_24h_usdt": 1.1059511538681601,
-      "tvl_usd": 121.07418474317767,
+      "volume_24h_usdt": 1.0303599857105858,
+      "tvl_usd": 121.07584796971942,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/6QbVDjJCePXfM4XY5duetP73hQmFL7Q3vPYk6MgXdqtN"
     },
     "8000001001:6VPNpKZYdoJrderpyRth8zrPC55udMVe53kFgTLht7aN": {
@@ -52307,8 +52322,8 @@
       "pool_type": "V3",
       "fee_percent": 0.05,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.057153,
-      "tvl_usd": 9.066614345341133,
+      "volume_24h_usdt": 0.068648,
+      "tvl_usd": 9.06346408319499,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/6VPNpKZYdoJrderpyRth8zrPC55udMVe53kFgTLht7aN"
     },
     "8000001001:6hCfcsZoFjY9s6MEcnQ5QWKgSFy4DPsEXffjvdyMEAr3": {
@@ -52319,8 +52334,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 1.2731639735472033,
-      "tvl_usd": 5.8067976695955394,
+      "volume_24h_usdt": 1.433270125404117,
+      "tvl_usd": 5.448249785037854,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/6hCfcsZoFjY9s6MEcnQ5QWKgSFy4DPsEXffjvdyMEAr3"
     },
     "8000001001:6j9sdsJLc9FxnNZVpspjDqCZxeKLszx6gYX4Xrzpow1b": {
@@ -52331,8 +52346,8 @@
       "pool_type": "V3",
       "fee_percent": 0.04,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.11800680849888726,
-      "tvl_usd": 4.163548475998175,
+      "volume_24h_usdt": 0.09122289050199539,
+      "tvl_usd": 4.154198852827383,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/6j9sdsJLc9FxnNZVpspjDqCZxeKLszx6gYX4Xrzpow1b"
     },
     "8000001001:6zYJf7iP1nC7oQsdBdorZPd61gVKjisVsGyyDSHz13zH": {
@@ -52343,8 +52358,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 24.021572,
-      "tvl_usd": 82.86503688777456,
+      "volume_24h_usdt": 15.269148,
+      "tvl_usd": 82.86695533962374,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/6zYJf7iP1nC7oQsdBdorZPd61gVKjisVsGyyDSHz13zH"
     },
     "8000001001:77WRPLVPK5Vx4pPRimwQiqFiBViFvus8vRupP2yig29L": {
@@ -52355,7 +52370,7 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.013475039951777047,
+      "volume_24h_usdt": 0.015332187178360787,
       "tvl_usd": 9531.1625852445,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/77WRPLVPK5Vx4pPRimwQiqFiBViFvus8vRupP2yig29L"
     },
@@ -52367,8 +52382,8 @@
       "pool_type": "V3",
       "fee_percent": 0.03,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.016507427597333795,
-      "tvl_usd": 4.818810093534538,
+      "volume_24h_usdt": 0.01539212845347952,
+      "tvl_usd": 4.829835541850071,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/7DYHBVJNBSu3pZZkSt6Sdq3rbGuCQH2MJAuHqVY6oG2Q"
     },
     "8000001001:7ENJsaWAy4PRs24NYd1WqUdY3DWi43rHvyZXhCjEiNWE": {
@@ -52379,8 +52394,8 @@
       "pool_type": "V3",
       "fee_percent": 0.03,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.061703999999999995,
-      "tvl_usd": 1318.34076172404,
+      "volume_24h_usdt": 0.053063,
+      "tvl_usd": 1320.638863141359,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/7ENJsaWAy4PRs24NYd1WqUdY3DWi43rHvyZXhCjEiNWE"
     },
     "8000001001:7Hw8z5kri4WJannNWhikovAnYnfS4384T9VTx17iuHmG": {
@@ -52403,8 +52418,8 @@
       "pool_type": "V3",
       "fee_percent": 0.1,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.039304,
-      "tvl_usd": 26.366313614247034,
+      "volume_24h_usdt": 0.014901,
+      "tvl_usd": 26.366235835144572,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/7QHiB19FZmwDwsYe2xj4pDXKH9qy66UDcXgax5bjhGS2"
     },
     "8000001001:7g7jvFvYuTFJgdQzMq3V16ZWgSjoY2aEXstSkfMndhZS": {
@@ -52416,7 +52431,7 @@
       "fee_percent": 0.01,
       "dynamic_fee": false,
       "volume_24h_usdt": 0.389031,
-      "tvl_usd": 2.662141,
+      "tvl_usd": 5.326400210622693,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/7g7jvFvYuTFJgdQzMq3V16ZWgSjoY2aEXstSkfMndhZS"
     },
     "8000001001:7nJUTTtgA2DUePmsPjKKDbJSGV4jVkR1g47oRtnUyjKb": {
@@ -52427,8 +52442,8 @@
       "pool_type": "V3",
       "fee_percent": 0.05,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.09307946523769835,
-      "tvl_usd": 3005.2789158116752,
+      "volume_24h_usdt": 0.05680728799690247,
+      "tvl_usd": 2975.129792187769,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/7nJUTTtgA2DUePmsPjKKDbJSGV4jVkR1g47oRtnUyjKb"
     },
     "8000001001:8AbFJQXjBVYqoZjSyi1XfV7eX9mcmT4hWxcdGzmtwXnQ": {
@@ -52439,8 +52454,8 @@
       "pool_type": "V3",
       "fee_percent": 0.18,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.00028730201020102006,
-      "tvl_usd": 0.03132827934311085,
+      "volume_24h_usdt": 0.00028831737626893583,
+      "tvl_usd": 0.03219358210894229,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/8AbFJQXjBVYqoZjSyi1XfV7eX9mcmT4hWxcdGzmtwXnQ"
     },
     "8000001001:8VXj6uz61v8yAu7m9pVEYNYjJwjK7WfFbRCs3YyXY6Bb": {
@@ -52451,8 +52466,8 @@
       "pool_type": "V3",
       "fee_percent": 0.02,
       "dynamic_fee": false,
-      "volume_24h_usdt": 162.52031200000002,
-      "tvl_usd": 78.72419485453405,
+      "volume_24h_usdt": 159.138413,
+      "tvl_usd": 78.95432406511819,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/8VXj6uz61v8yAu7m9pVEYNYjJwjK7WfFbRCs3YyXY6Bb"
     },
     "8000001001:8W7Zf7JEzVaekYEXvrgZdQoFwJXkdpNmUUX8FvWqF2XH": {
@@ -52463,8 +52478,8 @@
       "pool_type": "V3",
       "fee_percent": 0.16,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.05594427077365086,
-      "tvl_usd": 515.776705953444,
+      "volume_24h_usdt": 0.01900414991901256,
+      "tvl_usd": 517.4542556758047,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/8W7Zf7JEzVaekYEXvrgZdQoFwJXkdpNmUUX8FvWqF2XH"
     },
     "8000001001:8h7povQuZLYK25CESQwLswW6f3r5gF9FAHBDVHzyD8xY": {
@@ -52475,8 +52490,8 @@
       "pool_type": "V3",
       "fee_percent": 0.05,
       "dynamic_fee": false,
-      "volume_24h_usdt": 11.841126402558539,
-      "tvl_usd": 76.56269783618502,
+      "volume_24h_usdt": 11.009031848646332,
+      "tvl_usd": 76.41664125151561,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/8h7povQuZLYK25CESQwLswW6f3r5gF9FAHBDVHzyD8xY"
     },
     "8000001001:8pCjZ9RDTvUtcAkacZ5BKhK8PguwMkiFqpL5fuUCA4Ek": {
@@ -52487,8 +52502,8 @@
       "pool_type": "V3",
       "fee_percent": 0.25,
       "dynamic_fee": false,
-      "volume_24h_usdt": 3296.0107730870836,
-      "tvl_usd": 53573.002928768234,
+      "volume_24h_usdt": 2861.8138792313453,
+      "tvl_usd": 53489.3663763689,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/8pCjZ9RDTvUtcAkacZ5BKhK8PguwMkiFqpL5fuUCA4Ek"
     },
     "8000001001:8tpmZEtYup1UEXNqaKoXWE5eiK7yqxh9cGfh76YeCtuC": {
@@ -52499,8 +52514,8 @@
       "pool_type": "V3",
       "fee_percent": 0.08,
       "dynamic_fee": false,
-      "volume_24h_usdt": 10.949128485310034,
-      "tvl_usd": 1667.526846732811,
+      "volume_24h_usdt": 11.23024119148428,
+      "tvl_usd": 1672.9848922103636,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/8tpmZEtYup1UEXNqaKoXWE5eiK7yqxh9cGfh76YeCtuC"
     },
     "8000001001:8x6R5zLL41N41aM3NSgTZAD3ys2YZSHsDLuiq9Dkh3Mw": {
@@ -52511,8 +52526,8 @@
       "pool_type": "V3",
       "fee_percent": 0.15,
       "dynamic_fee": false,
-      "volume_24h_usdt": 37108.34618494095,
-      "tvl_usd": 19944.30123070319,
+      "volume_24h_usdt": 36357.02585991222,
+      "tvl_usd": 20008.91344658088,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/8x6R5zLL41N41aM3NSgTZAD3ys2YZSHsDLuiq9Dkh3Mw"
     },
     "8000001001:93mnMSder8YXAex1CQPVexpgryrThJ5GfoxmHg2iSZeV": {
@@ -52524,7 +52539,7 @@
       "fee_percent": 0.03,
       "dynamic_fee": false,
       "volume_24h_usdt": 0.011863,
-      "tvl_usd": 166.2492472349261,
+      "tvl_usd": 166.54077162814684,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/93mnMSder8YXAex1CQPVexpgryrThJ5GfoxmHg2iSZeV"
     },
     "8000001001:96U63qL2KNHNGY258ToeP48uLdD9HvnwGc8ZhjqeAwsB": {
@@ -52535,7 +52550,7 @@
       "pool_type": "V3",
       "fee_percent": 0.03,
       "dynamic_fee": false,
-      "volume_24h_usdt": 5.1408499999999995,
+      "volume_24h_usdt": 4.795629,
       "tvl_usd": 39.836416537140835,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/96U63qL2KNHNGY258ToeP48uLdD9HvnwGc8ZhjqeAwsB"
     },
@@ -52547,8 +52562,8 @@
       "pool_type": "V3",
       "fee_percent": 0.1,
       "dynamic_fee": false,
-      "volume_24h_usdt": 1308443.3761096988,
-      "tvl_usd": 706871.299838691,
+      "volume_24h_usdt": 1160151.8021267601,
+      "tvl_usd": 708648.2305514707,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/9Gx2jRszQQxTrExaoLxztgwsbMcWSVLRBsXGojHHAQo7"
     },
     "8000001001:9QdVWG1S8FUxo4GRWPJz4ePZ62F4sJ7YPgT2JvhWkQp": {
@@ -52559,8 +52574,8 @@
       "pool_type": "V3",
       "fee_percent": 0.16,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.5585519999999998,
-      "tvl_usd": 14.260496720571693,
+      "volume_24h_usdt": 0.566419,
+      "tvl_usd": 14.282404564767935,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/9QdVWG1S8FUxo4GRWPJz4ePZ62F4sJ7YPgT2JvhWkQp"
     },
     "8000001001:9SfPgtjxTc4rys9YXmoW6vJrZUkTf2iXWtKUNbFcWYM1": {
@@ -52572,7 +52587,7 @@
       "fee_percent": 0.15,
       "dynamic_fee": false,
       "volume_24h_usdt": 2.4685438728738937e-06,
-      "tvl_usd": 0.004747183242658401,
+      "tvl_usd": 0.00475423369242628,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/9SfPgtjxTc4rys9YXmoW6vJrZUkTf2iXWtKUNbFcWYM1"
     },
     "8000001001:9ksyed9zMtnQELTXZ9jPn1352pLcSvvU4vmQ3a8QSWRL": {
@@ -52595,8 +52610,8 @@
       "pool_type": "V3",
       "fee_percent": 0.18,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.435002,
-      "tvl_usd": 6.024255575210651,
+      "volume_24h_usdt": 0.4470330000000001,
+      "tvl_usd": 6.02352037073877,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/9nNFpeunPGfqJS6uFpb7Z7WVxVVVnfHfrhDu1AsWLFTP"
     },
     "8000001001:9qbTeg5Vqx84KE2qath4QJJT3Nt3sdr7Zuz9qkdNPo9U": {
@@ -52607,8 +52622,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 107896.28298599999,
-      "tvl_usd": 10276.71010592901,
+      "volume_24h_usdt": 104636.71042799999,
+      "tvl_usd": 20481.444538796008,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/9qbTeg5Vqx84KE2qath4QJJT3Nt3sdr7Zuz9qkdNPo9U"
     },
     "8000001001:9xrtw5ZPV1gZwVm2WzZZKygctUt8Vt4vnwQ62DRiuLzq": {
@@ -52619,8 +52634,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.015617,
-      "tvl_usd": 7.881465,
+      "volume_24h_usdt": 0.028787,
+      "tvl_usd": 11.594329072473437,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/9xrtw5ZPV1gZwVm2WzZZKygctUt8Vt4vnwQ62DRiuLzq"
     },
     "8000001001:A7TjSUQdJeF7HhzWAAT3ZK6WKdGeRjrwmNeU9ZCnSN8W": {
@@ -52631,8 +52646,8 @@
       "pool_type": "V3",
       "fee_percent": 0.05,
       "dynamic_fee": false,
-      "volume_24h_usdt": 7.756896,
-      "tvl_usd": 10.916066057629674,
+      "volume_24h_usdt": 8.003606000000001,
+      "tvl_usd": 10.802055086897052,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/A7TjSUQdJeF7HhzWAAT3ZK6WKdGeRjrwmNeU9ZCnSN8W"
     },
     "8000001001:AsjjCtYGQTg6ARhHVsxrF8wXonSo49TQV8q9fMWp4MVJ": {
@@ -52643,8 +52658,8 @@
       "pool_type": "V3",
       "fee_percent": 0.1,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.010593779172005616,
-      "tvl_usd": 44.80001522786551,
+      "volume_24h_usdt": 0.01255512431802928,
+      "tvl_usd": 44.8834130174735,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/AsjjCtYGQTg6ARhHVsxrF8wXonSo49TQV8q9fMWp4MVJ"
     },
     "8000001001:AzdT3YVCxiAj6TSsVmrbxstnesajuec52NTFVev4vgDt": {
@@ -52655,8 +52670,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 583.9653274201067,
-      "tvl_usd": 704.3491955951895,
+      "volume_24h_usdt": 538.6074015927124,
+      "tvl_usd": 705.4271733018325,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/AzdT3YVCxiAj6TSsVmrbxstnesajuec52NTFVev4vgDt"
     },
     "8000001001:BkQGEMhH3Ni6uvLruogDSe7PK9L3s2fQHTZtY3Jmnptr": {
@@ -52680,7 +52695,7 @@
       "fee_percent": 0.15,
       "dynamic_fee": false,
       "volume_24h_usdt": 0.0027829939684963045,
-      "tvl_usd": 0.18938096132351886,
+      "tvl_usd": 0.18974004764824912,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/BsasTH4sNqmHzxh5TNByB1LqrdUVWnuti4iauKtn2haV"
     },
     "8000001001:CHhMAT5e8iJ9WBxdfKig3FZoA8Ajp8Zs4aY8ETgVqFPb": {
@@ -52691,8 +52706,8 @@
       "pool_type": "V3",
       "fee_percent": 0.2,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.160176241760414,
-      "tvl_usd": 45.80887233891515,
+      "volume_24h_usdt": 0.17091904487194426,
+      "tvl_usd": 45.955971196457845,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/CHhMAT5e8iJ9WBxdfKig3FZoA8Ajp8Zs4aY8ETgVqFPb"
     },
     "8000001001:CLYniVN83ZnFL6EAmwwtVViCsvjqdZGfqst8fQPT3fpz": {
@@ -52703,8 +52718,8 @@
       "pool_type": "V3",
       "fee_percent": 0.1,
       "dynamic_fee": false,
-      "volume_24h_usdt": 357.72290117334063,
-      "tvl_usd": 3514.446824743926,
+      "volume_24h_usdt": 325.4276765652141,
+      "tvl_usd": 3523.020832899372,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/CLYniVN83ZnFL6EAmwwtVViCsvjqdZGfqst8fQPT3fpz"
     },
     "8000001001:CTEAv2N8jFzZvVRAPxK9AxJp83cEFyMpbDA4iRNckbva": {
@@ -52715,8 +52730,8 @@
       "pool_type": "V3",
       "fee_percent": 0.04,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.1329231964590901,
-      "tvl_usd": 5.22495681168912,
+      "volume_24h_usdt": 0.11991968234527979,
+      "tvl_usd": 5.2132389505089725,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/CTEAv2N8jFzZvVRAPxK9AxJp83cEFyMpbDA4iRNckbva"
     },
     "8000001001:CZaEM2u7khbja7reUQbCuHnfrsh1e6KBahQsvWCKR1dz": {
@@ -52727,8 +52742,8 @@
       "pool_type": "V3",
       "fee_percent": 0.15,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.6681487027847827,
-      "tvl_usd": 4.475735022989271,
+      "volume_24h_usdt": 0.5547445288720243,
+      "tvl_usd": 4.48282930483838,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/CZaEM2u7khbja7reUQbCuHnfrsh1e6KBahQsvWCKR1dz"
     },
     "8000001001:CgurzM8AZeWbxS7yDkRr3uMWxvTqtVTtpjwtr8aZVjcQ": {
@@ -52739,8 +52754,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 3847.2376395917813,
-      "tvl_usd": 480518.604120394,
+      "volume_24h_usdt": 3629.220522166113,
+      "tvl_usd": 482086.2515662877,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/CgurzM8AZeWbxS7yDkRr3uMWxvTqtVTtpjwtr8aZVjcQ"
     },
     "8000001001:Ch3pV3QndxBDeq4id2k1sxM5uGHrTz5P2ejmWN5wEekf": {
@@ -52751,8 +52766,8 @@
       "pool_type": "V3",
       "fee_percent": 0.2,
       "dynamic_fee": false,
-      "volume_24h_usdt": 37.878468999999996,
-      "tvl_usd": 42.10347109611029,
+      "volume_24h_usdt": 38.482296999999996,
+      "tvl_usd": 42.21274518543466,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/Ch3pV3QndxBDeq4id2k1sxM5uGHrTz5P2ejmWN5wEekf"
     },
     "8000001001:CjpoA4uj1xpYvJpZHaY4JSU4tHg41WH3WNx8ZLqUEvh7": {
@@ -52764,7 +52779,7 @@
       "fee_percent": 0.25,
       "dynamic_fee": false,
       "volume_24h_usdt": 0.0009366941542726864,
-      "tvl_usd": 3.213942689143753,
+      "tvl_usd": 3.218173808810929,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/CjpoA4uj1xpYvJpZHaY4JSU4tHg41WH3WNx8ZLqUEvh7"
     },
     "8000001001:CswgRRrExvwQCrt5Q5QPYAfkf4ksezkEPACcsDbSpuYC": {
@@ -52775,8 +52790,8 @@
       "pool_type": "V3",
       "fee_percent": 0.25,
       "dynamic_fee": false,
-      "volume_24h_usdt": 1476.1920420000001,
-      "tvl_usd": 5554.9658163325275,
+      "volume_24h_usdt": 1420.120779,
+      "tvl_usd": 5568.641623299456,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/CswgRRrExvwQCrt5Q5QPYAfkf4ksezkEPACcsDbSpuYC"
     },
     "8000001001:Cva1HNXyyd1CjKrxDaAY9UkJfo5DTAzvRRfzqzXgvGSP": {
@@ -52787,8 +52802,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.007326713311850676,
-      "tvl_usd": 2.319923218176379,
+      "volume_24h_usdt": 0.007350653722395692,
+      "tvl_usd": 2.3236975871280534,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/Cva1HNXyyd1CjKrxDaAY9UkJfo5DTAzvRRfzqzXgvGSP"
     },
     "8000001001:DJNtGuBGEQiUCWE8F981M2C3ZghZt2XLD8f2sQdZ6rsZ": {
@@ -52799,8 +52814,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 3998251.087621997,
-      "tvl_usd": 464310.73464147054,
+      "volume_24h_usdt": 3743551.019109997,
+      "tvl_usd": 455517.06142554583,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/DJNtGuBGEQiUCWE8F981M2C3ZghZt2XLD8f2sQdZ6rsZ"
     },
     "8000001001:DLm3szGd5VdiiLXp8i89j95FuUN9KKWtYF7XfmVvLTML": {
@@ -52811,8 +52826,8 @@
       "pool_type": "V3",
       "fee_percent": 0.08,
       "dynamic_fee": false,
-      "volume_24h_usdt": 8181.431213,
-      "tvl_usd": 29336.297577072117,
+      "volume_24h_usdt": 8149.276845,
+      "tvl_usd": 29326.48036143799,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/DLm3szGd5VdiiLXp8i89j95FuUN9KKWtYF7XfmVvLTML"
     },
     "8000001001:DYyTX2wU6ANArJnCZrZ7xrKiBsiEmp9yfKJrAd1Piq6g": {
@@ -52823,8 +52838,8 @@
       "pool_type": "V3",
       "fee_percent": 0.1,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.017313,
-      "tvl_usd": 6.422771102041125,
+      "volume_24h_usdt": 0.016211,
+      "tvl_usd": 6.495112839627717,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/DYyTX2wU6ANArJnCZrZ7xrKiBsiEmp9yfKJrAd1Piq6g"
     },
     "8000001001:DbRUHWgc6xmdzn619JWFjCMYJRNZmDsDYSdbsbiF7i6b": {
@@ -52835,8 +52850,8 @@
       "pool_type": "V3",
       "fee_percent": 0.25,
       "dynamic_fee": false,
-      "volume_24h_usdt": 2415.130789258596,
-      "tvl_usd": 16739.692949764805,
+      "volume_24h_usdt": 2348.6657584755894,
+      "tvl_usd": 16927.700370752773,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/DbRUHWgc6xmdzn619JWFjCMYJRNZmDsDYSdbsbiF7i6b"
     },
     "8000001001:DxpA2qSKNgsSwisGZpZ2zxhFdmBwB8NUz8pFMajfMgv9": {
@@ -52847,9 +52862,21 @@
       "pool_type": "V3",
       "fee_percent": 0.1,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.017224000000000003,
-      "tvl_usd": 1.3020026225156356,
+      "volume_24h_usdt": 0.024765000000000002,
+      "tvl_usd": 1.3092827237621019,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/DxpA2qSKNgsSwisGZpZ2zxhFdmBwB8NUz8pFMajfMgv9"
+    },
+    "8000001001:DyVJF1A3C6uDarg6sGjxCynYt5ENwRAyiaYwXKMoFVau": {
+      "chain": "Solana",
+      "pool_id": "DyVJF1A3C6uDarg6sGjxCynYt5ENwRAyiaYwXKMoFVau",
+      "token0": "SKR",
+      "token1": "USDC",
+      "pool_type": "V3",
+      "fee_percent": 0.25,
+      "dynamic_fee": false,
+      "volume_24h_usdt": 0.000541,
+      "tvl_usd": 0.0693548781646284,
+      "url": "https://pancakeswap.finance/liquidity/pool/sol/DyVJF1A3C6uDarg6sGjxCynYt5ENwRAyiaYwXKMoFVau"
     },
     "8000001001:E7jQXMRRjGpw6DwyMpAaXhwmCP3HWucni5eqxPafVK3w": {
       "chain": "Solana",
@@ -52859,7 +52886,7 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.5263350000000001,
+      "volume_24h_usdt": 0.5101720000000001,
       "tvl_usd": 0.5205055810344292,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/E7jQXMRRjGpw6DwyMpAaXhwmCP3HWucni5eqxPafVK3w"
     },
@@ -52872,7 +52899,7 @@
       "fee_percent": 0.4,
       "dynamic_fee": false,
       "volume_24h_usdt": 0.29677072558958456,
-      "tvl_usd": 364.5031778191787,
+      "tvl_usd": 365.0856642596244,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/ECiDvrsCuPx5qe5N2WWWeczExPaaLFzBdCKNjPYpptJ4"
     },
     "8000001001:EVPU8XTSVb8oQYvYHoiEE4uXsPy7eqwyvRPiX9v1d33v": {
@@ -52883,8 +52910,8 @@
       "pool_type": "V3",
       "fee_percent": 0.04,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.11548300000000002,
-      "tvl_usd": 4.027701281361531,
+      "volume_24h_usdt": 0.110504,
+      "tvl_usd": 4.024842257440211,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/EVPU8XTSVb8oQYvYHoiEE4uXsPy7eqwyvRPiX9v1d33v"
     },
     "8000001001:EYF6xVtA8EGqjFdx5bgc3i6jMmyr8t6rXMTyqbyvKaW3": {
@@ -52896,7 +52923,7 @@
       "fee_percent": 0.16,
       "dynamic_fee": false,
       "volume_24h_usdt": 0.02266879029287616,
-      "tvl_usd": 14336.013623379145,
+      "tvl_usd": 14382.125556848472,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/EYF6xVtA8EGqjFdx5bgc3i6jMmyr8t6rXMTyqbyvKaW3"
     },
     "8000001001:EgWYb2W7YmGTt2wKWDyCVzV9nY9pyz7diSbqmXbgTqoq": {
@@ -52908,7 +52935,7 @@
       "fee_percent": 0.18,
       "dynamic_fee": false,
       "volume_24h_usdt": 5.07036447137519e-07,
-      "tvl_usd": 0.01202764061569023,
+      "tvl_usd": 0.012059161950043275,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/EgWYb2W7YmGTt2wKWDyCVzV9nY9pyz7diSbqmXbgTqoq"
     },
     "8000001001:Egv2Azju2AdfSjPrxvQnSv68z1224KqqvNNZTXswDM1j": {
@@ -52919,8 +52946,8 @@
       "pool_type": "V3",
       "fee_percent": 0.1,
       "dynamic_fee": false,
-      "volume_24h_usdt": 2287.364853999999,
-      "tvl_usd": 2522.159427860375,
+      "volume_24h_usdt": 2322.100483999999,
+      "tvl_usd": 2527.4666978722676,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/Egv2Azju2AdfSjPrxvQnSv68z1224KqqvNNZTXswDM1j"
     },
     "8000001001:EqNzMLPJaYA1vN65foWEfvzufu9c3SW3zN3kx46ponBR": {
@@ -52931,9 +52958,21 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.005280797953406599,
-      "tvl_usd": 255.96388250408336,
+      "volume_24h_usdt": 0.005298053230858953,
+      "tvl_usd": 256.772537634091,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/EqNzMLPJaYA1vN65foWEfvzufu9c3SW3zN3kx46ponBR"
+    },
+    "8000001001:Eqfw7zRGSZkCRsPFFJhdAAFmEiCqrzQ6zvmCYPntpQ2E": {
+      "chain": "Solana",
+      "pool_id": "Eqfw7zRGSZkCRsPFFJhdAAFmEiCqrzQ6zvmCYPntpQ2E",
+      "token0": "SOL",
+      "token1": "UNKNOWN",
+      "pool_type": "V3",
+      "fee_percent": 0.01,
+      "dynamic_fee": false,
+      "volume_24h_usdt": 7.6767725322958364,
+      "tvl_usd": 2.9957830149416953,
+      "url": "https://pancakeswap.finance/liquidity/pool/sol/Eqfw7zRGSZkCRsPFFJhdAAFmEiCqrzQ6zvmCYPntpQ2E"
     },
     "8000001001:FHMPCT46miY7sKno1DDDoCJLZTZgh2ikZfr6EuZrCdAJ": {
       "chain": "Solana",
@@ -52943,8 +52982,8 @@
       "pool_type": "V3",
       "fee_percent": 0.1,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.02547892059108763,
-      "tvl_usd": 0.9855725071968563,
+      "volume_24h_usdt": 0.032672913606582095,
+      "tvl_usd": 0.993239348655889,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/FHMPCT46miY7sKno1DDDoCJLZTZgh2ikZfr6EuZrCdAJ"
     },
     "8000001001:Fz93aT92XayG2BHau7WuPFZ1JmwZ279Hws1T2BaEN832": {
@@ -52967,8 +53006,8 @@
       "pool_type": "V3",
       "fee_percent": 0.2,
       "dynamic_fee": false,
-      "volume_24h_usdt": 59.42133697603705,
-      "tvl_usd": 234.36993970703924,
+      "volume_24h_usdt": 63.42622432489579,
+      "tvl_usd": 235.51328650239446,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/G6poaZR1MnvKvm4P1wMoqPyuokQbBTVXtWjqfRcWXHU9"
     },
     "8000001001:GLfJcQZgtLV2QyEBxmNNZ75uJFG1VRiLiki8PfcTZQjW": {
@@ -52979,8 +53018,8 @@
       "pool_type": "V3",
       "fee_percent": 0.03,
       "dynamic_fee": false,
-      "volume_24h_usdt": 128651.18175389765,
-      "tvl_usd": 14427.589155579015,
+      "volume_24h_usdt": 117402.34107584265,
+      "tvl_usd": 34027.25198638007,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/GLfJcQZgtLV2QyEBxmNNZ75uJFG1VRiLiki8PfcTZQjW"
     },
     "8000001001:GMLz8Rpu3GH7tMVKyGMhUnkCoGPd7rQX1GV8J838CEDP": {
@@ -52991,7 +53030,7 @@
       "pool_type": "V3",
       "fee_percent": 0.2,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.053391,
+      "volume_24h_usdt": 0.051140000000000005,
       "tvl_usd": 2.1134452733245146,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/GMLz8Rpu3GH7tMVKyGMhUnkCoGPd7rQX1GV8J838CEDP"
     },
@@ -53004,7 +53043,7 @@
       "fee_percent": 0.8,
       "dynamic_fee": false,
       "volume_24h_usdt": 0.004594628640579084,
-      "tvl_usd": 0.4430669920172775,
+      "tvl_usd": 0.44358422428238875,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/GZp6RZrRhQocBgtogRf8YWx8PQHbh39LMtveAXs6tqyb"
     },
     "8000001001:GixjMkbn9tKuBLNrPWy75ZYJmpsHxRj1fVHHp5TqASah": {
@@ -53015,8 +53054,8 @@
       "pool_type": "V3",
       "fee_percent": 0.18,
       "dynamic_fee": false,
-      "volume_24h_usdt": 3.920452415851859e-05,
-      "tvl_usd": 0.42035352481585025,
+      "volume_24h_usdt": 3.095528183163409e-05,
+      "tvl_usd": 0.4204706968422097,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/GixjMkbn9tKuBLNrPWy75ZYJmpsHxRj1fVHHp5TqASah"
     },
     "8000001001:GkHA145UisxDroyugJqh5hZq5g1FBLCmDwH8q4NQFaRL": {
@@ -53027,8 +53066,8 @@
       "pool_type": "V3",
       "fee_percent": 1.0,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.4255829978061705,
-      "tvl_usd": 0.0,
+      "volume_24h_usdt": 0.31442201348944915,
+      "tvl_usd": 9.336758957895002,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/GkHA145UisxDroyugJqh5hZq5g1FBLCmDwH8q4NQFaRL"
     },
     "8000001001:GuaLthm8FCmMymqL1UHaeFmSaszC8jsqguhoXkNLM8Sd": {
@@ -53052,7 +53091,7 @@
       "fee_percent": 0.2,
       "dynamic_fee": false,
       "volume_24h_usdt": 0.02264145888050866,
-      "tvl_usd": 91.27531701636217,
+      "tvl_usd": 91.27891691013758,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/H774bSrRtD5QzJ18pV9y5PxSmWVU1i6Y4FZWZVu1adiF"
     },
     "8000001001:HN1EgizoQkZ8HxYkX7QeFcRatmjBr8cy9FtDZuY9t1gv": {
@@ -53063,8 +53102,8 @@
       "pool_type": "V3",
       "fee_percent": 0.15,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.44909599999999994,
-      "tvl_usd": 3.6218975728671925,
+      "volume_24h_usdt": 0.46171799999999996,
+      "tvl_usd": 3.6259058413789362,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/HN1EgizoQkZ8HxYkX7QeFcRatmjBr8cy9FtDZuY9t1gv"
     },
     "8000001001:Hgj59JRW4Qc6b34h5TvnZEDVktTg4m2wF9BgfshtHTRB": {
@@ -53075,8 +53114,8 @@
       "pool_type": "V3",
       "fee_percent": 0.18,
       "dynamic_fee": false,
-      "volume_24h_usdt": 42.141474875890125,
-      "tvl_usd": 34.44181992637679,
+      "volume_24h_usdt": 36.87232449702909,
+      "tvl_usd": 34.54627140534226,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/Hgj59JRW4Qc6b34h5TvnZEDVktTg4m2wF9BgfshtHTRB"
     },
     "8000001001:HjRsSvq7x6tScKn7jrccBtVpteSv5hbcaPcQvyevk5gu": {
@@ -53087,8 +53126,8 @@
       "pool_type": "V3",
       "fee_percent": 0.2,
       "dynamic_fee": false,
-      "volume_24h_usdt": 203.976804,
-      "tvl_usd": 1275.9813077179535,
+      "volume_24h_usdt": 189.535076,
+      "tvl_usd": 1272.8102824106809,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/HjRsSvq7x6tScKn7jrccBtVpteSv5hbcaPcQvyevk5gu"
     },
     "8000001001:HpuMubGLJFcZTWGMgLdopfNgcyxbs1rhP5bVgwfWkmeu": {
@@ -53099,8 +53138,8 @@
       "pool_type": "V3",
       "fee_percent": 0.25,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.020442427742293563,
-      "tvl_usd": 23.79202702428264,
+      "volume_24h_usdt": 0.025464980535848523,
+      "tvl_usd": 23.86261481162931,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/HpuMubGLJFcZTWGMgLdopfNgcyxbs1rhP5bVgwfWkmeu"
     },
     "8000001001:HqvvjZS7fdMbcHW3nLowPmYzHKdsw7CNjUTj9DPZfz1Q": {
@@ -53111,8 +53150,8 @@
       "pool_type": "V3",
       "fee_percent": 0.1,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.009303976976316432,
-      "tvl_usd": 513.4371321856398,
+      "volume_24h_usdt": 0.009423615620319525,
+      "tvl_usd": 514.1117390737674,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/HqvvjZS7fdMbcHW3nLowPmYzHKdsw7CNjUTj9DPZfz1Q"
     },
     "8000001001:HvR1zQfA98YKT4qAnRvvhJkTTyzr9YZ9NshKVN71GVr2": {
@@ -53123,8 +53162,8 @@
       "pool_type": "V3",
       "fee_percent": 0.1,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.06483128741022093,
-      "tvl_usd": 5.8161953216662186,
+      "volume_24h_usdt": 0.06573042703305526,
+      "tvl_usd": 5.823635345802735,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/HvR1zQfA98YKT4qAnRvvhJkTTyzr9YZ9NshKVN71GVr2"
     },
     "8000001001:HxRz7pwcVBvcf9FyrpzZTdt6RAiyNUBtr5d7GupmS5gx": {
@@ -53136,7 +53175,7 @@
       "fee_percent": 0.18,
       "dynamic_fee": false,
       "volume_24h_usdt": 7.131521296896121e-05,
-      "tvl_usd": 4.017725112524541,
+      "tvl_usd": 4.018424896144712,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/HxRz7pwcVBvcf9FyrpzZTdt6RAiyNUBtr5d7GupmS5gx"
     },
     "8000001001:J734vwZxCrrFLhGxwkZdFo3537snbYtLbkvtM15HkETr": {
@@ -53147,8 +53186,8 @@
       "pool_type": "V3",
       "fee_percent": 0.25,
       "dynamic_fee": false,
-      "volume_24h_usdt": 4020.808811,
-      "tvl_usd": 48357.21390368278,
+      "volume_24h_usdt": 3712.220773,
+      "tvl_usd": 48455.95669802827,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/J734vwZxCrrFLhGxwkZdFo3537snbYtLbkvtM15HkETr"
     },
     "8000001001:JB9r54vk2cS9RjKDJmxnMNDNVcmvLYNwkq392cwKpxRc": {
@@ -53159,8 +53198,8 @@
       "pool_type": "V3",
       "fee_percent": 0.08,
       "dynamic_fee": false,
-      "volume_24h_usdt": 49.27838,
-      "tvl_usd": 197.54679493294958,
+      "volume_24h_usdt": 51.059886999999996,
+      "tvl_usd": 197.4412867391206,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/JB9r54vk2cS9RjKDJmxnMNDNVcmvLYNwkq392cwKpxRc"
     },
     "8000001001:PetcxhQomv82z1sGqrbhWiG3F6LKtukDxiBMPbqNz8B": {
@@ -53172,7 +53211,7 @@
       "fee_percent": 4.0,
       "dynamic_fee": false,
       "volume_24h_usdt": 1.035306448188941,
-      "tvl_usd": 13.90594210072465,
+      "tvl_usd": 13.928562225521144,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/PetcxhQomv82z1sGqrbhWiG3F6LKtukDxiBMPbqNz8B"
     },
     "8000001001:Ph2aw6fSKja9MT39L27gwJcZi3F8hZL4xMnuVh36h8a": {
@@ -53183,8 +53222,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 41.70919100000001,
-      "tvl_usd": 1633.9352363907838,
+      "volume_24h_usdt": 40.47620200000001,
+      "tvl_usd": 1633.1079786537862,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/Ph2aw6fSKja9MT39L27gwJcZi3F8hZL4xMnuVh36h8a"
     },
     "8000001001:fEcraMALcKnajiM8haLrZx1qAnvAXeMH7ocuPAYcgRY": {
@@ -53195,8 +53234,8 @@
       "pool_type": "V3",
       "fee_percent": 0.2,
       "dynamic_fee": false,
-      "volume_24h_usdt": 53.95543282572805,
-      "tvl_usd": 161.8552994103634,
+      "volume_24h_usdt": 52.72998300659765,
+      "tvl_usd": 162.13180124012374,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/fEcraMALcKnajiM8haLrZx1qAnvAXeMH7ocuPAYcgRY"
     },
     "8000001001:hZSXjPRoWmMnbup756nsoasfNCFizkFybWHCvyYr1FR": {
@@ -53207,8 +53246,8 @@
       "pool_type": "V3",
       "fee_percent": 0.01,
       "dynamic_fee": false,
-      "volume_24h_usdt": 0.062230068319733746,
-      "tvl_usd": 0.9534512457998056,
+      "volume_24h_usdt": 0.06278653180678435,
+      "tvl_usd": 0.9550054443137697,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/hZSXjPRoWmMnbup756nsoasfNCFizkFybWHCvyYr1FR"
     },
     "8000001001:zCfKyN7EDdpvQHfHZnjPkXSvv3thcFU7ABaGjjurgxF": {
@@ -53220,7 +53259,7 @@
       "fee_percent": 0.2,
       "dynamic_fee": false,
       "volume_24h_usdt": 0.0035643318719230125,
-      "tvl_usd": 0.7143586772051725,
+      "tvl_usd": 0.7151959947678577,
       "url": "https://pancakeswap.finance/liquidity/pool/sol/zCfKyN7EDdpvQHfHZnjPkXSvv3thcFU7ABaGjjurgxF"
     },
     "8453:0x03c33a2fc0d444a5b61e573f9e1a285357a694fc": {
