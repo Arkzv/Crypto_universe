@@ -21,14 +21,27 @@ function futures(exchange,pairs,collection_status='ok'){
   return {exchange,pairs,collection_status,universe_type:'futures',generated_at:'2026-09-25T12:00:00Z'};
 }
 
-async function page(data,responses={},frames=null,pageScript=script){
+async function page(data,responses={},pageScript=script){
   const nodes=new Map();
   const requests=[];
   function element(){
     const listeners=new Map();
     const attributes=new Map();
     return {innerHTML:'',textContent:'',value:'',checked:false,style:{},children:[],
-      classList:{toggle(){},remove(){}},querySelectorAll(){return [];},
+      classList:{toggle(){},remove(){}},scrollIntoView(){},
+      querySelectorAll(selector){
+        if(!selector.endsWith('.pool-cell'))return [];
+        // Simulate incremental pool updates after the spot table has rendered.
+        const table=this;
+        const cells=/<td class="pool-cell">.*?<\/td>/g;
+        return [...table.innerHTML.matchAll(cells)].map((_,index)=>({
+          set innerHTML(content){
+            let i=0;
+            table.innerHTML=table.innerHTML.replace(cells,cell=>
+              i++===index?'<td class="pool-cell">'+content+'</td>':cell);
+          }
+        }));
+      },
       setAttribute(name,value){attributes.set(name,value);},
       getAttribute(name){return attributes.get(name);},
       addEventListener(type,callback){
@@ -57,12 +70,6 @@ async function page(data,responses={},frames=null,pageScript=script){
   };
   const context=vm.createContext({document,URL,AbortController,setTimeout,clearTimeout,
     window:{addEventListener(){},location:{href:'https://example.test/Crypto_universe/universe.html'}},
-    requestAnimationFrame(callback){
-      if(!frames)return callback();
-      frames.add(callback);
-      return callback;
-    },
-    cancelAnimationFrame(callback){frames.delete(callback);},
     async fetch(url){
       const file=new URL(url).pathname.split('/').pop();
       requests.push(file);
@@ -122,8 +129,8 @@ test('multiplier matches keep native symbols, exact quotes and unscaled turnover
   });
   assert.equal(result.evaluate('allRows[0]._futuresExchanges.join(",")'),'binance,hyperliquid');
   assert.equal(result.evaluate('allRows[0]._futuresTotal'),250.25);
-  assert.match(result.evaluate('allRows[0]._futuresHTML'),/2 of 2 active contracts · 1000PEPEUSDT, PEPEUSDT_270326/);
-  assert.match(result.evaluate('allRows[0]._futuresHTML'),/kPEPE/);
+  assert.match(result.evaluate('futuresExchangesHTML(allRows[0])'),/2 of 2 active contracts · 1000PEPEUSDT, PEPEUSDT_270326/);
+  assert.match(result.evaluate('futuresExchangesHTML(allRows[0])'),/kPEPE/);
   assert.equal(binance.pair,'1000PEPE/USDT');
   assert.equal(binance.base_asset,'1000PEPE');
   assert.equal(result.evaluate('allRows[1]._futuresTotal'),13);
@@ -173,7 +180,7 @@ test('missing and failed snapshots display unknown availability without breaking
     'fut_universe_okx.json':futures('okx',[],'error'),
   });
   assert.match(result.nodes.get('futuresCoverage').textContent,/Incomplete: Bybit, OKX/);
-  assert.match(result.evaluate('allRows[0]._futuresHTML'),/MEXC.*\+ \?/);
+  assert.match(result.evaluate('futuresExchangesHTML(allRows[0])'),/MEXC.*\+ \?/);
   assert.equal(result.evaluate('allRows.length'),1);
   assert.ok(result.requests.includes('fut_universe_bybit.json'));
 });
@@ -191,14 +198,14 @@ test('partial snapshots contribute known contracts and unsupported exchanges do 
     'fut_universe_upbit.json':futures('upbit',[],'unsupported'),
   });
   assert.equal(unsupported.evaluate('futuresIncomplete'),false);
-  assert.equal(unsupported.evaluate('allRows[0]._futuresHTML'),'—');
+  assert.equal(unsupported.evaluate('futuresExchangesHTML(allRows[0])'),'—');
 });
 
 test('mismatched payloads are rejected and only in-scope files are requested',async()=>{
   const data={exchanges:['bybit'],pairs:[spot('BTC','USDT',[venue('bybit')])]};
   const result=await page(data,{'fut_universe_bybit.json':futures('mexc',[contract('BTC','USDT')])});
   assert.equal(result.evaluate('allRows[0]._futuresExchanges.length'),0);
-  assert.match(result.evaluate('allRows[0]._futuresHTML'),/Unknown/);
+  assert.match(result.evaluate('futuresExchangesHTML(allRows[0])'),/Unknown/);
   assert.deepEqual(result.requests,['spot_universe_combined.json','fut_universe_bybit.json',
     'pancakeswap_pools.json','uniswap_pools.json','aero_pools.json']);
 });
@@ -214,7 +221,7 @@ test('futures header sorts by unrounded USDT totals, keeping missing values last
   header.dispatchEvent({type:'click'});
   assert.deepEqual(shownPairs(result),['BTC/USDT','ETH/USDT','SOL/USDT','DOT/USDT']);
   assert.equal(header.getAttribute('aria-sort'),'descending');
-  assert.match(result.evaluate('allRows[2]._futuresHTML'),/Total <span class="vol">0 USDT/);
+  assert.match(result.evaluate('futuresExchangesHTML(allRows[2])'),/Total <span class="vol">0 USDT/);
   assert.equal(result.evaluate('allRows[3]._futuresTotal'),null);
   header.dispatchEvent({type:'click'});
   assert.deepEqual(shownPairs(result),['SOL/USDT','ETH/USDT','BTC/USDT','DOT/USDT']);
@@ -247,12 +254,12 @@ test('Bitfinex is listed at zero volume and links use native asset codes',async(
   });
   assert.deepEqual(result.requests,['spot_universe_combined.json','fut_universe_bitfinex.json','fut_universe_bybit.json',
     'pancakeswap_pools.json','uniswap_pools.json','aero_pools.json']);
-  assert.match(result.evaluate('allRows[0]._distHTML'),/>Bitfinex<\/a>/);
-  assert.match(result.evaluate('allRows[0]._futuresHTML'),/Bitfinex <span class="vol">—/);
-  assert.equal(result.evaluate('allRows[3]._futuresHTML'),'—');
+  assert.match(result.evaluate('buildDistHTML(allRows[0])'),/>Bitfinex<\/a>/);
+  assert.match(result.evaluate('futuresExchangesHTML(allRows[0])'),/Bitfinex <span class="vol">—/);
+  assert.equal(result.evaluate('futuresExchangesHTML(allRows[3])'),'—');
   for(const [index,native] of [[0,'BTC%3AUST'],[1,'DSH%3AUST'],[2,'LONG%3AUDC']]){
     const link='https://trading.bitfinex.com/t/'+native+'?type=exchange';
-    assert.ok(result.evaluate(`allRows[${index}]._distHTML`).includes(link));
+    assert.ok(result.evaluate(`buildDistHTML(allRows[${index}])`).includes(link));
   }
   assert.match(result.nodes.get('includeExchanges').innerHTML,/Bitfinex/);
   assert.match(result.nodes.get('excludeExchanges').innerHTML,/Bitfinex/);
@@ -270,8 +277,8 @@ test('Hyperliquid links use display pairs and the perp filter respects the quote
     ]),
     'fut_universe_bybit.json':futures('bybit',[]),
   });
-  assert.ok(result.evaluate('allRows[1]._distHTML').includes('https://app.hyperliquid.xyz/trade/BTC/USDC'));
-  assert.match(result.evaluate('allRows[0]._futuresHTML'),/Hyperliquid .*25.00 USDT/);
+  assert.ok(result.evaluate('buildDistHTML(allRows[1])').includes('https://app.hyperliquid.xyz/trade/BTC/USDC'));
+  assert.match(result.evaluate('futuresExchangesHTML(allRows[0])'),/Hyperliquid .*25.00 USDT/);
   assert.match(result.nodes.get('excludeFuturesExchanges').innerHTML,/Hyperliquid/);
   selectExchange(result,'include','hyperliquid');
   assert.equal(shownPairs(result).length,2);
@@ -287,7 +294,7 @@ test('funding explorer loads hourly Hyperliquid rates and preserves native perp 
       {...contract('KPEPE','USDT'),symbol:'kPEPE',funding_rate:'-0.0001'},
     ]},
     'spot_universe_hyperliquid.json':{pairs:[spot('HYPE','USDC',[])]},
-  },null,funding.match(/<script>([\s\S]*?)<\/script>/)[1]);
+  },funding.match(/<script>([\s\S]*?)<\/script>/)[1]);
   assert.match(result.nodes.get('headRow').innerHTML,/Hyperliquid \(1h\)/);
   const table=result.nodes.get('tbody').innerHTML;
   assert.ok(table.includes('https://app.hyperliquid.xyz/trade/kPEPE'));
@@ -307,11 +314,11 @@ test('BingX spot links use native symbols and its perps feed the futures filter'
     ]),
     'fut_universe_bybit.json':futures('bybit',[]),
   });
-  assert.ok(result.evaluate('allRows[0]._distHTML').includes('https://bingx.com/en/spot/BTCUSDT'));
-  assert.ok(result.evaluate('allRows[1]._distHTML').includes('https://bingx.com/en/spot/TRUMPSOLUSDT'));
-  assert.match(result.evaluate('allRows[0]._distHTML'),/>BingX<\/a>/);
-  assert.match(result.evaluate('allRows[1]._futuresHTML'),/BingX .*40.00 USDT/);
-  assert.equal(result.evaluate('allRows[0]._futuresHTML'),'—');
+  assert.ok(result.evaluate('buildDistHTML(allRows[0])').includes('https://bingx.com/en/spot/BTCUSDT'));
+  assert.ok(result.evaluate('buildDistHTML(allRows[1])').includes('https://bingx.com/en/spot/TRUMPSOLUSDT'));
+  assert.match(result.evaluate('buildDistHTML(allRows[0])'),/>BingX<\/a>/);
+  assert.match(result.evaluate('futuresExchangesHTML(allRows[1])'),/BingX .*40.00 USDT/);
+  assert.equal(result.evaluate('futuresExchangesHTML(allRows[0])'),'—');
   assert.match(result.nodes.get('excludeFuturesExchanges').innerHTML,/BingX/);
   selectExchange(result,'excludeFutures','bingx');
   assert.deepEqual(shownPairs(result),['BTC/USDT']);
@@ -326,7 +333,7 @@ test('funding explorer shows per-contract BingX intervals and perpetual links',a
       {...contract('BTC','USD'),symbol:'BTC-USD',funding_rate:'0.00005'},
     ]},
     'spot_universe_bingx.json':{pairs:[spot('TRUMP','USDT',[])]},
-  },null,funding.match(/<script>([\s\S]*?)<\/script>/)[1]);
+  },funding.match(/<script>([\s\S]*?)<\/script>/)[1]);
   assert.match(result.nodes.get('headRow').innerHTML,/>BingX</);
   const table=result.nodes.get('tbody').innerHTML;
   assert.ok(table.includes('https://bingx.com/en/perpetual/TRUMPSOL-USDT'));
@@ -345,11 +352,11 @@ test('Kraken spot links use display tickers and its USD futures match USD spot p
   const result=await page(data,{
     'fut_universe_kraken.json':futures('kraken',[{...contract('BTC','USD'),volume_24h:{usdt_volume:70}}]),
   });
-  assert.ok(result.evaluate('allRows[0]._distHTML').includes('https://pro.kraken.com/app/trade/btc-usd'));
-  assert.ok(result.evaluate('allRows[1]._distHTML').includes('https://pro.kraken.com/app/trade/doge-eur'));
+  assert.ok(result.evaluate('buildDistHTML(allRows[0])').includes('https://pro.kraken.com/app/trade/btc-usd'));
+  assert.ok(result.evaluate('buildDistHTML(allRows[1])').includes('https://pro.kraken.com/app/trade/doge-eur'));
   // Tokenized stocks have no Kraken Pro page.
-  assert.ok(!result.evaluate('allRows[2]._distHTML').includes('kraken.com'));
-  assert.match(result.evaluate('allRows[0]._futuresHTML'),/Kraken .*70.00 USDT/);
+  assert.ok(!result.evaluate('buildDistHTML(allRows[2])').includes('kraken.com'));
+  assert.match(result.evaluate('futuresExchangesHTML(allRows[0])'),/Kraken .*70.00 USDT/);
   assert.match(result.nodes.get('excludeFuturesExchanges').innerHTML,/Kraken/);
 });
 
@@ -361,7 +368,7 @@ test('funding explorer shows hourly Kraken rates with perpetual links',async()=>
       {...contract('AAPLX','USD'),symbol:'PF_AAPLXUSD',funding_rate:'0.00002'},
     ]},
     'spot_universe_kraken.json':{pairs:[spot('BTC','USD',[])]},
-  },null,funding.match(/<script>([\s\S]*?)<\/script>/)[1]);
+  },funding.match(/<script>([\s\S]*?)<\/script>/)[1]);
   assert.match(result.nodes.get('headRow').innerHTML,/Kraken \(1h\)/);
   const table=result.nodes.get('tbody').innerHTML;
   assert.ok(table.includes('https://pro.kraken.com/app/trade/futures-btc-usd-perp'));
@@ -400,16 +407,16 @@ function matchMode(result,mode){
 }
 
 function shownPairs(result){
-  return Array.from(result.evaluate('filtered.map(row=>row.pair)'));
+  return Array.from(result.evaluate('groups.flatMap(group=>group.pairs.map(row=>row.pair))'));
 }
 
 test('any inclusion keeps pairs on at least one selection, including other venues and zero volume',async()=>{
   const result=await exchangeFilterPage();
   assert.equal(shownPairs(result).length,7);
   selectExchange(result,'include','bitget');
-  assert.deepEqual(shownPairs(result),['BTC/USDT','ETH/USDT','SOL/USDT','BTC/USD']);
+  assert.deepEqual(shownPairs(result),['BTC/USDT','BTC/USD','ETH/USDT','SOL/USDT']);
   selectExchange(result,'include','bybit');
-  assert.deepEqual(shownPairs(result),['BTC/USDT','ETH/USDT','SOL/USDT','XRP/USDT','BTC/USD']);
+  assert.deepEqual(shownPairs(result),['BTC/USDT','BTC/USD','ETH/USDT','SOL/USDT','XRP/USDT']);
   assert.equal(result.nodes.get('exchangeFilterSummary').textContent,'Listed on any of: Bitget, Bybit · No exclusions');
   selectExchange(result,'include','bitget',false);
   assert.deepEqual(shownPairs(result),['BTC/USDT','ETH/USDT','XRP/USDT']);
@@ -466,7 +473,7 @@ test('moving an exchange between include and exclude clears the opposite selecti
   assert.deepEqual(shownPairs(result),['BNB/USDT','XRP/USDT','ETH/USD']);
   selectExchange(result,'include','bitget');
   assert.equal(result.evaluate('excludedExchanges.size'),0);
-  assert.deepEqual(shownPairs(result),['BTC/USDT','ETH/USDT','SOL/USDT','BTC/USD']);
+  assert.deepEqual(shownPairs(result),['BTC/USDT','BTC/USD','ETH/USDT','SOL/USDT']);
 });
 
 test('Binance and KuCoin exclusions hide active futures including multipliers, independently of spot venues',async()=>{
@@ -498,7 +505,7 @@ test('Binance and KuCoin exclusions hide active futures including multipliers, i
   assert.deepEqual(shownPairs(result),['BTC/USD','ADA/USDT']);
   assert.equal(result.nodes.get('exchangeFilterSummary').textContent,
     'All spot pairs · Exclude futures on: Binance, KuCoin');
-  assert.match(result.nodes.get('stats').innerHTML,/Showing <b>2<\/b> of <b>6<\/b> pairs/);
+  assert.match(result.nodes.get('stats').innerHTML,/<b>2<\/b> of <b>6<\/b> pairs/);
   selectExchange(result,'excludeFutures','binance',false);
   assert.deepEqual(shownPairs(result),['SOL/USDT','BTC/USD','PEPE/USDT','ADA/USDT']);
   selectExchange(result,'excludeFutures','kucoin',false);
@@ -512,7 +519,7 @@ test('futures exclusion allows the same exchange in either spot group without cl
   selectExchange(result,'excludeFutures','binance');
   assert.deepEqual(shownPairs(result),['BTC/USDT','BNB/USDT','ETH/USD']);
   selectExchange(result,'include','bitget');
-  assert.deepEqual(shownPairs(result),['BTC/USDT','ETH/USDT','BNB/USDT','BTC/USD','ETH/USD']);
+  assert.deepEqual(shownPairs(result),['BTC/USDT','BTC/USD','ETH/USDT','ETH/USD','BNB/USDT']);
   matchMode(result,'all');
   assert.deepEqual(shownPairs(result),['BTC/USDT']);
   selectExchange(result,'exclude','binance');
@@ -522,9 +529,9 @@ test('futures exclusion allows the same exchange in either spot group without cl
   selectExchange(result,'include','binance');
   assert.deepEqual(shownPairs(result),['BTC/USDT']);
   matchMode(result,'any');
-  assert.deepEqual(shownPairs(result),['BTC/USDT','ETH/USDT','BNB/USDT','BTC/USD','ETH/USD']);
+  assert.deepEqual(shownPairs(result),['BTC/USDT','BTC/USD','ETH/USDT','ETH/USD','BNB/USDT']);
   selectExchange(result,'excludeFutures','binance',false);
-  assert.deepEqual(shownPairs(result),['BTC/USDT','ETH/USDT','SOL/USDT','BNB/USDT','BTC/USD','ETH/USD']);
+  assert.deepEqual(shownPairs(result),['BTC/USDT','BTC/USD','ETH/USDT','ETH/USD','SOL/USDT','BNB/USDT']);
 });
 
 test('futures exclusion uses known partial listings and keeps unknown availability visible',async()=>{
@@ -578,31 +585,36 @@ function pairRows(result){
   return [...outer.matchAll(/<tr>(.*?)<\/tr>/g)].map(([,row])=>row);
 }
 
-test('all row groups render continuously and a new filter cancels pending batches',async()=>{
-  const frames=new Set();
+test('pagination limits rendering to one page of bases and filters reset the rank',async()=>{
   const pairs=Array.from({length:601},(_,i)=>spot('A'+i,'USDT',[venue('bybit',i)]));
-  const result=await page({pairs},{},frames);
-  const table=result.nodes.get('pairTable');
+  const result=await page({pairs});
   const search=result.nodes.get('search');
-  assert.ok(pairRows(result).length<pairs.length);
-  assert.equal(frames.size,1);
+  const pager=result.nodes.get('topPager');
+  assert.equal(pairRows(result).length,50);
+  assert.match(pager.innerHTML,/of 13/);
+  pager.dispatchEvent({type:'click',target:{dataset:{step:'1'}}});
+  assert.equal(pairRows(result).length,50);
+  assert.match(pairRows(result)[0],/^<td>51<\/td><td>A50<\/td><td>A50\/USDT/);
+  pager.dispatchEvent({type:'change',target:{value:'13'}});
+  assert.equal(pairRows(result).length,1);
+  assert.match(pairRows(result)[0],/^<td>601<\/td><td>A600<\/td>/);
   search.value='A600/';
   search.dispatchEvent({type:'input'});
-  assert.equal(frames.size,0);
-  assert.equal(pairRows(result).length,1);
-  assert.match(table.innerHTML,/<td>1<\/td><td>A600\/USDT<\/td>/);
+  assert.equal(pager.hidden,true);
+  assert.match(pairRows(result)[0],/^<td>1<\/td><td>A600<\/td><td>A600\/USDT/);
   search.value='';
   search.dispatchEvent({type:'input'});
-  while(frames.size){
-    const [frame]=frames;
-    frames.delete(frame);
-    frame();
-  }
-  assert.ok((table.innerHTML.match(/<tbody style=/g)||[]).length>1);
-  const rows=pairRows(result);
-  assert.equal(rows.length,pairs.length);
-  rows.forEach((row,i)=>assert.ok(row.startsWith('<td>'+(i+1)+'</td><td>A'+i+'/USDT</td>')));
+  assert.equal(pager.hidden,false);
+  assert.equal(pairRows(result).length,50);
 });
+
+function openMarkets(result,row,market){
+  const details={dataset:{row,market},open:true,childElementCount:1,
+    matches:selector=>selector==='details.market-details',
+    insertAdjacentHTML(where,html){this.html=html;this.childElementCount++;}};
+  result.nodes.get('pairTable').dispatchEvent({type:'toggle',target:details});
+  return details.html;
+}
 
 test('table omits the spot exchanges column while retaining futures and spot trading links',async()=>{
   const result=await exchangeFilterPage();
@@ -611,7 +623,7 @@ test('table omits the spot exchanges column while retaining futures and spot tra
   const firstRow=pairRows(result)[0];
   assert.equal((firstRow.match(/<td[ >]/g)||[]).length,9);
   assert.match(html,/<th data-col="futures">Futures exchanges<\/th>/);
-  assert.match(result.nodes.get('pairTable').innerHTML,/www.bitget.com\/spot\/BTCUSDT/);
+  assert.match(openMarkets(result,0,'spot'),/www.bitget.com\/spot\/BTCUSDT/);
 });
 
 test('spot distribution keeps the venue, restrictions, volume, share and snapshot BOS together',async()=>{
@@ -623,8 +635,9 @@ test('spot distribution keeps the venue, restrictions, volume, share and snapsho
     {...venue('coinbase'),bos_bps:null},
     venue('mexc'),
   ])]});
-  const dist=result.evaluate('allRows[0]._distHTML');
-  assert.ok(result.nodes.get('pairTable').innerHTML.includes(dist));
+  const dist=result.evaluate('buildDistHTML(allRows[0])');
+  assert.ok(!result.nodes.get('pairTable').innerHTML.includes(dist));
+  assert.equal(openMarkets(result,0,'spot'),dist);
   assert.match(dist,/<table class="spot-dist" aria-label="BTC\/USDT spot volume distribution">/);
   assert.deepEqual([...dist.matchAll(/<th scope="col"[^>]*>(.*?)<\/th>/g)].map(m=>m[1]),
     ['Exchange','24h volume','Share','BOS (bps)']);
@@ -637,6 +650,79 @@ test('spot distribution keeps the venue, restrictions, volume, share and snapsho
   assert.match(result.nodes.get('updated').textContent,/volume-time.*BOS snapshot: quote-time/);
   assert.equal(result.evaluate('fmtBos(0.0001)'),'&lt;0.001');
   assert.equal(result.evaluate('fmtBos(-1)'),'—');
+});
+
+function baseVolumePage(){
+  const pair=(base,quote,total_usdt_volume,usdt_volume)=>({
+    ...spot(base,quote,[{...venue('bybit'),usdt_volume}]),
+    total_usdt_volume,total_quote_volume:quote==='KRW'?9000000:1,
+  });
+  return page({pairs:[
+    pair('HYPE','KRW',35,6),
+    pair('B','USDT',80,70),
+    pair('HYPE','USDT',55,14),
+    pair('C','USDC',null,null),
+    pair('HYPE','INR',null,null),
+    pair('ZERO','USD',0,0),
+  ]});
+}
+
+test('one rank per base sums converted volume and renders extra quotes only on expansion',async()=>{
+  const result=await baseVolumePage();
+  assert.deepEqual([...result.headers.keys()].slice(0,3),['idx','base','pair']);
+  assert.deepEqual(shownPairs(result),['HYPE/USDT','HYPE/KRW','HYPE/INR','B/USDT','ZERO/USD','C/USDC']);
+  assert.match(result.nodes.get('stats').innerHTML,/<b>4<\/b> of <b>4<\/b> base coins · <b>6<\/b> of <b>6<\/b> pairs/);
+  const rows=pairRows(result);
+  assert.equal(rows.length,4);
+  assert.match(rows[0],/^<td>1<\/td><td>HYPE<\/td><td>HYPE\/USDT<button .*\+ 2 more.*90.00 .*partial.*55.00/);
+  assert.match(rows[1],/^<td>2<\/td><td>B<\/td>/);
+  assert.doesNotMatch(rows.join(''),/HYPE\/(KRW|INR)/);
+  const body={
+    rows:[rows[0]],
+    insertAdjacentHTML(where,html){this.rows.push(...html.match(/<tr>.*?<\/tr>/g));},
+    deleteRow(index){this.rows.splice(index,1);},
+  };
+  const button={
+    dataset:{index:'0'},expanded:'false',
+    closest:selector=>selector==='tbody'?body:button,
+    getAttribute(){return this.expanded;},setAttribute(name,value){this.expanded=value;},
+  };
+  const click=()=>result.nodes.get('pairTable').dispatchEvent({type:'click',target:button});
+  click();
+  assert.equal(button.expanded,'true');
+  assert.equal(body.rows.length,3);
+  assert.match(body.rows[1],/<td><\/td><td><\/td><td>HYPE\/KRW<\/td><td><\/td><td>35.00/);
+  assert.match(body.rows[2],/HYPE\/INR.*—.*INR/);
+  click();
+  assert.equal(button.expanded,'false');
+  assert.equal(body.rows.length,1);
+});
+
+test('base totals follow the chosen venue and matching quotes, with unknown totals last',async()=>{
+  const result=await baseVolumePage();
+  selectVolumeExchange(result,'bybit');
+  assert.deepEqual(shownPairs(result),['B/USDT','HYPE/USDT','HYPE/KRW','HYPE/INR','ZERO/USD','C/USDC']);
+  assert.match(pairRows(result)[1],/<td>20.00 .*partial.*<td>14.00/);
+  result.headers.get('usdt').dispatchEvent({type:'click'});
+  assert.deepEqual(shownPairs(result),['ZERO/USD','HYPE/USDT','HYPE/KRW','HYPE/INR','B/USDT','C/USDC']);
+  selectVolumeExchange(result,'');
+  const quote=result.nodes.get('quoteFilter');
+  quote.value='USDT';
+  quote.dispatchEvent({type:'change'});
+  assert.deepEqual(shownPairs(result),['B/USDT','HYPE/USDT']);
+  assert.match(pairRows(result)[1],/<td>HYPE\/USDT<\/td><td>55.00<\/td>/);
+  assert.doesNotMatch(pairRows(result)[1],/more-pairs|partial/);
+});
+
+test('sorting by pair volume keeps all quotes together and promotes the leading pair',async()=>{
+  const result=await baseVolumePage();
+  const header=result.headers.get('volume');
+  header.dispatchEvent({type:'click'});
+  assert.deepEqual(shownPairs(result),['B/USDT','HYPE/USDT','HYPE/KRW','HYPE/INR','ZERO/USD','C/USDC']);
+  header.dispatchEvent({type:'click'});
+  assert.deepEqual(shownPairs(result),['ZERO/USD','HYPE/KRW','HYPE/USDT','HYPE/INR','B/USDT','C/USDC']);
+  result.headers.get('usdt').dispatchEvent({type:'click'});
+  assert.equal(shownPairs(result)[0],'HYPE/USDT');
 });
 
 function volumeSortPage(){
@@ -676,7 +762,7 @@ function selectVolumeExchange(result,exchange){
 function displayedUsdtVolumes(result){
   return Object.fromEntries(pairRows(result).map(row=>{
     const cells=[...row.matchAll(/<td[^>]*>(.*?)<\/td>/g)].map(([,value])=>value);
-    return [cells[1],cells[5]];
+    return [cells[2],cells[4].split('<small>')[0]];
   }));
 }
 
@@ -691,7 +777,7 @@ test('Bybit volume selection sorts highest first and displays venue USDT values,
   selectVolumeExchange(result,'bybit');
   assert.deepEqual(shownPairs(result).slice(0,4),['ETH/USDT','SOL/BTC','BTC/USDT','ZERO/USDT']);
   assert.equal(shownPairs(result).length,7);
-  assert.equal(result.nodes.get('usdtVolumeLabel').textContent,'USDT Volume (Bybit)');
+  assert.match(result.nodes.get('stats').innerHTML,/Spot volume on Bybit/);
   assert.deepEqual(displayedUsdtVolumes(result),{
     'ETH/USDT':'300.00','SOL/BTC':'200.00','BTC/USDT':'100.00','ZERO/USDT':'0',
     'OTHER/USDT':'—','MISSING/USDT':'—','UNKNOWN/USDT':'—',
@@ -720,7 +806,7 @@ test('changing the volume exchange activates volume sorting and all exchanges re
   assert.equal(result.headers.get('pair').getAttribute('aria-sort'),'ascending');
   selectVolumeExchange(result,'binance');
   assert.deepEqual(shownPairs(result).slice(0,3),['OTHER/USDT','BTC/USDT','ETH/USDT']);
-  assert.equal(result.nodes.get('usdtVolumeLabel').textContent,'USDT Volume (Binance)');
+  assert.match(result.nodes.get('stats').innerHTML,/Spot volume on Binance/);
   assert.equal(displayedUsdtVolumes(result)['ETH/USDT'],'200.00');
   assert.equal(result.headers.get('pair').querySelector('.arrow').textContent,'');
   assert.equal(result.headers.get('pair').getAttribute('aria-sort'),'none');
@@ -728,7 +814,7 @@ test('changing the volume exchange activates volume sorting and all exchanges re
   result.headers.get('usdt').dispatchEvent({type:'click'});
   selectVolumeExchange(result,'');
   assert.deepEqual(shownPairs(result).slice(0,5),['OTHER/USDT','BTC/USDT','ETH/USDT','SOL/BTC','ZERO/USDT']);
-  assert.equal(result.nodes.get('usdtVolumeLabel').textContent,'USDT Volume (total)');
+  assert.doesNotMatch(result.nodes.get('stats').innerHTML,/Spot volume on/);
   assert.equal(displayedUsdtVolumes(result)['ETH/USDT'],'500.00');
   assert.equal(result.headers.get('usdt').getAttribute('aria-sort'),'descending');
   result.headers.get('usdt').dispatchEvent({type:'click'});
@@ -752,7 +838,7 @@ test('exchange volume sorting composes with spot and futures filters and survive
   assert.equal(shownPairs(result).length,6);
   assert.equal(result.nodes.get('quoteFilter').value,'USDT');
   assert.equal(result.nodes.get('usdtVolumeExchange').value,'bybit');
-  assert.equal(result.nodes.get('usdtVolumeLabel').textContent,'USDT Volume (Bybit)');
+  assert.match(result.nodes.get('stats').innerHTML,/Spot volume on Bybit/);
   assert.equal(displayedUsdtVolumes(result)['BTC/USDT'],'100.00');
 });
 
@@ -768,7 +854,7 @@ function poolsPage(bases,pancake,uniswap,aero){
 }
 function openPoolList(result,base){
   const list={childElementCount:0};
-  const details={dataset:{base},open:true,matches:()=>true,querySelector:()=>list};
+  const details={dataset:{base},open:true,matches:selector=>selector==='details.pool-details',querySelector:()=>list};
   result.nodes.get('pairTable').dispatchEvent({type:'toggle',target:details});
   return list.innerHTML;
 }
@@ -783,7 +869,7 @@ test('base pools share volume across quotes, skip zero, deduplicate pool IDs and
     '0G':{status:'ok',pool_ids:['a','a','b','c']},XYZ:{status:'ok',pool_ids:[]},
   },{a:fixed,b:dynamic,c:{...fixed,volume_24h_usdt:0}}),outside,outside);
   const rows=result.nodes.get('pairTable').innerHTML;
-  assert.equal((rows.match(/2 pools · 24h volume ≈ 1.5K USDT/g)||[]).length,2);
+  assert.equal((rows.match(/2 pools · ≈ 1.5K USDT/g)||[]).length,1);
   assert.match(rows,/No active pools on checked networks/);
   assert.doesNotMatch(rows,/Infinity CL/);
   const details=openPoolList(result,'0G');
@@ -792,6 +878,24 @@ test('base pools share volume across quotes, skip zero, deduplicate pool IDs and
   assert.match(details,/0G \/ &lt;WBNB&gt;/);
   assert.match(details,/href="https:\/\/pancakeswap.finance\//);
   assert.doesNotMatch(details,/javascript:|<WBNB>/);
+});
+
+test('large pool lists render one range at a time on demand',async()=>{
+  const ids=Array.from({length:105},(_,i)=>'id'+i);
+  const pools=Object.fromEntries(ids.map((id,i)=>[id,{token0:id,volume_24h_usdt:105-i}]));
+  const result=await poolsPage([['A','USD']],poolSnapshot({A:{status:'ok',pool_ids:ids}},pools));
+  const table=result.nodes.get('pairTable');
+  const list={childElementCount:0,insertAdjacentHTML(where,html){this.options=html;}};
+  const details={dataset:{base:'A'},open:true,matches:selector=>selector==='details.pool-details',querySelector:()=>list};
+  table.dispatchEvent({type:'toggle',target:details});
+  assert.match(list.options,/101–105/);
+  assert.equal(list.innerHTML.match(/<li>/g).length,100);
+  assert.doesNotMatch(list.innerHTML,/id100/);
+  list.childElementCount=100;
+  const target={matches:selector=>selector==='.pool-page',closest:()=>details,value:'100'};
+  table.dispatchEvent({type:'change',target});
+  assert.equal(list.innerHTML.match(/<li>/g).length,5);
+  assert.match(list.innerHTML,/id100.*id104/);
 });
 
 test('DEX pools combine volume and sort across providers while keeping same-ID pools distinct',async()=>{
@@ -815,7 +919,7 @@ test('DEX pools combine volume and sort across providers while keeping same-ID p
     url:'https://app.aero.xyz/pools/1-0xabc'}}),dex:'Aero'};
   const result=await poolsPage([['CAKE','USD'],['UNI','USD'],['POL','USD']],pancake,uniswap,aero);
   const rows=result.nodes.get('pairTable').innerHTML;
-  assert.match(rows,/3 pools · 24h volume ≈ 540.00 USDT/);
+  assert.match(rows,/3 pools · ≈ 540.00 USDT/);
   assert.match(rows,/PancakeSwap 1 · Uniswap 1 · Aero 1/);
   assert.doesNotMatch(rows,/Incomplete lookup/);
   assert.match(result.nodes.get('poolCoverage').textContent,/PancakeSwap.*Uniswap.*Aero/);
@@ -842,7 +946,7 @@ test('missing or stale DEX data preserves confirmed pools and marks incomplete l
   ]){
     const result=await poolsPage([['A','USD'],['B','USD']],pancake,uniswap,aero);
     const rows=result.nodes.get('pairTable').innerHTML;
-    assert.match(rows,/1 pool · 24h volume ≈ 700.00 USDT/);
+    assert.match(rows,/1 pool · ≈ 700.00 USDT/);
     assert.ok(rows.includes(working+' 1'));
     assert.equal((rows.match(/Incomplete lookup/g)||[]).length,2);
     assert.equal(result.evaluate("poolAssets.get('B').total"),null);
@@ -858,7 +962,7 @@ test('unknown and partial pool coverage stay distinct from a successful empty lo
   },{active:{volume_24h_usdt:12}},'partial'),outside,outside);
   const content=result.nodes.get('pairTable').innerHTML;
   for(const label of ['Lookup failed','Address unresolved','Conflicting addresses','Base outside snapshot',
-    'No active pools on checked networks','1 pool · 24h volume ≈ 12.00 USDT','Incomplete lookup']){
+    'No active pools on checked networks','1 pool · ≈ 12.00 USDT','Incomplete lookup']){
     assert.ok(content.includes(label),label);
   }
   assert.match(result.nodes.get('poolCoverage').textContent,/Coverage incomplete/);
@@ -892,7 +996,7 @@ test('spot search remains usable while the pool snapshot loads',async()=>{
   finish(poolSnapshot({A:{status:'ok',pool_ids:['p']}},{p:{volume_24h_usdt:200}}));
   await new Promise(resolve=>setImmediate(resolve));
   assert.deepEqual(shownPairs(result),['A/USD']);
-  assert.match(result.nodes.get('pairTable').innerHTML,/1 pool · 24h volume ≈ 200.00 USDT/);
+  assert.match(result.nodes.get('pairTable').innerHTML,/1 pool · ≈ 200.00 USDT/);
 });
 
 test('positive unpriced turnover appears in quote units and the summary identifies incomplete USDT totals',async()=>{
@@ -902,7 +1006,7 @@ test('positive unpriced turnover appears in quote units and the summary identifi
     X:{status:'ok',pool_ids:['p','priced']},Y:{status:'ok',pool_ids:['p']},
   },{p:pool,priced:{...pool,volume_24h_usdt:100}}));
   const rows=result.nodes.get('pairTable').innerHTML;
-  assert.match(rows,/2 pools · 24h volume ≈ 100.00 USDT \+ 1 unpriced/);
+  assert.match(rows,/2 pools · ≈ 100.00 USDT \+ 1 unpriced/);
   assert.match(rows,/1 pool · 24h USDT volume unavailable/);
   assert.match(openPoolList(result,'Y'),/24h 0.000039[45] Y/);
 });
@@ -919,7 +1023,7 @@ test('exchange tooltip uses the base and venue, keeps trade links, and distingui
   assert.doesNotMatch(html,/<Net>|WrongChain/);
   assert.match(result.evaluate("networkTipHTML('mexc','A')"),/Network data unavailable/);
   for(const index of [0,1]){
-    assert.match(result.evaluate('allRows['+index+']._distHTML'),/<a[^>]+data-exchange="bybit" data-base="A"[^>]+href=/);
+    assert.match(result.evaluate('buildDistHTML(allRows['+index+'])'),/<a[^>]+data-exchange="bybit" data-base="A"[^>]+href=/);
   }
 });
 
@@ -1004,7 +1108,7 @@ test('futures sum active perpetual and dated turnover by venue and exact pair, s
     'fut_universe_okx.json':futures('okx',[{...btc('BTC-USDT-SWAP',42),
       volume_24h:{usdt_volume:42,quote_volume_method:'base_volume_times_last_price'}}]),
   });
-  const text=result.evaluate('allRows[0]._futuresHTML').replace(/<[^>]*>/g,'');
+  const text=openMarkets(result,0,'futures').replace(/<[^>]*>/g,'');
   assert.equal(text,'Total ≈ 1.5K USDT Binance 1.5K USDT OKX ≈ 42.00 USDT Bybit 0 USDT');
   assert.equal(result.evaluate('allRows[0]._futuresTotal'),1542);
   assert.equal(result.evaluate('allRows[0].total_usdt_volume'),0);
@@ -1020,7 +1124,7 @@ test('missing or malformed futures volumes leave availability intact and mark pa
       ...eth,volume_24h:{usdt_volume},
     }))),
   });
-  const rendered=result.evaluate('allRows[0]._futuresHTML');
+  const rendered=result.evaluate('futuresExchangesHTML(allRows[0])');
   assert.match(rendered,/1 of 5 active contracts/);
   assert.equal(rendered.replace(/<[^>]*>/g,''),'Total 10.00 USDT (partial) OKX 10.00 USDT (partial) MEXC —');
   assert.equal(result.evaluate('futuresIncomplete'),false);
@@ -1037,6 +1141,6 @@ test('incomplete coverage marks the total partial and keeps known zeroes above m
     'fut_universe_okx.json':futures('okx',[zero]),
     'fut_universe_mexc.json':futures('mexc',[zero]),
   });
-  const text=result.evaluate('allRows[0]._futuresHTML').replace(/<[^>]*>/g,'');
+  const text=result.evaluate('futuresExchangesHTML(allRows[0])').replace(/<[^>]*>/g,'');
   assert.equal(text,'Total 0 USDT (partial) MEXC 0 USDT OKX 0 USDT Binance — + ?');
 });

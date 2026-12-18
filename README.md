@@ -111,7 +111,18 @@ to fetch all 24-hour volumes in one request. Quote volume is estimated as
 - Crypto withdrawal fees
 - Historical exchange and trading pair specific traded volume
 
-In `universe.html`, select exchanges under **Include spot** and choose **any** or
+In `universe.html`, each base coin gets one rank. **Base 24h** sums the known
+USDT volumes of its matching spot pairs and sorts highest first. For example,
+`HYPE/USDT` and `HYPE/USDC` both contribute to HYPE. **Pair 24h** shows the
+individual pair's volume. The busiest pair appears first by default. Use
+**+ more** to see the other quotes under the same rank.
+
+The page shows up to 50 bases at a time. Search and filters apply to all pairs
+before the page recalculates totals and ranks. Sorting by a pair column keeps
+each base together and orders the groups by their first pair in that sort order.
+Expand a venue summary to see the full spot or futures breakdown.
+
+Open **Exchange filters**, select exchanges under **Include spot** and choose **any** or
 **all**. Pairs may also be listed on other exchanges. Use **Exclude spot** to hide
 pairs listed on any of those exchanges; for example, include Bitget and exclude
 Binance. An empty Include spot selection allows all pairs, so exclusion-only
@@ -139,13 +150,13 @@ unknown availability remain visible with the incomplete coverage indicator.
 **Reset exchange filters** clears all three groups and restores **any**, while keeping
 the pair search, quote, and primary exchange filters.
 
-Use **Sort USDT volume** to choose **All exchanges (total)** or an exchange such
-as **Bybit**. The USDT Volume column displays that source's volume and sorts
-highest first; click its header to toggle ascending/descending order. This uses
-each venue's USDT-converted volume, including for non-USDT quotes. Pairs without
-a listing or a known USDT volume on that exchange show **—** and sort last in
-either direction; known zero volume remains **0**. The selection works with all
-existing filters and is preserved by **Reset exchange filters**.
+Use **Spot volume** to choose **All exchanges (total)** or a single exchange
+such as **Bybit**. Both spot volume columns use that source's USDT values,
+including converted quotes. Selecting an exchange restores descending base
+volume order. Click **Base 24h** to reverse it. A **partial** total covers only
+the priced pairs listed on the selected source. Missing volumes show **—**
+and sort last in either direction. Reported zeroes remain **0**.
+**Reset exchange filters** keeps the volume selection.
 
 **Volume Distribution** lists one spot exchange per row, ranked by 24h
 volume, with its share and **BOS (bps)**. The bid–offer spread is a single
@@ -213,9 +224,10 @@ exit status; the explorer marks the affected coverage as incomplete.
 
 The **DEX pools** column combines active PancakeSwap, Uniswap, and Aero pools for the
 spot row's base asset across all counter-assets. Click the header to sort by
-combined 24-hour USDT volume. Each cell shows the pool count per DEX. Expand
-it for each pool's exchange, chain, token pair, pool type, swap fee, liquidity,
-24-hour volume, and link, ordered by volume.
+combined 24-hour USDT volume. Expand the summary once per base for the count
+per DEX and each pool's exchange, chain, token pair, pool type, swap fee,
+liquidity, 24-hour volume, and link. Pools appear in descending volume order
+in groups of up to 100.
 
 Only pools with positive 24-hour turnover qualify. The total counts each
 DEX, chain and pool ID once and converts reported USD turnover to USDT at 1:1.

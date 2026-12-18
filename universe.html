@@ -23,7 +23,8 @@ a{color:#5b9cf5}
 .bar label input[type=checkbox]{accent-color:#5b9cf5}
 .exchange-filters{background:#1e2028;border:1px solid #333;border-radius:6px;padding:12px;margin-bottom:12px}
 .exchange-filter-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
-.exchange-filter-heading h2{margin:0;font-size:14px;font-weight:600}
+.exchange-filters>summary{cursor:pointer;font-weight:600}
+.exchange-filters[open]>summary{margin-bottom:10px}
 .exchange-filter-heading button{background:#23262f;color:#a9caff;border:1px solid #414b60;border-radius:4px;padding:5px 9px;cursor:pointer;font:inherit;font-size:12px}
 .exchange-filter-heading button:hover{background:#2a2d35}
 .exchange-filter-group{border:0;padding:0;margin:0 0 12px;min-width:0}
@@ -43,8 +44,24 @@ a{color:#5b9cf5}
 .exclude .exchange-chip input:checked+span::before{content:'\2212'}
 .exchange-chip input:focus-visible+span,.exchange-filter-heading button:focus-visible{outline:2px solid #a9caff;outline-offset:2px}
 .exchange-hint{margin:0 0 8px;color:#9ca3b4;font-size:12px}
-.exchange-summary{border-top:1px solid #333;padding-top:9px;color:#bdc6d8;font-size:12px;line-height:1.6}
-.stats{color:#888;font-size:13px;margin-bottom:10px}
+.exchange-summary{margin-left:8px;font-weight:400;color:#bdc6d8;font-size:12px;line-height:1.6}
+.stats{color:#aab3c3;font-size:13px}
+.results-bar,.pager{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.results-bar{justify-content:space-between;margin:12px 0 8px}
+.pager{justify-content:flex-end;color:#b4b9c6;font-size:13px}
+.pager[hidden]{display:none}
+.pager button,.pager input{font:inherit;background:#23262f;border:1px solid #414b60;border-radius:4px;padding:4px 8px;color:#c9dfff}
+.pager button{cursor:pointer}
+.pager button:disabled{opacity:.45;cursor:default}
+.pager input{width:5em;text-align:center}
+#bottomPager{margin-top:10px}
+.guide{margin-bottom:10px}
+.guide summary{cursor:pointer;color:#aab3c3;font-size:13px;margin-bottom:10px}
+.more-pairs{display:block;cursor:pointer;margin-top:3px;padding:2px 6px;border-radius:4px;border:1px solid #414b60;background:#232e40;color:#a9caff;font:inherit;font-size:12px}
+.more-pairs:hover,.pager button:enabled:hover{border-color:#5b9cf5}
+.market-details summary{cursor:pointer;color:#c9dfff}
+.market-details[open] summary{margin-bottom:6px}
+.market-details summary small{color:#aab3c3;font-size:12px}
 .stats b{color:#c8c8c8}
 .legend{color:#8d93a1;font-size:12px;margin:-2px 0 10px}
 .coverage{color:#8d93a1;font-size:12px;margin-bottom:10px}
@@ -54,13 +71,14 @@ table{border-collapse:collapse;width:100%}
 th,td{text-align:left;padding:5px 10px;border-bottom:1px solid #23262f;white-space:nowrap}
 td:last-child{white-space:normal}
 td.exchange-list{white-space:normal;line-height:1.4;font-size:13px}
-.future-venue{display:flex;align-items:baseline;justify-content:space-between;gap:8px;white-space:nowrap}
+.future-venue{display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap}
 .future-venue .vol{color:#b4b9c6;font-variant-numeric:tabular-nums}
 .future-total{font-weight:600;border-bottom:1px solid #333;margin-bottom:3px;padding-bottom:3px}
 .future-total .vol{color:#e8e8e8}
 .pool-cell{font-variant-numeric:tabular-nums;font-size:13px;white-space:normal}
 .pool-details summary{cursor:pointer}
 .pool-details summary:hover,.pool-details summary:focus-visible{color:#a9caff}
+.pool-page{font:inherit;margin-top:6px;padding:3px;background:#23262f;color:#c9dfff;border:1px solid #414b60;border-radius:4px}
 .pool-list{max-height:16rem;max-width:27rem;overflow:auto;white-space:normal;overflow-wrap:anywhere;list-style:none;margin:6px 0;padding:0}
 .pool-list li{padding:5px 4px;border-top:1px solid #333}
 .pool-details small{display:block;color:#b4b9c6}
@@ -68,28 +86,34 @@ td.exchange-list{white-space:normal;line-height:1.4;font-size:13px}
 th{background:#1e2028;cursor:pointer;user-select:none;color:#aaa;font-weight:600;font-size:13px}
 th:hover{color:#e8e8e8}
 th .arrow{font-size:10px;margin-left:3px}
-/* Block row groups let the browser skip offscreen tables. Shared tracks keep columns aligned. */
-#pairTable{display:block;min-width:1260px}
-#pairTable>thead{display:block;position:sticky;top:0;z-index:1}
-#pairTable>tbody{
-  display:block;
-  content-visibility:auto;
-  contain-intrinsic-block-size:auto calc(var(--list-height) + var(--pairs) * var(--caption-height,0px));
-}
-#pairTable>thead>tr,#pairTable>tbody>tr{
-  display:grid;
-  grid-template-columns:48px minmax(122px,1fr) minmax(80px,.7fr) 68px minmax(110px,.9fr)
-    minmax(120px,1fr) minmax(190px,1.4fr) minmax(170px,2fr) minmax(352px,3fr);
-}
+/* Each body contains one ranked base followed by its additional pairs when open. */
+#pairTable{min-width:1260px;table-layout:fixed}
+#pairTable>thead th:nth-child(1){width:4%}
+#pairTable>thead th:nth-child(2){width:7%}
+#pairTable>thead th:nth-child(3){width:10%}
+#pairTable>thead th:nth-child(4),#pairTable>thead th:nth-child(5){width:9%}
+#pairTable>thead th:nth-child(6){width:5%}
+#pairTable>thead th:nth-child(7){width:16%}
+#pairTable>thead th:nth-child(8){width:12%}
+#pairTable>thead th:nth-child(9){width:28%}
 #pairTable>thead th{white-space:normal;align-content:center;padding:5px}
-#pairTable>tbody>tr{align-items:center;border-bottom:1px solid #23262f}
 #pairTable>tbody>tr:hover{background:#222934}
-#pairTable>tbody>tr>td{min-width:0;border-bottom:0;padding:5px}
+#pairTable>tbody>tr>td{padding:7px 5px}
+#pairTable>tbody>tr+tr{background:#1c1f27}
+#pairTable>tbody>tr+tr>td:nth-child(3){border-left:2px solid #414b60}
 #pairTable>tbody>tr>td:first-child:not(.empty-state){color:#888;text-align:right}
 #pairTable>tbody>tr>td:is(:nth-child(2),:nth-child(3)){white-space:normal;overflow-wrap:anywhere}
-#pairTable>tbody>tr>td:is(:nth-child(4),:nth-child(5),:nth-child(6)){text-align:right}
-#pairTable>tbody>tr>td.empty-state{grid-column:1/-1;text-align:center;color:#aaa;padding:24px;background:#181a20}
-th[data-col="dist"]{cursor:default}
+#pairTable>tbody>tr>td:is(:nth-child(2),:nth-child(4)){font-weight:600;color:#f1f5ff}
+#pairTable>:is(thead,tbody)>tr>:is(:nth-child(1),:nth-child(4),:nth-child(5),:nth-child(6)):not(.empty-state){text-align:right;font-variant-numeric:tabular-nums}
+#pairTable>tbody>tr>td.empty-state{text-align:center;color:#aaa;padding:24px;background:#181a20}
+#pairTable small{font-weight:400}
+#pairTable>tbody>tr>td:is(:nth-child(4),:nth-child(5)) small{display:block;color:#aab3c3;white-space:normal}
+#pairTable>tbody>tr>td:nth-child(4) small.unknown{color:#ffd37a}
+#pairTable>tbody>tr>td:nth-child(6){padding-right:12px}
+#pairTable>thead th[aria-sort]:not([aria-sort="none"]){color:#a9caff}
+#pairTable>tbody>tr>td:nth-child(9){font-size:13px}
+.market-details .pct{color:#e8c84a}
+th[data-col="idx"],th[data-col="dist"]{cursor:default}
 .spot-dist{min-width:340px;table-layout:fixed;font-size:13px;font-variant-numeric:tabular-nums}
 .spot-dist caption{display:none}
 .spot-dist :is(th,td){padding:2px 5px;text-align:right;border:0;white-space:nowrap}
@@ -126,7 +150,6 @@ th[data-col="dist"]{cursor:default}
   body{padding:8px}
 }
 @media(max-width:1279px){
-  #pairTable{--caption-height:15px}
   .spot-dist caption{display:table-caption;text-align:left;font-weight:600}
 }
 #loading{text-align:center;padding:60px;color:#888;font-size:16px}
@@ -136,18 +159,18 @@ th[data-col="dist"]{cursor:default}
 <body>
 <a class="home" href="index.html">&larr; Home</a>
 <div class="header">
-  <h1>Spot Universe — Volume Distribution</h1>
+  <h1>Spot Universe — Base Coins</h1>
   <div class="date" id="updated"></div>
 </div>
 <div class="bar">
-  <input type="text" id="search" placeholder="Filter pairs (e.g. BTC, ETH/USDT)">
+  <input type="text" id="search" aria-label="Search base or pair" placeholder="Search base or pair">
   <label>Primary exchange <select id="primaryExchangeFilter"><option value="">Any</option></select></label>
-  <select id="quoteFilter"><option value="">All quotes</option></select>
-  <label>Sort USDT volume <select id="usdtVolumeExchange"><option value="">All exchanges (total)</option></select></label>
+  <select id="quoteFilter" aria-label="Quote currency"><option value="">All quotes</option></select>
+  <label>Spot volume <select id="usdtVolumeExchange"><option value="">All exchanges (total)</option></select></label>
 </div>
-<section class="exchange-filters" aria-labelledby="exchangeFilterTitle">
+<details class="exchange-filters">
+  <summary>Exchange filters <span class="exchange-summary" id="exchangeFilterSummary" role="status">All spot pairs · No exclusions</span></summary>
   <div class="exchange-filter-heading">
-    <h2 id="exchangeFilterTitle">Exchange filters</h2>
     <button type="button" id="resetExchangeFilters">Reset exchange filters</button>
   </div>
   <fieldset class="exchange-filter-group">
@@ -168,43 +191,51 @@ th[data-col="dist"]{cursor:default}
     <p class="exchange-hint">Hide spot pairs with known active futures on any of these exchanges.</p>
     <div class="exchange-choices" id="excludeFuturesExchanges"></div>
   </fieldset>
-  <div class="exchange-summary" id="exchangeFilterSummary" role="status">All spot pairs · No exclusions</div>
-</section>
-<div class="stats" id="stats"></div>
-<div class="legend">Choose a USDT volume exchange to display and sort its volume, highest first. Click the column header to reverse the order. Missing volumes show &mdash; and sort last.</div>
+</details>
+<div class="legend">Base volume sums the matching pairs over 24h in USDT. Expand a pair count to see other quotes. — means unavailable.</div>
+<details class="guide">
+<summary>Reading the table</summary>
+<div class="legend">Choose a spot exchange to rank bases by its volume. Click a column header to sort or reverse the order. Missing volumes sort last. Partial totals include only priced pairs.</div>
 <div class="legend">Hover or focus an exchange name for transfer networks and withdrawal fees. Parentheses show estimated USDT values at snapshot prices. A leading ≈ marks fees re-quoted at withdrawal. ✓ enabled · ✕ disabled · ? unreported. <span class="transfer-badge deposit">D</span> deposit restricted <span class="transfer-badge withdraw">W</span> withdrawal restricted</div>
 <div class="legend">Exchange filters and availability use active markets at the snapshot time, including zero-volume pairs.</div>
 <div class="legend">BOS (bps) estimates the bid–offer spread from one snapshot. — means no valid two-sided quote.</div>
 <div class="legend">Futures include known multiplier contracts with the same quote (e.g. 1000PEPE for PEPE). Hover over a venue for contract symbols. Click the header to sort by total 24h USDT volume. ≈ uses the last price · Partial means coverage is incomplete · — means volume unavailable.</div>
+</details>
 <div class="coverage" id="futuresCoverage" role="status">Loading futures availability&hellip;</div>
 <div class="coverage" id="poolCoverage" role="status">Loading DEX pools&hellip;</div>
 <div id="loading">Loading data&hellip;</div>
+<div class="results-bar" id="resultsBar">
+  <div class="stats" id="stats" role="status"></div>
+  <nav class="pager" id="topPager" aria-label="Base coin pages"></nav>
+</div>
 <div class="wrap" id="tableWrap" style="display:none">
 <table id="pairTable">
 <thead><tr>
   <th data-col="idx">#</th>
-  <th data-col="pair">Pair</th>
-  <th data-col="base">Base</th>
+  <th data-col="base">Base coin</th>
+  <th data-col="pair">Trading pair</th>
+  <th data-col="usdt">Base 24h<br><small>USDT</small></th>
+  <th data-col="volume">Pair 24h<br><small>USDT</small></th>
   <th data-col="venues">Venues</th>
-  <th data-col="volume">Total Volume</th>
-  <th data-col="usdt"><span id="usdtVolumeLabel">USDT Volume (total)</span></th>
   <th data-col="futures">Futures exchanges</th>
   <th data-col="pools">DEX pools</th>
   <th data-col="dist">Volume Distribution</th>
 </tr></thead>
 </table>
 </div>
+<nav class="pager" id="bottomPager" aria-label="Base coin pages below table"></nav>
 <div id="networkTip" class="network-tip" role="tooltip" hidden></div>
 <script>
-const GROUP_SIZE=32;
-const BATCH=8*GROUP_SIZE;
-let renderFrame;
+const PAGE_SIZE=50;
+const POOL_PAGE_SIZE=100;
+let pageIndex=0;
 let allRows=[];
+let baseCount=0;
 let filtered=[];
+let groups=[];
 let sortCol='usdt';
 let sortAsc=false;
 let volumeExchange='';
-let rendered=0;
 const includedExchanges=new Set();
 const excludedExchanges=new Set();
 const excludedFuturesExchanges=new Set();
@@ -619,7 +650,8 @@ function futuresVolumeLine(label,volume,isTotal=false){
     +escapeHtml(label)+' <span class="vol">'+value+'</span></span>';
 }
 
-function futuresExchangesHTML(exchanges,venues,summary){
+function futuresExchangesHTML(row){
+  const {_futuresExchanges:exchanges,_futures:venues,_futuresSummary:summary}=row;
   const lines=exchanges.map(exchange=>futuresVolumeLine(exchangeLabel(exchange),venues.get(exchange)));
   if(summary.priced)lines.unshift(futuresVolumeLine('Total',summary,true));
   const names=lines.join(' ');
@@ -698,15 +730,15 @@ function poolCellHTML(base){
   if(!pools.length){
     return '<span'+(status==='ok'?'':' class="unknown"')+hint+'>'+POOL_STATUS_LABELS[status]+'</span>';
   }
-  const issue=status==='ok'?'':' · <span class="unknown">'+POOL_STATUS_LABELS[status]+'</span>';
+  const issue=status==='ok'?'':'<br><span class="unknown">'+POOL_STATUS_LABELS[status]+'</span>';
   let volumeLabel='24h USDT volume unavailable';
   if(total!==null){
-    volumeLabel='24h volume ≈ '+compactVolume(total)+' USDT';
+    volumeLabel='≈ '+compactVolume(total)+' USDT';
     if(unpriced)volumeLabel+=' + '+unpriced+' unpriced';
   }
   return '<details class="pool-details" data-base="'+escapeHtml(base)+'"><summary'+hint+'>'+pools.length
     +(pools.length===1?' pool':' pools')+' · '+volumeLabel+issue
-    +'<small>'+escapeHtml(counts.join(' · '))+'</small></summary><ul class="pool-list" aria-label="Active pools by 24-hour volume"></ul></details>';
+    +'</summary><small>'+escapeHtml(counts.join(' · '))+'</small><ul class="pool-list" aria-label="Active pools by 24-hour volume"></ul></details>';
 }
 
 function poolDetailsHTML(pools){
@@ -729,63 +761,171 @@ function poolDetailsHTML(pools){
   }).join('');
 }
 
-// A widely traded base can have thousands of pools and appear under several quotes.
-// Populate only the disclosure the reader opens.
-pairTable.addEventListener('toggle',event=>{
-  const details=event.target;
-  if(!details.open||!details.matches('details.pool-details'))return;
+function renderPoolPage(details,start){
+  const pools=poolAssets.get(details.dataset.base).pools;
   const list=details.querySelector('ul');
-  if(!list.childElementCount)list.innerHTML=poolDetailsHTML(poolAssets.get(details.dataset.base).pools);
-},true);
-
-function rowGroupHTML(start,end){
-  let rows='',height=0;
-  for(let i=start;i<end;i++){
-    const r=filtered[i];
-    const usdt=usdtVolumeValue(r);
-    const uv=usdt!=null?fmtVol(usdt):'—';
-    const tv=r.display_total_volume!=null?r.display_total_volume:r.total_quote_volume;
-    const tc=r.display_currency||r.quote_asset;
-    // Reserve room for the taller exchange list until the browser measures this group.
-    height+=Math.max(29+19*r.venues.length,18+18*(r._futuresExchanges.length+1));
-    rows+='<tr><td>'+(i+1)+'</td><td>'+escapeHtml(r.pair)+'</td><td>'+escapeHtml(r.base_asset)+'</td>'
-      +'<td>'+r.venue_count+'</td><td>'+fmtVol(tv)+' '+escapeHtml(tc)+'</td><td>'+uv+'</td>'
-      +'<td class="exchange-list">'+r._futuresHTML+'</td><td class="pool-cell">'+poolCellHTML(r.base_asset)
-      +'</td><td>'+r._distHTML+'</td></tr>';
+  if(!list.childElementCount&&pools.length>POOL_PAGE_SIZE){
+    let options='';
+    for(let i=0;i<pools.length;i+=POOL_PAGE_SIZE){
+      options+='<option value="'+i+'">'+(i+1)+'–'+Math.min(i+POOL_PAGE_SIZE,pools.length)+'</option>';
+    }
+    list.insertAdjacentHTML('beforebegin','<select class="pool-page" aria-label="Pools by volume">'+options+'</select>');
   }
-  return '<tbody style="--list-height:'+height+'px;--pairs:'+(end-start)+'">'+rows+'</tbody>';
+  list.innerHTML=poolDetailsHTML(pools.slice(start,start+POOL_PAGE_SIZE));
+  list.scrollTop=0;
 }
 
-function renderBatch(){
-  const end=Math.min(rendered+BATCH,filtered.length);
-  let html='';
-  while(rendered<end){
-    const next=Math.min(rendered+GROUP_SIZE,end);
-    html+=rowGroupHTML(rendered,next);
-    rendered=next;
+pairTable.addEventListener('change',event=>{
+  const select=event.target;
+  if(select.matches('.pool-page'))renderPoolPage(select.closest('details'),Number(select.value));
+});
+
+// Mount long venue lists and pool inventories only when requested.
+pairTable.addEventListener('toggle',event=>{
+  const details=event.target;
+  if(!details.open)return;
+  if(details.matches('details.market-details')){
+    if(details.childElementCount===1){
+      const row=allRows[details.dataset.row];
+      const build=details.dataset.market==='spot'?buildDistHTML:futuresExchangesHTML;
+      details.insertAdjacentHTML('beforeend',build(row));
+    }
+    return;
   }
-  pairTable.insertAdjacentHTML('beforeend',html);
-  renderFrame=rendered<filtered.length?requestAnimationFrame(renderBatch):null;
+  if(!details.matches('details.pool-details'))return;
+  if(!details.querySelector('ul').childElementCount)renderPoolPage(details,0);
+},true);
+
+function groupByBase(rows){
+  const bases=new Map();
+  for(const row of rows){
+    const base=row.base_asset;
+    let group=bases.get(base);
+    if(!group){
+      group={base,pairs:[],total:null,partial:false};
+      bases.set(base,group);
+    }
+    // Only USDT volumes can be added across different quote currencies.
+    row._usdt=usdtVolumeValue(row);
+    group.pairs.push(row);
+    if(row._usdt!=null)group.total=(group.total??0)+row._usdt;
+    else if(!volumeExchange||row._exchanges.has(volumeExchange))group.partial=true;
+  }
+  return [...bases.values()];
+}
+
+function marketDetails(row,market,summary){
+  return '<details class="market-details" data-row="'+row._index+'" data-market="'+market+'"><summary>'+summary+'</summary></details>';
+}
+
+function futuresCellHTML(row){
+  const count=row._futuresExchanges.length;
+  if(count<=2)return futuresExchangesHTML(row);
+  const {estimated,missing}=row._futuresSummary;
+  const value=row._futuresTotal==null?'—':(estimated?'≈ ':'')+compactVolume(row._futuresTotal)+' USDT';
+  const partial=missing||futuresIncomplete?' <span class="unknown">partial</span>':'';
+  return marketDetails(row,'futures',value+partial+' <small>· '+count+' venues</small>');
+}
+
+function distributionCellHTML(row){
+  if(row.venues.length<=2)return buildDistHTML(row);
+  const top=row.venues[0];
+  const summary=escapeHtml(exchangeLabel(top.exchange))+' · '+compactVolume(top.quote_volume)+' '+escapeHtml(top.quote_currency)
+    +' · <span class="pct">'+Math.round(top.volume_pct)+'%</span> <small>+ '+(row.venues.length-1)+' more</small>';
+  return marketDetails(row,'spot',summary);
+}
+
+function pairRowHTML(group,index,row){
+  const first=row===group.pairs[0];
+  const base=escapeHtml(group.base);
+  const more=group.pairs.length-1;
+  const toggle=first&&more
+    ?'<button type="button" class="more-pairs" data-index="'+index+'" aria-expanded="false" aria-label="Other '+base+' pairs">+ '+more+' more</button>'
+    :'';
+  let total='';
+  if(first){
+    total=group.total==null?'—':compactVolume(group.total);
+    if(group.partial&&group.total!=null)total+=' <small class="unknown">partial</small>';
+  }
+  let volume=row._usdt==null?'—':compactVolume(row._usdt);
+  if(!volumeExchange&&row._usdt==null&&row.total_quote_volume!=null){
+    volume+='<small>'+compactVolume(row.total_quote_volume)+' '+escapeHtml(row.quote_asset)+'</small>';
+  }else if(volumeExchange&&row.total_usdt_volume!=null){
+    volume+='<small>'+compactVolume(row.total_usdt_volume)+' total</small>';
+  }
+
+  return '<tr><td>'+(first?index+1:'')+'</td><td>'+(first?base:'')+'</td>'
+    +'<td>'+escapeHtml(row.pair)+toggle+'</td><td>'+total+'</td><td>'+volume+'</td><td>'+row.venue_count+'</td>'
+    +'<td class="exchange-list">'+futuresCellHTML(row)+'</td><td class="pool-cell">'+(first?poolCellHTML(group.base):'')
+    +'</td><td>'+distributionCellHTML(row)+'</td></tr>';
+}
+
+// Build secondary rows only while the base is expanded. Keep the primary row
+// in place so the button retains focus and open market details stay open.
+pairTable.addEventListener('click',event=>{
+  const button=event.target.closest('.more-pairs');
+  if(!button)return;
+  const index=Number(button.dataset.index);
+  const group=groups[index];
+  const body=button.closest('tbody');
+  const expand=button.getAttribute('aria-expanded')==='false';
+  if(expand){
+    const rows=group.pairs.slice(1).map(row=>pairRowHTML(group,index,row));
+    body.insertAdjacentHTML('beforeend',rows.join(''));
+  }else{
+    while(body.rows.length>1)body.deleteRow(-1);
+  }
+  button.setAttribute('aria-expanded',String(expand));
+  button.textContent=expand?'Show less':'+ '+(group.pairs.length-1)+' more';
+});
+
+const pagers=['topPager','bottomPager'].map(id=>document.getElementById(id));
+function changePage(index){
+  if(!Number.isInteger(index)||index<0||index>=Math.ceil(groups.length/PAGE_SIZE))return;
+  pageIndex=index;
+  renderTable();
+  document.getElementById('resultsBar').scrollIntoView({block:'start'});
+}
+
+for(const pager of pagers){
+  pager.addEventListener('click',event=>{
+    if(event.target.dataset.step)changePage(pageIndex+Number(event.target.dataset.step));
+  });
+  pager.addEventListener('change',event=>{
+    changePage(Number(event.target.value)-1);
+    event.target.value=pageIndex+1;
+  });
 }
 
 function renderTable(){
   closeNetworkTip();
-  if(renderFrame!=null){
-    cancelAnimationFrame(renderFrame);
-    renderFrame=null;
-  }
   pairTable.replaceChildren(pairTable.tHead);
-  rendered=0;
-  document.getElementById('stats').innerHTML='Showing <b>'+filtered.length+'</b> of <b>'+allRows.length+'</b> pairs';
-  if(!filtered.length){
+  const pages=Math.ceil(groups.length/PAGE_SIZE);
+  for(const pager of pagers){
+    pager.hidden=pages<=1;
+    pager.innerHTML=pages<=1?'':'<button data-step="-1"'+(pageIndex===0?' disabled':'')+'>Previous</button>'
+      +'<label>Page <input type="number" min="1" max="'+pages+'" value="'+(pageIndex+1)+'"> of '+pages+'</label>'
+      +'<button data-step="1"'+(pageIndex+1===pages?' disabled':'')+'>Next</button>';
+  }
+  const start=pageIndex*PAGE_SIZE;
+  const end=Math.min(start+PAGE_SIZE,groups.length);
+  document.getElementById('stats').innerHTML='<b>'+groups.length+'</b> of <b>'+baseCount+'</b> base coins · <b>'
+    +filtered.length+'</b> of <b>'+allRows.length+'</b> pairs'
+    +(volumeExchange?' · Spot volume on '+escapeHtml(exchangeLabel(volumeExchange)):'');
+  if(!groups.length){
     pairTable.insertAdjacentHTML('beforeend','<tbody><tr><td colspan="9" class="empty-state">No pairs match these filters.</td></tr></tbody>');
     return;
   }
-  renderBatch();
+  let html='';
+  for(let i=start;i<end;i++){
+    const group=groups[i];
+    html+='<tbody>'+pairRowHTML(group,i,group.pairs[0])+'</tbody>';
+  }
+  pairTable.insertAdjacentHTML('beforeend',html);
 }
 
 function applyFilters(){
-  const q=document.getElementById('search').value.toUpperCase();
+  const q=document.getElementById('search').value.trim().toUpperCase();
   const primaryEx=document.getElementById('primaryExchangeFilter').value;
   const qt=document.getElementById('quoteFilter').value;
   const include=[...includedExchanges];
@@ -793,7 +933,7 @@ function applyFilters(){
   const excludeFutures=[...excludedFuturesExchanges];
 
   filtered=allRows.filter(r=>{
-    if(q&&r.pair.indexOf(q)<0)return false;
+    if(q&&!r.pair.toUpperCase().includes(q))return false;
     if(include.length&&!(exchangeMatchMode==='all'
       ?include.every(e=>r._exchanges.has(e))
       :include.some(e=>r._exchanges.has(e))))return false;
@@ -803,29 +943,40 @@ function applyFilters(){
     if(qt&&r.quote_asset!==qt)return false;
     return true;
   });
+  groups=groupByBase(filtered);
   doSort();
 }
 
+function compareValues(a,b,ascending){
+  // Unknown volumes follow known zeroes in both directions.
+  if(a==null)return b==null?0:1;
+  if(b==null)return -1;
+  if(a===b)return 0;
+  return (a<b?-1:1)*(ascending?1:-1);
+}
+
 function doSort(){
-  const col=sortCol;
-  const asc=sortAsc?1:-1;
-  filtered.sort((a,b)=>{
-    let va,vb;
-    if(col==='pair'||col==='base')va=a[col==='base'?'base_asset':'pair'],vb=b[col==='base'?'base_asset':'pair'];
-    else if(col==='venues')va=a.venue_count,vb=b.venue_count;
-    else if(col==='volume')va=a.total_quote_volume,vb=b.total_quote_volume;
-    else if(col==='usdt'||col==='pools'||col==='futures'){
-      if(col==='futures')va=a._futuresTotal,vb=b._futuresTotal;
-      else if(col==='usdt')va=usdtVolumeValue(a),vb=usdtVolumeValue(b);
-      else va=poolAssets.get(a.base_asset)?.total,vb=poolAssets.get(b.base_asset)?.total;
-      // Keep unavailable volumes after known values, including zero, in either direction.
-      if(va==null)return vb==null?0:1;
-      if(vb==null)return -1;
-    }
-    else va=0,vb=0;
-    if(typeof va==='string')return va<vb?-asc:va>vb?asc:0;
-    return (va-vb)*asc;
-  });
+  const pairValue={
+    pair:r=>r.pair,
+    venues:r=>r.venue_count,
+    volume:r=>r._usdt,
+    futures:r=>r._futuresTotal
+  }[sortCol];
+  // Pair-level sorts bring the matching extreme to the front of each group.
+  // For base-level sorts the highest-volume pair always leads.
+  const groupValue=pairValue?g=>pairValue(g.pairs[0]):{
+    base:g=>g.base,
+    usdt:g=>g.total,
+    pools:g=>poolAssets.get(g.base)?.total
+  }[sortCol];
+  for(const group of groups){
+    if(group.pairs.length<2)continue;
+    group.pairs.sort((a,b)=>
+      (pairValue?compareValues(pairValue(a),pairValue(b),sortAsc):0)
+      ||compareValues(a._usdt,b._usdt,false));
+  }
+  groups.sort((a,b)=>compareValues(groupValue(a),groupValue(b),sortAsc));
+  pageIndex=0;
   document.querySelectorAll('th[data-col]').forEach(th=>{
     const active=th.dataset.col===sortCol;
     th.querySelector('.arrow').textContent=active?(sortAsc?' \u25b2':' \u25bc'):'';
@@ -838,7 +989,11 @@ document.querySelectorAll('th[data-col]').forEach(th=>{
   th.addEventListener('click',()=>{
     const col=th.dataset.col;
     if(col==='idx'||col==='dist')return;
-    if(sortCol===col)sortAsc=!sortAsc;else{sortCol=col;sortAsc=col!=='pools'&&col!=='futures';}
+    if(sortCol===col)sortAsc=!sortAsc;
+    else{
+      sortCol=col;
+      sortAsc=col==='pair'||col==='base';
+    }
     doSort();
   });
   th.insertAdjacentHTML('beforeend','<span class="arrow"></span>');
@@ -850,8 +1005,7 @@ document.querySelectorAll('th[data-col]').forEach(th=>{
 
 document.getElementById('usdtVolumeExchange').addEventListener('change',event=>{
   volumeExchange=event.target.value;
-  document.getElementById('usdtVolumeLabel').textContent=
-    'USDT Volume ('+(volumeExchange?exchangeLabel(volumeExchange):'total')+')';
+  groups=groupByBase(filtered);
   sortCol='usdt';
   sortAsc=false;
   doSort();
@@ -1041,8 +1195,9 @@ async function loadUniverse(){
     +(data.bos_as_of&&data.bos_as_of!==data.generated_at?' · BOS snapshot: '+data.bos_as_of:'');
 
   allRows=data.pairs;
-  allRows.forEach(r=>{
-    r._distHTML=buildDistHTML(r);
+  baseCount=new Set(allRows.map(r=>r.base_asset)).size;
+  allRows.forEach((r,index)=>{
+    r._index=index;
     r._exchanges=new Set(r.venues.map(v=>v.exchange));
     const futures=futuresIndex.get(futuresPairKey(r.base_asset,r.quote_asset))||new Map();
     const summary={total:0,priced:0,missing:0,estimated:false};
@@ -1059,7 +1214,8 @@ async function loadUniverse(){
       return (right.priced?right.total:-1)-(left.priced?left.total:-1)
         ||exchangeLabel(a).localeCompare(exchangeLabel(b));
     });
-    r._futuresHTML=futuresExchangesHTML(r._futuresExchanges,futures,summary);
+    r._futures=futures;
+    r._futuresSummary=summary;
     r._primaryExchange=findPrimaryExchange(r);
     quotes.add(r.quote_asset);
   });
@@ -1074,7 +1230,11 @@ async function loadUniverse(){
   applyFilters();
   if(poolSnapshotIssue===undefined){
     await poolRequest;
-    doSort();
+    // Preserve open rows when late pool data doesn't affect the ranking.
+    if(sortCol==='pools')doSort();
+    else pairTable.querySelectorAll(':scope > tbody > tr:first-child > .pool-cell').forEach((cell,i)=>{
+      cell.innerHTML=poolCellHTML(groups[pageIndex*PAGE_SIZE+i].base);
+    });
   }
 }
 
