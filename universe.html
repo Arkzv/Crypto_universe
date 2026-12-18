@@ -175,7 +175,7 @@ th[data-col="dist"]{cursor:default}
 <div class="legend">Hover or focus an exchange name for the base asset’s transfer networks and withdrawal fees, in units of that asset (≈ re-quoted at withdrawal). ✓ enabled · ✕ disabled · ? unreported. <span class="transfer-badge deposit">D</span> deposit restricted <span class="transfer-badge withdraw">W</span> withdrawal restricted</div>
 <div class="legend">Exchange filters and availability use active markets at the snapshot time, including zero-volume pairs.</div>
 <div class="legend">BOS (bps) estimates the bid–offer spread from one snapshot. — means no valid two-sided quote.</div>
-<div class="legend">Futures exchanges are ranked by 24h USDT volume. Click the header to sort pairs by total futures volume. ≈ uses the last price · Partial means coverage is incomplete · — means volume unavailable.</div>
+<div class="legend">Futures include known multiplier contracts with the same quote (e.g. 1000PEPE for PEPE). Hover over a venue for contract symbols. Click the header to sort by total 24h USDT volume. ≈ uses the last price · Partial means coverage is incomplete · — means volume unavailable.</div>
 <div class="coverage" id="futuresCoverage" role="status">Loading futures availability&hellip;</div>
 <div class="coverage" id="poolCoverage" role="status">Loading DEX pools&hellip;</div>
 <div id="loading">Loading data&hellip;</div>
@@ -498,8 +498,28 @@ document.addEventListener('scroll',event=>{
 },true);
 window.addEventListener('resize',closeNetworkTip);
 
-function pairKey(base,quote){
-  return String(base||'').trim().toUpperCase()+'/'+String(quote||'').trim().toUpperCase();
+// Only verified denominations belong here. Stripping arbitrary prefixes would
+// conflate unrelated assets (e.g. Binance's 1000000BOB and spot BOB).
+const MULTIPLIER_BASES=new Map([
+  ['1000BONK','BONK'],['1000BTT','BTT'],['1000CAT','CAT'],['1000CHEEMS','CHEEMS'],
+  ['1000FLOKI','FLOKI'],['1000LUNC','LUNC'],['1000MOG','MOG'],['1000NEIROCTO','NEIROCTO'],
+  ['1000PEPE','PEPE'],['1000RATS','RATS'],['1000SATS','SATS'],['1000SHIB','SHIB'],
+  ['1000TAG','TAG'],['1000TOSHI','TOSHI'],['1000TURBO','TURBO'],['1000WHY','WHY'],
+  ['1000X','X'],['1000XEC','XEC'],['SHIB1000','SHIB'],
+  ['10000CAT','CAT'],['10000NEX','NEX'],['10000REKT','REKT'],['10000SATS','SATS'],
+  ['1000000BABYDOGE','BABYDOGE'],['1000000MOG','MOG'],
+  ['1MBABYDOGE','BABYDOGE'],['1MCHEEMS','CHEEMS'],
+]);
+const HYPERLIQUID_K_BASES=new Set(['KBONK','KDOGS','KFLOKI','KLUNC','KNEIRO','KPEPE','KSHIB']);
+
+// Use the same key for the contract index and spot lookup. Some spot
+// markets also use scaled units, e.g. Binance's 1000SATS/USDT.
+function futuresPairKey(base,quote,exchange){
+  const asset=String(base||'').trim().toUpperCase();
+  let underlying=MULTIPLIER_BASES.get(asset)||asset;
+  if(exchange==='gate'&&asset==='MBABYDOGE')underlying='BABYDOGE';
+  if(exchange==='hyperliquid'&&HYPERLIQUID_K_BASES.has(asset))underlying=asset.slice(1);
+  return underlying+'/'+String(quote||'').trim().toUpperCase();
 }
 
 function activeFuturesIndex(payloads){
@@ -511,13 +531,14 @@ function activeFuturesIndex(payloads){
       // Older MEXC snapshots only expose the API-tradable flag.
       const active=flags.is_active===undefined?flags.is_tradable===true:flags.is_active===true;
       if(!active||!pair.base_asset||!pair.quote_asset)continue;
-      const key=pairKey(pair.base_asset,pair.quote_asset);
+      const key=futuresPairKey(pair.base_asset,pair.quote_asset,payload.exchange);
       if(!index.has(key))index.set(key,new Map());
       const venues=index.get(key);
       if(!venues.has(payload.exchange)){
-        venues.set(payload.exchange,{total:0,priced:0,missing:0,estimated:false});
+        venues.set(payload.exchange,{total:0,priced:0,missing:0,estimated:false,symbols:[]});
       }
       const venue=venues.get(payload.exchange);
+      if(pair.symbol)venue.symbols.push(pair.symbol);
       const volume=pair.volume_24h;
       const value=volume?.usdt_volume;
       if(Number.isFinite(value)&&value>=0){
@@ -541,8 +562,9 @@ function futuresVolumeLine(label,volume,isTotal=false){
     ?(volume.estimated?'≈ ':'')+compactVolume(volume.total)+' USDT'+(partial?' <span class="unknown">(partial)</span>':'')
     :'—';
   const title=(volume.priced?futuresNumber.format(volume.total)+' USDT · ':'')
-    +'24h volume available for '+volume.priced+' of '+(volume.priced+volume.missing)+' active contracts';
-  return '<span class="future-venue'+(isTotal?' future-total':'')+'" title="'+title+'">'
+    +'24h volume available for '+volume.priced+' of '+(volume.priced+volume.missing)+' active contracts'
+    +(volume.symbols?.length?' · '+volume.symbols.join(', '):'');
+  return '<span class="future-venue'+(isTotal?' future-total':'')+'" title="'+escapeHtml(title)+'">'
     +escapeHtml(label)+' <span class="vol">'+value+'</span></span>';
 }
 
@@ -970,7 +992,7 @@ async function loadUniverse(){
   allRows.forEach(r=>{
     r._distHTML=buildDistHTML(r);
     r._exchanges=new Set(r.venues.map(v=>v.exchange));
-    const futures=futuresIndex.get(pairKey(r.base_asset,r.quote_asset))||new Map();
+    const futures=futuresIndex.get(futuresPairKey(r.base_asset,r.quote_asset))||new Map();
     const summary={total:0,priced:0,missing:0,estimated:false};
     for(const venue of futures.values()){
       summary.total+=venue.total;

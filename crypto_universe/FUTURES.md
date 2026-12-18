@@ -6,11 +6,50 @@
 The two exchange columns do not depend on trading volume. Multiple active
 contracts for one pair appear as a single exchange name.
 
-Pairs match by normalized base **and** quote currency. USD, USDT, and USDC remain
-distinct; multiplier contracts such as `1000PEPE/USDT` are not treated as
-`PEPE/USDT`. KuCoin's native `XBT` asset is normalized to `BTC`, while its
-contract symbols remain unchanged. Futures availability is independent of
-whether the same exchange lists that pair on spot.
+Pairs match by underlying asset **and** quote currency. USD, USDT and USDC
+remain distinct. An exchange can appear in the futures column even if it
+doesn't offer that spot pair.
+
+## Multiplier contracts
+
+`universe.html` matches known denominations of the same asset when it builds
+the futures column, ranks volumes and applies **Exclude futures**. For example,
+selecting Binance under **Exclude futures** hides `PEPE/USDT` when
+`1000PEPEUSDT` is active. Hover over the exchange in the futures column to
+see the native symbols contributing to its total.
+
+| Contract base examples | Matching base | Scope |
+| --- | --- | --- |
+| [`1000PEPE`](https://www.binance.com/kk-KZ/support/announcement/detail/41993e3389654713946bcb6b9b032eaf), `1000BONK` | `PEPE`, `BONK` | All exchanges |
+| `1000SHIB`, `SHIB1000` | `SHIB` | All exchanges |
+| `1000SATS`, `10000SATS` | `SATS` | All exchanges |
+| `10000NEX`, [`10000REKT`](https://www.kucoin.com/announcement/pt-kucoin-futures-new-listing-10000rektusdt-perpetual-contract-with-up-to-8x-leverage) | `NEX`, `REKT` | All exchanges |
+| `1000MOG`, `1000000MOG` | `MOG` | All exchanges |
+| `1000000BABYDOGE`, `1MBABYDOGE` | `BABYDOGE` | All exchanges |
+| `1000CHEEMS`, [`1MCHEEMS`](https://www.bitget.com/support/articles/12560603818766) | `CHEEMS` | All exchanges |
+| [`MBABYDOGE`](https://www.gate.com/pt/announcements/article/23492) | `BABYDOGE` | Gate futures |
+| [`kPEPE`, `kBONK`](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/margin-tiers) | `PEPE`, `BONK` | Hyperliquid native futures |
+
+Spot rows keep their own symbols, links, spot volumes and transfer
+information. When both `SATS/USDT` and `1000SATS/USDT` exist, they
+show the same futures total. Each contract contributes its USDT turnover once
+per row, with no multiplier applied to that amount. Summing those two rows
+would count the same futures twice. The inventories and Funding Rate Explorer
+keep the original contract identifiers.
+
+See `MULTIPLIER_BASES`, `HYPERLIQUID_K_BASES` and `futuresPairKey` in
+[universe.html](../universe.html) for the full list. Unrecognized bases match
+only their own spelling after case and whitespace normalization. For example,
+Binance's [`1000000BOB`](https://www.binance.com/en/support/announcement/detail/9d12cbfb72bb46e6835313471b6b3c85)
+tracks Build On BNB, a different asset from [KuCoin's spot `BOB`](https://www.kucoin.com/announcement/en-bob-bob-gets-listed-on-kucoin-world-premiere).
+To add a denomination, verify its underlying against the exchange listing,
+add the exact alias with the appropriate exchange scope and cover it in
+[`tests/test_universe.cjs`](../tests/test_universe.cjs).
+
+## Exchange conventions
+
+KuCoin's native `XBT` asset is normalized to `BTC`, while its contract symbols
+remain unchanged.
 
 OKX's USD-margined families use `USD_UM` and `USD_UM_XPERP` product labels;
 their quote currency is normalized to `USD`. Native symbols and settlement
@@ -102,7 +141,8 @@ Each snapshot stores `volume_24h` per contract. The object contains
 `usdt_volume`. A missing ticker or unusable amount gives `volume_24h: null`.
 A missing conversion rate leaves only `usdt_volume` null. Zero stays zero.
 The collector joins bulk tickers by market and native contract identifier.
-The page sums the converted amounts by exchange for each exact active pair.
+The page sums the converted amounts by exchange for each matching underlying
+and quote, using active contracts only.
 Each cell shows the sum across exchanges followed by venues in descending
 volume order. The column header sorts pairs by this total. Missing volumes
 sort last in both directions. Totals use unrounded values and carry forward
@@ -150,7 +190,7 @@ Failures overwrite the current snapshot with an explicit failure record rather
 than silently presenting an older successful snapshot as current. Successful
 contracts in a partial snapshot remain visible. Missing, malformed, and failed
 files show incomplete coverage in the explorer; `Unknown` or `+ ?` indicates
-that absence cannot be confirmed. A dash means no active exact-pair match among
+that absence cannot be confirmed. A dash means no active match among
 the covered futures markets. Snapshot dates are shown separately from the spot
 timestamp.
 

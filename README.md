@@ -120,18 +120,21 @@ searches also work. Selecting an exchange in one spot group clears it from the o
 **Futures exchanges** shows the pair’s 24h USDT total above the exchanges,
 ranked by volume from highest to lowest. Click the header to sort pairs by
 that total. Click again to reverse the pair order.
-The page adds up active perpetual and dated contracts for the exact spot pair.
-Hover over a value for the amount and contract count. **≈** marks estimates
-based on the last price, **(partial)** marks a subtotal, and **—** beside an
-exchange means volume is unavailable. The spot volume columns remain separate.
+The page sums active perpetual and dated contracts for the same underlying
+asset and quote. For example, `PEPE/USDT` includes Binance’s `1000PEPEUSDT`
+and Hyperliquid’s `kPEPE`. Binance’s `1000PEPEUSDC` appears on the `PEPE/USDC` row.
+Hover over a futures venue for its amount, contract count and native symbols.
+**≈** marks estimates based on the last price, **(partial)** marks a subtotal,
+and **—** beside an exchange means volume is unavailable. The spot volume
+columns remain separate.
 
 Use **Exclude futures** to hide spot pairs with active futures on any selected
 exchange; selecting Binance and KuCoin excludes pairs with futures on either.
 This selection is independent of the spot groups, so you can include an exchange's
-spot pairs while excluding its futures. Futures match the same base and quote
-currency, including perpetual and dated contracts. Only known active listings
-are excluded; unknown availability remains visible with the existing incomplete
-coverage indicator.
+spot pairs while excluding its futures. The filter uses the same
+[multiplier matching rules](crypto_universe/FUTURES.md#multiplier-contracts)
+as the futures column. Only known active listings are excluded. Pairs with
+unknown availability remain visible with the incomplete coverage indicator.
 
 **Reset exchange filters** clears all three groups and restores **any**, while keeping
 the pair search, quote, and primary exchange filters.

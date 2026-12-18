@@ -78,7 +78,7 @@ async function page(data,responses={},frames=null,pageScript=script){
   return {context,nodes,headers,requests,evaluate:code=>vm.runInContext(code,context)};
 }
 
-test('shows active venues even at zero volume; exact quotes and multipliers stay separate',async()=>{
+test('shows active venues even at zero volume and matches multiplier contracts across exchanges',async()=>{
   const data={generated_at:'today',exchanges:['mexc','okx'],pairs:[
     spot('BTC','USDT',[venue('mexc'),venue('okx')]),
     spot('BTC','USD',[venue('okx')]),
@@ -97,10 +97,73 @@ test('shows active venues even at zero volume; exact quotes and multipliers stay
   assert.equal(result.evaluate('[...allRows[0]._exchanges].sort().join(",")'),'mexc,okx');
   assert.equal(result.evaluate('allRows[0]._futuresExchanges.join(",")'),'mexc');
   assert.equal(result.evaluate('allRows[1]._futuresExchanges.join(",")'),'okx');
-  assert.equal(result.evaluate('allRows[2]._futuresExchanges.length'),0);
+  assert.equal(result.evaluate('allRows[2]._futuresExchanges.join(",")'),'mexc');
   assert.match(result.nodes.get('pairTable').innerHTML,/class="exchange-list"><span class="future-venue" [^>]+>MEXC <span class="vol">—<\/span>/);
   assert.match(result.nodes.get('pairTable').innerHTML,/mexc.com\/exchange\/BTC_USDT/);
   assert.equal(result.nodes.get('tableWrap').style.display,'block');
+});
+
+test('multiplier matches keep native symbols, exact quotes and unscaled turnover',async()=>{
+  const data={exchanges:['binance','hyperliquid','bybit','coinbase'],pairs:[
+    spot('PEPE','USDT',[venue('binance')]),spot('PEPE','USDC',[venue('coinbase')]),
+    spot('PEPE','USD',[venue('coinbase')]),spot('SHIB','USDT',[venue('bybit')]),
+  ]};
+  const priced=(base,symbol,usdt_volume,quote='USDT')=>({
+    ...contract(base,quote),symbol,volume_24h:{usdt_volume},
+  });
+  const binance=priced('1000PEPE','1000PEPEUSDT',125.25);
+  const result=await page(data,{
+    'fut_universe_binance.json':futures('binance',[
+      binance,priced('PEPE','PEPEUSDT_270326',25),contract('1000SHIB','USDT',{is_active:false}),
+    ]),
+    'fut_universe_hyperliquid.json':futures('hyperliquid',[priced('KPEPE','kPEPE',100)]),
+    'fut_universe_bybit.json':futures('bybit',[priced('SHIB1000','SHIB1000USDT',300)]),
+    'fut_universe_coinbase.json':futures('coinbase',[priced('1000PEPE','1000PEPE_USDC-PERPETUAL',13,'USDC')]),
+  });
+  assert.equal(result.evaluate('allRows[0]._futuresExchanges.join(",")'),'binance,hyperliquid');
+  assert.equal(result.evaluate('allRows[0]._futuresTotal'),250.25);
+  assert.match(result.evaluate('allRows[0]._futuresHTML'),/2 of 2 active contracts · 1000PEPEUSDT, PEPEUSDT_270326/);
+  assert.match(result.evaluate('allRows[0]._futuresHTML'),/kPEPE/);
+  assert.equal(binance.pair,'1000PEPE/USDT');
+  assert.equal(binance.base_asset,'1000PEPE');
+  assert.equal(result.evaluate('allRows[1]._futuresTotal'),13);
+  assert.equal(result.evaluate('allRows[2]._futuresTotal'),null);
+  assert.equal(result.evaluate('allRows[3]._futuresExchanges.join(",")'),'bybit');
+  result.headers.get('futures').dispatchEvent({type:'click'});
+  assert.deepEqual(shownPairs(result),['SHIB/USDT','PEPE/USDT','PEPE/USDC','PEPE/USD']);
+  selectExchange(result,'excludeFutures','hyperliquid');
+  assert.deepEqual(shownPairs(result),['SHIB/USDT','PEPE/USDC','PEPE/USD']);
+});
+
+test('scaled spot rows retain their identity and share a single sum per underlying and quote',async()=>{
+  const bases=['BABYDOGE','1MBABYDOGE','SATS','1000SATS','CHEEMS','1000CHEEMS','CAT','1000CAT','MOG'];
+  const data={exchanges:['binance','gate','bingx','bitget','kucoin','bybit'],pairs:
+    bases.map(base=>spot(base,'USDT',[venue('binance')]))};
+  const priced=base=>({...contract(base,'USDT'),volume_24h:{usdt_volume:10}});
+  const result=await page(data,{
+    'fut_universe_binance.json':futures('binance',['1MBABYDOGE','1000SATS','1000CHEEMS','1000CAT'].map(priced)),
+    'fut_universe_gate.json':futures('gate',['MBABYDOGE','SATS','CHEEMS','CAT'].map(priced)),
+    'fut_universe_bingx.json':futures('bingx',['1000000BABYDOGE','10000SATS','1000000MOG'].map(priced)),
+    'fut_universe_bitget.json':futures('bitget',[priced('1MCHEEMS')]),
+    'fut_universe_kucoin.json':futures('kucoin',[priced('10000CAT')]),
+    'fut_universe_bybit.json':futures('bybit',[priced('1000MOG')]),
+  });
+  assert.deepEqual(Array.from(result.evaluate('allRows.map(r=>r.base_asset)')),bases);
+  assert.deepEqual(Array.from(result.evaluate('allRows.map(r=>r._futuresTotal)')),[30,30,30,30,30,30,30,30,20]);
+  assert.match(result.nodes.get('pairTable').innerHTML,/binance.com\/en\/trade\/1000SATS_USDT/);
+  selectExchange(result,'excludeFutures','gate');
+  assert.deepEqual(shownPairs(result),['MOG/USDT']);
+});
+
+test('unknown denominations, ordinary tickers and builder namespaces stay distinct',async()=>{
+  const {evaluate}=await page({exchanges:[],pairs:[]});
+  for(const [exchange,base] of [
+    ['binance','1000000BOB'],['binance','1000UNKNOWN'],['bybit','1INCH'],['bybit','2Z'],
+    ['gate','METH'],['hyperliquid','KAVA'],['hyperliquid','HYNA:1000PEPE'],
+    ['hyperliquid','XYZ:KPEPE'],['mexc','KPEPE'],['mexc','MBABYDOGE'],
+  ]){
+    assert.equal(evaluate(`futuresPairKey('${base}','USDT','${exchange}')`),base+'/USDT');
+  }
 });
 
 test('missing and failed snapshots display unknown availability without breaking spot data',async()=>{
@@ -406,7 +469,7 @@ test('moving an exchange between include and exclude clears the opposite selecti
   assert.deepEqual(shownPairs(result),['BTC/USDT','ETH/USDT','SOL/USDT','BTC/USD']);
 });
 
-test('Binance and KuCoin futures exclusions hide any active exact-pair match, independently of spot venues',async()=>{
+test('Binance and KuCoin exclusions hide active futures including multipliers, independently of spot venues',async()=>{
   const data={exchanges:['binance','bitget','kucoin'],pairs:[
     spot('BTC','USDT',[venue('bitget'),venue('binance')]),
     spot('ETH','USDT',[venue('bitget')]),
@@ -430,12 +493,12 @@ test('Binance and KuCoin futures exclusions hide any active exact-pair match, in
   assert.match(result.nodes.get('excludeFuturesExchanges').innerHTML,/KuCoin/);
   assert.equal(shownPairs(result).length,6);
   selectExchange(result,'excludeFutures','binance');
-  assert.deepEqual(shownPairs(result),['ETH/USDT','BTC/USD','PEPE/USDT','ADA/USDT']);
+  assert.deepEqual(shownPairs(result),['ETH/USDT','BTC/USD','ADA/USDT']);
   selectExchange(result,'excludeFutures','kucoin');
-  assert.deepEqual(shownPairs(result),['BTC/USD','PEPE/USDT','ADA/USDT']);
+  assert.deepEqual(shownPairs(result),['BTC/USD','ADA/USDT']);
   assert.equal(result.nodes.get('exchangeFilterSummary').textContent,
     'All spot pairs · Exclude futures on: Binance, KuCoin');
-  assert.match(result.nodes.get('stats').innerHTML,/Showing <b>3<\/b> of <b>6<\/b> pairs/);
+  assert.match(result.nodes.get('stats').innerHTML,/Showing <b>2<\/b> of <b>6<\/b> pairs/);
   selectExchange(result,'excludeFutures','binance',false);
   assert.deepEqual(shownPairs(result),['SOL/USDT','BTC/USD','PEPE/USDT','ADA/USDT']);
   selectExchange(result,'excludeFutures','kucoin',false);
