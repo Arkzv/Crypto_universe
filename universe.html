@@ -125,6 +125,8 @@ th[data-col="idx"],th[data-col="dist"]{cursor:default}
 .venue:hover{background:#ffffff0d}
 .venue .nm{color:#5b9cf5;text-decoration:none}
 .venue .nm:hover,.venue .nm:focus-visible{text-decoration:underline}
+.spot-dist td:first-child{white-space:normal}
+.venue .spot-fee{color:#c9dfff;font-size:11px}
 .network-tip{position:fixed;z-index:10;width:max-content;max-width:min(36rem,calc(100vw - 16px));max-height:min(20rem,48vh);overflow:auto;overscroll-behavior:contain;padding:8px 10px;background:#23262f;border:1px solid #495163;border-radius:6px;box-shadow:0 4px 14px #0006;font-size:12px;line-height:1.4}
 .network-tip strong{display:block;color:#e3e9f4}
 .network-tip small{color:#aab3c3;font-size:10px}
@@ -198,6 +200,7 @@ th[data-col="idx"],th[data-col="dist"]{cursor:default}
 <div class="legend">Choose a spot exchange to rank bases by its volume. Click a column header to sort or reverse the order. Missing volumes sort last. Partial totals include only priced pairs.</div>
 <div class="legend">Hover or focus an exchange name for transfer networks and withdrawal fees. Parentheses show estimated USDT values at snapshot prices. A leading ≈ marks fees re-quoted at withdrawal. ✓ enabled · ✕ disabled · ? unreported. <span class="transfer-badge deposit">D</span> deposit restricted <span class="transfer-badge withdraw">W</span> withdrawal restricted</div>
 <div class="legend">Exchange filters and availability use active markets at the snapshot time, including zero-volume pairs.</div>
+<div class="legend">The percentage beside KuCoin is the pair’s VIP 0 spot fee before discounts. One percentage applies to both maker and taker orders unless labeled separately.</div>
 <div class="legend">BOS (bps) estimates the bid–offer spread from one snapshot. — means no valid two-sided quote.</div>
 <div class="legend">Futures include known multiplier contracts with the same quote (e.g. 1000PEPE for PEPE). Hover over a venue for contract symbols. Click the header to sort by total 24h USDT volume. ≈ uses the last price · Partial means coverage is incomplete · — means volume unavailable.</div>
 </details>
@@ -402,6 +405,23 @@ function fmtBos(bps){
   return bps.toFixed(bps>0&&bps<0.1?3:2);
 }
 
+const spotFeeNumber=new Intl.NumberFormat('en-US',{minimumFractionDigits:2,maximumFractionDigits:8});
+function spotFeeHTML(venue){
+  if(venue.exchange!=='kucoin')return '';
+  const {maker_fee_pct:maker,taker_fee_pct:taker}=venue;
+  const percent=value=>spotFeeNumber.format(value)+'%';
+  const rates=[];
+  if(Number.isFinite(maker)&&maker===taker){
+    rates.push(percent(maker));
+  }else{
+    if(Number.isFinite(maker))rates.push('Maker&nbsp;'+percent(maker));
+    if(Number.isFinite(taker))rates.push('Taker&nbsp;'+percent(taker));
+  }
+  return rates.length
+    ? ' <small class="spot-fee" title="KuCoin VIP 0 spot fees (maker / taker) before discounts">'+rates.join(' ')+'</small>'
+    : '';
+}
+
 function buildDistHTML(row){
   if(!row.venues.length)return '—';
   let h='<table class="spot-dist" aria-label="'+escapeHtml(row.pair)+' spot volume distribution">'
@@ -416,7 +436,7 @@ function buildDistHTML(row){
     const nameHTML=href
       ? '<a'+attrs+' href="'+escapeHtml(href)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(label)+'</a>'
       : '<span'+attrs+' tabindex="0">'+escapeHtml(label)+'</span>';
-    h+='<tr class="venue"><td>'+nameHTML+restrictionHTML+'</td>'
+    h+='<tr class="venue"><td>'+nameHTML+restrictionHTML+spotFeeHTML(v)+'</td>'
       +'<td class="vol">'+fmtVol(v.quote_volume)+' '+escapeHtml(v.quote_currency)+'</td>'
       +'<td class="pct">'+Math.round(v.volume_pct)+'%</td><td class="bos">'+fmtBos(v.bos_bps)+'</td></tr>';
   }

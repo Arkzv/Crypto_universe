@@ -652,6 +652,28 @@ test('spot distribution keeps the venue, restrictions, volume, share and snapsho
   assert.equal(result.evaluate('fmtBos(-1)'),'—');
 });
 
+test('KuCoin spot percentage replaces the tier in the exchange cell',async()=>{
+  const result=await page({pairs:[
+    spot('A','USDT',[
+      {...venue('kucoin',500),fee_category:2,maker_fee_pct:0.2,taker_fee_pct:0.2,
+        base_asset_transfer:{deposit:{status:'disabled'}}},
+      {...venue('gate'),maker_fee_pct:0.3,taker_fee_pct:0.3},
+    ]),
+    spot('B','USDT',[{...venue('kucoin'),fee_category:3}]),
+  ]});
+  const html=result.nodes.get('pairTable').innerHTML;
+  const rows=[...html.matchAll(/<tr class="venue">(.*?)<\/tr>/g)].map(m=>m[1]);
+  assert.equal(rows.length,3);
+  assert.equal((html.match(/class="spot-fee"/g)||[]).length,1);
+  assert.doesNotMatch(html,/Fee tier/);
+  const kucoin=rows.find(row=>row.includes('500.00 USDT'));
+  assert.equal(kucoin.match(/<td\b/g).length,4);
+  assert.match(kucoin.split('</td>')[0],/KuCoin<\/a>.*transfer-badge deposit.*VIP 0.*>0\.20%<\/small>/);
+  assert.match(result.evaluate("spotFeeHTML({exchange:'kucoin',maker_fee_pct:0,taker_fee_pct:0.125})"),
+    /Maker&nbsp;0\.00% Taker&nbsp;0\.125%/);
+  assert.match(result.evaluate("spotFeeHTML({exchange:'kucoin',taker_fee_pct:0.1})"),/>Taker&nbsp;0\.10%</);
+});
+
 function baseVolumePage(){
   const pair=(base,quote,total_usdt_volume,usdt_volume)=>({
     ...spot(base,quote,[{...venue('bybit'),usdt_volume}]),

@@ -166,6 +166,12 @@ price was missing or invalid, or the bid exceeded the ask. Equal prices
 produce zero. The combined JSON stores this as `bos_bps` per venue and
 `bos_as_of` for the collection time.
 
+The KuCoin row shows the pair’s **VIP 0 spot fee** before discounts. Equal
+maker and taker fees appear once. The collector multiplies each [public ticker](https://www.kucoin.com/docs-new/api-3470167)
+fee rate by its corresponding coefficient and 100. The combined JSON stores
+these percentages as `maker_fee_pct` and `taker_fee_pct` alongside `fee_category`.
+Missing rates or coefficients leave that fee unavailable.
+
 The collector uses each exchange's existing ticker quotes when available.
 Upbit supplies its best prices separately through [batched order books](https://docs.upbit.com/kr/kr/reference/list-orderbooks).
 Coinbase's bulk statistics omit bid and ask, so its spread stays unavailable.

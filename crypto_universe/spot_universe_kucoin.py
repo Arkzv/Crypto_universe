@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import asyncio
+from decimal import Decimal, DecimalException
 from typing import Any
 
 from .common import (
@@ -9,6 +10,7 @@ from .common import (
     coerce_bool,
     fetch_json,
     generated_at_utc,
+    nonnegative_number,
     normalize_symbol,
     normalize_text,
     pair_key,
@@ -95,6 +97,7 @@ def normalize_kucoin_pair(row: dict[str, Any]) -> dict[str, Any] | None:
         "flags": {
             "enableTrading": True,
             "market": market,
+            "feeCategory": row.get("feeCategory"),
             "st": st,
         },
     }
@@ -129,6 +132,18 @@ def extract_ticker_list(payload: Any) -> list[dict[str, Any]]:
     return [row for row in ticker if isinstance(row, dict)]
 
 
+def spot_fee_pct(ticker: dict[str, Any], side: str) -> float | None:
+    """KuCoin's public ticker reports a base rate and a separate pair multiplier."""
+    try:
+        rate = Decimal(str(ticker.get(f"{side}FeeRate")))
+        coefficient = Decimal(str(ticker.get(f"{side}Coefficient")))
+        if rate < 0 or coefficient < 0:
+            return None
+        return nonnegative_number(rate * coefficient * 100)
+    except DecimalException:
+        return None
+
+
 def build_kucoin_volume_by_symbol(payload: Any) -> dict[str, dict[str, Any]]:
     rows = extract_ticker_list(payload)
     volume_by_symbol: dict[str, dict[str, Any]] = {}
@@ -141,6 +156,8 @@ def build_kucoin_volume_by_symbol(payload: Any) -> dict[str, dict[str, Any]]:
             "last_price": string_or_none(row.get("last")),
             "bid_price": string_or_none(row.get("buy")),
             "ask_price": string_or_none(row.get("sell")),
+            "maker_fee_pct": spot_fee_pct(row, "maker"),
+            "taker_fee_pct": spot_fee_pct(row, "taker"),
             "base_volume": string_or_none(row.get("vol")),
             "quote_volume": string_or_none(row.get("volValue")),
             "open_time_ms": None,

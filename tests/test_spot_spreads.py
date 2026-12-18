@@ -80,6 +80,46 @@ class SpotSpreadTests(unittest.TestCase):
                          [("bybit", 62.5, 10), ("coinbase", 37.5, None), ("binance", 0, 0.002)])
 
 
+class KuCoinSpotFeeTests(unittest.TestCase):
+    def test_ticker_rates_use_their_own_coefficients_independently_of_category(self):
+        pair = kucoin.normalize_kucoin_pair({
+            "symbol": "A-USDT", "baseCurrency": "A", "quoteCurrency": "USDT",
+            "enableTrading": True, "feeCategory": 2,
+        })
+        ticker = {"symbol": "A-USDT", "makerFeeRate": "0.00095", "makerCoefficient": "2",
+                  "takerFeeRate": "0.001", "takerCoefficient": "3"}
+        pair["volume_24h"] = kucoin.build_kucoin_volume_by_symbol({
+            "code": "200000", "data": {"ticker": [ticker]},
+        })["A-USDT"]
+        combined = spot.build_combined_payload([{
+            "exchange": "kucoin", "source": {}, "summary": {"tradable_spot_pair_count": 1}, "pairs": [pair],
+        }])
+        venue = spot.build_combined_json_payload(combined)["pairs"][0]["venues"][0]
+        self.assertEqual((venue["maker_fee_pct"], venue["taker_fee_pct"]), (0.19, 0.3))
+
+    def test_zero_fees_and_missing_or_invalid_inputs(self):
+        self.assertEqual(kucoin.spot_fee_pct({"makerFeeRate": "0", "makerCoefficient": "2"}, "maker"), 0)
+        for value in (None, "", "NaN", "Infinity", "-1", "bad"):
+            self.assertIsNone(kucoin.spot_fee_pct({"makerFeeRate": "0.001", "makerCoefficient": value}, "maker"))
+
+    def test_fee_category_follows_the_pair_even_without_volume(self):
+        pairs = [
+            kucoin.normalize_kucoin_pair({
+                "symbol": f"A-{quote}", "baseCurrency": "A", "quoteCurrency": quote,
+                "enableTrading": True, **fields,
+            })
+            for quote, fields in [("BTC", {"feeCategory": 2}), ("USDT", {"feeCategory": 3}), ("USDC", {})]
+        ]
+        combined = spot.build_combined_payload([{
+            "exchange": "kucoin", "source": {}, "summary": {"tradable_spot_pair_count": 3}, "pairs": pairs,
+        }])
+        venues = {p["pair"]: p["venues"][0] for p in spot.build_combined_json_payload(combined)["pairs"]}
+        self.assertEqual(venues["A/BTC"]["fee_category"], 2)
+        self.assertNotIn("maker_fee_pct", venues["A/BTC"])
+        self.assertEqual(venues["A/USDT"]["fee_category"], 3)
+        self.assertNotIn("fee_category", venues["A/USDC"])
+
+
 class UpbitQuoteTests(unittest.IsolatedAsyncioTestCase):
     async def test_best_levels_match_by_market_and_failed_batches_keep_volumes(self):
         markets = [{"market": "KRW-" + base, "acc_trade_price_24h": 3} for base in "ABCD"]

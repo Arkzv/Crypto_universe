@@ -488,15 +488,23 @@ def build_combined_json_payload(
         venues: list[dict[str, Any]] = []
         for ex_name, vol, display_currency, uv, raw_qv, raw_currency in exchange_volumes:
             pct = round(vol / total * 100, 2) if total > 0 else 0.0
+            venue = pair["by_exchange"][ex_name]
             venue_entry: dict[str, Any] = {
                 "exchange": ex_name,
-                "symbol": pair["by_exchange"][ex_name]["symbol"],
+                "symbol": venue["symbol"],
                 "quote_volume": vol,
                 "quote_currency": display_currency,
                 "volume_pct": pct,
-                "bos_bps": bid_offer_spread_bps(pair["by_exchange"][ex_name].get("volume_24h")),
+                "bos_bps": bid_offer_spread_bps(venue.get("volume_24h")),
                 "usdt_volume": round(uv, 2) if uv is not None else None,
             }
+            if ex_name == "kucoin":
+                if venue["flags"].get("feeCategory") is not None:
+                    venue_entry["fee_category"] = venue["flags"]["feeCategory"]
+                ticker = venue.get("volume_24h") or {}
+                for field in ("maker_fee_pct", "taker_fee_pct"):
+                    if ticker.get(field) is not None:
+                        venue_entry[field] = ticker[field]
             base_asset_transfer = None
             if transfer_status_index:
                 base_asset_transfer = transfer_status_index.get(ex_name, {}).get(pair["base_asset"])
