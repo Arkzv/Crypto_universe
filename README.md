@@ -169,10 +169,16 @@ flags, so only a coin-wide suspension confirms a direction is closed on every
 network. [Coinbase currencies](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/currencies/get-all-known-currencies)
 and [CoinW transfer flags](https://www.coinw.com/api-doc/en/spot-trading/market/get-coin-deposits-withdrawal-limits).
 
-The same tooltip shows each network's withdrawal fee in units of the base
-asset, e.g. `100 FIGHT` for FIGHT on MEXC's BNB Smart Chain route. Routes store
-it as `withdraw_fee` in `transfer_networks`. Some exchanges charge a percentage
-of the withdrawn amount instead or in addition, stored as `withdraw_fee_rate`
+The same tooltip shows each network's withdrawal fee in the base asset with
+an indicative USDT value in parentheses, e.g. `0.001 ETH (≈ 2.5 USDT)` at
+2,500 USDT per ETH. Fixed fees and limits use the combined spot snapshot's
+`usdt_rates`. If a rate is missing, the page checks the exchange's saved last
+price against a quote with a known USDT rate. Unpriced amounts stay in the
+base asset. Percentage charges depend on the withdrawal amount.
+
+Routes store the fixed fee as `withdraw_fee` in `transfer_networks`. Some
+exchanges charge a percentage of the withdrawn amount instead or in addition,
+stored as `withdraw_fee_rate`
 (`0.002` = 0.2%). `withdraw_fee_min` and `withdraw_fee_max` bound percentage
 fees: KuCoin's flat fee becomes the minimum when its rate applies, and HTX
 reports bounds directly. Bybit and Bitget add their rate to the flat fee, as

@@ -952,6 +952,45 @@ test('exchange tooltip shows withdrawal fees in the base asset and marks missing
   assert.match(okx,/<p>Withdrawal fees unavailable<\/p>/);
 });
 
+test('withdrawal estimates use the base spot rate for every coin amount, including limits',async()=>{
+  const data={pairs:[spot('ABC','BTC',[venue('mexc')])],usdt_rates:{ABC:2.5,BTC:40000},
+    transfer_networks:{mexc:{assets:{ABC:{
+      Fixed:{withdraw_fee:'1000.0000'},
+      Tiny:{withdraw_fee:'0.000000012345',withdraw_fee_estimate:true},
+      Mixed:{withdraw_fee:'1.6',withdraw_fee_rate:'0.002'},
+      Bounded:{withdraw_fee_rate:'0.035',withdraw_fee_min:'10',withdraw_fee_max:'150'},
+      Range:{withdraw_fee_min:'1',withdraw_fee_max:'5'},
+      Rate:{withdraw_fee_rate:'0.01'},
+    }}}}};
+  const result=await page(data);
+  const tip=result.evaluate("networkTipHTML('mexc','ABC')");
+  for(const text of [
+    '1,000.0000 ABC (≈ 2,500 USDT)',
+    '≈ 0.000000012345 ABC (≈ 0.00000003086 USDT)',
+    '1.6 ABC (≈ 4 USDT) + 0.2%',
+    '3.5% (min 10 ABC (≈ 25 USDT), max 150 ABC (≈ 375 USDT))',
+    '1 ABC (≈ 2.5 USDT)–5 ABC (≈ 12.5 USDT)',
+    '1%',
+  ])assert.ok(tip.includes('>'+text+'</td>'),text);
+});
+
+test('missing spot rates can use a same-venue cross price and leave unknown amounts unpriced',async()=>{
+  const data={pairs:[],usdt_rates:{BTC:40000,X:0},transfer_networks:{mexc:{assets:{
+    X:{Main:{withdraw_fee:'0.25'},Free:{withdraw_fee:'0'}},
+    Y:{Main:{withdraw_fee:'1'}},
+  }}}};
+  const result=await page(data,{'spot_universe_mexc.json':{exchange:'mexc',pairs:[
+    {base_asset:'X',quote_asset:'BTC',volume_24h:{last_price:'0.00015'}},
+    {base_asset:'Y',quote_asset:'BTC',volume_24h:{last_price:'bad'}},
+  ]}});
+  const tip=()=>result.evaluate("networkTipHTML('mexc','X')");
+  assert.ok(tip().includes('>0.25 X</td>'));
+  assert.ok(tip().includes('>0 X (≈ 0 USDT)</td>'));
+  await result.evaluate("loadVenueFeeRates('mexc')");
+  assert.ok(tip().includes('>0.25 X (≈ 1.5 USDT)</td>'));
+  assert.ok(result.evaluate("networkTipHTML('mexc','Y')").includes('>1 Y</td>'));
+});
+
 test('futures sum active perpetual and dated turnover by venue and exact pair, separately from spot',async()=>{
   const data={exchanges:['binance','bybit','okx'],pairs:[spot('BTC','USDT',[venue('bybit',99)])]};
   const btc=(symbol,usdt_volume,quote='USDT',active=true)=>({

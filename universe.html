@@ -101,7 +101,7 @@ th[data-col="dist"]{cursor:default}
 .venue:hover{background:#ffffff0d}
 .venue .nm{color:#5b9cf5;text-decoration:none}
 .venue .nm:hover,.venue .nm:focus-visible{text-decoration:underline}
-.network-tip{position:fixed;z-index:10;width:max-content;max-width:min(28rem,calc(100vw - 16px));max-height:min(20rem,48vh);overflow:auto;overscroll-behavior:contain;padding:8px 10px;background:#23262f;border:1px solid #495163;border-radius:6px;box-shadow:0 4px 14px #0006;font-size:12px;line-height:1.4}
+.network-tip{position:fixed;z-index:10;width:max-content;max-width:min(36rem,calc(100vw - 16px));max-height:min(20rem,48vh);overflow:auto;overscroll-behavior:contain;padding:8px 10px;background:#23262f;border:1px solid #495163;border-radius:6px;box-shadow:0 4px 14px #0006;font-size:12px;line-height:1.4}
 .network-tip strong{display:block;color:#e3e9f4}
 .network-tip small{color:#aab3c3;font-size:10px}
 .network-tip table{margin-top:5px;width:100%}
@@ -172,7 +172,7 @@ th[data-col="dist"]{cursor:default}
 </section>
 <div class="stats" id="stats"></div>
 <div class="legend">Choose a USDT volume exchange to display and sort its volume, highest first. Click the column header to reverse the order. Missing volumes show &mdash; and sort last.</div>
-<div class="legend">Hover or focus an exchange name for the base asset’s transfer networks and withdrawal fees, in units of that asset (≈ re-quoted at withdrawal). ✓ enabled · ✕ disabled · ? unreported. <span class="transfer-badge deposit">D</span> deposit restricted <span class="transfer-badge withdraw">W</span> withdrawal restricted</div>
+<div class="legend">Hover or focus an exchange name for transfer networks and withdrawal fees. Parentheses show estimated USDT values at snapshot prices. A leading ≈ marks fees re-quoted at withdrawal. ✓ enabled · ✕ disabled · ? unreported. <span class="transfer-badge deposit">D</span> deposit restricted <span class="transfer-badge withdraw">W</span> withdrawal restricted</div>
 <div class="legend">Exchange filters and availability use active markets at the snapshot time, including zero-volume pairs.</div>
 <div class="legend">BOS (bps) estimates the bid–offer spread from one snapshot. — means no valid two-sided quote.</div>
 <div class="legend">Futures include known multiplier contracts with the same quote (e.g. 1000PEPE for PEPE). Hover over a venue for contract symbols. Click the header to sort by total 24h USDT volume. ≈ uses the last price · Partial means coverage is incomplete · — means volume unavailable.</div>
@@ -213,6 +213,8 @@ let futuresIncomplete=false;
 let poolAssets=new Map();
 let poolSnapshotIssue;
 let transferNetworks={};
+let usdtRates={};
+const venueFeeRates=new Map();
 const HTML_ESCAPES={'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'};
 const EXCHANGE_LABELS={
   binance:'Binance',
@@ -401,6 +403,39 @@ function networkStatusIcon(value){
 }
 
 const FEE_KEYS=['withdraw_fee','withdraw_fee_rate','withdraw_fee_min','withdraw_fee_max'];
+const feeUsdt=new Intl.NumberFormat('en-US',{maximumFractionDigits:2});
+const smallFeeUsdt=new Intl.NumberFormat('en-US',{maximumSignificantDigits:4});
+
+function spotRate(asset){
+  const rate=asset==='USDT'?1:usdtRates[asset];
+  return Number.isFinite(rate)&&rate>0?rate:null;
+}
+
+// For assets without a direct rate, price through a known quote on the same exchange.
+async function loadVenueFeeRates(exchange){
+  const rates=new Map();
+  venueFeeRates.set(exchange,rates);
+  try{
+    const response=await fetch(outputJsonUrl('spot_universe_'+encodeURIComponent(exchange)+'.json'),{cache:'no-store'});
+    if(!response.ok)return;
+    const snapshot=await response.json();
+    if(snapshot.exchange!==exchange||!Array.isArray(snapshot.pairs))return;
+    for(const pair of snapshot.pairs){
+      const base=pair?.base_asset;
+      if(!base||spotRate(base)||rates.has(base))continue;
+      const quoteRate=spotRate(pair.quote_asset);
+      if(!quoteRate)continue;
+      const price=Number(pair.volume_24h?.last_price)*quoteRate;
+      if(Number.isFinite(price)&&price>0)rates.set(base,price);
+    }
+  }catch{
+    // Keep the native fees visible when the optional exchange snapshot is unavailable.
+    return;
+  }
+  if(networkAnchor?.dataset.exchange===exchange&&rates.has(networkAnchor.dataset.base)){
+    renderNetworkTip(networkAnchor);
+  }
+}
 
 function feeAmount(value){
   const text=String(value);
@@ -408,23 +443,30 @@ function feeAmount(value){
 }
 
 // Fees are in the base asset. A rate is a fraction of the withdrawn amount, added to any flat fee.
-function withdrawalFeeText(flags,base){
-  const unit=' '+base;
+function withdrawalFeeText(flags,base,price){
+  function amount(value,shareUnit=false){
+    const native=feeAmount(value)+' '+base;
+    if(Number(value)===0)return native+' (≈ 0 USDT)';
+    if(!price)return shareUnit?feeAmount(value):native;
+    const usdt=Number(value)*price;
+    if(!Number.isFinite(usdt)||usdt<0)return native;
+    return native+' (≈ '+(usdt<1?smallFeeUsdt:feeUsdt).format(usdt)+' USDT)';
+  }
   const fixed=flags?.withdraw_fee,rate=flags?.withdraw_fee_rate,min=flags?.withdraw_fee_min,max=flags?.withdraw_fee_max;
   if(rate!=null){
-    const bounds=[min!=null?'min '+feeAmount(min):'',max!=null?'max '+feeAmount(max):''].filter(Boolean);
-    return (fixed!=null?feeAmount(fixed)+unit+' + ':'')+parseFloat((Number(rate)*100).toPrecision(6))+'%'
-      +(bounds.length?' ('+bounds.join(', ')+unit+')':'');
+    const bounds=[min!=null?'min '+amount(min,max!=null):'',max!=null?'max '+amount(max):''].filter(Boolean);
+    return (fixed!=null?amount(fixed)+' + ':'')+parseFloat((Number(rate)*100).toPrecision(6))+'%'
+      +(bounds.length?' ('+bounds.join(', ')+')':'');
   }
-  if(fixed!=null)return feeAmount(fixed)+unit;
-  if(min!=null&&max!=null)return feeAmount(min)+'–'+feeAmount(max)+unit;
-  if(min!=null)return 'min '+feeAmount(min)+unit;
-  if(max!=null)return 'max '+feeAmount(max)+unit;
+  if(fixed!=null)return amount(fixed);
+  if(min!=null&&max!=null)return amount(min,true)+'–'+amount(max);
+  if(min!=null)return 'min '+amount(min);
+  if(max!=null)return 'max '+amount(max);
   return null;
 }
 
-function withdrawalFeeCell(flags,base){
-  const text=withdrawalFeeText(flags,base);
+function withdrawalFeeCell(flags,base,price){
+  const text=withdrawalFeeText(flags,base,price);
   if(text===null)return '<td class="fee">'+networkStatusIcon(null)+'</td>';
   const estimate=flags.withdraw_fee_estimate===true;
   const hints=[flags.withdraw_fee_rate!=null?'% of the withdrawn amount':'',estimate?'Quoted at withdrawal time':''];
@@ -440,10 +482,11 @@ function networkTipHTML(exchange,base){
   const date=new Date(source.as_of);
   const stamp=Number.isFinite(date.getTime())?'<small>'+date.toISOString().slice(0,16).replace('T',' ')+' UTC</small>':'';
   const fees=routes.some(([,flags])=>FEE_KEYS.some(key=>flags?.[key]!=null));
+  const price=spotRate(base)??venueFeeRates.get(exchange)?.get(base);
   return heading+stamp+'<table><thead><tr><th scope="col">Network</th><th scope="col">Deposit</th>'
     +'<th scope="col">Withdraw</th>'+(fees?'<th scope="col">Withdrawal fee</th>':'')+'</tr></thead><tbody>'
     +routes.map(([name,flags])=>'<tr><td>'+escapeHtml(name)+'</td><td>'+networkStatusIcon(flags?.deposit)
-      +'</td><td>'+networkStatusIcon(flags?.withdraw)+'</td>'+(fees?withdrawalFeeCell(flags,base):'')+'</tr>').join('')
+      +'</td><td>'+networkStatusIcon(flags?.withdraw)+'</td>'+(fees?withdrawalFeeCell(flags,base,price):'')+'</tr>').join('')
     +'</tbody></table>'+(fees?'':'<p>Withdrawal fees unavailable</p>');
 }
 
@@ -461,10 +504,18 @@ function showNetworkTip(event){
   if(anchor===networkAnchor)return;
   closeNetworkTip();
   networkAnchor=anchor;
-  networkTip.innerHTML=networkTipHTML(anchor.dataset.exchange,anchor.dataset.base);
-  networkTip.hidden=false;
+  renderNetworkTip(anchor);
   networkTip.scrollTop=0;
   anchor.setAttribute('aria-describedby',networkTip.id);
+  const {exchange,base}=anchor.dataset;
+  if(!spotRate(base)&&!venueFeeRates.has(exchange)&&networkTip.querySelector('td.fee')){
+    loadVenueFeeRates(exchange);
+  }
+}
+
+function renderNetworkTip(anchor){
+  networkTip.innerHTML=networkTipHTML(anchor.dataset.exchange,anchor.dataset.base);
+  networkTip.hidden=false;
   const rect=anchor.getBoundingClientRect();
   const width=document.documentElement.clientWidth;
   const height=document.documentElement.clientHeight;
@@ -977,6 +1028,7 @@ async function loadUniverse(){
   if(!response.ok)throw new Error('HTTP '+response.status);
   const data=await response.json();
   transferNetworks=data.transfer_networks||{};
+  usdtRates=data.usdt_rates||{};
   const exchanges=new Set(data.exchanges||data.pairs.flatMap(r=>r.venues.map(v=>v.exchange)));
   const sortedExchanges=sortedExchangeIds(exchanges);
   const futuresRequest=Promise.all(sortedExchanges.map(loadFuturesPayload));
