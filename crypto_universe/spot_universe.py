@@ -12,9 +12,11 @@ import json
 
 from .common import (
     clean_output_dir,
+    decimal_or_none,
     fetch_json,
     generated_at_utc,
     normalize_text,
+    reference_price,
     today_output_dir,
     validate_common_args,
     write_json,
@@ -160,6 +162,8 @@ def build_combined_payload(exchange_payloads: list[dict[str, Any]]) -> dict[str,
             combined["by_exchange"][exchange_name] = {
                 "symbol": pair["symbol"],
                 "flags": pair["flags"],
+                "price_tick": pair.get("price_tick"),
+                "price_tick_varies": pair.get("price_tick_varies", False),
                 "volume_24h": pair.get("volume_24h"),
             }
 
@@ -459,6 +463,14 @@ def bid_offer_spread_bps(ticker: dict[str, Any] | None) -> float | None:
         return None
 
 
+def price_tick_bps(tick: str | None, ticker: dict[str, Any] | None) -> float | None:
+    """Price tick relative to the current price, comparable with the bid-offer spread."""
+    price, increment = reference_price(ticker), decimal_or_none(tick)
+    if price is None or increment is None:
+        return None
+    return float(f"{increment / price * 10_000:.6g}")
+
+
 def build_combined_json_payload(
     payload: dict[str, Any],
     transfer_status_index: dict[str, dict[str, dict[str, Any]]] | None = None,
@@ -497,7 +509,11 @@ def build_combined_json_payload(
                 "volume_pct": pct,
                 "bos_bps": bid_offer_spread_bps(venue.get("volume_24h")),
                 "usdt_volume": round(uv, 2) if uv is not None else None,
+                "price_tick": venue.get("price_tick"),
+                "price_tick_bps": price_tick_bps(venue.get("price_tick"), venue.get("volume_24h")),
             }
+            if venue.get("price_tick_varies"):
+                venue_entry["price_tick_varies"] = True
             if ex_name == "kucoin":
                 if venue["flags"].get("feeCategory") is not None:
                     venue_entry["fee_category"] = venue["flags"]["feeCategory"]

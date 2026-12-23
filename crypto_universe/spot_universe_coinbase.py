@@ -11,6 +11,7 @@ from .common import (
     normalize_symbol,
     normalize_text,
     pair_key,
+    price_tick,
     string_or_none,
     validate_common_args,
     write_json,
@@ -93,6 +94,7 @@ def normalize_coinbase_pair(row: dict[str, Any]) -> dict[str, Any] | None:
         "base_asset": base_asset,
         "quote_asset": quote_asset,
         "symbol": product_id,
+        "price_tick": price_tick(row.get("quote_increment")),
         "flags": {
             "status": status,
             "post_only": bool(row.get("post_only")),

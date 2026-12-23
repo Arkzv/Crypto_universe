@@ -87,15 +87,15 @@ th{background:#1e2028;cursor:pointer;user-select:none;color:#aaa;font-weight:600
 th:hover{color:#e8e8e8}
 th .arrow{font-size:10px;margin-left:3px}
 /* Each body contains one ranked base followed by its additional pairs when open. */
-#pairTable{min-width:1260px;table-layout:fixed}
+#pairTable{min-width:1330px;table-layout:fixed}
 #pairTable>thead th:nth-child(1){width:4%}
 #pairTable>thead th:nth-child(2){width:7%}
-#pairTable>thead th:nth-child(3){width:10%}
+#pairTable>thead th:nth-child(3){width:9%}
 #pairTable>thead th:nth-child(4),#pairTable>thead th:nth-child(5){width:9%}
 #pairTable>thead th:nth-child(6){width:5%}
-#pairTable>thead th:nth-child(7){width:16%}
-#pairTable>thead th:nth-child(8){width:12%}
-#pairTable>thead th:nth-child(9){width:28%}
+#pairTable>thead th:nth-child(7){width:15%}
+#pairTable>thead th:nth-child(8){width:11%}
+#pairTable>thead th:nth-child(9){width:31%}
 #pairTable>thead th{white-space:normal;align-content:center;padding:5px}
 #pairTable>tbody>tr:hover{background:#222934}
 #pairTable>tbody>tr>td{padding:7px 5px}
@@ -114,12 +114,13 @@ th .arrow{font-size:10px;margin-left:3px}
 #pairTable>tbody>tr>td:nth-child(9){font-size:13px}
 .market-details .pct{color:#e8c84a}
 th[data-col="idx"],th[data-col="dist"]{cursor:default}
-.spot-dist{min-width:340px;table-layout:fixed;font-size:13px;font-variant-numeric:tabular-nums}
+.spot-dist{min-width:400px;table-layout:fixed;font-size:13px;font-variant-numeric:tabular-nums}
 .spot-dist caption{display:none}
 .spot-dist :is(th,td){padding:2px 5px;text-align:right;border:0;white-space:nowrap}
-.spot-dist :is(th,td):first-child{width:32%;text-align:left;padding-left:0}
-.spot-dist :is(th,td):nth-child(2){width:30%}
-.spot-dist :is(th,td):nth-child(3){width:15%}
+.spot-dist :is(th,td):first-child{width:25%;text-align:left;padding-left:0}
+.spot-dist :is(th,td):nth-child(2){width:24%}
+.spot-dist :is(th,td):nth-child(3){width:12%}
+.spot-dist :is(th,td):nth-child(4){width:17%}
 .spot-dist :is(th,td):last-child{padding-right:0}
 .spot-dist th{position:static;cursor:default;background:none;color:#aab3c3;font-size:11px;border-bottom:1px solid #333}
 .venue:hover{background:#ffffff0d}
@@ -148,10 +149,11 @@ th[data-col="idx"],th[data-col="dist"]{cursor:default}
 .venue .vol{color:#b4b9c6}
 .venue .pct{color:#e8c84a;font-weight:600}
 .venue .bos{color:#c9dfff}
-@media(max-width:1300px){
+.venue .tick{color:#b4b9c6}
+@media(max-width:1370px){
   body{padding:8px}
 }
-@media(max-width:1279px){
+@media(max-width:1349px){
   .spot-dist caption{display:table-caption;text-align:left;font-weight:600}
 }
 #loading{text-align:center;padding:60px;color:#888;font-size:16px}
@@ -202,6 +204,7 @@ th[data-col="idx"],th[data-col="dist"]{cursor:default}
 <div class="legend">Exchange filters and availability use active markets at the snapshot time, including zero-volume pairs.</div>
 <div class="legend">The percentage beside KuCoin is the pair’s VIP 0 spot fee before discounts. One percentage applies to both maker and taker orders unless labeled separately.</div>
 <div class="legend">BOS (bps) estimates the bid–offer spread from one snapshot. — means no valid two-sided quote.</div>
+<div class="legend">Min tick is the smallest price step the exchange accepts, in the pair’s quote currency. * marks ticks that change with the price. Hover over a tick for its size in bps. — means unavailable.</div>
 <div class="legend">Futures include known multiplier contracts with the same quote (e.g. 1000PEPE for PEPE). Hover over a venue for contract symbols. Click the header to sort by total 24h USDT volume. ≈ uses the last price · Partial means coverage is incomplete · — means volume unavailable.</div>
 </details>
 <div class="coverage" id="futuresCoverage" role="status">Loading futures availability&hellip;</div>
@@ -405,6 +408,20 @@ function fmtBos(bps){
   return bps.toFixed(bps>0&&bps<0.1?3:2);
 }
 
+function tickHTML(venue,quote){
+  const tick=venue.price_tick;
+  if(!(Number(tick)>0))return '<td class="tick">—</td>';
+  // Beyond 8 decimals, 1e-9 is easier to read than a row of zeroes.
+  const decimals=(String(tick).split('.')[1]||'').length;
+  const label=decimals>8?Number(tick).toExponential():String(tick);
+  const varies=venue.price_tick_varies===true;
+  const bps=venue.price_tick_bps;
+  const title=tick+' '+quote
+    +(Number.isFinite(bps)?' · '+(bps<0.001?'<0.001':Number(bps.toPrecision(3)))+' bps of the price':'')
+    +(varies?' · changes with the price':'');
+  return '<td class="tick" title="'+escapeHtml(title)+'">'+escapeHtml(label)+(varies?'*':'')+'</td>';
+}
+
 const spotFeeNumber=new Intl.NumberFormat('en-US',{minimumFractionDigits:2,maximumFractionDigits:8});
 function spotFeeHTML(venue){
   if(venue.exchange!=='kucoin')return '';
@@ -427,7 +444,8 @@ function buildDistHTML(row){
   let h='<table class="spot-dist" aria-label="'+escapeHtml(row.pair)+' spot volume distribution">'
     +'<caption>'+escapeHtml(row.pair)+'</caption>'
     +'<thead><tr><th scope="col">Exchange</th><th scope="col">24h volume</th><th scope="col">Share</th>'
-    +'<th scope="col" title="Bid–offer spread in basis points = (offer − bid) ÷ midpoint × 10,000">BOS (bps)</th></tr></thead><tbody>';
+    +'<th scope="col" title="Bid–offer spread in basis points = (offer − bid) ÷ midpoint × 10,000">BOS (bps)</th>'
+    +'<th scope="col" title="Smallest price step in '+escapeHtml(row.quote_asset)+'">Min tick</th></tr></thead><tbody>';
   for(const v of row.venues){
     const label=exchangeLabel(v.exchange);
     const href=tradeUrl(v.exchange,row.base_asset,row.quote_asset,v.symbol);
@@ -438,7 +456,8 @@ function buildDistHTML(row){
       : '<span'+attrs+' tabindex="0">'+escapeHtml(label)+'</span>';
     h+='<tr class="venue"><td>'+nameHTML+restrictionHTML+spotFeeHTML(v)+'</td>'
       +'<td class="vol">'+fmtVol(v.quote_volume)+' '+escapeHtml(v.quote_currency)+'</td>'
-      +'<td class="pct">'+Math.round(v.volume_pct)+'%</td><td class="bos">'+fmtBos(v.bos_bps)+'</td></tr>';
+      +'<td class="pct">'+Math.round(v.volume_pct)+'%</td><td class="bos">'+fmtBos(v.bos_bps)+'</td>'
+      +tickHTML(v,row.quote_asset)+'</tr>';
   }
   return h+'</tbody></table>';
 }

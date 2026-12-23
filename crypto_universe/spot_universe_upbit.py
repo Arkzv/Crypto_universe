@@ -3,7 +3,7 @@ from __future__ import annotations
 import asyncio
 import logging
 from http.client import HTTPException
-from typing import Any
+from typing import Any, AsyncIterator
 from urllib.parse import quote
 
 from .common import (
@@ -12,6 +12,7 @@ from .common import (
     fetch_json,
     generated_at_utc,
     pair_key,
+    price_tick,
     string_or_none,
     validate_common_args,
     write_json,
@@ -21,6 +22,7 @@ EXCHANGE = "upbit"
 MARKETS_URL = "https://api.upbit.com/v1/market/all?is_details=true"
 TICKERS_URL = "https://api.upbit.com/v1/ticker/all?quote_currencies=KRW,BTC,USDT"
 ORDERBOOK_URL = "https://api.upbit.com/v1/orderbook?count=1"
+INSTRUMENTS_URL = "https://api.upbit.com/v1/orderbook/instruments"
 ORDERBOOK_BATCH_SIZE = 500
 logger = logging.getLogger(__name__)
 
@@ -52,6 +54,7 @@ async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, An
         normalized["volume_24h"] = volume_by_market.get(normalized["symbol"])
         pairs.append(normalized)
 
+    await add_upbit_price_ticks(pairs, timeout_seconds)
     pairs.sort(key=lambda item: item["pair"])
     return {
         "schema_version": 1,
@@ -62,6 +65,7 @@ async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, An
             "exchange_info_url": MARKETS_URL,
             "ticker_24hr_url": TICKERS_URL,
             "orderbook_url": ORDERBOOK_URL,
+            "price_tick_url": INSTRUMENTS_URL,
         },
         "summary": {
             "exchange_info_symbol_rows": len(rows),
@@ -100,6 +104,8 @@ def normalize_upbit_pair(row: dict[str, Any]) -> dict[str, Any] | None:
         "base_asset": base_asset,
         "quote_asset": quote_asset,
         "symbol": market,
+        "price_tick": None,
+        "price_tick_varies": quote_asset != "BTC",
         "flags": {
             "warning": warning,
         },
@@ -131,24 +137,40 @@ def build_upbit_volume_by_market(payload: Any) -> dict[str, dict[str, Any]]:
     return volume_by_market
 
 
-async def add_upbit_quotes(tickers: dict[str, dict[str, Any]], timeout_seconds: float) -> None:
-    # Upbit omits quotes from its tickers. Split the market list to fit the URL limit.
-    markets = list(tickers)
+async def fetch_market_batches(
+    url_prefix: str, markets: list[str], label: str, timeout_seconds: float,
+) -> AsyncIterator[dict[str, Any]]:
+    # Split the market list to fit the URL limit.
     for start in range(0, len(markets), ORDERBOOK_BATCH_SIZE):
         batch = markets[start:start + ORDERBOOK_BATCH_SIZE]
-        url = ORDERBOOK_URL + "&markets=" + ",".join(quote(market, safe="") for market in batch)
+        url = url_prefix + "markets=" + ",".join(quote(market, safe="") for market in batch)
         try:
-            books = extract_list(await fetch_json(url, timeout_seconds), "order books")
+            rows = extract_list(await fetch_json(url, timeout_seconds), label)
         except (OSError, HTTPException, ValueError, TypeError) as exc:
-            logger.warning("Upbit quotes unavailable for %d markets: %s", len(batch), exc)
+            logger.warning("Upbit %s unavailable for %d markets: %s", label, len(batch), exc)
             continue
-        for book in books:
-            ticker = tickers.get(str(book.get("market", "")).strip().upper())
-            levels = book.get("orderbook_units")
-            if ticker is None or not isinstance(levels, list) or not levels or not isinstance(levels[0], dict):
-                continue
-            ticker["bid_price"] = string_or_none(levels[0].get("bid_price"))
-            ticker["ask_price"] = string_or_none(levels[0].get("ask_price"))
+        for row in rows:
+            yield row
+
+
+async def add_upbit_quotes(tickers: dict[str, dict[str, Any]], timeout_seconds: float) -> None:
+    # Upbit omits quotes from its tickers.
+    async for book in fetch_market_batches(ORDERBOOK_URL + "&", list(tickers), "quotes", timeout_seconds):
+        ticker = tickers.get(str(book.get("market", "")).strip().upper())
+        levels = book.get("orderbook_units")
+        if ticker is None or not isinstance(levels, list) or not levels or not isinstance(levels[0], dict):
+            continue
+        ticker["bid_price"] = string_or_none(levels[0].get("bid_price"))
+        ticker["ask_price"] = string_or_none(levels[0].get("ask_price"))
+
+
+async def add_upbit_price_ticks(pairs: list[dict[str, Any]], timeout_seconds: float) -> None:
+    """Upbit sets KRW and USDT ticks by price band and reports the band of the last trade."""
+    by_market = {pair["symbol"]: pair for pair in pairs}
+    async for row in fetch_market_batches(INSTRUMENTS_URL + "?", list(by_market), "price ticks", timeout_seconds):
+        pair = by_market.get(str(row.get("market", "")).strip().upper())
+        if pair is not None:
+            pair["price_tick"] = price_tick(row.get("tick_size"))
 
 
 def build_parser():

@@ -128,7 +128,9 @@ class UpbitQuoteTests(unittest.IsolatedAsyncioTestCase):
                                                     {"bid_price": 90, "ask_price": 110}]},
             {"market": "KRW-A", "orderbook_units": []},
         ]
-        fetch = AsyncMock(side_effect=[markets, markets, books, TimeoutError("offline")])
+        ticks = [{"market": "KRW-D", "tick_size": "0.10"}, {"market": "KRW-X", "tick_size": "5"}]
+        fetch = AsyncMock(side_effect=[markets, markets, books, TimeoutError("offline"),
+                                       TimeoutError("offline"), ticks])
         with (
             patch.object(upbit, "fetch_json", fetch),
             patch.object(upbit, "ORDERBOOK_BATCH_SIZE", 2),
@@ -137,7 +139,10 @@ class UpbitQuoteTests(unittest.IsolatedAsyncioTestCase):
             payload = await upbit.fetch_exchange_universe(5)
         self.assertEqual([call.args[0] for call in fetch.await_args_list[2:]],
                          [upbit.ORDERBOOK_URL + "&markets=KRW-A,KRW-B",
-                          upbit.ORDERBOOK_URL + "&markets=KRW-C,KRW-D"])
+                          upbit.ORDERBOOK_URL + "&markets=KRW-C,KRW-D",
+                          upbit.INSTRUMENTS_URL + "?markets=KRW-A,KRW-B",
+                          upbit.INSTRUMENTS_URL + "?markets=KRW-C,KRW-D"])
+        self.assertEqual([p["price_tick"] for p in payload["pairs"]], [None, None, None, "0.1"])
         tickers = [p["volume_24h"] for p in payload["pairs"]]
         self.assertEqual([spot.bid_offer_spread_bps(t) for t in tickers], [None, 200, None, None])
         self.assertEqual([t["quote_volume"] for t in tickers], ["3"] * 4)

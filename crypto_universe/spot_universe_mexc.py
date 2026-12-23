@@ -15,6 +15,7 @@ from .common import (
     normalize_symbol,
     normalize_text,
     pair_key,
+    price_tick_from_decimals,
     today_output_dir,
     validate_common_args,
     write_json,
@@ -105,6 +106,8 @@ def normalize_mexc_pair(row: dict[str, Any]) -> dict[str, Any] | None:
         "base_asset": base_asset,
         "quote_asset": quote_asset,
         "symbol": symbol,
+        # MEXC sends no price filter; quotePrecision is the number of price decimals.
+        "price_tick": price_tick_from_decimals(row.get("quotePrecision")),
         "flags": {
             "status": status,
             "isSpotTradingAllowed": True,

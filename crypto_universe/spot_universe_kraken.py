@@ -11,6 +11,7 @@ from .common import (
     fetch_json,
     generated_at_utc,
     pair_key,
+    price_tick,
     string_or_none,
     validate_common_args,
     write_json,
@@ -37,6 +38,7 @@ def normalize_kraken_pair(key: str, row: dict[str, Any]) -> dict[str, Any] | Non
         "quote_asset": quote,
         # The websocket name keeps Kraken's own asset codes, e.g. XBT/USD.
         "symbol": f"{native_base}/{native_quote}",
+        "price_tick": price_tick(row.get("tick_size")),
         "flags": {
             "status": status.upper(),
             "pair_id": key,

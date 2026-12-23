@@ -11,6 +11,7 @@ from .common import (
     normalize_symbol,
     normalize_text,
     pair_key,
+    price_tick,
     string_or_none,
     validate_common_args,
     write_json,
@@ -95,6 +96,7 @@ def normalize_okx_pair(row: dict[str, Any]) -> dict[str, Any] | None:
         "base_asset": base_asset,
         "quote_asset": quote_asset,
         "symbol": inst_id,
+        "price_tick": price_tick(row.get("tickSz")),
         "flags": {
             "state": state,
             "ruleType": rule_type,

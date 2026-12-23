@@ -12,6 +12,7 @@ from .common import (
     generated_at_utc,
     int_or_none,
     pair_key,
+    price_tick,
     string_or_none,
     validate_common_args,
     write_json,
@@ -39,6 +40,7 @@ def normalize_bingx_pair(row: dict[str, Any]) -> dict[str, Any] | None:
         "base_asset": base,
         "quote_asset": quote,
         "symbol": symbol,
+        "price_tick": price_tick(row.get("tickSize")),
         "flags": {
             "status": "ONLINE",
             # Markets can trade in the app while API orders are disabled.

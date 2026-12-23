@@ -16,6 +16,7 @@ from .common import (
     normalize_symbol,
     normalize_text,
     pair_key,
+    price_tick,
     validate_common_args,
     write_json,
 )
@@ -109,6 +110,7 @@ def normalize_binance_pair(row: dict[str, Any]) -> dict[str, Any] | None:
         "base_asset": base_asset,
         "quote_asset": quote_asset,
         "symbol": symbol,
+        "price_tick": binance_price_tick(row.get("filters")),
         "flags": {
             "status": status,
             "isSpotTradingAllowed": True,
@@ -116,6 +118,13 @@ def normalize_binance_pair(row: dict[str, Any]) -> dict[str, Any] | None:
             "permissionSetsIncludeSpot": "SPOT" in permission_sets,
         },
     }
+
+
+def binance_price_tick(filters: Any) -> str | None:
+    for row in filters if isinstance(filters, list) else []:
+        if isinstance(row, dict) and row.get("filterType") == "PRICE_FILTER":
+            return price_tick(row.get("tickSize"))
+    return None
 
 
 def build_parser():

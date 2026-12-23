@@ -10,12 +10,27 @@ from .common import (
     generated_at_utc,
     nonnegative_number,
     pair_key,
+    price_tick_from_significant_digits,
+    reference_price,
     validate_common_args,
     write_json,
 )
 
 EXCHANGE = hyperliquid.EXCHANGE
 QUERY = "spotMetaAndAssetCtxs"
+# https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size
+PRICE_SIGNIFICANT_DIGITS = 5
+PRICE_MAX_DECIMALS = 8
+
+
+def spot_price_tick(ticker: dict[str, Any] | None, size_decimals: Any) -> str | None:
+    if type(size_decimals) is not int or not 0 <= size_decimals <= PRICE_MAX_DECIMALS:
+        return None
+    price = reference_price(ticker)
+    if price is not None and price >= 10 ** PRICE_SIGNIFICANT_DIGITS:
+        return "1"  # Integer prices are always allowed.
+    return price_tick_from_significant_digits(
+        price, PRICE_SIGNIFICANT_DIGITS, PRICE_MAX_DECIMALS - size_decimals)
 
 
 def spot_volume(symbol: str, ctx: dict[str, Any]) -> dict[str, Any] | None:
@@ -39,6 +54,7 @@ def spot_volume(symbol: str, ctx: dict[str, Any]) -> dict[str, Any] | None:
 async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, Any]:
     meta, contexts = hyperliquid.unpack_contexts(await hyperliquid.info(QUERY, timeout_seconds))
     tokens = hyperliquid.token_names(meta)
+    size_decimals = {token["index"]: token.get("szDecimals") for token in meta["tokens"]}
     rows = meta["universe"]
     # Spot indices have gaps. The live feed also contains unrelated outcome
     # contexts. Only use positional matching for the documented, unnamed arrays.
@@ -69,6 +85,7 @@ async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, An
             duplicates += 1
             continue
         ctx = contexts[index] if positional else by_symbol.get(symbol, {})
+        volume = spot_volume(symbol, ctx)
         pairs[key] = {
             "exchange": EXCHANGE,
             "pair": key,
@@ -77,7 +94,9 @@ async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, An
             "symbol": symbol,
             "token_indices": indices,
             "flags": {"status": "TRADING", "is_active": True, "is_tradable": True},
-            "volume_24h": spot_volume(symbol, ctx),
+            "volume_24h": volume,
+            "price_tick": spot_price_tick(volume, size_decimals[indices[0]]),
+            "price_tick_varies": True,
         }
 
     return {

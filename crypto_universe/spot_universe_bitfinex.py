@@ -20,12 +20,17 @@ from .common import (
     fetch_json,
     generated_at_utc,
     pair_key,
+    price_tick_from_significant_digits,
+    reference_price,
     string_or_none,
     validate_common_args,
     write_json,
 )
 
 EXCHANGE = "bitfinex"
+# All pairs: https://docs.bitfinex.com/docs/introduction
+PRICE_SIGNIFICANT_DIGITS = 5
+PRICE_MAX_DECIMALS = 8
 
 
 async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, Any]:
@@ -51,6 +56,9 @@ async def fetch_exchange_universe(timeout_seconds: float = 20.0) -> dict[str, An
             continue
         seen_pairs.add(normalized["pair"])
         normalized["volume_24h"] = volumes.get(normalized["symbol"])
+        normalized["price_tick"] = price_tick_from_significant_digits(
+            reference_price(normalized["volume_24h"]), PRICE_SIGNIFICANT_DIGITS, PRICE_MAX_DECIMALS)
+        normalized["price_tick_varies"] = True
         pairs.append(normalized)
 
     return {

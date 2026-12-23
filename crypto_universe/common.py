@@ -11,6 +11,7 @@ import shutil
 import socket
 import urllib.request
 from datetime import UTC, datetime
+from decimal import Decimal, DecimalException
 from http.client import IncompleteRead
 from pathlib import Path
 from typing import Any
@@ -196,6 +197,51 @@ def normalize_permission_sets(value: Any) -> set[str]:
         if isinstance(item, list):
             flattened.update(normalize_permission_list(item))
     return flattened
+
+
+def decimal_or_none(value: Any) -> Decimal | None:
+    if value is None or isinstance(value, bool):
+        return None
+    try:
+        number = Decimal(str(value).strip())
+    except DecimalException:
+        return None
+    return number if number.is_finite() else None
+
+
+def price_tick(value: Any) -> str | None:
+    """Smallest price increment as a plain decimal string, e.g. 0.00000001."""
+    tick = decimal_or_none(value)
+    return f"{tick.normalize():f}" if tick is not None and tick > 0 else None
+
+
+def price_tick_from_decimals(value: Any) -> str | None:
+    """Convert a number of price decimals to a tick, e.g. 2 -> 0.01."""
+    decimals = decimal_or_none(value)
+    if decimals is None or decimals != decimals.to_integral_value() or not 0 <= decimals <= 30:
+        return None
+    return price_tick(Decimal(1).scaleb(-int(decimals)))
+
+
+def price_tick_from_significant_digits(price: Decimal | None, digits: int, max_decimals: int) -> str | None:
+    """Tick at a price limited to both significant digits and decimal places."""
+    if price is None or price <= 0:
+        return None
+    return price_tick(Decimal(1).scaleb(max(price.adjusted() - digits + 1, -max_decimals)))
+
+
+def reference_price(ticker: dict[str, Any] | None) -> Decimal | None:
+    """Midpoint of valid quotes, otherwise the last or mark price."""
+    if not ticker:
+        return None
+    bid, ask = decimal_or_none(ticker.get("bid_price")), decimal_or_none(ticker.get("ask_price"))
+    if bid is not None and ask is not None and 0 < bid <= ask:
+        return (bid + ask) / 2
+    for field in ("last_price", "mark_price"):
+        price = decimal_or_none(ticker.get(field))
+        if price is not None and price > 0:
+            return price
+    return None
 
 
 def pair_key(base_asset: str, quote_asset: str) -> str:

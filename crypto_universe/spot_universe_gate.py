@@ -11,6 +11,7 @@ from .common import (
     normalize_symbol,
     normalize_text,
     pair_key,
+    price_tick_from_decimals,
     string_or_none,
     validate_common_args,
     write_json,
@@ -87,6 +88,7 @@ def normalize_gate_pair(row: dict[str, Any]) -> dict[str, Any] | None:
         "base_asset": base_asset,
         "quote_asset": quote_asset,
         "symbol": pair_id,
+        "price_tick": price_tick_from_decimals(row.get("precision")),
         "flags": {
             "trade_status": trade_status,
         },

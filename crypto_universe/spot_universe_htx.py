@@ -12,6 +12,7 @@ from .common import (
     normalize_symbol,
     normalize_text,
     pair_key,
+    price_tick_from_decimals,
     string_or_none,
     validate_common_args,
     write_json,
@@ -94,6 +95,7 @@ def normalize_htx_pair(row: dict[str, Any]) -> dict[str, Any] | None:
         "base_asset": base_asset,
         "quote_asset": quote_asset,
         "symbol": symbol,
+        "price_tick": price_tick_from_decimals(row.get("price-precision")),
         "flags": {
             "state": state,
             "symbolPartition": partition,

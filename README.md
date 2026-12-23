@@ -176,6 +176,24 @@ The collector uses each exchange's existing ticker quotes when available.
 Upbit supplies its best prices separately through [batched order books](https://docs.upbit.com/kr/kr/reference/list-orderbooks).
 Coinbase's bulk statistics omit bid and ask, so its spread stays unavailable.
 
+**Min tick** is the smallest price step the exchange accepts, in the pair's quote
+currency. Each exchange file and the combined JSON store it as `price_tick`, a
+plain decimal string. The combined JSON adds `price_tick_bps`, the tick relative
+to the bid–offer midpoint (or the last or mark price without valid quotes).
+`price_tick_varies` marks ticks that change with the price, shown with `*`; their
+value applies at collection time.
+
+| Exchange | Source |
+|---|---|
+| Binance, BingX, Bybit, Coinbase, Crypto.com, Kraken, KuCoin, OKX | Published tick size |
+| Bitget, CoinW, Gate, HTX, MEXC | Published number of price decimals |
+| Upbit | [Order book instruments](https://docs.upbit.com/kr/reference/list-orderbook-instruments). KRW and USDT ticks follow the last trade's price band, which can differ from the current quotes on thinly traded pairs |
+| Bitfinex | Calculated from its [5 significant digits, 8 decimals](https://docs.bitfinex.com/docs/introduction) limit |
+| Hyperliquid | Calculated from its [5 significant figures and size decimals](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size) limit |
+
+Some order books hold prices finer than the published tick, e.g. Bitget stock
+tokens below $1 and a few Kraken pairs. The published value is kept.
+
 Hover or keyboard-focus an exchange name in **Volume Distribution** to see
 the base asset’s transfer networks on that exchange. Each row shows deposit
 and withdrawal status at the displayed UTC snapshot time. ✓ means enabled,

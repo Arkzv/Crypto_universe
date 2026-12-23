@@ -14,6 +14,7 @@ from .common import (
     normalize_symbol,
     normalize_text,
     pair_key,
+    price_tick,
     string_or_none,
     today_output_dir,
     validate_common_args,
@@ -94,6 +95,7 @@ def normalize_kucoin_pair(row: dict[str, Any]) -> dict[str, Any] | None:
         "base_asset": base_asset,
         "quote_asset": quote_asset,
         "symbol": symbol,
+        "price_tick": price_tick(row.get("priceIncrement")),
         "flags": {
             "enableTrading": True,
             "market": market,

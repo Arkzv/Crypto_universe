@@ -10,6 +10,7 @@ from .common import (
     generated_at_utc,
     normalize_symbol,
     pair_key,
+    price_tick,
     string_or_none,
     validate_common_args,
     write_json,
@@ -85,6 +86,7 @@ def normalize_cryptocom_pair(row: dict[str, Any]) -> dict[str, Any] | None:
         "base_asset": base_asset,
         "quote_asset": quote_asset,
         "symbol": symbol,
+        "price_tick": price_tick(row.get("price_tick_size")),
         "flags": {
             "inst_type": "CCY_PAIR",
             "tradable": True,
