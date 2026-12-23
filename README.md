@@ -176,9 +176,10 @@ The collector uses each exchange's existing ticker quotes when available.
 Upbit supplies its best prices separately through [batched order books](https://docs.upbit.com/kr/kr/reference/list-orderbooks).
 Coinbase's bulk statistics omit bid and ask, so its spread stays unavailable.
 
-**Min tick** is the smallest price step the exchange accepts, in the pair's quote
-currency. Each exchange file and the combined JSON store it as `price_tick`, a
-plain decimal string. The combined JSON adds `price_tick_bps`, the tick relative
+**Min tick (bps)** is the smallest price step the exchange accepts, in the pair's
+quote currency, with its size in basis points of the price in parentheses. Each
+exchange file and the combined JSON store the tick as `price_tick`, a plain
+decimal string. The combined JSON adds `price_tick_bps`, the tick relative
 to the bid–offer midpoint (or the last or mark price without valid quotes).
 `price_tick_varies` marks ticks that change with the price, shown with `*`; their
 value applies at collection time.

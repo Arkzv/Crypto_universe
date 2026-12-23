@@ -640,7 +640,7 @@ test('spot distribution keeps the venue, restrictions, volume, share and snapsho
   assert.equal(openMarkets(result,0,'spot'),dist);
   assert.match(dist,/<table class="spot-dist" aria-label="BTC\/USDT spot volume distribution">/);
   assert.deepEqual([...dist.matchAll(/<th scope="col"[^>]*>(.*?)<\/th>/g)].map(m=>m[1]),
-    ['Exchange','24h volume','Share','BOS (bps)','Min tick']);
+    ['Exchange','24h volume','Share','BOS (bps)','Min tick (bps)']);
   const rows=[...dist.matchAll(/<tr class="venue">(.*?)<\/tr>/g)].map(m=>m[1]);
   assert.equal(rows.length,5);
   assert.match(rows[0],/Bybit<\/a>.*transfer-badge withdraw.*>1.5K USDT<.*>75%<.*class="bos">0.002</);
@@ -655,16 +655,16 @@ test('spot distribution keeps the venue, restrictions, volume, share and snapsho
 test('spot distribution shows each venue minimum price tick in the pair quote currency',async()=>{
   const result=await page({pairs:[spot('A','BTC',[
     {...venue('binance'),price_tick:'0.00000001',price_tick_bps:1.23456},
-    {...venue('upbit'),price_tick:'1000',price_tick_varies:true},
+    {...venue('upbit'),price_tick:'1000',price_tick_bps:224.7,price_tick_varies:true},
     {...venue('bingx'),price_tick:'0.0000000000000005',price_tick_bps:0.0001},
     {...venue('gate'),price_tick:null},
     venue('okx'),
   ])]});
   const cells=[...result.evaluate('buildDistHTML(allRows[0])').matchAll(/<td class="tick".*?<\/td>/g)].map(m=>m[0]);
   assert.deepEqual(cells,[
-    '<td class="tick" title="0.00000001 BTC · 1.23 bps of the price">0.00000001</td>',
-    '<td class="tick" title="1000 BTC · changes with the price">1000*</td>',
-    '<td class="tick" title="0.0000000000000005 BTC · &lt;0.001 bps of the price">5e-16</td>',
+    '<td class="tick" title="0.00000001 BTC · 1.23456 bps of the price">0.00000001 <small>(1.23)</small></td>',
+    '<td class="tick" title="1000 BTC · 224.7 bps of the price · changes with the price">1000* <small>(225)</small></td>',
+    '<td class="tick" title="0.0000000000000005 BTC · 0.0001 bps of the price">5e-16 <small>(&lt;0.001)</small></td>',
     '<td class="tick">—</td>','<td class="tick">—</td>',
   ]);
 });

@@ -93,9 +93,9 @@ th .arrow{font-size:10px;margin-left:3px}
 #pairTable>thead th:nth-child(3){width:9%}
 #pairTable>thead th:nth-child(4),#pairTable>thead th:nth-child(5){width:9%}
 #pairTable>thead th:nth-child(6){width:5%}
-#pairTable>thead th:nth-child(7){width:15%}
-#pairTable>thead th:nth-child(8){width:11%}
-#pairTable>thead th:nth-child(9){width:31%}
+#pairTable>thead th:nth-child(7){width:14%}
+#pairTable>thead th:nth-child(8){width:9%}
+#pairTable>thead th:nth-child(9){width:34%}
 #pairTable>thead th{white-space:normal;align-content:center;padding:5px}
 #pairTable>tbody>tr:hover{background:#222934}
 #pairTable>tbody>tr>td{padding:7px 5px}
@@ -114,13 +114,13 @@ th .arrow{font-size:10px;margin-left:3px}
 #pairTable>tbody>tr>td:nth-child(9){font-size:13px}
 .market-details .pct{color:#e8c84a}
 th[data-col="idx"],th[data-col="dist"]{cursor:default}
-.spot-dist{min-width:400px;table-layout:fixed;font-size:13px;font-variant-numeric:tabular-nums}
+.spot-dist{min-width:440px;table-layout:fixed;font-size:13px;font-variant-numeric:tabular-nums}
 .spot-dist caption{display:none}
 .spot-dist :is(th,td){padding:2px 5px;text-align:right;border:0;white-space:nowrap}
-.spot-dist :is(th,td):first-child{width:25%;text-align:left;padding-left:0}
-.spot-dist :is(th,td):nth-child(2){width:24%}
-.spot-dist :is(th,td):nth-child(3){width:12%}
-.spot-dist :is(th,td):nth-child(4){width:17%}
+.spot-dist :is(th,td):first-child{width:22%;text-align:left;padding-left:0}
+.spot-dist :is(th,td):nth-child(2){width:21%}
+.spot-dist :is(th,td):nth-child(3){width:11%}
+.spot-dist :is(th,td):nth-child(4){width:15%}
 .spot-dist :is(th,td):last-child{padding-right:0}
 .spot-dist th{position:static;cursor:default;background:none;color:#aab3c3;font-size:11px;border-bottom:1px solid #333}
 .venue:hover{background:#ffffff0d}
@@ -150,6 +150,7 @@ th[data-col="idx"],th[data-col="dist"]{cursor:default}
 .venue .pct{color:#e8c84a;font-weight:600}
 .venue .bos{color:#c9dfff}
 .venue .tick{color:#b4b9c6}
+.venue .tick small{color:#c9dfff;font-size:11px}
 @media(max-width:1370px){
   body{padding:8px}
 }
@@ -204,7 +205,7 @@ th[data-col="idx"],th[data-col="dist"]{cursor:default}
 <div class="legend">Exchange filters and availability use active markets at the snapshot time, including zero-volume pairs.</div>
 <div class="legend">The percentage beside KuCoin is the pair’s VIP 0 spot fee before discounts. One percentage applies to both maker and taker orders unless labeled separately.</div>
 <div class="legend">BOS (bps) estimates the bid–offer spread from one snapshot. — means no valid two-sided quote.</div>
-<div class="legend">Min tick is the smallest price step the exchange accepts, in the pair’s quote currency. * marks ticks that change with the price. Hover over a tick for its size in bps. — means unavailable.</div>
+<div class="legend">Min tick is the smallest price step the exchange accepts, in the pair’s quote currency. Parentheses show its size in bps of the price, comparable with BOS. * marks ticks that change with the price. — means unavailable.</div>
 <div class="legend">Futures include known multiplier contracts with the same quote (e.g. 1000PEPE for PEPE). Hover over a venue for contract symbols. Click the header to sort by total 24h USDT volume. ≈ uses the last price · Partial means coverage is incomplete · — means volume unavailable.</div>
 </details>
 <div class="coverage" id="futuresCoverage" role="status">Loading futures availability&hellip;</div>
@@ -417,9 +418,10 @@ function tickHTML(venue,quote){
   const varies=venue.price_tick_varies===true;
   const bps=venue.price_tick_bps;
   const title=tick+' '+quote
-    +(Number.isFinite(bps)?' · '+(bps<0.001?'<0.001':Number(bps.toPrecision(3)))+' bps of the price':'')
+    +(Number.isFinite(bps)?' · '+bps+' bps of the price':'')
     +(varies?' · changes with the price':'');
-  return '<td class="tick" title="'+escapeHtml(title)+'">'+escapeHtml(label)+(varies?'*':'')+'</td>';
+  return '<td class="tick" title="'+escapeHtml(title)+'">'+escapeHtml(label)+(varies?'*':'')
+    +(Number.isFinite(bps)?' <small>('+(bps>=100?Math.round(bps):fmtBos(bps))+')</small>':'')+'</td>';
 }
 
 const spotFeeNumber=new Intl.NumberFormat('en-US',{minimumFractionDigits:2,maximumFractionDigits:8});
@@ -445,7 +447,7 @@ function buildDistHTML(row){
     +'<caption>'+escapeHtml(row.pair)+'</caption>'
     +'<thead><tr><th scope="col">Exchange</th><th scope="col">24h volume</th><th scope="col">Share</th>'
     +'<th scope="col" title="Bid–offer spread in basis points = (offer − bid) ÷ midpoint × 10,000">BOS (bps)</th>'
-    +'<th scope="col" title="Smallest price step in '+escapeHtml(row.quote_asset)+'">Min tick</th></tr></thead><tbody>';
+    +'<th scope="col" title="Smallest price step in '+escapeHtml(row.quote_asset)+'; its size in basis points of the price in parentheses">Min tick (bps)</th></tr></thead><tbody>';
   for(const v of row.venues){
     const label=exchangeLabel(v.exchange);
     const href=tradeUrl(v.exchange,row.base_asset,row.quote_asset,v.symbol);
