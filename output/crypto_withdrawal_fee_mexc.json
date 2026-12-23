@@ -2,14 +2,14 @@
   "schema_version": 1,
   "data_type": "withdrawal_fees",
   "exchange": "mexc",
-  "generated_at": "2026-12-18T11:23:17+00:00",
+  "generated_at": "2026-12-23T09:42:59+00:00",
   "source": {
     "coin_config_url": "https://api.mexc.com/api/v3/capital/config/getall"
   },
   "summary": {
-    "total_coin_rows": 9678,
-    "currencies_with_chains": 9678,
-    "total_chains": 10195,
+    "total_coin_rows": 9684,
+    "currencies_with_chains": 9684,
+    "total_chains": 10202,
     "skipped_rows": 0
   },
   "currencies": [
@@ -577,7 +577,7 @@
           "network": "Solana(SOL)",
           "withdrawal_min_fee": "115",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "230",
+          "withdrawal_min_size": "229",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd"
@@ -1401,9 +1401,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "0.00453",
+          "withdrawal_min_fee": "0.004379",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "0.00906",
+          "withdrawal_min_size": "0.008757",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp"
@@ -1421,7 +1421,7 @@
           "withdrawal_min_fee": "50",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xCa4e51F6AD4AFd9d1068E5899De9dd7d73F3463D"
         }
@@ -2017,7 +2017,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
           "is_withdraw_enabled": false,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x062F6004FD0BF204D272Ff115E5b84F7A01489D1"
         }
       ]
@@ -2234,9 +2234,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "192",
+          "withdrawal_min_fee": "210",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "384",
+          "withdrawal_min_size": "420",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump"
@@ -2325,7 +2325,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x53691596d1BCe8CEa565b84d4915e69e03d9C99d"
         }
@@ -2886,7 +2886,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "3",
+          "withdrawal_min_fee": "4",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
           "is_withdraw_enabled": true,
@@ -3137,8 +3137,8 @@
           "withdrawal_min_fee": "0.05",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x76088F3eD5dC655De9295D93868ec1EeC654A615"
         }
       ]
@@ -3355,9 +3355,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "536",
+          "withdrawal_min_fee": "617",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "1071",
+          "withdrawal_min_size": "1234",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump"
@@ -3746,7 +3746,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "1250",
+          "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2500",
           "is_withdraw_enabled": true,
@@ -4024,7 +4024,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "522600000000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x38c2fBdF53b451Ae5c4027711D6Fe5E1B2191B1C"
         }
@@ -4136,7 +4136,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xB9AF4762c039D63e30039F1712dfaB77026408c7"
         }
@@ -4425,7 +4425,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x7C8a1A80FDd00C9Cccd6EbD573E9EcB49BFa2a59"
         }
@@ -4476,7 +4476,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.25",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x1aAE7De64D9ae1487e95858bbf98185F21e926fd"
         }
@@ -4561,7 +4561,7 @@
           "withdrawal_min_fee": "580000000",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "800000000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x09E18590E8f76b6Cf471b3cd75fE1A1a9D2B2c2b"
         }
@@ -4629,7 +4629,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x2a0Ba057469269e64A165910B2161ec3206F2c38"
         }
@@ -4646,7 +4646,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x0d8F04522C5792c7378e39C92aB348f315f4FC4f"
         }
@@ -4697,7 +4697,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x720b772256F33E401cC1fFC9A5a374a559EeDBa1"
         }
@@ -5377,7 +5377,7 @@
           "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x6c511dc18572d31C2c3f7b1505cB2BBC08282FcC"
         }
@@ -5479,7 +5479,7 @@
           "withdrawal_min_fee": "20",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "40",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "orai10ldgzued6zjp0mkqwsv2mux3ml50l97c74x8sg"
         }
@@ -5918,9 +5918,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "39984",
+          "withdrawal_min_fee": "39979",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "79968",
+          "withdrawal_min_size": "79958",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "DRoPH9pb1eXQ3VvhwWuP1k5P5R9hkxVmniZCouihxH6w"
@@ -6020,9 +6020,9 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "57",
+          "withdrawal_min_fee": "95",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "88.8",
+          "withdrawal_min_size": "108",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x2c3a8Ee94dDD97244a93Bc48298f97d2C412F7Db"
@@ -6054,7 +6054,7 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "17",
+          "withdrawal_min_fee": "15",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "87.6",
           "is_withdraw_enabled": true,
@@ -6224,9 +6224,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "77",
+          "withdrawal_min_fee": "78",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "153",
+          "withdrawal_min_size": "156",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump"
@@ -6563,7 +6563,7 @@
           "withdrawal_min_fee": "50",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x53f39e5C53EE40bbc3Da97C3B47BD2968d110a8D"
         }
@@ -6974,7 +6974,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "13",
+          "withdrawal_min_fee": "12",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
           "is_withdraw_enabled": true,
@@ -7008,7 +7008,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "18",
+          "withdrawal_min_fee": "17",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "51.6",
           "is_withdraw_enabled": true,
@@ -7208,7 +7208,7 @@
           "withdrawal_min_fee": "0.333333",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.666666",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x299142a6370e1912156E53fBD4f25D7ba49DdcC5"
         }
@@ -7555,9 +7555,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "0.005772",
+          "withdrawal_min_fee": "0.005494",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "0.011544",
+          "withdrawal_min_size": "0.010987",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg"
@@ -7874,8 +7874,8 @@
           "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x37a645648dF29205C6261289983FB04ECD70b4B3"
         },
         {
@@ -8139,9 +8139,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "93",
+          "withdrawal_min_fee": "91",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "186",
+          "withdrawal_min_size": "182",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump"
@@ -8982,7 +8982,7 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "3",
+          "withdrawal_min_fee": "2",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "7.2",
           "is_withdraw_enabled": true,
@@ -9590,8 +9590,8 @@
           "withdrawal_min_fee": "0.8",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x912CE59144191C1204E64559FE8253a0e49E6548"
         },
         {
@@ -9617,7 +9617,7 @@
           "withdrawal_min_fee": "2500",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "5000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xe021047851012D8e981EbD9F3C2CBB8945E996DA"
         }
@@ -9651,7 +9651,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x07DD5BEAffb65B8fF2e575d500BDf324a05295DC"
         }
@@ -9668,7 +9668,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "200",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xf50874f8246776CA4B89eEF471E718F70f38458F"
         }
@@ -9905,7 +9905,7 @@
           "network": "Solana(SOL)",
           "withdrawal_min_fee": "59",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "118",
+          "withdrawal_min_size": "117",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump"
@@ -10043,7 +10043,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
           "is_withdraw_enabled": false,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x4394886B1eec08Fe88681462914702dC99D97Eb7"
         }
       ]
@@ -10494,7 +10494,7 @@
           "withdrawal_min_fee": "3",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x2EADCE7EBDEDF3c7291F1f658208A2720Ff4B74d"
         }
@@ -10800,7 +10800,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "8",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x747952A59292a9B3862F3C59664B95e8B461eF45"
         }
@@ -10833,7 +10833,7 @@
           "network": "Solana(SOL)",
           "withdrawal_min_fee": "8",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "16",
+          "withdrawal_min_size": "15",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs"
@@ -11014,8 +11014,8 @@
           "withdrawal_min_fee": "0.3",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x57F3D2382025cF5d6c3B126dcE0360D9Cf3AfF49"
         }
       ]
@@ -11150,8 +11150,8 @@
           "withdrawal_min_fee": "0.02",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x0Ac7bf9783CA1dcd86A39B5a2607160D29256EB0"
         }
       ]
@@ -11208,9 +11208,9 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "302839705",
+          "withdrawal_min_fee": "200000000",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "338800116",
+          "withdrawal_min_size": "400000000",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "0x7c63f96feafacd84e75a594c00fac3693386fbf0"
@@ -11279,8 +11279,8 @@
           "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "33",
-          "is_withdraw_enabled": false,
-          "is_deposit_enabled": false,
+          "is_withdraw_enabled": true,
+          "is_deposit_enabled": true,
           "contract_address": "0xEe0064A1FeCef1afa02371b711b2076409D17415"
         }
       ]
@@ -11312,8 +11312,8 @@
           "network": "Ethereum(ERC20)",
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "1000",
-          "is_withdraw_enabled": true,
+          "withdrawal_min_size": "4431382.89",
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x99E980265Bf36516C442be982df1772a6cCb3233"
         }
@@ -11561,7 +11561,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "18000000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xd3188e0df68559c0B63361f6160c57Ad88B239D8"
         }
@@ -11997,7 +11997,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
           "is_withdraw_enabled": false,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x7da0eB973D982FFcA095E80437F5e37459a95C67"
         }
       ]
@@ -12486,9 +12486,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "522",
+          "withdrawal_min_fee": "505",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "1043",
+          "withdrawal_min_size": "1009",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "DtR4D9FtVoTX2569gaL837ZgrB6wNjj6tkmnX9Rdk9B2"
@@ -12625,8 +12625,8 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0xa78d8321B20c4Ef90eCd72f2588AA985A4BDb684"
         }
       ]
@@ -12690,9 +12690,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "217",
+          "withdrawal_min_fee": "236",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "433",
+          "withdrawal_min_size": "472",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump"
@@ -12958,7 +12958,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x5117f4Ad0bc70Dbb3B05bF39A1EC1Ee40DD67654"
         }
@@ -13641,7 +13641,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "500",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x8A23fa9Ca68226a1ea9FB2Df42b9E87a1728381E"
         }
@@ -14124,7 +14124,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "888065006",
+          "withdrawal_min_fee": "922012239",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1237022522.4",
           "is_withdraw_enabled": true,
@@ -15130,7 +15130,7 @@
           "withdrawal_min_fee": "0.2",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.744",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "0x38E68A37E401F7271568CecaAc63c6B1e19130B4"
         }
@@ -15385,8 +15385,8 @@
           "withdrawal_min_fee": "0.05",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x1589248b4B61ed472cc21CA1F2114d93ab6910D5"
         }
       ]
@@ -15929,9 +15929,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "533",
+          "withdrawal_min_fee": "488",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "1066",
+          "withdrawal_min_size": "975",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump"
@@ -17849,9 +17849,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "213",
+          "withdrawal_min_fee": "229",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "425",
+          "withdrawal_min_size": "457",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "HgBRWfYxEfvPhtqkaeymCQtHCrKE46qQ43pKe8HCpump"
@@ -18219,7 +18219,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x1A5B0aaF478bf1FDA7b934c76E7692D722982a6D"
         }
@@ -18389,7 +18389,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x45F6A3e1FCdb24C3E5097324872A8F5cf4602d48"
         }
@@ -18930,7 +18930,7 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "22",
+          "withdrawal_min_fee": "52",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "186",
           "is_withdraw_enabled": true,
@@ -19202,7 +19202,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "1590",
+          "withdrawal_min_fee": "1259",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2937.6",
           "is_withdraw_enabled": true,
@@ -19270,9 +19270,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "21",
+          "withdrawal_min_fee": "19",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "41",
+          "withdrawal_min_size": "38",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG"
@@ -19783,7 +19783,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xE8B201BE5357c07F0Aa58693F98FB048323777f9"
         }
@@ -20048,9 +20048,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "154",
+          "withdrawal_min_fee": "164",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "307",
+          "withdrawal_min_size": "328",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "A1t2UviBYwyfYZDJyKY2W6Td8ritgsCriUDuNaAQN49S"
@@ -20618,7 +20618,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "500",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xB200000000000000000000cFbdF64a8706a94a01"
         }
@@ -20686,7 +20686,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x8A66794E1aaEBC7018A7B75F61f384e30ae3b159"
         }
@@ -20914,9 +20914,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "113",
+          "withdrawal_min_fee": "103",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "226",
+          "withdrawal_min_size": "206",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "FQgtfugBdpFN7PZ6NdPrZpVLDBrPGxXesi4gVu3vErhY"
@@ -21172,7 +21172,7 @@
           "withdrawal_min_fee": "0.4",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": null
         },
@@ -21437,9 +21437,19 @@
           "withdrawal_min_fee": "62.5",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "125",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xB0BD54846a92b214C04A63B26AD7Dc5e19A60808"
+        },
+        {
+          "chain_name": "ETH",
+          "network": "Ethereum(ERC20)",
+          "withdrawal_min_fee": "5000",
+          "withdraw_fee_rate": null,
+          "withdrawal_min_size": "10000",
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
+          "contract_address": "0xC9746F73cC33a36c2cD55b8aEFD732586946Cedd"
         },
         {
           "chain_name": "BSC",
@@ -21448,7 +21458,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "40",
           "is_withdraw_enabled": false,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x52B5fB4B0F6572B8C44d0251Cc224513ac5eB7E7"
         }
       ]
@@ -21580,9 +21590,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "467",
+          "withdrawal_min_fee": "479",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "933",
+          "withdrawal_min_size": "957",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "4nV5gNwwP68zUDat26ySChREqVaQaLudfJBkSgEzpump"
@@ -21865,9 +21875,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "3490",
+          "withdrawal_min_fee": "3696",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "6980",
+          "withdrawal_min_size": "7391",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82"
@@ -22147,9 +22157,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "781396",
+          "withdrawal_min_fee": "779699",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "1562792",
+          "withdrawal_min_size": "1559398",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
@@ -22978,7 +22988,7 @@
           "network": "Solana(SOL)",
           "withdrawal_min_fee": "3",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "6",
+          "withdrawal_min_size": "5",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy"
@@ -23543,7 +23553,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x51F6EE60108CBCB3b613093BD3F224cB49Aa1610"
         }
@@ -23880,7 +23890,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "9",
+          "withdrawal_min_fee": "11",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "31.2",
           "is_withdraw_enabled": true,
@@ -23965,9 +23975,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "13650",
+          "withdrawal_min_fee": "24885",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "27299",
+          "withdrawal_min_size": "49769",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH"
@@ -24087,7 +24097,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xB5B5b428e4DE365F809CeD8271D202449e5c2F72"
         }
@@ -24189,7 +24199,7 @@
           "withdrawal_min_fee": "5",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "13.2",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0xDB6Ba5D510F114F9b2eA08BEa7d30e32eEe33411"
         },
@@ -24199,7 +24209,7 @@
           "withdrawal_min_fee": "2",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x595dEaad1eB5476Ff1E649fDb7EFC36F1E4679cc"
         }
@@ -25038,7 +25048,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xB6212B633C941E9Be168C4b9C2d9E785F1cD42fb"
         }
@@ -25252,7 +25262,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x444045B0EE1ee319A660a5E3d604CA0ffA35ACaA"
         }
@@ -25287,7 +25297,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": false,
+          "is_deposit_enabled": true,
           "contract_address": null
         }
       ]
@@ -25572,9 +25582,9 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "6",
+          "withdrawal_min_fee": "8",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "8",
+          "withdrawal_min_size": "9.6",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x595E21b20E78674F8a64C1566A20b2b316Bc3511"
@@ -27913,7 +27923,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xbC4c97Fb9befaa8B41448e1dFcC5236dA543217F"
         }
@@ -27930,7 +27940,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xf0a479C9c3378638EC603b8B6B0d75903902550B"
         }
@@ -28144,7 +28154,7 @@
           "withdrawal_min_fee": "6",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "EQD-cvR0Nz6XAyRBvbhz-abTrRC6sI5tvHvvpeQraV9UAAD7"
         }
@@ -28589,7 +28599,7 @@
           "withdrawal_min_fee": "3.5",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xD6b3d81868770083307840F513A3491960b95cb6"
         }
@@ -28777,7 +28787,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "200",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": null
         }
       ]
@@ -29049,17 +29059,17 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "200",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0xb056c38f6b7dc4064367403e26424cd2c60655e1"
         },
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "21",
+          "withdrawal_min_fee": "26",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "25.2",
+          "withdrawal_min_size": "31.2",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0xe0f94ac5462997d2bc57287ac3a3ae4c31345d66"
         }
       ]
@@ -29340,8 +29350,8 @@
           "withdrawal_min_fee": "125",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "250",
-          "is_withdraw_enabled": false,
-          "is_deposit_enabled": false,
+          "is_withdraw_enabled": true,
+          "is_deposit_enabled": true,
           "contract_address": null
         }
       ]
@@ -29459,7 +29469,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x306634BD3a7982AfdB42DeC1C6b15176cd9e02e0"
         }
@@ -29493,7 +29503,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x415959eb82ff5FdcABa307F26a683690A75Bc62A"
         }
@@ -30360,9 +30370,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "216",
+          "withdrawal_min_fee": "214",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "432",
+          "withdrawal_min_size": "427",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump"
@@ -30431,8 +30441,8 @@
           "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "30",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x0C1c1C109FE34733fca54b82d7B46B75CFb71F6e"
         }
       ]
@@ -30669,7 +30679,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x6Fc2680D8ad8e8312191441B4ECa9EfF8D06b45a"
         }
@@ -30934,8 +30944,8 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": null
         },
         {
@@ -30944,8 +30954,8 @@
           "withdrawal_min_fee": "31",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "207.6",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x3506424f91fd33084466f402d5d97f05f8e3b4af"
         }
       ]
@@ -31114,8 +31124,8 @@
           "withdrawal_min_fee": "0.05",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x7Bd6242D775fAEf1d50B2aA18C2FBF329BDDF295"
         }
       ]
@@ -31216,7 +31226,7 @@
           "withdrawal_min_fee": "5",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xcba5232e244652d07009B68c02DBEc6455A25beF"
         }
@@ -31451,9 +31461,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "127",
+          "withdrawal_min_fee": "163",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "254",
+          "withdrawal_min_size": "325",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM"
@@ -32532,9 +32542,9 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "1",
+          "withdrawal_min_fee": "2",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "2",
+          "withdrawal_min_size": "2.4",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0xC69B16CF18CEA1e5D0bb6a1a9db802097790dDD2"
@@ -32919,7 +32929,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xd9fAb7bF03D62731fCd9Ec88941F2E0803383F3a"
         }
@@ -33103,9 +33113,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "0.0168",
+          "withdrawal_min_fee": "0.0153",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "0.0336",
+          "withdrawal_min_size": "0.0305",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu"
@@ -34193,9 +34203,9 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "182",
+          "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "187.2",
+          "withdrawal_min_size": "30",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0xDDB3422497E61e13543BeA06989C0789117555c5"
@@ -34400,8 +34410,8 @@
           "withdrawal_min_fee": "0.5",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x58613484D9683d52899e13d42BB3fb9eEB0749da"
         }
       ]
@@ -34886,7 +34896,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x14bd6CA8F48fBC0229B17512FD00d96491fFe039"
         }
@@ -34951,9 +34961,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "0.0352",
+          "withdrawal_min_fee": "0.032",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "0.0704",
+          "withdrawal_min_size": "0.0639",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1"
@@ -35189,7 +35199,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "37",
+          "withdrawal_min_fee": "41",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "46.8",
           "is_withdraw_enabled": true,
@@ -35223,7 +35233,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "10344",
+          "withdrawal_min_fee": "10972",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "21225.6",
           "is_withdraw_enabled": true,
@@ -36347,8 +36357,8 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "5",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": null
         }
       ]
@@ -36602,7 +36612,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x89C49A3fA372920aC23ce757A029e6936c0b8e02"
         }
@@ -37482,7 +37492,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "2",
+          "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2.4",
           "is_withdraw_enabled": true,
@@ -38446,7 +38456,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xd3f1da62cafb7e7bc6531ff1cef6f414291f03d3"
         }
@@ -38460,9 +38470,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "107",
+          "withdrawal_min_fee": "101",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "214",
+          "withdrawal_min_size": "202",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5"
@@ -38800,9 +38810,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "4769",
+          "withdrawal_min_fee": "4104",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "9538",
+          "withdrawal_min_size": "8207",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump"
@@ -39269,7 +39279,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "418",
+          "withdrawal_min_fee": "402",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "607.2",
           "is_withdraw_enabled": true,
@@ -39795,7 +39805,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "8000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x777777138F21799E0B5c96309d191825AdFE6f62"
         }
@@ -40739,7 +40749,7 @@
           "withdrawal_min_fee": "8",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "15",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x1BEbd15AdbC64F2F1eeA7C3604d7A4B13a28c89c"
         }
@@ -40786,6 +40796,23 @@
           "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xc40f23a3e9613e012944f7957edce97899fa920d"
+        }
+      ]
+    },
+    {
+      "currency": "DIA",
+      "name": "DIA",
+      "full_name": "DIA",
+      "chains": [
+        {
+          "chain_name": "ETH",
+          "network": "Ethereum(ERC20)",
+          "withdrawal_min_fee": "2",
+          "withdraw_fee_rate": null,
+          "withdrawal_min_size": "4",
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": true,
+          "contract_address": "0x84cA8bc7997272c7CfB4D0Cd3D55cd942B3c9419"
         }
       ]
     },
@@ -40987,7 +41014,7 @@
           "withdrawal_min_fee": "0.5",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x99793a2F1F75769D51C868f3a81CcE091476BdF9"
         }
@@ -41426,9 +41453,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "570",
+          "withdrawal_min_fee": "521",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "1139",
+          "withdrawal_min_size": "1042",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "DQnkBM4eYYMnVE8Qy2K3BB7uts1fh2EwBVktEz6jpump"
@@ -41871,7 +41898,7 @@
           "withdrawal_min_fee": "0.0002",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.0005",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x8B0E6f19Ee57089F7649A455D89D7bC6314D04e8"
         }
@@ -43380,7 +43407,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xaB051400DCb6e81251AB489e0336f8FD8927236E"
         }
@@ -43598,9 +43625,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "1408",
+          "withdrawal_min_fee": "1418",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "2815",
+          "withdrawal_min_size": "2836",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV"
@@ -43822,7 +43849,7 @@
           "withdrawal_min_fee": "3",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": null
         }
@@ -44291,7 +44318,7 @@
           "withdrawal_min_fee": "0.01",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.05",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x6C2C06790b3E3E3c38e12Ee22F8183b37a13EE55"
         }
@@ -44713,9 +44740,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "194",
+          "withdrawal_min_fee": "271",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "387",
+          "withdrawal_min_size": "542",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7"
@@ -46929,7 +46956,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "4.8",
           "is_withdraw_enabled": false,
-          "is_deposit_enabled": false,
+          "is_deposit_enabled": true,
           "contract_address": "0x235B6fe22B4642aDa16D311855c49Ce7DE260841"
         },
         {
@@ -46939,7 +46966,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": false,
+          "is_deposit_enabled": true,
           "contract_address": "0x24A3D725C37A8D1a66Eb87f0E5D07fE67c120035"
         }
       ]
@@ -47288,8 +47315,8 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0xa84E55C2464563441cb4114372DF8D5aca49Fc83"
         }
       ]
@@ -47614,7 +47641,7 @@
           "withdrawal_min_fee": "0.01",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.1",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": null
         }
@@ -47665,7 +47692,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x7E7a7C916c19a45769f6BDAF91087f93c6C12F78"
         }
@@ -48739,7 +48766,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.01",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xDFB8BE6F8c87f74295A87de951974362CedCFA30"
         }
@@ -49534,7 +49561,7 @@
           "withdrawal_min_fee": "4000000",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "8000000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xeeF512B6A7b7A038660B39fE44721B09838Fb74c"
         }
@@ -49612,7 +49639,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xBfbCFe8873fE28Dfa25f1099282b088D52bbAD9C"
         }
@@ -49938,8 +49965,8 @@
           "withdrawal_min_fee": "1.25",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "5",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x3b8db18e69d6686Ad9371A423aFe3Dd1065C94f1"
         }
       ]
@@ -49952,9 +49979,9 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "3",
+          "withdrawal_min_fee": "8",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "4.8",
+          "withdrawal_min_size": "9.6",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "0xF39e4b21c84e737Df08e2C3b32541d856f508E48"
@@ -50071,9 +50098,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "313",
+          "withdrawal_min_fee": "205",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "625",
+          "withdrawal_min_size": "409",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH"
@@ -50233,7 +50260,7 @@
         {
           "chain_name": "BASE",
           "network": "BASE",
-          "withdrawal_min_fee": "0.0000017",
+          "withdrawal_min_fee": "0.0000014",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.003",
           "is_withdraw_enabled": true,
@@ -50246,14 +50273,14 @@
           "withdrawal_min_fee": "0.0000018",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.001",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": null
         },
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "0.0000089",
+          "withdrawal_min_fee": "0.0000088",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.0005",
           "is_withdraw_enabled": true,
@@ -50861,8 +50888,8 @@
           "withdrawal_min_fee": "0.03",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x45D9831d8751B2325f3DBf48db748723726e1C8c"
         }
       ]
@@ -50896,7 +50923,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1.2",
           "is_withdraw_enabled": false,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0xaa036928c9c0Df07d525B55ea8EE690Bb5a628C1"
         },
         {
@@ -50906,7 +50933,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.5",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "EQBKMfjX_a_dsOLm-juxyVZytFP7_KKnzGv6J01kGc72gVBp"
         }
       ]
@@ -51513,7 +51540,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x7A10F506E4c7658e6AD15Fdf0443d450B7FA80D7"
         }
@@ -51531,7 +51558,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "187.2",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x6e15A54B5EcAc17e58daDedDbe8506a7560252F9"
         }
       ]
@@ -52023,7 +52050,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xFC1e18fD211314900cb506993B9b14Ec72e3F574"
         }
@@ -52149,9 +52176,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "187",
+          "withdrawal_min_fee": "165",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "373",
+          "withdrawal_min_size": "330",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "y1AZt42vceCmStjW4zetK3VoNarC1VxJ5iDjpiupump"
@@ -52183,9 +52210,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "22",
+          "withdrawal_min_fee": "23",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "44",
+          "withdrawal_min_size": "46",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump"
@@ -52689,7 +52716,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": null
         }
@@ -53433,9 +53460,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "139",
+          "withdrawal_min_fee": "141",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "278",
+          "withdrawal_min_size": "282",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "EchesyfXePKdLtoiZSL8pBe8Myagyy8ZRqsACNCFGnvp"
@@ -53477,9 +53504,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "39",
+          "withdrawal_min_fee": "57",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "78",
+          "withdrawal_min_size": "114",
           "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU"
@@ -53919,9 +53946,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "8179",
+          "withdrawal_min_fee": "12308",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "16357",
+          "withdrawal_min_size": "24615",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump"
@@ -54194,7 +54221,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x4A7779AbeD707A9C7DEadbBef5c15f3e52370A99"
         }
@@ -54429,9 +54456,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "1278",
+          "withdrawal_min_fee": "1046",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "2556",
+          "withdrawal_min_size": "2091",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr"
@@ -54480,7 +54507,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "3707",
+          "withdrawal_min_fee": "4258",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10672.8",
           "is_withdraw_enabled": true,
@@ -54762,7 +54789,7 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "37",
+          "withdrawal_min_fee": "29",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "181.2",
           "is_withdraw_enabled": true,
@@ -55442,7 +55469,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": false,
+          "is_deposit_enabled": true,
           "contract_address": null
         }
       ]
@@ -55852,7 +55879,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xcBe94D75ec713B7ead84f55620dc3174beEb1CFe"
         }
@@ -56046,7 +56073,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "26",
+          "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
           "is_withdraw_enabled": true,
@@ -56151,7 +56178,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x516343beAcD9DDCaD23f7101F38d7d0a7F01fd65"
         }
@@ -56168,7 +56195,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x6bcc14B02CD624EbE1a8A665Cb6d4067Aa097230"
         }
@@ -56180,14 +56207,31 @@
       "full_name": "Foxsy AI",
       "chains": [
         {
-          "chain_name": "EGLD",
-          "network": "EGLD",
+          "chain_name": "NONE",
+          "network": "NONE",
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "FOXSY-5d5f3e"
+        }
+      ]
+    },
+    {
+      "currency": "FOXSYOLD",
+      "name": "FOXSY",
+      "full_name": "FOXSY",
+      "chains": [
+        {
+          "chain_name": "NONE",
+          "network": "NONE",
+          "withdrawal_min_fee": "100",
+          "withdraw_fee_rate": null,
+          "withdrawal_min_size": "200",
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
+          "contract_address": null
         }
       ]
     },
@@ -56849,7 +56893,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": null
         }
       ]
@@ -57232,7 +57276,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x1F52145666C862eD3E2f1Da213d479E61b2892af"
         }
@@ -57871,9 +57915,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "630",
+          "withdrawal_min_fee": "200",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "1259",
+          "withdrawal_min_size": "500",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "A8C3xuqscfmyLrte3VmTqrAq8kgMASius9AFNANwpump"
@@ -58129,7 +58173,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xc24A365A870821EB83Fd216c9596eDD89479d8d7"
         }
@@ -58146,7 +58190,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "200",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xF18e4466F26B4cA55bbAb890b314a54976E45B17"
         }
@@ -58464,9 +58508,9 @@
           "network": "Ethereum(ERC20)",
           "withdrawal_min_fee": "153",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "981.6",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "withdrawal_min_size": "300",
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0xd1d2Eb1B1e90B638588728b4130137D262C87cae"
         }
       ]
@@ -58734,11 +58778,11 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "50",
+          "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x0c6302401aa5325C2E36F170f52C00B1d220B405"
         }
       ]
@@ -59556,7 +59600,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x2F27118E3D2332aFb7d165140Cf1bB127eA6975d"
         }
@@ -60049,8 +60093,8 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0xAC0F66379A6d7801D7726d5a943356A172549Adb"
         },
         {
@@ -60331,7 +60375,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x872bAD41CFc8BA731f811fEa8B2d0b9fd6369585"
         }
@@ -60794,7 +60838,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x4836cc1f355bb2a61c210eaa0cd3f729160cd95e"
         }
       ]
@@ -60909,9 +60953,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "1240",
+          "withdrawal_min_fee": "1261",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "2479",
+          "withdrawal_min_size": "2521",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9"
@@ -61894,8 +61938,8 @@
           "withdrawal_min_fee": "0.005",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0xfc5A1A6EB076a2C7aD06eD22C90d7E710E35ad0a"
         }
       ]
@@ -62064,7 +62108,7 @@
           "withdrawal_min_fee": "0.3",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x18c11FD286C5EC11c3b683Caa813B77f5163A122"
         },
@@ -62190,9 +62234,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "158",
+          "withdrawal_min_fee": "159",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "316",
+          "withdrawal_min_size": "317",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump"
@@ -62584,9 +62628,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "0.0274",
+          "withdrawal_min_fee": "0.027",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "0.0548",
+          "withdrawal_min_size": "0.0539",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "2Wu1g2ft7qZHfTpfzP3wLdfPeV1is4EwQ3CXBfRYAciD"
@@ -62968,9 +63012,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "0.005397",
+          "withdrawal_min_fee": "0.005129",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "0.010793",
+          "withdrawal_min_size": "0.010258",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN"
@@ -63763,7 +63807,7 @@
           "withdrawal_min_fee": "0.0005",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.002",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x3d9907F9a368ad0a51Be60f7Da3b97cf940982D8"
         }
@@ -63845,9 +63889,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "6",
+          "withdrawal_min_fee": "5",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "11",
+          "withdrawal_min_size": "10",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs"
@@ -64049,9 +64093,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "179",
+          "withdrawal_min_fee": "165",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "358",
+          "withdrawal_min_size": "329",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP"
@@ -64657,8 +64701,8 @@
           "withdrawal_min_fee": "30",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x9623063377AD1B27544C965cCd7342f7EA7e88C7"
         }
       ]
@@ -64949,7 +64993,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x580E933D90091b9cE380740E3a4A39c67eB85B4c"
         }
@@ -65000,7 +65044,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.384614",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x73DB621CC8f0a767BeD0e5C0A2920F480D77b765"
         }
@@ -65034,7 +65078,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xf173a46CE9452D7B54b572CF1eF8FC67937302A4"
         }
@@ -65218,9 +65262,9 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "28",
+          "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "50.4",
+          "withdrawal_min_size": "64.8",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "0xA5C8e1513B6A08334b479fe4D71F1253259469BE"
@@ -65975,7 +66019,7 @@
           "withdrawal_min_fee": "4",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x3a304c7feba2d819ea57c3542d68439ca2c386ba02159c740f7b406e592c62ea::haedal::HAEDAL"
         }
@@ -66162,7 +66206,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x88F3C911190A2b6459345872c363371F3dFA72b6"
         }
@@ -66791,8 +66835,8 @@
           "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0xB0F66Bdb39acBb043308eb9Dbe78F5bB47ea5430"
         }
       ]
@@ -66996,7 +67040,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0xF8F173E20e15f3b6CB686FB64724D370689De083"
         }
       ]
@@ -67026,7 +67070,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "129",
+          "withdrawal_min_fee": "127",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "171.6",
           "is_withdraw_enabled": true,
@@ -67427,7 +67471,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "46",
+          "withdrawal_min_fee": "47",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
           "is_withdraw_enabled": true,
@@ -67702,7 +67746,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "200",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xa0995d43901551601060447f9aBf93ebc277cEC2"
         }
@@ -68035,7 +68079,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x10010078a54396f62c96df8532dc2b4847d47ed3"
         }
@@ -68134,9 +68178,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "366",
+          "withdrawal_min_fee": "723",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "732",
+          "withdrawal_min_size": "1445",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump"
@@ -68205,7 +68249,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x2Ea102227a60524A2B1811bC16795eeC34f77F30"
         }
@@ -68368,7 +68412,7 @@
           "withdrawal_min_fee": "420000000",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "840000000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xb4bbfE92702730ef7F1d28e4b9E42381182F48a5"
         }
@@ -68511,7 +68555,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "11",
+          "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "28.8",
           "is_withdraw_enabled": true,
@@ -68766,9 +68810,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "0.0214",
+          "withdrawal_min_fee": "0.0196",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "0.0428",
+          "withdrawal_min_size": "0.0392",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg"
@@ -69316,8 +69360,8 @@
           "withdrawal_min_fee": "0.2",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.4",
-          "is_withdraw_enabled": false,
-          "is_deposit_enabled": false,
+          "is_withdraw_enabled": true,
+          "is_deposit_enabled": true,
           "contract_address": null
         }
       ]
@@ -69445,7 +69489,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x80DD74145B8bb10Cef01BF914f796BD8B54d7809"
         }
@@ -69724,9 +69768,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "303",
+          "withdrawal_min_fee": "292",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "605",
+          "withdrawal_min_size": "583",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "HUMA1821qVDKta3u2ovmfDQeW2fSQouSKE8fkF44wvGw"
@@ -71018,7 +71062,7 @@
           "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "40",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x68731d6F14B827bBCfFbEBb62b19Daa18de1d79c"
         }
@@ -71215,7 +71259,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x51f9f9fF6cB2266D68c04eC289c7ABa81378a383"
         }
@@ -71385,7 +71429,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "40",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xcf1D7D1a7bBF5D11CCFe717FC6A9A45C8dD9c7bE"
         }
@@ -71681,7 +71725,7 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "3",
+          "withdrawal_min_fee": "4",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "28.8",
           "is_withdraw_enabled": true,
@@ -72316,8 +72360,8 @@
           "withdrawal_min_fee": "0.1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x1b3385A26214057bB7e27c173ee2D14201752e73"
         }
       ]
@@ -72544,9 +72588,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "21",
+          "withdrawal_min_fee": "22",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "42",
+          "withdrawal_min_size": "44",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K"
@@ -72595,7 +72639,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "579",
+          "withdrawal_min_fee": "706",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1114.8",
           "is_withdraw_enabled": true,
@@ -73821,7 +73865,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "40",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x99110990B602DEF65dEB578A55f43793B4894A0a"
         }
@@ -73954,11 +73998,11 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "312",
+          "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "370.8",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0xb82535E74B03FFE4910EFeA1C759b6bbbF0a7777"
         }
       ]
@@ -74226,7 +74270,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "41",
+          "withdrawal_min_fee": "46",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "200",
           "is_withdraw_enabled": true,
@@ -74294,11 +74338,11 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "1314",
+          "withdrawal_min_fee": "1286",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "2627",
+          "withdrawal_min_size": "2572",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "GTBxUiw6wJdmmkCGZgRHLyYxqu1vG4KtRpeox6yDpump"
         }
       ]
@@ -74379,11 +74423,11 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "22",
+          "withdrawal_min_fee": "62",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "44",
+          "withdrawal_min_size": "123",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump"
         }
       ]
@@ -74570,7 +74614,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "EQAQXlWJvGbbFfE8F3oS8s87lIgdovS455IsWFaRdmJetTon"
         }
       ]
@@ -74729,11 +74773,11 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "9501",
+          "withdrawal_min_fee": "3500",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "19001",
+          "withdrawal_min_size": "8000",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump"
         }
       ]
@@ -75123,7 +75167,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x10393c20975cF177a3513071bC110f7962CD67da"
         }
@@ -75562,9 +75606,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "11",
+          "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "21",
+          "withdrawal_min_size": "20",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
@@ -75888,8 +75932,8 @@
           "withdrawal_min_fee": "0.1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0xeAf368DAdC22524deF47E8A1C26bFC17AC16E6F5"
         }
       ]
@@ -76693,7 +76737,7 @@
           "withdrawal_min_fee": "20",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "50",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "0x7F1f4b4b29f5058fA32CC7a97141b8D7e5ABDC2d"
         }
@@ -76761,7 +76805,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": null
         }
@@ -76795,7 +76839,7 @@
           "withdrawal_min_fee": "5",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x8c0b6ea89DABA6516df9437a60cA481501781606"
         }
@@ -77828,7 +77872,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x94fCD9c18f99538C0f7C61c5500cA79F0D5C4dab"
         }
@@ -77842,11 +77886,11 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "1619",
+          "withdrawal_min_fee": "1444",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "3237",
+          "withdrawal_min_size": "2888",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "CSocnzcRpgSCr1naKcNTieWZUxb6rABe45j844m7pump"
         }
       ]
@@ -78049,8 +78093,8 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x6ba19ee69d5dde3ab70185c801fa404f66fedb58"
         }
       ]
@@ -79164,7 +79208,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.05",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x010700AB046Dd8e92b0e3587842080Df36364ed3"
         }
@@ -79708,7 +79752,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x24CB4FA380C97A4D9dE1B21B48a1B4B69BeDCEef"
         }
@@ -80928,7 +80972,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": null
         }
@@ -81013,8 +81057,8 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x11e969e9B3f89cB16D686a03Cd8508C9fC0361AF"
         }
       ]
@@ -81095,9 +81139,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "44",
+          "withdrawal_min_fee": "45",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "88",
+          "withdrawal_min_size": "89",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "LAYER4xPpTCb3QL8S9u41EAhAX7mhBn8Q6xMTwY2Yzc"
@@ -81530,7 +81574,7 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "2",
+          "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "7.2",
           "is_withdraw_enabled": true,
@@ -82536,7 +82580,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x787eE2817B9aE9Ea7c8aB39E43343400d3942E2D"
         }
@@ -83131,11 +83175,11 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "0.5",
+          "withdrawal_min_fee": "0.25",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "4.764",
+          "withdrawal_min_size": "1",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": false,
+          "is_deposit_enabled": true,
           "contract_address": "0x232CE3bd40fCd6f80f3d55A522d03f25Df784Ee2"
         }
       ]
@@ -83811,7 +83855,7 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "122",
+          "withdrawal_min_fee": "69",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "200",
           "is_withdraw_enabled": true,
@@ -84103,7 +84147,7 @@
           "withdrawal_min_fee": "2",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x59062301Fb510F4ea2417B67404CB16D31E604BA"
         }
@@ -85497,8 +85541,8 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0xE3ECD48f7653e6da693B544d50caB0BCdCd35C13"
         }
       ]
@@ -85698,9 +85742,9 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "125",
+          "withdrawal_min_fee": "8",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "150",
+          "withdrawal_min_size": "20",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0xD9343a049D5DBd89CD19DC6BcA8c48fB3a0a42a7"
@@ -86303,9 +86347,9 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "163",
+          "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "192",
+          "withdrawal_min_size": "522",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "0x302DFaF2CDbE51a18d97186A7384e87CF599877D"
@@ -86894,8 +86938,8 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x539bdE0d7Dbd336b79148AA742883198BBF60342"
         }
       ]
@@ -87115,7 +87159,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xcc1E0F8481782F6f229BE7690D62d2aEcbf2a657"
         }
@@ -87251,7 +87295,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": null
         }
@@ -87541,7 +87585,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": null
         }
       ]
@@ -88138,9 +88182,9 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "3",
+          "withdrawal_min_fee": "4",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "4.8",
+          "withdrawal_min_size": "7.2",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0xFE2DD2d57a05F89438F3AEC94EaFA4070396bab0"
@@ -88349,7 +88393,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "98.4",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": false,
+          "is_deposit_enabled": true,
           "contract_address": "0x7448c7456a97769F6cD04F1E83A4a23cCdC46aBD"
         }
       ]
@@ -89031,7 +89075,7 @@
           "withdrawal_min_fee": "3",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x6658394CA08b855De82e15A8002A8D1c4f0d05d9"
         }
@@ -89079,9 +89123,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "0.005336",
+          "withdrawal_min_fee": "0.005285",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "0.010672",
+          "withdrawal_min_size": "0.010569",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2"
@@ -89551,9 +89595,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "53",
+          "withdrawal_min_fee": "54",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "105",
+          "withdrawal_min_size": "108",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "MEFNBXixkEbait3xn9bkm8WsJzXtVsaJEn4c8Sam21u"
@@ -90078,9 +90122,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "35",
+          "withdrawal_min_fee": "37",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "69",
+          "withdrawal_min_size": "74",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P"
@@ -90846,8 +90890,8 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0xBfF8FaBb04f6494fe393EB7416A698869569A310"
         }
       ]
@@ -91499,9 +91543,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "0.002122",
+          "withdrawal_min_fee": "0.002041",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "0.004244",
+          "withdrawal_min_size": "0.004081",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu"
@@ -91553,7 +91597,7 @@
           "withdrawal_min_fee": "0.17",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "0x9E32b13ce7f2E80A01932B42553652E053D6ed8e"
         },
@@ -91563,7 +91607,7 @@
           "withdrawal_min_fee": "0.006",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.1",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": null
         }
@@ -91689,9 +91733,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "5927",
+          "withdrawal_min_fee": "5646",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "11854",
+          "withdrawal_min_size": "11292",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5"
@@ -93459,7 +93503,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "400",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xFA58c669B855b29f99374d0F160dB286849D139B"
         }
@@ -93622,7 +93666,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x374c5FB7979d5fDBAAd2d95409e235e5CBdfD43C"
         }
@@ -93853,7 +93897,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x56b251d4b493ee3956E3f899D36b7290902D2326"
         }
@@ -95461,9 +95505,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "65",
+          "withdrawal_min_fee": "64",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "129",
+          "withdrawal_min_size": "128",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY"
@@ -96205,7 +96249,7 @@
           "withdrawal_min_fee": "5",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xE16e2548A576ad448FB014bBE85284D7f3542dF5"
         }
@@ -96504,7 +96548,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x0B3547CD0E14e7D42f8921b0c370FdFD708bff6C"
         }
@@ -97048,7 +97092,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "5",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x4DD40ec670722067241b4396dBD253c38dd820b5"
         }
@@ -98238,7 +98282,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "578.4",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x0a2A015A15A8E019aBc386FEE88B8A6d7A0D90df"
         }
       ]
@@ -98406,7 +98450,7 @@
           "network": "Solana(SOL)",
           "withdrawal_min_fee": "330",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "660",
+          "withdrawal_min_size": "450",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "Bm3dgkZrjH7eaz1GBH1R2ZHkp7nZUoPNJhjekoxepump"
@@ -98947,8 +98991,8 @@
           "withdrawal_min_fee": "0.1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x90593E9602b38A0D5b63d9f34AC3560798cEE7d4"
         }
       ]
@@ -99080,9 +99124,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "6131",
+          "withdrawal_min_fee": "7277",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "12262",
+          "withdrawal_min_size": "14553",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX"
@@ -99746,6 +99790,23 @@
       ]
     },
     {
+      "currency": "NEA",
+      "name": "NewEra AI",
+      "full_name": "NewEra AI",
+      "chains": [
+        {
+          "chain_name": "BSC",
+          "network": "BNB Smart Chain(BEP20)",
+          "withdrawal_min_fee": "625",
+          "withdraw_fee_rate": null,
+          "withdrawal_min_size": "1250",
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
+          "contract_address": "0x562BFE0Eb9180928665cfe67c97Bc410964dd014"
+        }
+      ]
+    },
+    {
       "currency": "NEAR",
       "name": "NEAR",
       "full_name": "NEAR",
@@ -100300,7 +100361,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x1D24774E64bD6DF87d64A7Abc9cC65fC20321713"
         }
@@ -100480,7 +100541,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "0x90fE084F877C65e1b577c7b2eA64B8D8dd1AB278"
         }
@@ -100545,9 +100606,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "8097",
+          "withdrawal_min_fee": "15000",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "10000",
+          "withdrawal_min_size": "40000",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "3N2ETvNpPNAxhcaXgkhKoY1yDnQfs41Wnxsx5qNJpump"
@@ -101034,7 +101095,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x0bfCaB951BfC1631137eA2D9178907961fDb339e"
         }
@@ -102624,7 +102685,7 @@
           "withdrawal_min_fee": "270",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "500",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "EQAvlWFDxGF2lXm67y4yzC17wYKD9A0guwPkMs1gOsM__NOT"
         }
@@ -103134,7 +103195,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xdadeca1167fe47499e53Eb50F261103630974905"
         }
@@ -103287,8 +103348,8 @@
           "withdrawal_min_fee": "0.1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.3",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x88a269Df8fe7F53E590c561954C52FCCC8EC0cFB"
         }
       ]
@@ -103505,9 +103566,9 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "100",
+          "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "400",
+          "withdrawal_min_size": "517.2",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "0xc111687ea256e99c73bC816Be74Cb5F95f3a448a"
@@ -103872,9 +103933,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "0.010998",
+          "withdrawal_min_fee": "0.011054",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "0.021996",
+          "withdrawal_min_size": "0.022107",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh"
@@ -104541,7 +104602,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "104",
+          "withdrawal_min_fee": "131",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "139.2",
           "is_withdraw_enabled": true,
@@ -104768,7 +104829,7 @@
           "withdrawal_min_fee": "0.2",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "orai1hn8w33cqvysun2aujk5sv33tku4pgcxhhnsxmvnkfvdxagcx0p8qa4l98q"
         }
@@ -105189,8 +105250,8 @@
           "withdrawal_min_fee": "0.01",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0xb3f2E39Acc68F98229B2587361a8cE30aCDf0442"
         }
       ]
@@ -105713,7 +105774,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "14413",
+          "withdrawal_min_fee": "14122",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "32602.8",
           "is_withdraw_enabled": true,
@@ -105798,7 +105859,7 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "10",
+          "withdrawal_min_fee": "7",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "61.2",
           "is_withdraw_enabled": true,
@@ -107279,11 +107340,11 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "80",
+          "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "568.8",
+          "withdrawal_min_size": "1",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x562E362876c8Aee4744FC2c6aaC8394C312d215d"
         }
       ]
@@ -107319,7 +107380,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x0c5fa0E07949F941A6c2C29a008252db1527d6EE"
         }
@@ -107404,8 +107465,8 @@
           "withdrawal_min_fee": "0.1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": false,
-          "is_deposit_enabled": false,
+          "is_withdraw_enabled": true,
+          "is_deposit_enabled": true,
           "contract_address": null
         }
       ]
@@ -107438,7 +107499,7 @@
           "withdrawal_min_fee": "50",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "orai1lus0f0rhx8s03gdllx2n6vhkmf0536dv57wfge"
         }
@@ -108169,7 +108230,7 @@
           "withdrawal_min_fee": "0.1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.5",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": null
         }
@@ -108285,9 +108346,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "2007",
+          "withdrawal_min_fee": "2629",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "4013",
+          "withdrawal_min_size": "5257",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "octo82drBEdm8CSDaEKBymVn86TBtgmPnDdmE64PTqJ"
@@ -108438,7 +108499,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "109",
+          "withdrawal_min_fee": "136",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "150",
           "is_withdraw_enabled": true,
@@ -109600,7 +109661,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "28.571428",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x69A1e699f562D7Af66Fc6cc473d99f4430C3AcD2"
         }
@@ -109937,9 +109998,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "444",
+          "withdrawal_min_fee": "354",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "887",
+          "withdrawal_min_size": "707",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "PAYmo6moDF3Ro3X6bU2jwe2UdBnBhv8YjLgL1j4DxGu"
@@ -110263,7 +110324,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xBE5ACfd64358805616b5cbD5277B9A85011d7Cf1"
         }
@@ -110596,7 +110657,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x3212dc0F8c834e4DE893532d27CC9B6001684DB0"
         }
@@ -110933,9 +110994,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "462",
+          "withdrawal_min_fee": "477",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "924",
+          "withdrawal_min_size": "953",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv"
@@ -111409,11 +111470,11 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "4",
+          "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "30",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0xA9E8aCf069C58aEc8825542845Fd754e41a9489A"
         }
       ]
@@ -111769,8 +111830,8 @@
           "withdrawal_min_fee": "20000000",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100000000",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x60F397acBCfB8f4e3234C659A3E10867e6fA6b67"
         }
       ]
@@ -112017,7 +112078,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x43c25F828390DE5a3648864eb485CC523E039e67"
         }
@@ -112290,7 +112351,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "50",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x33a64943a0eaeCC2b06B10F89686B797bA75FFAD"
         }
       ]
@@ -113214,9 +113275,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "523",
+          "withdrawal_min_fee": "637",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "1046",
+          "withdrawal_min_size": "1274",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump"
@@ -113316,9 +113377,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "160",
+          "withdrawal_min_fee": "158",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "320",
+          "withdrawal_min_size": "315",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump"
@@ -113401,7 +113462,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "782331872",
+          "withdrawal_min_fee": "851731532",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2778679402.8",
           "is_withdraw_enabled": true,
@@ -113869,7 +113930,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "800",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x8347dff20de05b11c0781aaea90d5bee46c30252"
         }
@@ -114056,7 +114117,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xEe9163a20dF646DaD33875E3007F868Cb411B458"
         }
@@ -114138,7 +114199,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "32",
+          "withdrawal_min_fee": "35",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "48",
           "is_withdraw_enabled": true,
@@ -114996,12 +115057,12 @@
       "full_name": "Peanut the Squirrel",
       "chains": [
         {
-          "chain_name": "NONE",
-          "network": "NONE",
-          "withdrawal_min_fee": "164",
+          "chain_name": "SOL",
+          "network": "Solana(SOL)",
+          "withdrawal_min_fee": "225",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "327",
-          "is_withdraw_enabled": false,
+          "withdrawal_min_size": "450",
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump"
         }
@@ -115137,7 +115198,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "6000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x6fD58f5a2F3468e35fEb098b5F59F04157002407"
         }
@@ -115212,9 +115273,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "8881",
+          "withdrawal_min_fee": "8656",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "17761",
+          "withdrawal_min_size": "17312",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump"
@@ -115640,9 +115701,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "137",
+          "withdrawal_min_fee": "140",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "273",
+          "withdrawal_min_size": "280",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC"
@@ -115827,9 +115888,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "63",
+          "withdrawal_min_fee": "65",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "126",
+          "withdrawal_min_size": "130",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr"
@@ -115932,8 +115993,8 @@
           "withdrawal_min_fee": "0.05",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x013F2407c6eF765F1199f8818B805121F269F5b8"
         }
       ]
@@ -116636,9 +116697,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "365",
+          "withdrawal_min_fee": "393",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "729",
+          "withdrawal_min_size": "786",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "4LLbsb5ReP3yEtYzmXewyGjcir5uXtKFURtaEUVC2AHs"
@@ -116810,7 +116871,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "285",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0xeDBf91223639800BCd5756815CAf908Df3b890bE"
         }
       ]
@@ -116857,9 +116918,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "28",
+          "withdrawal_min_fee": "29",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "55",
+          "withdrawal_min_size": "58",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "PERLEQKUNUp1dgFZ8EvyXHdN9d6ZQqfGxALDvfs6pDs"
@@ -117233,7 +117294,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1.2",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x7DDf164CEcfddd0f992299D033B5a11279A15929"
         }
@@ -117423,7 +117484,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "40",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x1824a51C106EFC27d35A74efB56d9BF54dDb22d4"
         }
@@ -117501,8 +117562,8 @@
           "withdrawal_min_fee": "0.05",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "5",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0xFe1d4A935df7A4A52F835f6104C97AF9D72217f2"
         }
       ]
@@ -117518,7 +117579,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x602Eb0D99A5e3e76D1510372C4d2020e12EaEa8a"
         }
@@ -117995,7 +118056,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "30",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "token.publicailab.near"
         }
       ]
@@ -118161,9 +118222,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "575",
+          "withdrawal_min_fee": "586",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "1150",
+          "withdrawal_min_size": "1171",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
@@ -118290,9 +118351,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "1868",
+          "withdrawal_min_fee": "2135",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "3736",
+          "withdrawal_min_size": "4270",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump"
@@ -118766,9 +118827,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "4697",
+          "withdrawal_min_fee": "4361",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "9393",
+          "withdrawal_min_size": "8722",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "D6xWgRCSHoMEB5fqPwk3p6Stxirn5ytm2WwboSTTx4oE"
@@ -118936,9 +118997,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "38",
+          "withdrawal_min_fee": "37",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "75",
+          "withdrawal_min_size": "74",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3"
@@ -119330,9 +119391,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "52523",
+          "withdrawal_min_fee": "41197",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "105046",
+          "withdrawal_min_size": "82394",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL"
@@ -119398,9 +119459,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "5502",
+          "withdrawal_min_fee": "2523",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "11004",
+          "withdrawal_min_size": "5046",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ"
@@ -119741,7 +119802,7 @@
           "withdrawal_min_fee": "0.2",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x4D840b741bc05FDE325D4Ec0B4CFCD0CeA237e4E"
         }
@@ -119890,6 +119951,23 @@
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "0xcfA65D49541a0A930a19321C797e442123822fB4"
+        }
+      ]
+    },
+    {
+      "currency": "QUADRA",
+      "name": "Quadra",
+      "full_name": "Quadra",
+      "chains": [
+        {
+          "chain_name": "BASE",
+          "network": "BASE",
+          "withdrawal_min_fee": "80",
+          "withdraw_fee_rate": null,
+          "withdrawal_min_size": "200",
+          "is_withdraw_enabled": true,
+          "is_deposit_enabled": true,
+          "contract_address": "0xB200000000000000000000bdb78b7B145fB15d7F"
         }
       ]
     },
@@ -120346,7 +120424,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20-RACAV2)",
-          "withdrawal_min_fee": "5272",
+          "withdrawal_min_fee": "5378",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "13034.4",
           "is_withdraw_enabled": true,
@@ -120587,8 +120665,8 @@
           "withdrawal_min_fee": "200",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "500",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x25118290e6A5f4139381D072181157035864099d"
         }
       ]
@@ -120951,9 +121029,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "1.25",
+          "withdrawal_min_fee": "1.26",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "2.5",
+          "withdrawal_min_size": "2.51",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
@@ -121022,7 +121100,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "40",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x98d328DAA531c36A86EFDAb6015EE9a8320C2747"
         }
@@ -121372,7 +121450,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x85c3E9546e1BD65CaE10b69C49b8c331B29D17A3"
         }
@@ -121579,7 +121657,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x32Eb7902D4134bf98A28b963D26de779AF92A212"
         }
@@ -121705,9 +121783,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "2443",
+          "withdrawal_min_fee": "3029",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "4886",
+          "withdrawal_min_size": "6057",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "HKJHsYJHMVK5VRyHHk5GhvzY9tBAAtPvDkZfDH6RLDTd"
@@ -122289,7 +122367,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "150000000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x1D987200dF3B744CFa9C14f713F5334CB4Bc4D5D"
         }
@@ -122422,9 +122500,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "1.47",
+          "withdrawal_min_fee": "1.49",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "2.93",
+          "withdrawal_min_size": "2.98",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof"
@@ -122697,7 +122775,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x9ed7E4B1BFF939ad473dA5E7a218C771D1569456"
         }
@@ -123170,7 +123248,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "9",
+          "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "42",
           "is_withdraw_enabled": true,
@@ -123258,7 +123336,7 @@
           "withdrawal_min_fee": "0.25",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x475E1cC57af3e40c80570220b1CE079B219605C4"
         }
@@ -124019,7 +124097,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "49",
+          "withdrawal_min_fee": "52",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
           "is_withdraw_enabled": false,
@@ -124308,9 +124386,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "121",
+          "withdrawal_min_fee": "123",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "242",
+          "withdrawal_min_size": "245",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "RoamA1USA8xjvpTJZ6RvvxyDRzNh6GCA1zVGKSiMVkn"
@@ -124654,7 +124732,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.02",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xfB08Dac00Da5E400915aF269245C722718293111"
         }
@@ -124909,7 +124987,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xDC8184ba488e949815d4AAfb35B3c56ad03B4179"
         }
@@ -125133,7 +125211,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x158bd2D5238700a332Fdc0CDf97e5Fe13F8ED0DE"
         }
@@ -125303,7 +125381,7 @@
           "withdrawal_min_fee": "500000",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1000000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x1722b8F51ee392B1f301bdDE0b66cA0bA9B95E11"
         }
@@ -125317,11 +125395,11 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "2971",
+          "withdrawal_min_fee": "13991",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "3344.4",
+          "withdrawal_min_size": "16789.2",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0xd24b79c0844f53866C34275a83b2313a4a90a562"
         }
       ]
@@ -125810,7 +125888,7 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "14",
+          "withdrawal_min_fee": "11",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "79.2",
           "is_withdraw_enabled": true,
@@ -125946,7 +126024,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "61",
+          "withdrawal_min_fee": "64",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "147.6",
           "is_withdraw_enabled": true,
@@ -126239,7 +126317,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": false,
+          "is_deposit_enabled": true,
           "contract_address": null
         }
       ]
@@ -126673,7 +126751,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x062cfCC3E6fB825BB45aD4F61ccc4A4B457E2E01"
         }
@@ -126758,7 +126836,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xAfA37Dfc7BA1eB85F266f079BbB53030f5927d7e"
         }
@@ -126826,7 +126904,7 @@
           "withdrawal_min_fee": "4",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": null
         }
@@ -127027,9 +127105,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "33",
+          "withdrawal_min_fee": "37",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "65",
+          "withdrawal_min_size": "73",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu"
@@ -127489,7 +127567,7 @@
           "withdrawal_min_fee": "0.4",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xE64c9D1471cFb5e7b03c998AC8137b441c60AF6D"
         }
@@ -127999,7 +128077,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xe533d5986680D3d96e6c2b84bdB6260a9d8f9C7E"
         }
@@ -128033,7 +128111,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x25fb4ff916faFb88d78918c54C1d14B57586046b"
         }
@@ -128340,7 +128418,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.5",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0xd29687c813D741E2F938F4aC377128810E217b1b"
         }
       ]
@@ -128472,7 +128550,7 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "7",
+          "withdrawal_min_fee": "2",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "16.8",
           "is_withdraw_enabled": true,
@@ -129617,7 +129695,7 @@
           "withdrawal_min_fee": "0.000001",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.000002",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xd26B0c6Ef8581E921AE41C66e508C62a581B709D"
         }
@@ -130653,7 +130731,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20000000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xFA296FcA3c7DBa4a92A42Ec0B5E2138DA3b29050"
         }
@@ -130806,8 +130884,8 @@
           "withdrawal_min_fee": "350",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "800",
-          "is_withdraw_enabled": false,
-          "is_deposit_enabled": false,
+          "is_withdraw_enabled": true,
+          "is_deposit_enabled": true,
           "contract_address": null
         }
       ]
@@ -131486,9 +131564,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "127",
+          "withdrawal_min_fee": "123",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "253",
+          "withdrawal_min_size": "246",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP"
@@ -132084,7 +132162,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "11",
+          "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
           "is_withdraw_enabled": true,
@@ -132152,7 +132230,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "3",
+          "withdrawal_min_fee": "4",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "4.8",
           "is_withdraw_enabled": true,
@@ -132258,7 +132336,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "80",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x070a9867Ea49CE7AFc4505817204860e823489fE"
         }
       ]
@@ -132328,7 +132406,7 @@
           "withdrawal_min_fee": "15",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "40",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x61DBbBb552dc893ab3aAd09F289f811E67cEf285"
         },
@@ -132549,9 +132627,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "165",
+          "withdrawal_min_fee": "178",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "330",
+          "withdrawal_min_size": "355",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3"
@@ -133021,7 +133099,7 @@
           "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x5F8a7c646511A790C53F171891E5d469cA884EdE"
         }
@@ -133285,7 +133363,7 @@
           "network": "Solana(SOL)",
           "withdrawal_min_fee": "72",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "143",
+          "withdrawal_min_size": "144",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "SLXdx4BUt2v9uJQNzWqSfzTJ9UKLUDsvxHFMEEdrfgq"
@@ -133317,7 +133395,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "25024739",
+          "withdrawal_min_fee": "25113245",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "29927434.8",
           "is_withdraw_enabled": true,
@@ -133422,7 +133500,7 @@
           "withdrawal_min_fee": "1000000000",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2000000000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xD32081FeDd3f94e727581341EacC8D18707Dd7bC"
         }
@@ -134299,7 +134377,7 @@
           "withdrawal_min_fee": "25",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "60",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "0x22737f5Bbb7C5b5BA407b0c1C9a9cdf66CF25D7d"
         }
@@ -134364,11 +134442,11 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "342",
+          "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "627.6",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x744d70fdbe2ba4cf95131626614a1763df805b9e"
         }
       ]
@@ -135030,6 +135108,23 @@
       ]
     },
     {
+      "currency": "SOLC",
+      "name": "Solana Classic",
+      "full_name": "Solana Classic",
+      "chains": [
+        {
+          "chain_name": "SOL",
+          "network": "Solana(SOL)",
+          "withdrawal_min_fee": "831",
+          "withdraw_fee_rate": null,
+          "withdrawal_min_size": "1662",
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": true,
+          "contract_address": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC"
+        }
+      ]
+    },
+    {
       "currency": "SOLCAT",
       "name": "SOLCAT",
       "full_name": "SOLCAT",
@@ -135424,7 +135519,7 @@
           "withdrawal_min_fee": "0.4",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": null
         }
@@ -135489,9 +135584,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "84",
+          "withdrawal_min_fee": "85",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "167",
+          "withdrawal_min_size": "170",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "SonicxvLud67EceaEzCLRnMTBqzYUUYNr93DBkBdDES"
@@ -135608,9 +135703,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "7",
+          "withdrawal_min_fee": "8",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "14",
+          "withdrawal_min_size": "16",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe"
@@ -136263,8 +136358,8 @@
           "withdrawal_min_fee": "100",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "200",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x5575552988A3A80504bBaeB1311674fCFd40aD4B"
         }
       ]
@@ -136467,7 +136562,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.4",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x11F98c7E42A367DaB4f200d2fdc460fb445CE9a8"
         }
@@ -136644,9 +136739,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "0.009849",
+          "withdrawal_min_fee": "0.009828",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "0.019697",
+          "withdrawal_min_size": "0.019655",
           "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "wzAyQTorWyoVXuJKj2x8EqKEGJpS13z6EWE9z5Aondo"
@@ -136681,9 +136776,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "0.009875",
+          "withdrawal_min_fee": "0.009847",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "0.01975",
+          "withdrawal_min_size": "0.019694",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8"
@@ -136837,7 +136932,7 @@
           "withdrawal_min_fee": "2",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "5",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x540165b9dfdde31658f9ba0ca5504eda448bffd0"
         }
@@ -137738,9 +137833,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "0.0021",
+          "withdrawal_min_fee": "0.002066",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "0.004199",
+          "withdrawal_min_size": "0.004132",
           "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W"
@@ -137758,8 +137853,8 @@
           "withdrawal_min_fee": "0.08",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.2",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x1337420dED5ADb9980CFc35f8f2B054ea86f8aB1"
         }
       ]
@@ -138747,7 +138842,7 @@
           "withdrawal_min_fee": "100",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "150",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xB299751B088336E165dA313c33e3195B8c6663A6"
         }
@@ -139104,7 +139199,7 @@
           "withdrawal_min_fee": "100",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "200",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x1cb9bD2c6E7F4A7DE3778547d46C8D4c22abC093"
         },
@@ -139213,9 +139308,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "348",
+          "withdrawal_min_fee": "358",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "695",
+          "withdrawal_min_size": "716",
           "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "7i5KKsX2weiTkry7jA4ZwSuXGhs5eJBEjY8vVxR4pfRx"
@@ -139535,7 +139630,7 @@
           "withdrawal_min_fee": "4",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "0xdAf1695c41327b61B9b9965Ac6A5843A3198cf07"
         }
@@ -139670,7 +139765,7 @@
           "network": "Solana(SOL)",
           "withdrawal_min_fee": "26",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "52",
+          "withdrawal_min_size": "51",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
@@ -139882,7 +139977,7 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "20",
+          "withdrawal_min_fee": "8",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "70.8",
           "is_withdraw_enabled": true,
@@ -140069,9 +140164,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "177",
+          "withdrawal_min_fee": "178",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "354",
+          "withdrawal_min_size": "355",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "STREAMribRwybYpMmSYoCsQUdr6MZNXEqHgm7p1gu9M"
@@ -140182,8 +140277,8 @@
     },
     {
       "currency": "STRN",
-      "name": "Saturn",
-      "full_name": "Saturn",
+      "name": "STRN",
+      "full_name": "STRN",
       "chains": [
         {
           "chain_name": "BSC",
@@ -140194,6 +140289,16 @@
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x9b0189B80C7041c98cE354531e039b8f0fa7258D"
+        },
+        {
+          "chain_name": "ETH",
+          "network": "Ethereum(ERC20)",
+          "withdrawal_min_fee": "8",
+          "withdraw_fee_rate": null,
+          "withdrawal_min_size": "20",
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": true,
+          "contract_address": "0x72934CD27C70F69C55371EE5C744b27A758882E2"
         }
       ]
     },
@@ -140698,9 +140803,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "20000",
+          "withdrawal_min_fee": "5500",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "40000",
+          "withdrawal_min_size": "15000",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "CmRWGQAdDgDb7dPyDqUZNagLg2s4hn9tUeEiyFfiQgjZ"
@@ -140922,7 +141027,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x352F4bF396a7353A0877f99e99757E5d294Df374"
         }
@@ -141357,8 +141462,8 @@
           "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "50",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": null
         }
       ]
@@ -141799,7 +141904,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "1",
+          "withdrawal_min_fee": "2",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "3.6",
           "is_withdraw_enabled": true,
@@ -141816,9 +141921,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "273",
+          "withdrawal_min_fee": "261",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "545",
+          "withdrawal_min_size": "521",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump"
@@ -142590,7 +142695,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x0721b3C9f19cfeF1d622C918DcD431960f35E060"
         }
@@ -142838,7 +142943,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x0b93701E4BA416fB2365b2eb871A146f4D66792e"
         }
@@ -142872,8 +142977,8 @@
           "withdrawal_min_fee": "50",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "EQBE_gBrU3mPI9hHjlJoR_kYyrhQgyCFD6EUWfa42W8T7EBP"
         }
       ]
@@ -142889,7 +142994,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xB49b8EEA48A5B0Bd51A01af8a7A2D5a4169963C1"
         }
@@ -143719,7 +143824,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10.8",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x92F419fB7a750aeD295B0ddF536276bf5a40124F"
         }
       ]
@@ -144347,7 +144452,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "150",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x89073B7AaAe498771BDb789360b0D3De9d15aD56"
         }
@@ -145948,9 +146053,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "692",
+          "withdrawal_min_fee": "664",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "1384",
+          "withdrawal_min_size": "1328",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "BJUP7hZoN8GFunH3ucrdBjuphyz2Ryg1R8pt3D4tm6wZ"
@@ -146695,7 +146800,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "20",
+          "withdrawal_min_fee": "23",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "39.6",
           "is_withdraw_enabled": true,
@@ -146865,9 +146970,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "105",
+          "withdrawal_min_fee": "110",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "210",
+          "withdrawal_min_size": "219",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6"
@@ -147164,7 +147269,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "64",
+          "withdrawal_min_fee": "66",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "97.2",
           "is_withdraw_enabled": true,
@@ -148020,7 +148125,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xa279301414012C53Bc7b7a21788d33E244efBECC"
         }
@@ -148123,7 +148228,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.1",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "0x692ac1e363ae34b6b489148152b12e2785a3d8d6"
         }
       ]
@@ -148377,7 +148482,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "200",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xd0e4fc5B430b0cAC0f59b7B8B66D40d0b3f64A6b"
         }
@@ -148452,7 +148557,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "2",
+          "withdrawal_min_fee": "3",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "4.8",
           "is_withdraw_enabled": true,
@@ -148941,7 +149046,7 @@
           "withdrawal_min_fee": "2",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x1114982539A2Bfb84e8B9e4e320bbC04532a9e44"
         }
@@ -149057,9 +149162,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "79",
+          "withdrawal_min_fee": "76",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "158",
+          "withdrawal_min_size": "151",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2"
@@ -149111,7 +149216,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x982239D38Af50B0168dA33346d85Fb12929c4c07"
         }
@@ -149162,7 +149267,7 @@
           "withdrawal_min_fee": "0.8",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x63db244bC895b3AcCEC6698cE11b0dbD1d3e1C44"
         }
@@ -149839,9 +149944,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "0.00401",
+          "withdrawal_min_fee": "0.003835",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "0.00802",
+          "withdrawal_min_size": "0.007669",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB"
@@ -150504,7 +150609,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x4b019AAa21e98E212D31e54C843E73ff34d25717"
         }
@@ -150603,9 +150708,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "717",
+          "withdrawal_min_fee": "693",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "1433",
+          "withdrawal_min_size": "1386",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump"
@@ -150641,7 +150746,7 @@
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.01",
           "is_withdraw_enabled": false,
-          "is_deposit_enabled": false,
+          "is_deposit_enabled": true,
           "contract_address": "0x9ba8789ab8A3AD1502814c375f0b18A03fc3634E"
         }
       ]
@@ -151483,7 +151588,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x76BC2e765414E6C8b596c0f52c4240f80268f41D"
         }
@@ -151704,7 +151809,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x1622bF67e6e5747b81866fE0b85178a93C7F86e3"
         }
@@ -152893,7 +152998,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x842216E0aa2ae608699F7b1063F26ce6b30c5311"
         }
@@ -153201,7 +153306,7 @@
         {
           "chain_name": "MATIC",
           "network": "Polygon(MATIC)",
-          "withdrawal_min_fee": "0.0078",
+          "withdrawal_min_fee": "0.0059",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
           "is_withdraw_enabled": true,
@@ -153354,8 +153459,8 @@
           "withdrawal_min_fee": "0.0034",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.5",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831"
         }
       ]
@@ -153635,7 +153740,7 @@
         {
           "chain_name": "OP",
           "network": "Optimism(OP)",
-          "withdrawal_min_fee": "0.014",
+          "withdrawal_min_fee": "0.0076",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "3",
           "is_withdraw_enabled": true,
@@ -153748,8 +153853,8 @@
           "withdrawal_min_fee": "0.05",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9"
         }
       ]
@@ -153847,9 +153952,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "17",
+          "withdrawal_min_fee": "14",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "33",
+          "withdrawal_min_size": "28",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk"
@@ -154156,7 +154261,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x1A6B3A62391ECcaaa992ade44cd4AFe6bEC8CfF1"
         }
@@ -154377,7 +154482,7 @@
           "withdrawal_min_fee": "0.1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.2",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": null
         }
@@ -154533,7 +154638,7 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xba0c26485b1909f80476067272d74A99Cc0E1D57"
         }
@@ -154686,7 +154791,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "4000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x0CAAdd427A6Feb5B5Fc1137eB05aA7Ddd9c08ce9"
         }
@@ -154791,7 +154896,7 @@
           "withdrawal_min_fee": "0.1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x088cd8f5eF3652623c22D48b1605DCfE860Cd704"
         }
@@ -154852,7 +154957,7 @@
           "withdrawal_min_fee": "35",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0xf486ad071f3bEE968384D2E39e2D8aF0fCf6fd46"
         }
@@ -154903,7 +155008,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xaF7E3F16D747e77E927dc94287f86eb95a64d83D"
         }
@@ -154988,7 +155093,7 @@
           "withdrawal_min_fee": "20",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x888B4Aa4bb9815ec7523F54e9F49c3a8bb1Dc139"
         }
@@ -155053,9 +155158,9 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "3",
+          "withdrawal_min_fee": "13",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "6",
+          "withdrawal_min_size": "15.6",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "0x4cf53e07e940E35A5c9eCB781Af40CeA0682b081"
@@ -155073,7 +155178,7 @@
           "withdrawal_min_fee": "0.03",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.1",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": null
         }
@@ -155532,9 +155637,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "223",
+          "withdrawal_min_fee": "215",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "445",
+          "withdrawal_min_size": "429",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump"
@@ -155551,7 +155656,7 @@
           "network": "BNB Smart Chain(BEP20)",
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "40400000",
+          "withdrawal_min_size": "1",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "0xfEbe8C1eD424DbF688551D4E2267e7A53698F0aa"
@@ -155687,7 +155792,7 @@
           "network": "Ethereum(ERC20)",
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "14.4",
+          "withdrawal_min_size": "1",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "0xC9bCa88B04581699fAb5aa276CCafF7Df957cbbf"
@@ -156840,7 +156945,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x95146881b86B3ee99e63705eC87AfE29Fcc044D9"
         }
@@ -156969,7 +157074,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xa684cd057951541187f288294a1e1C2646aA2d24"
         }
@@ -157340,9 +157445,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "220",
+          "withdrawal_min_fee": "241",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "439",
+          "withdrawal_min_size": "481",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ"
@@ -158220,7 +158325,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x7ae9AB13fC8945323b778b3F8678145E80Ec2Efb"
         }
@@ -158832,9 +158937,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "318643",
+          "withdrawal_min_fee": "364419",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "637286",
+          "withdrawal_min_size": "728838",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "WENWENvqqNya429ubCdR81ZmD69brwQaaBYY6p3LCpk"
@@ -158900,9 +159005,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "49",
+          "withdrawal_min_fee": "44",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "97",
+          "withdrawal_min_size": "88",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "WETZjtprkDMCcUxPi9PfWnowMRZkiGGHDb9rABuRZ2U"
@@ -159022,7 +159127,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x28bd01E51A9f6b47D7826C6e1d8a0fbbf57fc2a0"
         }
@@ -159395,7 +159500,7 @@
           "network": "Solana(SOL)",
           "withdrawal_min_fee": "14",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "27",
+          "withdrawal_min_size": "28",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
@@ -159651,7 +159756,7 @@
           "withdrawal_min_fee": "7",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "10",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xD77B108d4f6cefaa0Cae9506A934e825BEccA46E"
         }
@@ -159950,7 +160055,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "8",
+          "withdrawal_min_fee": "9",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "9.6",
           "is_withdraw_enabled": true,
@@ -159960,9 +160065,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "227",
+          "withdrawal_min_fee": "232",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "453",
+          "withdrawal_min_size": "463",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g"
@@ -160616,7 +160721,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "4",
+          "withdrawal_min_fee": "5",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "12",
           "is_withdraw_enabled": true,
@@ -161054,7 +161159,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xdDd6eBD74684318fa912084a41a01f11B6C277f7"
         }
@@ -161183,7 +161288,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xEf04804E1e474D3F9B73184D7ef5D786F3Fce930"
         }
@@ -161652,7 +161757,7 @@
           "withdrawal_min_fee": "0.01",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xB6093B61544572Ab42A0E43AF08aBaFD41bf25A6"
         }
@@ -161907,8 +162012,8 @@
           "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "2",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x4Cb9a7AE498CEDcBb5EAe9f25736aE7d428C9D66"
         }
       ]
@@ -162383,7 +162488,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "38",
+          "withdrawal_min_fee": "39",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "51.6",
           "is_withdraw_enabled": true,
@@ -162590,7 +162695,7 @@
           "withdrawal_min_fee": "10000",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "40000",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": null
         }
@@ -163677,7 +163782,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1.21212",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x00CBcF7B3d37844e44b888Bc747bDd75FCf4E555"
         }
@@ -163976,7 +164081,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x617B76412bD9f3f80FE87d1533dc7017Defa8AD1"
         }
@@ -164343,7 +164448,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x1e3c6c53F9f60BF8aAe0D7774C21Fa6b1afddC57"
         }
@@ -164459,7 +164564,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "9",
+          "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "15.6",
           "is_withdraw_enabled": true,
@@ -164540,7 +164645,7 @@
           "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xB8A1fB453FBa462B854cb63adfc922dE2c985256"
         }
@@ -164557,7 +164662,7 @@
           "withdrawal_min_fee": "10",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x9c7049D2dDbda7DF5da9A9069926F517d2D9e6Ff"
         }
@@ -165060,7 +165165,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "20",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xdE70AeD3d14d39b4955147EfcF272334bdB75AB5"
         }
@@ -165325,7 +165430,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xFF11eA8cEC92336f126A0D8f33812569fE70dCB3"
         }
@@ -165454,7 +165559,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x11920f139a3121c2836E01551D43F95B3c31159c"
         }
@@ -166225,7 +166330,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x077BC655C8d81b7dE71c79318D0eB8F987E12820"
         }
@@ -166650,9 +166755,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "1114",
+          "withdrawal_min_fee": "1057",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "2227",
+          "withdrawal_min_size": "2114",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU"
@@ -166738,9 +166843,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "125",
+          "withdrawal_min_fee": "88",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "250",
+          "withdrawal_min_size": "175",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR"
@@ -166843,7 +166948,7 @@
           "withdrawal_min_fee": "0.000313",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.0006048",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": false,
           "contract_address": "0x1Ba42e5193dfA8B03D15dd1B86a3113bbBEF8Eeb"
         },
@@ -167166,9 +167271,9 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "62",
+          "withdrawal_min_fee": "67",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "123",
+          "withdrawal_min_size": "133",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn"
@@ -167279,8 +167384,8 @@
     },
     {
       "currency": "ZETA",
-      "name": "ZETA",
-      "full_name": "ZETA",
+      "name": "ZETA-SOL",
+      "full_name": "ZETA-SOL",
       "chains": [
         {
           "chain_name": "ETH",
@@ -167295,22 +167400,12 @@
         {
           "chain_name": "SOL",
           "network": "Solana(SOL)",
-          "withdrawal_min_fee": "100",
+          "withdrawal_min_fee": "71",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "200",
-          "is_withdraw_enabled": false,
-          "is_deposit_enabled": false,
+          "withdrawal_min_size": "142",
+          "is_withdraw_enabled": true,
+          "is_deposit_enabled": true,
           "contract_address": "BdpN5F9DQwm3rFbzT3xJiCLeUbjQHUphLCKEKfYPtnaK"
-        },
-        {
-          "chain_name": "NONE",
-          "network": "NONE",
-          "withdrawal_min_fee": "50",
-          "withdraw_fee_rate": null,
-          "withdrawal_min_size": "500",
-          "is_withdraw_enabled": false,
-          "is_deposit_enabled": false,
-          "contract_address": null
         }
       ]
     },
@@ -168361,7 +168456,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1000000000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0xeE0b14e8fC86691Cf6eE42B9954985B4cF968534"
         }
@@ -168436,9 +168531,9 @@
         {
           "chain_name": "ETH",
           "network": "Ethereum(ERC20)",
-          "withdrawal_min_fee": "0.32",
+          "withdrawal_min_fee": "1",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "1",
+          "withdrawal_min_size": "1.2",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x6985884C4392D348587B19cb9eAAf157F13271cd"
@@ -168449,8 +168544,8 @@
           "withdrawal_min_fee": "0.06",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0x6985884C4392D348587B19cb9eAAf157F13271cd"
         },
         {
@@ -168622,7 +168717,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "100",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x1C43D05be7E5b54D506e3DdB6f0305e8A66CD04e"
         }
@@ -168741,7 +168836,7 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "0.1",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "0x3B475F6f2f41853706afc9Fa6a6b8C5dF1a2724c"
         }
@@ -168774,7 +168869,7 @@
           "network": "Solana(SOL)",
           "withdrawal_min_fee": "63",
           "withdraw_fee_rate": null,
-          "withdrawal_min_size": "125",
+          "withdrawal_min_size": "126",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "HnGCbLLonRzNRAFHqv5AbvZ4FixMkUQztE2egh4sAmqZ"
@@ -169115,6 +169210,23 @@
       ]
     },
     {
+      "currency": "\u5584\u7ef5\u7ef5",
+      "name": "Good Mianmian",
+      "full_name": "Good Mianmian",
+      "chains": [
+        {
+          "chain_name": "BSC",
+          "network": "BNB Smart Chain(BEP20)",
+          "withdrawal_min_fee": "50",
+          "withdraw_fee_rate": null,
+          "withdrawal_min_size": "200",
+          "is_withdraw_enabled": true,
+          "is_deposit_enabled": true,
+          "contract_address": "0x5384D176485abf7bFA98C97092771c6DB24E7777"
+        }
+      ]
+    },
+    {
       "currency": "\u5976\u86d9",
       "name": "Milk frog",
       "full_name": "Milk frog",
@@ -169122,7 +169234,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "75",
+          "withdrawal_min_fee": "65",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "130",
           "is_withdraw_enabled": true,
@@ -169530,7 +169642,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "351",
+          "withdrawal_min_fee": "378",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "494.4",
           "is_withdraw_enabled": true,
@@ -169700,7 +169812,7 @@
         {
           "chain_name": "BSC",
           "network": "BNB Smart Chain(BEP20)",
-          "withdrawal_min_fee": "5",
+          "withdrawal_min_fee": "3",
           "withdraw_fee_rate": null,
           "withdrawal_min_size": "6",
           "is_withdraw_enabled": true,
