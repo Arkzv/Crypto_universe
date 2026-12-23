@@ -2,14 +2,14 @@
   "schema_version": 1,
   "data_type": "withdrawal_fees",
   "exchange": "bybit",
-  "generated_at": "2026-12-23T09:42:58+00:00",
+  "generated_at": "2026-12-23T11:16:27+00:00",
   "source": {
     "coin_info_url": "https://api.bybit.com/v5/asset/coin/query-info"
   },
   "summary": {
     "total_coin_rows": 796,
     "currencies_with_chains": 796,
-    "total_chains": 1044,
+    "total_chains": 1045,
     "skipped_rows": 0
   },
   "currencies": [
@@ -12542,8 +12542,17 @@
       "full_name": "USAT",
       "chains": [
         {
+          "chain_name": "CELO",
+          "withdrawal_min_fee": null,
+          "withdraw_fee_rate": null,
+          "withdrawal_min_size": null,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": true,
+          "contract_address": "0xD2ab3C9A02DBBAB236BfEC45D1d755DF4267F771"
+        },
+        {
           "chain_name": "ETH",
-          "withdrawal_min_fee": "1",
+          "withdrawal_min_fee": "0",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "2",
           "is_withdraw_enabled": true,
