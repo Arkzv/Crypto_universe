@@ -58,7 +58,11 @@ def normalize_volume(pair: dict[str, Any], instrument: dict[str, Any],
         if amount is None:
             amount, currency = nonnegative_number(ticker.get("volume_usd")), "USD"
     elif exchange == "coinw":
-        amount = scaled(ticker.get("total_volume"), ticker.get("last_price"))
+        # total_volume stopped being a 24h figure in December 2026. The 24h base quantity is
+        # now in turnover_24h.value, a quoted string whose "usdt" unit label is wrong.
+        turnover = ticker.get("turnover_24h")
+        value = turnover.get("value") if isinstance(turnover, dict) else None
+        amount = scaled(value.strip('"') if isinstance(value, str) else value, ticker.get("last_price"))
         method = "base_volume_times_last_price"
     elif exchange == "cryptocom":
         amount, currency = nonnegative_number(ticker.get("vv")), "USD"

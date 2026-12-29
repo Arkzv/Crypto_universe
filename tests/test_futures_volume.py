@@ -15,7 +15,8 @@ class VolumeTests(unittest.TestCase):
             ("bybit", "linear", {}, {"volume24h": "3", "turnover24h": "60"}, 60),
             ("bybit", "inverse", {}, {"volume24h": "60", "turnover24h": "3"}, 60),
             ("coinbase", "global", {}, {"volume": 5, "volume_usd": 12}, 12),
-            ("coinw", "perpetual", {}, {"total_volume": "3", "contract_size": 0.1, "last_price": 5}, 15),
+            ("coinw", "perpetual", {}, {"total_volume": 0.1, "contract_size": 0.1, "last_price": 5,
+                                         "turnover_24h": {"unit": "usdt", "value": '"3"'}}, 15),
             ("cryptocom", "derivatives", {}, {"v": "5", "vv": "20"}, 20),
             ("gate", "delivery/usdt", {}, {"volume_24h": "3", "volume_24h_quote": "100"}, 100),
             ("htx", "linear", {}, {"vol": 20, "trade_turnover": 32}, 32),
@@ -38,6 +39,12 @@ class VolumeTests(unittest.TestCase):
         for qty, price in [(None, 2), (-2, 1), ("NaN", 1), (False, 1), (2, 0), (3, None), (1, "inf")]:
             self.assertIsNone(futures_volume.normalize_volume(pair, {}, {"volCcy24h": qty, "last": price}))
         self.assertEqual(futures_volume.normalize_volume(pair, {}, {"volCcy24h": "0"})["usdt_volume"], 0)
+
+    def test_coinw_never_reports_last_trade_size_as_daily_volume(self):
+        pair = {"exchange": "coinw", "market": "perpetual", "quote_asset": "USDT"}
+        for turnover in (None, {}, {"unit": "usdt", "value": '""'}):
+            ticker = {"total_volume": 0.1, "last_price": 5, "turnover_24h": turnover}
+            self.assertIsNone(futures_volume.normalize_volume(pair, {}, ticker))
 
 
 class VolumeCollectionTests(unittest.IsolatedAsyncioTestCase):

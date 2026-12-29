@@ -159,6 +159,9 @@ estimate and partial coverage indicators.
   `minTradeValue` (100 USD for BTC, 10 USD otherwise).
 - Bitfinex, CoinW and linear OKX report base volume. The page marks estimates
   using the last trade price with **≈**.
+- CoinW's 24h base volume is `turnover_24h.value`. The field is undocumented
+  and labels its unit `usdt`, but it matches the 24h sum of hourly kline
+  volumes. `total_volume` changes with each trade and is not a 24h total.
 
 The combined run uses the spot snapshot’s USDT rates. As in the spot report,
 1 USD is treated as 1 USDT. For missing rates and futures-only runs, a single
