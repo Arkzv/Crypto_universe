@@ -2,7 +2,7 @@
   "schema_version": 1,
   "data_type": "withdrawal_fees",
   "exchange": "bybit",
-  "generated_at": "2026-12-28T12:01:34+00:00",
+  "generated_at": "2026-12-29T13:04:42+00:00",
   "source": {
     "coin_info_url": "https://api.bybit.com/v5/asset/coin/query-info"
   },
@@ -5758,7 +5758,7 @@
       "chains": [
         {
           "chain_name": "HYPEREVM",
-          "withdrawal_min_fee": "0.025",
+          "withdrawal_min_fee": "0.0145",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "0.05",
           "is_withdraw_enabled": true,
@@ -6098,7 +6098,7 @@
       "chains": [
         {
           "chain_name": "TRX",
-          "withdrawal_min_fee": "50",
+          "withdrawal_min_fee": "5.68",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "50",
           "is_withdraw_enabled": true,
@@ -6955,8 +6955,8 @@
           "withdrawal_min_fee": "0.01",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "0.01",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": null
         }
       ]
@@ -10417,7 +10417,7 @@
           "withdrawal_min_fee": "50",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "100",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "0xFDFfB411C4A70AA7C95D5C981a6Fb4Da867e1111"
         }
@@ -10771,7 +10771,7 @@
           "withdrawal_min_fee": "7000",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "7000",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "0x2859e4544c4bb03966803b044a93563bd2d0dd4d"
         },
@@ -12543,7 +12543,7 @@
       "chains": [
         {
           "chain_name": "CELO",
-          "withdrawal_min_fee": "1",
+          "withdrawal_min_fee": "0",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "2",
           "is_withdraw_enabled": true,
@@ -12552,9 +12552,9 @@
         },
         {
           "chain_name": "ETH",
-          "withdrawal_min_fee": "0",
+          "withdrawal_min_fee": "3",
           "withdraw_fee_rate": "0",
-          "withdrawal_min_size": "2",
+          "withdrawal_min_size": "6",
           "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x07041776f5007ACa2A54844F50503a18A72A8b68"
@@ -13400,8 +13400,8 @@
           "withdrawal_min_fee": "100",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "100",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "0xf486ad071f3bEE968384D2E39e2D8aF0fCf6fd46"
         },
         {
@@ -13409,8 +13409,8 @@
           "withdrawal_min_fee": "0",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "1",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": "VELO:GDM4RQUQQUVSKQA7S6EM7XBZP3FCGH4Q7CL6TABQ7B2BEJ5ERARM2M5M"
         }
       ]
@@ -13682,7 +13682,7 @@
       "chains": [
         {
           "chain_name": "BASE",
-          "withdrawal_min_fee": "0.08",
+          "withdrawal_min_fee": "0.027",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "0.16",
           "is_withdraw_enabled": true,
