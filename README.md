@@ -205,6 +205,14 @@ flags, so only a coin-wide suspension confirms a direction is closed on every
 network. [Coinbase currencies](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/currencies/get-all-known-currencies)
 and [CoinW transfer flags](https://www.coinw.com/api-doc/en/spot-trading/market/get-coin-deposits-withdrawal-limits).
 
+Icons beside the exchange name summarize the same records. **D** means deposits
+are closed on every network and **W** means withdrawals are. A faded icon means
+only some networks are closed. **?** means the status of one or both directions
+is not confirmed. No icon means both directions are open on every listed
+network. BingX, Kraken and Hyperliquid have no public transfer data, and
+Coinbase does not report directions separately, so they always show **?**.
+CoinW confirms only coin-wide suspensions, so any other direction shows **?**.
+
 The same tooltip shows each network's withdrawal fee in the base asset with
 an indicative USDT value in parentheses, e.g. `0.001 ETH (≈ 2.5 USDT)` at
 2,500 USDT per ETH. Fixed fees and limits use the combined spot snapshot's

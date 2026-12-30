@@ -146,6 +146,7 @@ th[data-col="idx"],th[data-col="dist"]{cursor:default}
 .transfer-badge.deposit{background:#48351b;color:#ffd37a;border-color:#7c5b28}
 .transfer-badge.withdraw{background:#4a2228;color:#ffb0b6;border-color:#80363f}
 .transfer-badge.partial{opacity:.72}
+.transfer-badge.unknown{background:#2b2f39;color:#acb3c1;border-color:#495163}
 .venue .vol{color:#b4b9c6}
 .venue .pct{color:#e8c84a;font-weight:600}
 .venue .bos{color:#c9dfff}
@@ -201,7 +202,7 @@ th[data-col="idx"],th[data-col="dist"]{cursor:default}
 <details class="guide">
 <summary>Reading the table</summary>
 <div class="legend">Choose a spot exchange to rank bases by its volume. Click a column header to sort or reverse the order. Missing volumes sort last. Partial totals include only priced pairs.</div>
-<div class="legend">Hover or focus an exchange name for transfer networks and withdrawal fees. Parentheses show estimated USDT values at snapshot prices. A leading ≈ marks fees re-quoted at withdrawal. ✓ enabled · ✕ disabled · ? unreported. <span class="transfer-badge deposit">D</span> deposit restricted <span class="transfer-badge withdraw">W</span> withdrawal restricted</div>
+<div class="legend">Hover or focus an exchange name for transfer networks and withdrawal fees. Parentheses show estimated USDT values at snapshot prices. A leading ≈ marks fees re-quoted at withdrawal. ✓ enabled · ✕ disabled · ? unreported. <span class="transfer-badge deposit">D</span> deposit closed <span class="transfer-badge withdraw">W</span> withdrawal closed (faded: only on some networks) <span class="transfer-badge unknown">?</span> status not confirmed. No icon means both are open on every listed network.</div>
 <div class="legend">Exchange filters and availability use active markets at the snapshot time, including zero-volume pairs.</div>
 <div class="legend">The percentage beside KuCoin is the pair’s VIP 0 spot fee before discounts. One percentage applies to both maker and taker orders unless labeled separately.</div>
 <div class="legend">BOS (bps) estimates the bid–offer spread from one snapshot. — means no valid two-sided quote.</div>
@@ -382,24 +383,35 @@ function tradeUrl(exchange, baseAsset, quoteAsset, symbol){
   }
 }
 
-function restrictionTitle(kind, info, exchange, asset){
-  const label=kind==='deposit'?'Deposit':'Withdrawal';
-  const prefix=label+' for '+asset+' on '+exchangeLabel(exchange);
-  if(info.status==='disabled')return prefix+' is unavailable';
-  if(info.status==='partial')return prefix+' is partially available ('+info.enabled_chains+'/'+info.total_chains+' chains enabled)';
-  return prefix+' is available';
+// Summarise one direction across the base asset's networks on an exchange.
+function transferStatus(routes,key){
+  const values=routes.map(flags=>flags?.[key]);
+  const closed=values.filter(value=>value===false).length;
+  const open=values.filter(value=>value===true).length;
+  const total=values.length;
+  if(closed&&closed===total)return {status:'disabled',open,closed,total};
+  if(closed)return {status:'partial',open,closed,total};
+  return {status:total&&open===total?'enabled':'unknown',open,closed,total};
 }
 
-function buildRestrictionBadges(venue, baseAsset){
-  const transfer=venue.base_asset_transfer;
-  if(!transfer)return '';
+function buildRestrictionBadges(exchange,asset){
+  const routes=Object.values(transferNetworks[exchange]?.assets?.[asset]||{});
+  const badge=(cls,title,label)=>'<span class="transfer-badge '+cls+'" role="img" aria-label="'+escapeHtml(title)
+    +'" title="'+escapeHtml(title)+'">'+label+'</span>';
+  const where=' for '+asset+' on '+exchangeLabel(exchange);
+  const unknown=[];
   let html='';
-  [['deposit','D','deposit'],['withdraw','W','withdraw']].forEach(([key,label,cls])=>{
-    const info=transfer[key];
-    if(!info||info.status==='enabled')return;
-    const extra=info.status==='partial'?' partial':'';
-    html+='<span class="transfer-badge '+cls+extra+'" title="'+escapeHtml(restrictionTitle(key,info,venue.exchange,baseAsset))+'">'+label+'</span>';
-  });
+  for(const [key,label,cls,name] of [['deposit','D','deposit','Deposit'],['withdraw','W','withdraw','Withdrawal']]){
+    const {status,closed,total}=transferStatus(routes,key);
+    if(status==='disabled')html+=badge(cls,name+where+' is unavailable',label);
+    if(status==='partial')html+=badge(cls+' partial',name+where+' is closed on '+closed+' of '+total+' networks',label);
+    if(status==='unknown')unknown.push(name);
+  }
+  // One marker covers both directions, so venues without transfer data stay compact.
+  if(unknown.length){
+    const names=unknown.length===2?'Deposit and withdrawal':unknown[0];
+    html+=badge('unknown',names+' status'+where+' is not confirmed','?');
+  }
   return html;
 }
 
@@ -451,7 +463,7 @@ function buildDistHTML(row){
   for(const v of row.venues){
     const label=exchangeLabel(v.exchange);
     const href=tradeUrl(v.exchange,row.base_asset,row.quote_asset,v.symbol);
-    const restrictionHTML=buildRestrictionBadges(v,row.base_asset);
+    const restrictionHTML=buildRestrictionBadges(v.exchange,row.base_asset);
     const attrs=' class="nm" data-exchange="'+escapeHtml(v.exchange)+'" data-base="'+escapeHtml(row.base_asset)+'"';
     const nameHTML=href
       ? '<a'+attrs+' href="'+escapeHtml(href)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(label)+'</a>'

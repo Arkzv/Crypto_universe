@@ -627,9 +627,10 @@ test('table omits the spot exchanges column while retaining futures and spot tra
 });
 
 test('spot distribution keeps the venue, restrictions, volume, share and snapshot BOS together',async()=>{
-  const result=await page({generated_at:'volume-time',bos_as_of:'quote-time',pairs:[spot('BTC','USDT',[
-    {...venue('bybit',1500),volume_pct:75,bos_bps:0.00209,
-      base_asset_transfer:{withdraw:{status:'disabled'}}},
+  const result=await page({generated_at:'volume-time',bos_as_of:'quote-time',
+    transfer_networks:{bybit:{as_of:spotDate,assets:{BTC:{Bitcoin:{deposit:true,withdraw:false}}}}},
+    pairs:[spot('BTC','USDT',[
+    {...venue('bybit',1500),volume_pct:75,bos_bps:0.00209},
     {...venue('gate',500),volume_pct:25,bos_bps:10.678},
     {...venue('okx'),bos_bps:0},
     {...venue('coinbase'),bos_bps:null},
@@ -672,12 +673,11 @@ test('spot distribution shows each venue minimum price tick in the pair quote cu
 test('KuCoin spot percentage replaces the tier in the exchange cell',async()=>{
   const result=await page({pairs:[
     spot('A','USDT',[
-      {...venue('kucoin',500),fee_category:2,maker_fee_pct:0.2,taker_fee_pct:0.2,
-        base_asset_transfer:{deposit:{status:'disabled'}}},
+      {...venue('kucoin',500),fee_category:2,maker_fee_pct:0.2,taker_fee_pct:0.2},
       {...venue('gate'),maker_fee_pct:0.3,taker_fee_pct:0.3},
     ]),
     spot('B','USDT',[{...venue('kucoin'),fee_category:3}]),
-  ]});
+  ],transfer_networks:{kucoin:{as_of:spotDate,assets:{A:{Net:{deposit:false,withdraw:true}}}}}});
   const html=result.nodes.get('pairTable').innerHTML;
   const rows=[...html.matchAll(/<tr class="venue">(.*?)<\/tr>/g)].map(m=>m[1]);
   assert.equal(rows.length,3);
@@ -1064,6 +1064,30 @@ test('exchange tooltip uses the base and venue, keeps trade links, and distingui
   for(const index of [0,1]){
     assert.match(result.evaluate('buildDistHTML(allRows['+index+'])'),/<a[^>]+data-exchange="bybit" data-base="A"[^>]+href=/);
   }
+});
+
+test('transfer icons follow the tooltip data on every venue and mark unconfirmed status',async()=>{
+  const off={deposit:false,withdraw:false},on={deposit:true,withdraw:true},unreported={deposit:null,withdraw:null};
+  const assets=routes=>({as_of:spotDate,assets:{A:routes}});
+  const result=await page({pairs:[spot('A','USDT',[venue('binance')])],transfer_networks:{
+    binance:assets({Net:off}),gate:assets({Net:on,Side:on}),okx:assets({Net:on,Side:{deposit:true,withdraw:false}}),
+    coinw:assets({Net:{deposit:false,withdraw:null}}),coinbase:assets({Net:unreported}),
+    bitfinex:assets({Net:on,Side:unreported}),htx:{as_of:spotDate,assets:{}},
+  }});
+  const icons=exchange=>[...result.evaluate(`buildRestrictionBadges('${exchange}','A')`)
+    .matchAll(/class="transfer-badge ([^"]+)" role="img" aria-label="([^"]+)"[^>]*>(.)</g)].map(m=>m.slice(1));
+  assert.deepEqual(icons('binance'),[
+    ['deposit','Deposit for A on Binance is unavailable','D'],
+    ['withdraw','Withdrawal for A on Binance is unavailable','W']]);
+  assert.deepEqual(icons('gate'),[]);
+  assert.deepEqual(icons('okx'),[['withdraw partial','Withdrawal for A on OKX is closed on 1 of 2 networks','W']]);
+  assert.deepEqual(icons('coinw'),[
+    ['deposit','Deposit for A on CoinW is unavailable','D'],
+    ['unknown','Withdrawal status for A on CoinW is not confirmed','?']]);
+  for(const exchange of ['coinbase','bitfinex','htx','kraken']){
+    assert.deepEqual(icons(exchange).map(([cls,,label])=>[cls,label]),[['unknown','?']]);
+  }
+  assert.match(result.evaluate('buildDistHTML(allRows[0])'),/Binance<\/a><span class="transfer-badge deposit"/);
 });
 
 test('exchange tooltip shows withdrawal fees in the base asset and marks missing fees',async()=>{
