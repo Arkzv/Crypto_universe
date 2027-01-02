@@ -2,14 +2,14 @@
   "schema_version": 1,
   "data_type": "withdrawal_fees",
   "exchange": "kucoin",
-  "generated_at": "2026-12-30T13:19:49+00:00",
+  "generated_at": "2027-01-02T15:42:00+00:00",
   "source": {
     "currencies_url": "https://api.kucoin.com/api/v3/currencies"
   },
   "summary": {
     "total_currency_rows": 2306,
     "currencies_with_chains": 2209,
-    "total_chains": 2530,
+    "total_chains": 2531,
     "skipped_rows": 97
   },
   "currencies": [
@@ -1549,7 +1549,7 @@
           "withdrawal_min_fee": "116.4341",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "232.8682",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x50614cc8e44f7814549c223aa31db9296e58057c"
         },
@@ -6848,7 +6848,7 @@
           "withdrawal_min_fee": "12.0903",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "24.1806",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": null
         }
@@ -8712,8 +8712,8 @@
           "withdrawal_min_fee": "5.9792",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "11.9584",
-          "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_withdraw_enabled": false,
+          "is_deposit_enabled": false,
           "contract_address": null
         }
       ]
@@ -14650,8 +14650,8 @@
           "withdrawal_min_fee": "286.4345",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "572.869",
-          "is_withdraw_enabled": false,
-          "is_deposit_enabled": false,
+          "is_withdraw_enabled": true,
+          "is_deposit_enabled": true,
           "contract_address": null
         }
       ]
@@ -21685,7 +21685,7 @@
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "1200",
           "is_withdraw_enabled": true,
-          "is_deposit_enabled": true,
+          "is_deposit_enabled": false,
           "contract_address": "29d222ce763455e3d7a09a665ce554f00ac89d2e99a1a83d267170c6.4d494e"
         }
       ]
@@ -24515,9 +24515,9 @@
           "chain_id": "base",
           "chain_name": "Base",
           "withdrawal_min_fee": "0",
-          "withdraw_fee_rate": null,
+          "withdraw_fee_rate": "0",
           "withdrawal_min_size": "0",
-          "is_withdraw_enabled": false,
+          "is_withdraw_enabled": true,
           "is_deposit_enabled": true,
           "contract_address": "0x9f9430b447901a1b031ba8a06a6a43fed5610f82"
         }
@@ -25753,7 +25753,7 @@
           "withdrawal_min_fee": "10.1726",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "20.3452",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "0x59264f02d301281f3393e1385c0aefd446eb0f00"
         }
@@ -27009,6 +27009,16 @@
           "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump"
+        },
+        {
+          "chain_id": "robinhood",
+          "chain_name": "Robinhood",
+          "withdrawal_min_fee": "30",
+          "withdraw_fee_rate": "0",
+          "withdrawal_min_size": "60",
+          "is_withdraw_enabled": true,
+          "is_deposit_enabled": true,
+          "contract_address": "0xa25b2ab5e74227445177479216626ccffc42019a"
         }
       ]
     },
@@ -33457,7 +33467,7 @@
           "withdrawal_min_fee": "75",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "150",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": true,
           "contract_address": "0xa2c22252cdc8b7cddee1b0b2e242818509fcf7b8"
         }
@@ -39239,7 +39249,7 @@
           "withdrawal_min_fee": "0.003",
           "withdraw_fee_rate": "0",
           "withdrawal_min_size": "0.005",
-          "is_withdraw_enabled": true,
+          "is_withdraw_enabled": false,
           "is_deposit_enabled": false,
           "contract_address": null
         }
